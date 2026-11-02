@@ -1,0 +1,81 @@
+{
+  "scope": "Fixed custom matched-pusher contact/action-ranking diagnostic; not benchmark reproduction or a proposed method",
+  "script_sha256": "aff87634a69f4c61712ddcc56a6231fe937d7251829b7eec38094e7488a805a0",
+  "protocol_sha256": "0f5f1d730a0277d5b85fa4afd2df66eca100dd95ee20446a90a21317a79730c8",
+  "trace_sha256": "90f1acde76496a5e218bfaf3dcaa281dd34a2b5e865bfddaded8984c4d8e1a50",
+  "models": {
+    "jepa-wm": {
+      "checkpoint_epoch": 50,
+      "checkpoint_sha256": "9beca3eafe0739c3b3adb5d734fa435ccbda0fea8a65d53d4cccec176aaaa0eb",
+      "learned_parameter_tensors_all_exact": {
+        "predictor": 92,
+        "proprio_encoder": 2
+      },
+      "image_normalization": [
+        [
+          0.485,
+          0.456,
+          0.406
+        ],
+        [
+          0.229,
+          0.224,
+          0.225
+        ]
+      ],
+      "inference_seconds": 30.25316531700082,
+      "descriptive_choice_success": {
+        "combined": 1.0,
+        "visual_only": 1.0,
+        "proprio_only": 0.4444444444444444,
+        "oracle": 1.0,
+        "persistence": 0.40740740740740744,
+        "uniform_random": 0.40740740740740744
+      }
+    },
+    "dino-wm": {
+      "checkpoint_epoch": 50,
+      "checkpoint_sha256": "8ec9cb05f22812d7f12e3c216b0637f41641055c0653e503e2746edb981b550f",
+      "learned_parameter_tensors_all_exact": {
+        "predictor": 69,
+        "action_encoder": 2,
+        "proprio_encoder": 2
+      },
+      "image_normalization": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "inference_seconds": 62.663554962025955,
+      "descriptive_choice_success": {
+        "combined": 1.0,
+        "visual_only": 1.0,
+        "proprio_only": 0.4166666666666667,
+        "oracle": 1.0,
+        "persistence": 0.40740740740740744,
+        "uniform_random": 0.40740740740740744
+      }
+    }
+  },
+  "case_count": 12,
+  "branches_per_case": 3,
+  "dependent_endpoint_goals": 36,
+  "gpu_runs": 0,
+  "training_runs": 0,
+  "planner_runs": 0,
+  "limits": [
+    "Structured dependent cases, no population estimate",
+    "Released model recipes differ; not an architecture-isolated comparison",
+    "Goal self-match makes oracle a plumbing ceiling",
+    "Matched pusher endpoints remove true pusher endpoint cues, not predicted-proprio errors",
+    "Action-support distribution not established; minimum-energy return is a custom probe",
+    "Any demonstrated failure remains a lead without a distinct method"
+  ]
+}

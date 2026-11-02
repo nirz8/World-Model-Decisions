@@ -1,0 +1,26 @@
+# Generated experiments and external dependencies
+/outputs/
+/data/
+/datasets/
+/checkpoints/
+/models/
+/external/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Editor and temporary files
+.vscode/
+.idea/
+*.tmp
+*.swp
+.DS_Store

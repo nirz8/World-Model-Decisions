@@ -1,0 +1,2472 @@
+{
+  "created": "2026-11-02",
+  "discovery_project": "/home/nir-sassy/SAIL/Robot-Research-Directions",
+  "pandasim_source_head": "4caeb3dd9ef73b1b505d5113cc6469ab51dbe0a0",
+  "policy": "Copies, not moves. Source bytes are hashed. Relative Markdown links are adjusted; optional historical context stays linked to its source project. No third-party code, model weights or datasets copied.",
+  "files": [
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+      "destination": "literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+      "source_sha256": "395b9997257c28c5552d22e196524d6fcc29523a78c79778315df063304b56cb",
+      "copied_sha256": "395b9997257c28c5552d22e196524d6fcc29523a78c79778315df063304b56cb",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+      "destination": "literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+      "source_sha256": "4cecb94d0f752c90d1bcfa3a4313b01dd87ae05c8281060f554b59fc494a3119",
+      "copied_sha256": "4cecb94d0f752c90d1bcfa3a4313b01dd87ae05c8281060f554b59fc494a3119",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md",
+      "destination": "literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md",
+      "source_sha256": "13bc35156fb2512e8384ab2f4635425e3efad23dc7db6a15d1d608e484e52bea",
+      "copied_sha256": "13bc35156fb2512e8384ab2f4635425e3efad23dc7db6a15d1d608e484e52bea",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md",
+      "destination": "literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md",
+      "source_sha256": "d0af4818b197c7bcd642d146813a46981e0ceff9da74ab62bde7d91b66363d82",
+      "copied_sha256": "0beeee3606f1b62d232bc9c42411b17a9643bd0095ec9f5ff619d735a25f979f",
+      "link_changes": [
+        {
+          "old": "CRITIC_LATENT_ACTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_LATENT_ACTION_2026-11-01.md"
+        },
+        {
+          "old": "EVENT_PHASE_CONSTRUCTION_2026-11-02.md#qualified-motivation-and-its-limit",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CONSTRUCTION_2026-11-02.md#qualified-motivation-and-its-limit"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/PROBLEM_FIRST_CRITIC_2026-11-02.md",
+      "destination": "literature/PROBLEM_FIRST_CRITIC_2026-11-02.md",
+      "source_sha256": "2520910c16fd5f81c6524584f51f3f68c611a63114783a82282f21d4f0782fdf",
+      "copied_sha256": "25abbe62d7ea438329235e4d80db5ddff1742343a3a7298b592007390e09a16a",
+      "link_changes": [
+        {
+          "old": "VLA_WAM_FRONTIER_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md"
+        },
+        {
+          "old": "CRITIC_FRONTIER_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md"
+        },
+        {
+          "old": "CRITIC_LATENT_ACTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_LATENT_ACTION_2026-11-01.md"
+        },
+        {
+          "old": "CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EXEMPLAR_CALIBRATION_2026-11-02.md",
+      "destination": "literature/EXEMPLAR_CALIBRATION_2026-11-02.md",
+      "source_sha256": "e9afa646f87d75d04198710059b43069be787471e21390ee31b94808b68d2dfc",
+      "copied_sha256": "3f336a2ef25e9874672f60b85d3dedad3a51a8ef922a6acda6ee4bcb4252efd2",
+      "link_changes": [
+        {
+          "old": "EVENT_PHASE_CONSTRUCTION_2026-11-02.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CONSTRUCTION_2026-11-02.md"
+        },
+        {
+          "old": "EVENT_PHASE_CRITIC_2026-11-02.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CRITIC_2026-11-02.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EXEMPLAR_CRITIC_2026-11-02.md",
+      "destination": "literature/EXEMPLAR_CRITIC_2026-11-02.md",
+      "source_sha256": "113d485dc9f0157536ddf233baa308f9ae1349dce5104e10933214ab2cdd7e65",
+      "copied_sha256": "e4ca8ecfd15f0c6f1f2a19bbb30ba4837b0e8ba1b6f81e33dd7b292968c94538",
+      "link_changes": [
+        {
+          "old": "CRITIC_VLA_MEMORY_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_VLA_MEMORY_2026-11-01.md"
+        },
+        {
+          "old": "MATERIAL_MEMORY_CRITIC_NOTES_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/MATERIAL_MEMORY_CRITIC_NOTES_2026-10-31.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/README.md",
+      "destination": "docs/history/research_directions/README.md",
+      "source_sha256": "b7c1aee490df3b7745fa84432b790c7b129e4d97b2c8f2856f3141f790cfcdc3",
+      "copied_sha256": "c272ac436a5578a572cdb64ecb149de455543bf3fe9bbd00153b492581503b05",
+      "link_changes": [
+        {
+          "old": "literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+          "new": "../../../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md"
+        },
+        {
+          "old": "literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md",
+          "new": "../../../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "diagnostics/prediction_decision_logic/README.md",
+          "new": "../../../diagnostics/prediction_decision_logic/README.md"
+        },
+        {
+          "old": "literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md",
+          "new": "../../../literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md"
+        },
+        {
+          "old": "literature/PROBLEM_FIRST_CRITIC_2026-11-02.md",
+          "new": "../../../literature/PROBLEM_FIRST_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "literature/EXEMPLAR_CALIBRATION_2026-11-02.md",
+          "new": "../../../literature/EXEMPLAR_CALIBRATION_2026-11-02.md"
+        },
+        {
+          "old": "literature/REFERENCES.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/REFERENCES.md"
+        },
+        {
+          "old": "docs/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/docs/README.md"
+        },
+        {
+          "old": "literature/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/README.md"
+        },
+        {
+          "old": "diagnostics/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/README.md"
+        },
+        {
+          "old": "shelved/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/shelved/README.md"
+        },
+        {
+          "old": "archive/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/archive/README.md"
+        },
+        {
+          "old": "shelved/projected_action/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/shelved/projected_action/README.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/CURRENT_STATE.md",
+      "destination": "docs/history/research_directions/CURRENT_STATE.md",
+      "source_sha256": "e3528a0f8f5899dffa643da4420681c36a272855cfed7c0f6ed729d52e747f0a",
+      "copied_sha256": "f2c43f30a37686611b9fec714afc7753c25b7efb202db42623f4443844940638",
+      "link_changes": [
+        {
+          "old": "literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+          "new": "../../../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md"
+        },
+        {
+          "old": "literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md",
+          "new": "../../../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "diagnostics/prediction_decision_logic/README.md",
+          "new": "../../../diagnostics/prediction_decision_logic/README.md"
+        },
+        {
+          "old": "shelved/projected_action/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/shelved/projected_action/README.md"
+        },
+        {
+          "old": "literature/EXEMPLAR_CALIBRATION_2026-11-02.md",
+          "new": "../../../literature/EXEMPLAR_CALIBRATION_2026-11-02.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/CONTINUE_HERE.md",
+      "destination": "docs/history/research_directions/CONTINUE_HERE.md",
+      "source_sha256": "65f84abe52b7dc316f08e8286f5b9e7ab402ee90274a4838f406493b7ce3e506",
+      "copied_sha256": "7a35fcc72bf35eee4475d3336db00c13c6a5de61a7b2f08fe27b9e72e3266d0c",
+      "link_changes": [
+        {
+          "old": "literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+          "new": "../../../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md"
+        },
+        {
+          "old": "literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md",
+          "new": "../../../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "diagnostics/prediction_decision_logic/README.md",
+          "new": "../../../diagnostics/prediction_decision_logic/README.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/docs/RESEARCH_PROTOCOL.md",
+      "destination": "docs/history/research_directions/docs/RESEARCH_PROTOCOL.md",
+      "source_sha256": "7864d6fc2154dbac65cc196c753e390119fd1011e3025bc488d11bbe1c5f48c7",
+      "copied_sha256": "6b2b4bf8be5a3e734f0ab06b3f50737d4db94feff26b41d955dd578b513fbf2f",
+      "link_changes": [
+        {
+          "old": "../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+          "new": "../../../../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--construction-generation-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--construction-generation-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--admitting-a-falsifiable-inductive-bias-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--admitting-a-falsifiable-inductive-bias-2-november-2026"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/docs/CANDIDATES.md",
+      "destination": "docs/history/research_directions/docs/CANDIDATES.md",
+      "source_sha256": "825bd23b5c89a29bd14261ca52f2b9537258a7ab0c716ee031267490d8fee911",
+      "copied_sha256": "9f9914f5a282d36beecc7ab98ce84f4c490b94e6bea7809ae53ce0ee9ccd573a",
+      "link_changes": [
+        {
+          "old": "../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+          "new": "../../../../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md"
+        },
+        {
+          "old": "../literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md",
+          "new": "../../../../literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md"
+        },
+        {
+          "old": "../literature/PROBLEM_FIRST_CRITIC_2026-11-02.md",
+          "new": "../../../../literature/PROBLEM_FIRST_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EXEMPLAR_CRITIC_2026-11-02.md",
+          "new": "../../../../literature/EXEMPLAR_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EVENT_PHASE_CONSTRUCTION_2026-11-02.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CONSTRUCTION_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EVENT_PHASE_CRITIC_2026-11-02.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EXEMPLAR_CALIBRATION_2026-11-02.md",
+          "new": "../../../../literature/EXEMPLAR_CALIBRATION_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EXEMPLAR_CRITIC_2026-11-02.md",
+          "new": "../../../../literature/EXEMPLAR_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#spatial-symmetry-comparison-and-disposition--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#spatial-symmetry-comparison-and-disposition--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-decision-and-ordinary-curriculum-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-decision-and-ordinary-curriculum-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-primary-comparison",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-primary-comparison"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#successive-physical-practice--ees-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#successive-physical-practice--ees-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-task-dependent-spatial-symmetries-in-robot-learning",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-task-dependent-spatial-symmetries-in-robot-learning"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-decision-and-ordinary-preference-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-decision-and-ordinary-preference-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-primary-comparison",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-primary-comparison"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-preference-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-preference-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#execution-quality-preferences--libero-perm-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#execution-quality-preferences--libero-perm-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-across-successive-physical-practice-attempts",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-across-successive-physical-practice-attempts"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-decision-and-ordinary-learned-cost-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-decision-and-ordinary-learned-cost-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-primary-comparison",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-primary-comparison"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-representation-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-representation-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#goal-reachability--vq-wm-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#goal-reachability--vq-wm-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-execution-quality-from-comparisons",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-execution-quality-from-comparisons"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-friction-decision-and-ordinary-context-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-friction-decision-and-ordinary-context-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-dynamics-primary-comparison",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-dynamics-primary-comparison"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-dynamics-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-dynamics-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#changing-physical-dynamics--dywa-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#changing-physical-dynamics--dywa-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-action-reachable-geometry-of-goal-representations",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-action-reachable-geometry-of-goal-representations"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-primary-qualification",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-primary-qualification"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#intermediate-reasoning--ervla-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#intermediate-reasoning--ervla-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#plan-versus-executor-bounded-conceptual-check--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#plan-versus-executor-bounded-conceptual-check--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-wam-updates-under-changing-physical-dynamics",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-wam-updates-under-changing-physical-dynamics"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cross-embodiment-construction-a-task-preferences-conditioned-on-feasible-choices",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cross-embodiment-construction-a-task-preferences-conditioned-on-feasible-choices"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-choice-construction-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-choice-construction-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cross-embodiment-morphology-and-construction-a--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cross-embodiment-morphology-and-construction-a--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-in-vla-learning-next-decision-and-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-in-vla-learning-next-decision-and-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#predictive-time-composition-decision-and-ordinary-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#predictive-time-composition-decision-and-ordinary-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#predictive-time-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#predictive-time-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#predictive-time-composition--sg-jepa-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#predictive-time-composition--sg-jepa-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cross-embodiment-skill-transfer-decision-and-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cross-embodiment-skill-transfer-decision-and-baseline"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#binding-and-motor-control-interface-baseline-specification",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#binding-and-motor-control-interface-baseline-specification"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#binding-interface-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#binding-interface-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#bindingcontrol-interface--programport-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#bindingcontrol-interface--programport-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#complete-rollout-recheck-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#complete-rollout-recheck-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#imperfect-complete-rollouts--afil-operation-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#imperfect-complete-rollouts--afil-operation-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#multi-object-construction-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#multi-object-construction-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#multi-object-a--learned-subset-residuals-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#multi-object-a--learned-subset-residuals-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#joint-task-construction-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#joint-task-construction-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-a--within-task-differences-and-profiled-intercepts-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-a--within-task-differences-and-profiled-intercepts-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#plastic-forming-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#plastic-forming-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#plastic-forming--boxtwin-primary-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#plastic-forming--boxtwin-primary-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-pushing-interacting-objects-across-object-counts",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-pushing-interacting-objects-across-object-counts"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#interacting-object-counts--rd-gnn-positive-baseline-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#interacting-object-counts--rd-gnn-positive-baseline-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-adding-tasks-to-a-jointly-trained-vla",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-adding-tasks-to-a-jointly-trained-vla"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#multitask-primary-comparison-mixture-scaling-and-isolated-adapters",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#multitask-primary-comparison-mixture-scaling-and-isolated-adapters"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-training--smodp-primary-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-training--smodp-primary-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-timing-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-timing-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#timing-contract--delivery-memory-and-calibrated-execution-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#timing-contract--delivery-memory-and-calibrated-execution-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#support-transfer-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#support-transfer-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#support-knowledge-across-judgment-and-placement--primary-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#support-knowledge-across-judgment-and-placement--primary-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#complementary-role-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#complementary-role-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#complementary-roles--vla-fabric-and-waiting-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#complementary-roles--vla-fabric-and-waiting-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#articulated-representation-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#articulated-representation-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#articulated-representation--gift-control-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#articulated-representation--gift-control-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#material-injective-contact-map-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#material-injective-contact-map-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#material-injective-contact-maps--ab-construction-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#material-injective-contact-maps--ab-construction-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#mixed-policy-feedback-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#mixed-policy-feedback-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#mixed-policy-feedback-functions--behavioral-inr-and-likelihood-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#mixed-policy-feedback-functions--behavioral-inr-and-likelihood-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#instruction-revision-construction-interval-baseline-sufficiency",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#instruction-revision-construction-interval-baseline-sufficiency"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#selected-data-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#selected-data-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#selected-data-action-ranking--analytical-closure-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#selected-data-action-ranking--analytical-closure-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#contact-law-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#contact-law-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#contact-law-a--sticky-boundary-noising-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#contact-law-a--sticky-boundary-noising-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-revising-instructions-during-execution",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-revising-instructions-during-execution"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#granular-stage0-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#granular-stage0-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#granular-stage0-v1--failed-qualification-artifact-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#granular-stage0-v1--failed-qualification-artifact-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-interface-baseline-and-closure--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-interface-baseline-and-closure--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cap-x--robot-interface-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cap-x--robot-interface-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cable-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cable-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cable-a--ambient-deformation-construction-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cable-a--ambient-deformation-construction-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cutting-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cutting-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cutting-a--probabilistic-partition-refinement-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cutting-a--probabilistic-partition-refinement-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-single-arm-cable-knotting",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-single-arm-cable-knotting"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cable-baseline-and-prospective-construction-contract",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cable-baseline-and-prospective-construction-contract"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cablevla--positive-routing-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cablevla--positive-routing-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cloth-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cloth-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cloth-construction-interval--analytic-closure-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cloth-construction-interval--analytic-closure-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-cutting-into-target-fragments",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-cutting-into-target-fragments"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cutting-positive-comparator--disect-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cutting-positive-comparator--disect-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_TOPOLOGY_DYNAMICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_TOPOLOGY_DYNAMICS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#pouring-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#pouring-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#pouring-tail--continuation-policy-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#pouring-tail--continuation-policy-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-unfolding-occluded-garments",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-unfolding-occluded-garments"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cloth-unfolding--dreamerv2-positive-baseline-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cloth-unfolding--dreamerv2-positive-baseline-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#hidden-mechanism-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#hidden-mechanism-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#hidden-mechanism-baseline--closure-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#hidden-mechanism-baseline--closure-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-quantitative-pouring-from-causal-feedback",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-quantitative-pouring-from-causal-feedback"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#visual-pouring--spill-access-and-pourit-fallback-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#visual-pouring--spill-access-and-pourit-fallback-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulating-an-object-with-a-hidden-mechanism",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulating-an-object-with-a-hidden-mechanism"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#adamanip--adaptive-mechanism-baseline-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#adamanip--adaptive-mechanism-baseline-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-task-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-task-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#current-action-representation-comparison--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#current-action-representation-comparison--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#discrete-controllers--factorization-diagnostic-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#discrete-controllers--factorization-diagnostic-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#baseline-specification-before-constructing-a-replacement",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#baseline-specification-before-constructing-a-replacement"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-interval-closed-changed-decision-composing-compliant-responses",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-interval-closed-changed-decision-composing-compliant-responses"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#force-coordinate-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#force-coordinate-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#force-coordinate-construction-a--nonlinear-constitutive-recovery-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#force-coordinate-construction-a--nonlinear-constitutive-recovery-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-infer-an-underspecified-task-from-a-demonstration",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-infer-an-underspecified-task-from-a-demonstration"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#stellavla--positive-demonstration-conditioning-boundary-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#stellavla--positive-demonstration-conditioning-boundary-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#geometry-decision-check-cost-of-a-forecast-versus-expected-cost",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#geometry-decision-check-cost-of-a-forecast-versus-expected-cost"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-construction-a-future-cue-dependence-for-chunk-boundaries",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-construction-a-future-cue-dependence-for-chunk-boundaries"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#assistance-construction-a--future-cue-boundary-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#assistance-construction-a--future-cue-boundary-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#interception-decision-order-check--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#interception-decision-order-check--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-geometry-for-decisions-in-world-action-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-geometry-for-decisions-in-world-action-models"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#altered-actuation-baseline-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#altered-actuation-baseline-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#altered-actuation--baseline-comparison-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#altered-actuation--baseline-comparison-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-intercepting-a-moving-object",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-intercepting-a-moving-object"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#unified-visuomotor-targets--positive-target-construction-comparison-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#unified-visuomotor-targets--positive-target-construction-comparison-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#existing-evidence-decision-triage--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#existing-evidence-decision-triage--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#dream-to-remember-primary-baseline-qualification",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#dream-to-remember-primary-baseline-qualification"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#dream-to-remember--rehearsal-baseline-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#dream-to-remember--rehearsal-baseline-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulation-under-altered-actuation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulation-under-altered-actuation"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#baseline-first-contact-consequence-check--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#baseline-first-contact-consequence-check--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#baseline-first-contact-consequences--independent-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#baseline-first-contact-consequences--independent-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--construction-generation-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--construction-generation-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#optics-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#optics-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#optical-generating-functions--construction-a-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#optical-generating-functions--construction-a-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-contact-events-in-generative-robot-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-contact-events-in-generative-robot-models"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#contactflowfilter--positive-contact-estimation-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#contactflowfilter--positive-contact-estimation-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#sound-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#sound-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#sound-channel-compensation--construction-a-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#sound-channel-compensation--construction-a-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-transparent-object-perception-and-manipulation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-transparent-object-perception-and-manipulation"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#refracting-reality--positive-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#refracting-reality--positive-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-interval-closed-changed-reading-input-sound-in-manipulation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-interval-closed-changed-reading-input-sound-in-manipulation"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#audio-world-models--primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#audio-world-models--primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-construction-a-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-construction-a-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#assembly-local-dynamics--construction-a-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#assembly-local-dynamics--construction-a-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#feedback-to-geometry-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#feedback-to-geometry-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#compiling-feedback-effects-into-tool-geometry--construction-a-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#compiling-feedback-effects-into-tool-geometry--construction-a-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-visual-manuals-and-physical-assembly",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-visual-manuals-and-physical-assembly"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#visual-manual-assembly--manual2skill-primary-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#visual-manual-assembly--manual2skill-primary-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-transition-learnability-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-transition-learnability-construction-closed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-physical-tool-invention-and-co-design",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-physical-tool-invention-and-co-design"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#physical-tool-inventionco-design--foundational-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#physical-tool-inventionco-design--foundational-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-effect-reference-intervention-boundary",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-effect-reference-intervention-boundary"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-semantics-primary-comparison",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-semantics-primary-comparison"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#quantitative-completion-construction-status",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#quantitative-completion-construction-status"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-autonomous-skill-acquisition",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-autonomous-skill-acquisition"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#commutation-regularized-mechanism-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#commutation-regularized-mechanism-closure"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#commutation-regularized-mechanisms--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#commutation-regularized-mechanisms--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-quantitative-task-completion",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-quantitative-task-completion"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#quantitative-task-completion--agm-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#quantitative-task-completion--agm-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#observation-routed-action-tree-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#observation-routed-action-tree-closure"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#observation-routed-generative-action-trees--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#observation-routed-generative-action-trees--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-executable-physical-world-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-executable-physical-world-models"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#executable-pomdp-models--pinductor-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#executable-pomdp-models--pinductor-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#paired-intervention-correction-construction-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#paired-intervention-correction-construction-closure"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#paired-physicalrepresentation-interventions--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#paired-physicalrepresentation-interventions--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-learned-viewpoints-and-observation-acquisition",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-learned-viewpoints-and-observation-acquisition"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#learned-viewpoints-and-physical-acquisition--sapave-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#learned-viewpoints-and-physical-acquisition--sapave-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#coupled-transport-construction-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#coupled-transport-construction-closure"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#coupled-latent-transports--construction-a-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#coupled-latent-transports--construction-a-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-selective-correction-of-vla-behavior",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-selective-correction-of-vla-behavior"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#selective-vla-correction--primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#selective-vla-correction--primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#reference-frame-construction-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#reference-frame-construction-closure"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#language-selected-reference-frame-flows--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#language-selected-reference-frame-flows--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-private-demonstrator-information",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-private-demonstrator-information"
+        },
+        {
+          "old": "../diagnostics/private_state_circular_witness_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/private_state_circular_witness_2026-11-01.json"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#matched-pusher-contact-comparison-closed-positively",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#matched-pusher-contact-comparison-closed-positively"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-language-control-semantics",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-language-control-semantics"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#material-transport-constructions-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#material-transport-constructions-closed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#released-visual-world-model-qualification",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#released-visual-world-model-qualification"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-deformation-archive-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-deformation-archive-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#feasible-deformation-archive-balancing--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#feasible-deformation-archive-balancing--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../shelved/projected_action/README.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/shelved/projected_action/README.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#three-query-scene-text-correction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#three-query-scene-text-correction-closed"
+        },
+        {
+          "old": "../diagnostics/instruction_interaction_scores_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/instruction_interaction_scores_2026-11-01.json"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#three-query-scene-text-interaction-correction--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#three-query-scene-text-interaction-correction--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-feasible-behavior-modes",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-feasible-behavior-modes"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#linear-consolidation-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#linear-consolidation-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#covariance-corrected-linear-consolidation--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#covariance-corrected-linear-consolidation--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-visual-instruction-authority",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-visual-instruction-authority"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cartesian-joint-action-support-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cartesian-joint-action-support-construction-closed"
+        },
+        {
+          "old": "../diagnostics/cartesian_support_filter_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/cartesian_support_filter_2026-11-01.json"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cartesian-joint-advantage-support-filter--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cartesian-joint-advantage-support-filter--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-consolidation-of-learned-vla-skills",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-consolidation-of-learned-vla-skills"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#relative-response-composition-construction",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#relative-response-composition-construction"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#shared-scalar-mechanical-response-coordinate--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#shared-scalar-mechanical-response-coordinate--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-cooperation-and-partner-aware-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-cooperation-and-partner-aware-models"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#oriented-local-cost-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#oriented-local-cost-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#oriented-local-cost-supervision--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#oriented-local-cost-supervision--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-physical-tool-use",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-physical-tool-use"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#ordered-operator-memory-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#ordered-operator-memory-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_VLA_MEMORY_2026-11-01.md#ordered-operator-revision-memory--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_VLA_MEMORY_2026-11-01.md#ordered-operator-revision-memory--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-learning-useful-world-representations",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-learning-useful-world-representations"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#instruction-invariance-construction-interval-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#instruction-invariance-construction-interval-closed"
+        },
+        {
+          "old": "../literature/CRITIC_STEERABILITY_2026-11-01.md#construction-audit--1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_STEERABILITY_2026-11-01.md#construction-audit--1-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_VLA_MEMORY_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_VLA_MEMORY_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_LATENT_ACTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_LATENT_ACTION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_CONTINUAL_WM_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONTINUAL_WM_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_GOAL_SEMANTICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_GOAL_SEMANTICS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_CONSTRAINT_DYNAMICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONSTRAINT_DYNAMICS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/POLICY_PORTABLE_DIFFUSION_CONSTRUCTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/POLICY_PORTABLE_DIFFUSION_CONSTRUCTION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_POLICY_PORTABLE_DIFFUSION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_POLICY_PORTABLE_DIFFUSION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_TOPOLOGY_DYNAMICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_TOPOLOGY_DYNAMICS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#construction-conditional-score-projection",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#construction-conditional-score-projection"
+        },
+        {
+          "old": "../literature/CRITIC_CONDITIONAL_SCORE_PROJECTION_2026-11-01.md#post-experiment-audit--1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONDITIONAL_SCORE_PROJECTION_2026-11-01.md#post-experiment-audit--1-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_BEHAVIOR_AWARE_ADAPTATION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_BEHAVIOR_AWARE_ADAPTATION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#follow-up-demonstration-methods-and-controls",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#follow-up-demonstration-methods-and-controls"
+        },
+        {
+          "old": "../literature/CRITIC_CONTROL_PATH_WAM_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONTROL_PATH_WAM_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_NOISE_RECTANGLE_CONSISTENCY_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_NOISE_RECTANGLE_CONSISTENCY_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#recovery-credit-primary-comparison-completed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#recovery-credit-primary-comparison-completed"
+        },
+        {
+          "old": "../literature/CRITIC_RECOVERY_CREDIT_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_RECOVERY_CREDIT_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-future-audit-and-explicit-robot-rendering",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-future-audit-and-explicit-robot-rendering"
+        },
+        {
+          "old": "../literature/CRITIC_EXECUTABLE_GOALS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_EXECUTABLE_GOALS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-composition-methods-and-controls-completed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-composition-methods-and-controls-completed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#completion-repertoire-construction-interval-completed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#completion-repertoire-construction-interval-completed"
+        },
+        {
+          "old": "../literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md#construction-audit--1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md#construction-audit--1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#construction-conditional-noise-transport",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#construction-conditional-noise-transport"
+        },
+        {
+          "old": "../literature/CRITIC_CONDITIONAL_NOISE_TRANSPORT_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONDITIONAL_NOISE_TRANSPORT_2026-11-01.md"
+        },
+        {
+          "old": "../literature/MATERIAL_MEMORY_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/MATERIAL_MEMORY_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/MECHANISM_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/MECHANISM_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/VARIABLE_SUBSPACE_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VARIABLE_SUBSPACE_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/CABLE_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CABLE_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/CONTACT_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CONTACT_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/DISCOVERY_PASS_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/DISCOVERY_PASS_2026-10-31.md"
+        },
+        {
+          "old": "../literature/CRITIC_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/POLICY_PORTABLE_DIFFUSION_CONSTRUCTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/POLICY_PORTABLE_DIFFUSION_CONSTRUCTION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/COMPARATIVE_SCREEN_2026-10-29.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/COMPARATIVE_SCREEN_2026-10-29.md"
+        },
+        {
+          "old": "../literature/CRITIC_REVIEW_2026-10-29.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_REVIEW_2026-10-29.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/docs/DECISIONS.md",
+      "destination": "docs/history/research_directions/docs/DECISIONS.md",
+      "source_sha256": "46a4d433b055729ef3b811a86815c1ade73fe2c715e8fd7a3c68f7ca85b84037",
+      "copied_sha256": "8ccf7474fee78791ee25de825c80a9f8c3e0123595c348b2ee14378bc2ac9eb7",
+      "link_changes": [
+        {
+          "old": "../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md",
+          "new": "../../../../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md"
+        },
+        {
+          "old": "../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md",
+          "new": "../../../../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md",
+          "new": "../../../../literature/PROBLEM_FIRST_SHORTLIST_2026-11-02.md"
+        },
+        {
+          "old": "../literature/PROBLEM_FIRST_CRITIC_2026-11-02.md",
+          "new": "../../../../literature/PROBLEM_FIRST_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EXEMPLAR_CRITIC_2026-11-02.md#construction-b-adjudication-retrospective-cache-repair--2-november-2026",
+          "new": "../../../../literature/EXEMPLAR_CRITIC_2026-11-02.md#construction-b-adjudication-retrospective-cache-repair--2-november-2026"
+        },
+        {
+          "old": "../literature/EVENT_PHASE_CONSTRUCTION_2026-11-02.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CONSTRUCTION_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EVENT_PHASE_CRITIC_2026-11-02.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/EVENT_PHASE_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EXEMPLAR_CALIBRATION_2026-11-02.md",
+          "new": "../../../../literature/EXEMPLAR_CALIBRATION_2026-11-02.md"
+        },
+        {
+          "old": "../literature/EXEMPLAR_CRITIC_2026-11-02.md",
+          "new": "../../../../literature/EXEMPLAR_CRITIC_2026-11-02.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#spatial-symmetry-comparison-and-disposition--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#spatial-symmetry-comparison-and-disposition--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#successive-physical-practice--ees-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#successive-physical-practice--ees-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#successive-practice-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-task-dependent-spatial-symmetries-in-robot-learning",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-task-dependent-spatial-symmetries-in-robot-learning"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#execution-quality-preferences--libero-perm-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#execution-quality-preferences--libero-perm-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-preference-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#execution-quality-preference-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-across-successive-physical-practice-attempts",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-across-successive-physical-practice-attempts"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#goal-reachability--vq-wm-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#goal-reachability--vq-wm-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-representation-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#goal-progress-representation-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-execution-quality-from-comparisons",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-learning-execution-quality-from-comparisons"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#changing-physical-dynamics--dywa-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#changing-physical-dynamics--dywa-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-dynamics-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changing-dynamics-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-action-reachable-geometry-of-goal-representations",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-action-reachable-geometry-of-goal-representations"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#intermediate-reasoning--ervla-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#intermediate-reasoning--ervla-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#plan-versus-executor-bounded-conceptual-check--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#plan-versus-executor-bounded-conceptual-check--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-wam-updates-under-changing-physical-dynamics",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-allocation-wam-updates-under-changing-physical-dynamics"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cross-embodiment-morphology-and-construction-a--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cross-embodiment-morphology-and-construction-a--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-choice-construction-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-choice-construction-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-in-vla-learning-next-decision-and-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#intermediate-reasoning-in-vla-learning-next-decision-and-baseline"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#predictive-time-composition--sg-jepa-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#predictive-time-composition--sg-jepa-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#predictive-time-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#predictive-time-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cross-embodiment-skill-transfer-decision-and-baseline",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cross-embodiment-skill-transfer-decision-and-baseline"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#bindingcontrol-interface--programport-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#bindingcontrol-interface--programport-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#binding-interface-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#binding-interface-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#complete-rollout-recheck-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#complete-rollout-recheck-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#imperfect-complete-rollouts--afil-operation-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#imperfect-complete-rollouts--afil-operation-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#multi-object-a--learned-subset-residuals-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#multi-object-a--learned-subset-residuals-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#multi-object-construction-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#multi-object-construction-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-a--within-task-differences-and-profiled-intercepts-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-a--within-task-differences-and-profiled-intercepts-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#plastic-forming--boxtwin-primary-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#plastic-forming--boxtwin-primary-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#plastic-forming-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#plastic-forming-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-pushing-interacting-objects-across-object-counts",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-pushing-interacting-objects-across-object-counts"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#interacting-object-counts--rd-gnn-positive-baseline-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#interacting-object-counts--rd-gnn-positive-baseline-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-adding-tasks-to-a-jointly-trained-vla",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-adding-tasks-to-a-jointly-trained-vla"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-training--smodp-primary-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#joint-task-training--smodp-primary-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#gradient-sign-diagnostic-what-it-cannot-establish",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#gradient-sign-diagnostic-what-it-cannot-establish"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#timing-contract--delivery-memory-and-calibrated-execution-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#timing-contract--delivery-memory-and-calibrated-execution-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-timing-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-timing-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#support-knowledge-across-judgment-and-placement--primary-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#support-knowledge-across-judgment-and-placement--primary-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#support-transfer-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#support-transfer-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#complementary-roles--vla-fabric-and-waiting-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#complementary-roles--vla-fabric-and-waiting-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#complementary-role-screen-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#complementary-role-screen-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#articulated-representation--gift-control-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#articulated-representation--gift-control-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#articulated-representation-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#articulated-representation-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#material-injective-contact-maps--ab-construction-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#material-injective-contact-maps--ab-construction-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#mixed-policy-feedback-functions--behavioral-inr-and-likelihood-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#mixed-policy-feedback-functions--behavioral-inr-and-likelihood-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#selected-demonstrations--hf-wm-positive-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#selected-demonstrations--hf-wm-positive-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#selected-data-action-ranking--analytical-closure-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#selected-data-action-ranking--analytical-closure-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#instruction-revision--vlp-positive-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#instruction-revision--vlp-positive-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-outcome-prediction-from-selected-demonstrations",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-outcome-prediction-from-selected-demonstrations"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#contact-law-a--sticky-boundary-noising-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#contact-law-a--sticky-boundary-noising-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-revising-instructions-during-execution",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-revising-instructions-during-execution"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-contact-valued-predictive-distributions",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-contact-valued-predictive-distributions"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#granular-stage0-v1--failed-qualification-artifact-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#granular-stage0-v1--failed-qualification-artifact-audit-2-november-2026"
+        },
+        {
+          "old": "../diagnostics/granular_preparation/PROTOCOL.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/granular_preparation/PROTOCOL.md"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#granular-preparation-protocol--qualification-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#granular-preparation-protocol--qualification-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-history-dependent-granular-manipulation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-history-dependent-granular-manipulation"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#granular-visual-mpc--stateaction-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#granular-visual-mpc--stateaction-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cap-x--robot-interface-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cap-x--robot-interface-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-interface-baseline-and-closure--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-interface-baseline-and-closure--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cable-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cable-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-acting-through-executable-robot-interfaces",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-acting-through-executable-robot-interfaces"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cutting-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cutting-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-single-arm-cable-knotting",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-single-arm-cable-knotting"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cablevla--positive-routing-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cablevla--positive-routing-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--admitting-a-falsifiable-inductive-bias-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--admitting-a-falsifiable-inductive-bias-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cloth-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cloth-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-cutting-into-target-fragments",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-cutting-into-target-fragments"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cutting-positive-comparator--disect-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cutting-positive-comparator--disect-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#pouring-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#pouring-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-unfolding-occluded-garments",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-unfolding-occluded-garments"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#hidden-mechanism-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#hidden-mechanism-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-quantitative-pouring-from-causal-feedback",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-quantitative-pouring-from-causal-feedback"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#visual-pouring--spill-access-and-pourit-fallback-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#visual-pouring--spill-access-and-pourit-fallback-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulating-an-object-with-a-hidden-mechanism",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulating-an-object-with-a-hidden-mechanism"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#adamanip--adaptive-mechanism-baseline-qualification-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#adamanip--adaptive-mechanism-baseline-qualification-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-task-interval-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#demonstration-task-interval-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-action-representation-for-accurate-control",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-action-representation-for-accurate-control"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#discrete-controllers--factorization-diagnostic-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#discrete-controllers--factorization-diagnostic-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-interval-closed-changed-decision-composing-compliant-responses",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-interval-closed-changed-decision-composing-compliant-responses"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#force-coordinate-construction-a--nonlinear-constitutive-recovery-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#force-coordinate-construction-a--nonlinear-constitutive-recovery-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#force-coordinate-primary-comparison-and-direct-fit-control",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#force-coordinate-primary-comparison-and-direct-fit-control"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-infer-an-underspecified-task-from-a-demonstration",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-infer-an-underspecified-task-from-a-demonstration"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#geometry-decision-check-cost-of-a-forecast-versus-expected-cost",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#geometry-decision-check-cost-of-a-forecast-versus-expected-cost"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-when-to-begin-implicit-assistance",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-when-to-begin-implicit-assistance"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-construction-a-future-cue-dependence-for-chunk-boundaries",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assistance-construction-a-future-cue-dependence-for-chunk-boundaries"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#interception-decision-order-check--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#interception-decision-order-check--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-geometry-for-decisions-in-world-action-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-geometry-for-decisions-in-world-action-models"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#altered-actuation-baseline-qualification-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#altered-actuation-baseline-qualification-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#altered-actuation--baseline-comparison-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#altered-actuation--baseline-comparison-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-intercepting-a-moving-object",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-intercepting-a-moving-object"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#unified-visuomotor-targets--positive-target-construction-comparison-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#unified-visuomotor-targets--positive-target-construction-comparison-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#existing-evidence-decision-triage--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#existing-evidence-decision-triage--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#dream-to-remember--rehearsal-baseline-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#dream-to-remember--rehearsal-baseline-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulation-under-altered-actuation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-decision-manipulation-under-altered-actuation"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--construction-generation-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#process-audit--construction-generation-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#baseline-first-contact-consequence-check--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#baseline-first-contact-consequence-check--2-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#baseline-first-contact-consequences--independent-audit-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#baseline-first-contact-consequences--independent-audit-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#optics-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#optics-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-contact-events-in-generative-robot-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-contact-events-in-generative-robot-models"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#contactflowfilter--positive-contact-estimation-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#contactflowfilter--positive-contact-estimation-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#sound-construction-a-closed--2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#sound-construction-a-closed--2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-transparent-object-perception-and-manipulation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-transparent-object-perception-and-manipulation"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#refracting-reality--positive-comparator-2-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#refracting-reality--positive-comparator-2-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-interval-closed-changed-reading-input-sound-in-manipulation",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-interval-closed-changed-reading-input-sound-in-manipulation"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#audio-world-models--primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#audio-world-models--primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-construction-a-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#assembly-construction-a-closed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#current-learned-dynamics-comparator-nerd",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#current-learned-dynamics-comparator-nerd"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#feedback-to-geometry-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#feedback-to-geometry-construction-closed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-visual-manuals-and-physical-assembly",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-visual-manuals-and-physical-assembly"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#visual-manual-assembly--manual2skill-primary-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#visual-manual-assembly--manual2skill-primary-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-transition-learnability-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-transition-learnability-construction-closed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-physical-tool-invention-and-co-design",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-physical-tool-invention-and-co-design"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#physical-tool-inventionco-design--foundational-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#physical-tool-inventionco-design--foundational-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-effect-reference-intervention-boundary",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-effect-reference-intervention-boundary"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-semantics-primary-comparison",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#action-representation-semantics-primary-comparison"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#quantitative-completion-construction-status",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#quantitative-completion-construction-status"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-autonomous-skill-acquisition",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-autonomous-skill-acquisition"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#commutation-regularized-mechanism-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#commutation-regularized-mechanism-closure"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-quantitative-task-completion",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-quantitative-task-completion"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#quantitative-task-completion--agm-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#quantitative-task-completion--agm-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#observation-routed-action-tree-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#observation-routed-action-tree-closure"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-executable-physical-world-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-executable-physical-world-models"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#executable-pomdp-models--pinductor-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#executable-pomdp-models--pinductor-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#paired-intervention-correction-construction-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#paired-intervention-correction-construction-closure"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-learned-viewpoints-and-observation-acquisition",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-learned-viewpoints-and-observation-acquisition"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#learned-viewpoints-and-physical-acquisition--sapave-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#learned-viewpoints-and-physical-acquisition--sapave-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#coupled-transport-construction-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#coupled-transport-construction-closure"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-selective-correction-of-vla-behavior",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-selective-correction-of-vla-behavior"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#selective-vla-correction--primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#selective-vla-correction--primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#reference-frame-construction-closure",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#reference-frame-construction-closure"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-private-demonstrator-information",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-private-demonstrator-information"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#analytic-circular-witness-for-private-state-demonstrations",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#analytic-circular-witness-for-private-state-demonstrations"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#matched-pusher-contact-comparison-closed-positively",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#matched-pusher-contact-comparison-closed-positively"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-language-control-semantics",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-input-language-control-semantics"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#material-transport-constructions-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#material-transport-constructions-closed"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#released-visual-world-model-qualification",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#released-visual-world-model-qualification"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-deformation-archive-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#feasible-deformation-archive-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#feasible-deformation-archive-balancing--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#feasible-deformation-archive-balancing--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-material-content-and-transport",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-material-content-and-transport"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#changing-material-content--two-positive-dynamics-alternatives-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#changing-material-content--two-positive-dynamics-alternatives-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#three-query-scene-text-correction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#three-query-scene-text-correction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#three-query-scene-text-interaction-correction--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#three-query-scene-text-interaction-correction--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../diagnostics/instruction_interaction_scores_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/instruction_interaction_scores_2026-11-01.json"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-feasible-behavior-modes",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-feasible-behavior-modes"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#distinct-feasible-behavior-modes--gdnbdips-primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#distinct-feasible-behavior-modes--gdnbdips-primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#linear-consolidation-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#linear-consolidation-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#covariance-corrected-linear-consolidation--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#covariance-corrected-linear-consolidation--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-visual-instruction-authority",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-visual-instruction-authority"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#permission-and-source-separation--bounded-primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#permission-and-source-separation--bounded-primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#cartesian-joint-action-support-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#cartesian-joint-action-support-construction-closed"
+        },
+        {
+          "old": "../diagnostics/cartesian_support_filter_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/cartesian_support_filter_2026-11-01.json"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cartesian-joint-advantage-support-filter--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cartesian-joint-advantage-support-filter--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-consolidation-of-learned-vla-skills",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-consolidation-of-learned-vla-skills"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-physical-tool-use",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-physical-tool-use"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#relative-response-composition-construction",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#relative-response-composition-construction"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#shared-scalar-mechanical-response-coordinate--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#shared-scalar-mechanical-response-coordinate--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-cooperation-and-partner-aware-models",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-cooperation-and-partner-aware-models"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#cooperation-and-partner-aware-models--primary-comparison-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#cooperation-and-partner-aware-models--primary-comparison-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#oriented-local-cost-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#oriented-local-cost-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_FRONTIER_2026-11-01.md#oriented-local-cost-supervision--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_FRONTIER_2026-11-01.md#oriented-local-cost-supervision--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#world-representation-follow-up-current-methods-and-evidence-limits",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#world-representation-follow-up-current-methods-and-evidence-limits"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-physical-tool-use",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-physical-tool-use"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#ordered-operator-memory-construction-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#ordered-operator-memory-construction-closed"
+        },
+        {
+          "old": "../literature/CRITIC_VLA_MEMORY_2026-11-01.md#ordered-operator-revision-memory--construction-audit-1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_VLA_MEMORY_2026-11-01.md#ordered-operator-revision-memory--construction-audit-1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-learning-useful-world-representations",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#changed-reading-area-learning-useful-world-representations"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#instruction-invariance-construction-interval-closed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#instruction-invariance-construction-interval-closed"
+        },
+        {
+          "old": "../literature/CRITIC_STEERABILITY_2026-11-01.md#construction-audit--1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_STEERABILITY_2026-11-01.md#construction-audit--1-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_VLA_MEMORY_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_VLA_MEMORY_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#completion-repertoire-construction-interval-completed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#completion-repertoire-construction-interval-completed"
+        },
+        {
+          "old": "../diagnostics/completion_objectives_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/completion_objectives_2026-11-01.json"
+        },
+        {
+          "old": "../literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md#construction-audit--1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md#construction-audit--1-november-2026"
+        },
+        {
+          "old": "../literature/CRITIC_STEERABILITY_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_STEERABILITY_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-composition-methods-and-controls-completed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#skill-composition-methods-and-controls-completed"
+        },
+        {
+          "old": "../literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_ANTICIPATORY_SKILLS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_CONDITIONAL_NOISE_TRANSPORT_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONDITIONAL_NOISE_TRANSPORT_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-future-audit-and-explicit-robot-rendering",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#executable-future-audit-and-explicit-robot-rendering"
+        },
+        {
+          "old": "../literature/CRITIC_EXECUTABLE_GOALS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_EXECUTABLE_GOALS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#recovery-credit-primary-comparison-completed",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#recovery-credit-primary-comparison-completed"
+        },
+        {
+          "old": "../literature/CRITIC_RECOVERY_CREDIT_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_RECOVERY_CREDIT_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_CONTROL_PATH_WAM_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONTROL_PATH_WAM_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_NOISE_RECTANGLE_CONSISTENCY_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_NOISE_RECTANGLE_CONSISTENCY_2026-11-01.md"
+        },
+        {
+          "old": "../diagnostics/noise_rectangle_gaussian_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/noise_rectangle_gaussian_2026-11-01.json"
+        },
+        {
+          "old": "../literature/CRITIC_BEHAVIOR_AWARE_ADAPTATION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_BEHAVIOR_AWARE_ADAPTATION_2026-11-01.md"
+        },
+        {
+          "old": "../diagnostics/conditional_score_transfer_results_2026-11-01.json",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/conditional_score_transfer_results_2026-11-01.json"
+        },
+        {
+          "old": "../literature/CRITIC_CONDITIONAL_SCORE_PROJECTION_2026-11-01.md#post-experiment-audit--1-november-2026",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONDITIONAL_SCORE_PROJECTION_2026-11-01.md#post-experiment-audit--1-november-2026"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md#construction-conditional-score-projection",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md#construction-conditional-score-projection"
+        },
+        {
+          "old": "../literature/CRITIC_CONDITIONAL_SCORE_PROJECTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONDITIONAL_SCORE_PROJECTION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_TOPOLOGY_DYNAMICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_TOPOLOGY_DYNAMICS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_CONSTRAINT_DYNAMICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_CONSTRAINT_DYNAMICS_2026-11-01.md"
+        },
+        {
+          "old": "../literature/POLICY_PORTABLE_DIFFUSION_CONSTRUCTION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/POLICY_PORTABLE_DIFFUSION_CONSTRUCTION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_POLICY_PORTABLE_DIFFUSION_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_POLICY_PORTABLE_DIFFUSION_2026-11-01.md"
+        },
+        {
+          "old": "../literature/VLA_WAM_FRONTIER_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/VLA_WAM_FRONTIER_2026-11-01.md"
+        },
+        {
+          "old": "../literature/CRITIC_GOAL_SEMANTICS_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_GOAL_SEMANTICS_2026-11-01.md"
+        },
+        {
+          "old": "../shelved/projected_action/PROJECTED_ACTION_TRIAL_2026-11-01.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/shelved/projected_action/PROJECTED_ACTION_TRIAL_2026-11-01.md"
+        },
+        {
+          "old": "../shelved/projected_action/PROJECTED_ACTION_DISCOVERY_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/shelved/projected_action/PROJECTED_ACTION_DISCOVERY_2026-10-31.md"
+        },
+        {
+          "old": "../literature/COMPARATIVE_SCREEN_2026-10-29.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/COMPARATIVE_SCREEN_2026-10-29.md"
+        },
+        {
+          "old": "../literature/CRITIC_REVIEW_2026-10-29.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/CRITIC_REVIEW_2026-10-29.md"
+        },
+        {
+          "old": "../literature/DISCOVERY_PASS_2026-10-31.md",
+          "new": "/home/nir-sassy/SAIL/Robot-Research-Directions/literature/DISCOVERY_PASS_2026-10-31.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/docs/ASSETS_AND_ACCESS.md",
+      "destination": "docs/history/research_directions/docs/ASSETS_AND_ACCESS.md",
+      "source_sha256": "7af3dd36e2d348fd97bdfba37fe147a95050e1582039593a0bb1253823c5c066",
+      "copied_sha256": "84c1a947713664f05646b35cdb8461c8d7bcd02176d710e9c77906924e175362",
+      "link_changes": [
+        {
+          "old": "../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md",
+          "new": "../../../../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md"
+        },
+        {
+          "old": "/home/nir-sassy/SAIL/PandaSim/docs/smolvla_v5_local_interaction_contract.md",
+          "new": "../../../pandasim_context/smolvla_v5_local_interaction_contract.md"
+        },
+        {
+          "old": "/home/nir-sassy/SAIL/PandaSim/docs/current_research_state.md",
+          "new": "../../../pandasim_context/current_research_state.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/prediction_decision_logic/README.md",
+      "destination": "diagnostics/prediction_decision_logic/README.md",
+      "source_sha256": "2716026b0fd1b196e888ee2f8328fe7f4af8431f64c7369da23bad5267a517f3",
+      "copied_sha256": "2716026b0fd1b196e888ee2f8328fe7f4af8431f64c7369da23bad5267a517f3",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/prediction_decision_logic/checks.py",
+      "destination": "diagnostics/prediction_decision_logic/checks.py",
+      "source_sha256": "0fda9f4a7bf49840855597e819d8c1048ef201663c709b9828c16d0b98948951",
+      "copied_sha256": "0fda9f4a7bf49840855597e819d8c1048ef201663c709b9828c16d0b98948951",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/prediction_decision_logic/results.json",
+      "destination": "diagnostics/prediction_decision_logic/results.json",
+      "source_sha256": "3ed9415176bad2842bd771e49453fcd6df934693527a9c3f0da9a2fd4ca1faa8",
+      "copied_sha256": "3ed9415176bad2842bd771e49453fcd6df934693527a9c3f0da9a2fd4ca1faa8",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/Robot-Research-Directions/diagnostics/baseline_qualification/jepa_wms/contact_comparison_v3_2026-11-01.json",
+      "destination": "diagnostics/baseline_qualification/jepa_wms/contact_comparison_v3_2026-11-01.json",
+      "source_sha256": "f55d6d05c4dceeedb313c2e1a127b636eaac980908985227077ca1378276e057",
+      "copied_sha256": "f55d6d05c4dceeedb313c2e1a127b636eaac980908985227077ca1378276e057",
+      "link_changes": []
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/PandaSim/docs/current_research_state.md",
+      "destination": "docs/pandasim_context/current_research_state.md",
+      "source_sha256": "85d556b9fe771b0c93fefa1b32951b92ebd08ce8a3101789aa14311693bd5aaf",
+      "copied_sha256": "89686f99997c673dc78d563a642cb95620f7301bcbcf4eb13080469826eac716",
+      "link_changes": [
+        {
+          "old": "v5_motion_only_study_closure.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_motion_only_study_closure.md"
+        },
+        {
+          "old": "v5_motion_only_cross_query_results.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_motion_only_cross_query_results.md"
+        },
+        {
+          "old": "v5_motion_only_monitor_qualification.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_motion_only_monitor_qualification.md"
+        },
+        {
+          "old": "paper/cross_query_geometry_audit.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/cross_query_geometry_audit.md"
+        },
+        {
+          "old": "paper/timestamped_scoring_feasibility.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/timestamped_scoring_feasibility.md"
+        },
+        {
+          "old": "paper/adaptation_execution_final/README.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/adaptation_execution_final/README.md"
+        },
+        {
+          "old": "paper/adaptation_execution_ready/README.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/adaptation_execution_ready/README.md"
+        },
+        {
+          "old": "paper/adaptation_execution_direction.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/adaptation_execution_direction.md"
+        },
+        {
+          "old": "paper/adaptation_execution_direction.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/adaptation_execution_direction.md"
+        },
+        {
+          "old": "paper/adaptation_execution/README.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/adaptation_execution/README.md"
+        },
+        {
+          "old": "v5_runtime_paper_evidence_handoff.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_runtime_paper_evidence_handoff.md"
+        },
+        {
+          "old": "v5_native_e4_repeatability.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_native_e4_repeatability.md"
+        },
+        {
+          "old": "v5_paper_runtime_evidence.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_paper_runtime_evidence.md"
+        },
+        {
+          "old": "v5_ready_full_task_extension_plan.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_ready_full_task_extension_plan.md"
+        },
+        {
+          "old": "v5_ready_pick_place_e4_diagnostic.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_ready_pick_place_e4_diagnostic.md"
+        },
+        {
+          "old": "v5_coherent_e4_original96.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e4_original96.md"
+        },
+        {
+          "old": "v5_coherent_e3_e4_confirmation.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e3_e4_confirmation.md"
+        },
+        {
+          "old": "README.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/README.md"
+        },
+        {
+          "old": "v5_b2_o3_e2_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_research_program.md"
+        },
+        {
+          "old": "v5_b2_o3_e2_capability_expansion_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_capability_expansion_program.md"
+        },
+        {
+          "old": "v5_fresh_base_near_contact_pick_place_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_fresh_base_near_contact_pick_place_program.md"
+        },
+        {
+          "old": "v5_current_query_event_control.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_current_query_event_control.md"
+        },
+        {
+          "old": "v5_pending_open_runtime_control.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_pending_open_runtime_control.md"
+        },
+        {
+          "old": "v5_coherent_e3_e4_confirmation.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e3_e4_confirmation.md"
+        },
+        {
+          "old": "v5_coherent_e4_original96.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e4_original96.md"
+        },
+        {
+          "old": "v5_generalization_fundamental_final_handoff.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_fundamental_final_handoff.md"
+        },
+        {
+          "old": "v5_generalization_fundamental_next_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_fundamental_next_program.md"
+        },
+        {
+          "old": "v5_b2_o3_e2_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_research_program.md"
+        },
+        {
+          "old": "v5_b2_o3_e2_capability_expansion_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_capability_expansion_program.md"
+        },
+        {
+          "old": "v5_fresh_base_near_contact_pick_place_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_fresh_base_near_contact_pick_place_program.md"
+        },
+        {
+          "old": "v5_generalization_next_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_next_research_program.md"
+        },
+        {
+          "old": "v5_generalization_program_final_handoff.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_program_final_handoff.md"
+        },
+        {
+          "old": "v5_practical_generalization_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_practical_generalization_program.md"
+        },
+        {
+          "old": "v5_closed_loop_generalization_research_final_handoff.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_closed_loop_generalization_research_final_handoff.md"
+        },
+        {
+          "old": "v5_closed_loop_generalization_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_closed_loop_generalization_research_program.md"
+        },
+        {
+          "old": "runtime_safety_and_causal_attribution.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/runtime_safety_and_causal_attribution.md"
+        },
+        {
+          "old": "v5_spatial_subgoal_contract.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_spatial_subgoal_contract.md"
+        },
+        {
+          "old": "v5_async_collector.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_async_collector.md"
+        },
+        {
+          "old": "isaac_sim_backend.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/isaac_sim_backend.md"
+        },
+        {
+          "old": "v5_coherent_e4_original96.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e4_original96.md"
+        },
+        {
+          "old": "v5_coherent_e3_e4_confirmation.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e3_e4_confirmation.md"
+        },
+        {
+          "old": "v5_pending_open_runtime_control.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_pending_open_runtime_control.md"
+        },
+        {
+          "old": "v5_current_query_event_control.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_current_query_event_control.md"
+        },
+        {
+          "old": "experiment_trust_ladder.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/experiment_trust_ladder.md"
+        },
+        {
+          "old": "v5_generalization_program_final_handoff.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_program_final_handoff.md"
+        },
+        {
+          "old": "v5_fresh_base_near_contact_pick_place_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_fresh_base_near_contact_pick_place_program.md"
+        },
+        {
+          "old": "v5_b2_o3_e2_capability_expansion_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_capability_expansion_program.md"
+        },
+        {
+          "old": "v5_b2_o3_e2_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_research_program.md"
+        },
+        {
+          "old": "v5_closed_loop_generalization_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_closed_loop_generalization_research_program.md"
+        },
+        {
+          "old": "v5_generalization_next_research_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_next_research_program.md"
+        },
+        {
+          "old": "v5_practical_generalization_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_practical_generalization_program.md"
+        },
+        {
+          "old": "v5_generalization_foundation_qualification.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_generalization_foundation_qualification.md"
+        },
+        {
+          "old": "v5_planned_path_reviewer_remediation.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_planned_path_reviewer_remediation.md"
+        },
+        {
+          "old": "v5_continuous_workspace_collection.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_continuous_workspace_collection.md"
+        },
+        {
+          "old": "v6i_corrected_xy_grounding_pilot.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v6i_corrected_xy_grounding_pilot.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/PandaSim/docs/evaluation_quickstart.md",
+      "destination": "docs/pandasim_context/evaluation_quickstart.md",
+      "source_sha256": "f11c927e5ae2a8b93b5e5d2f621929f5a3f2f87785c94570ab1e2657dd81bf45",
+      "copied_sha256": "0f67729d45d463ccd2adecf37d51679fe6fb41f8e1ae7529d4b906ce574d321c",
+      "link_changes": [
+        {
+          "old": "v5_coherent_e4_original96.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e4_original96.md"
+        },
+        {
+          "old": "v6i_corrected_xy_grounding_pilot.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v6i_corrected_xy_grounding_pilot.md"
+        },
+        {
+          "old": "runtime_safety_and_causal_attribution.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/runtime_safety_and_causal_attribution.md"
+        },
+        {
+          "old": "runtime_safety_and_causal_attribution.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/runtime_safety_and_causal_attribution.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/PandaSim/docs/persistent_isaac_evaluation.md",
+      "destination": "docs/pandasim_context/persistent_isaac_evaluation.md",
+      "source_sha256": "0d1f3849302a7a04daf373918af804adc1273c6d67e64418899a6599c7baf496",
+      "copied_sha256": "93f6d9cd8ad54adb19d55b42dfcdcf95b4b43074cd8593a59804e07970ef2b73",
+      "link_changes": [
+        {
+          "old": "v5_paper_runtime_evidence.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_paper_runtime_evidence.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/PandaSim/docs/smolvla_v5_local_interaction_contract.md",
+      "destination": "docs/pandasim_context/smolvla_v5_local_interaction_contract.md",
+      "source_sha256": "b47f75c33801cc518518aa6666f147dc99d5e79aa9d4aa76227aeb268ccdc68a",
+      "copied_sha256": "8d1f952b465dc2b3a586970965c0d3b4fd2361fae0635c4520bdaeabc1143249",
+      "link_changes": [
+        {
+          "old": "v6i_corrected_xy_grounding_pilot.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v6i_corrected_xy_grounding_pilot.md"
+        },
+        {
+          "old": "v5_continuous_workspace_collection.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_continuous_workspace_collection.md"
+        },
+        {
+          "old": "v5_spatial_subgoal_contract.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_spatial_subgoal_contract.md"
+        },
+        {
+          "old": "smolvla_training.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/smolvla_training.md"
+        },
+        {
+          "old": "v5_fresh_base_near_contact_pick_place_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_fresh_base_near_contact_pick_place_program.md"
+        },
+        {
+          "old": "README.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/README.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/PandaSim/AGENTS.md",
+      "destination": "docs/pandasim_context/AGENT_NOTES_SNAPSHOT.md",
+      "source_sha256": "5eb5cb60ed26a6f13ca83332dcc47ae16f24c40a65fceeaad5b714726212641c",
+      "copied_sha256": "ca8c6ee98bfb486dd768d723e0f4401fa39d27fb3b784e423284e1c0b04f66be",
+      "link_changes": [
+        {
+          "old": "docs/current_research_state.md",
+          "new": "current_research_state.md"
+        },
+        {
+          "old": "docs/README.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/README.md"
+        },
+        {
+          "old": "docs/v5_motion_only_cross_query_results.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_motion_only_cross_query_results.md"
+        },
+        {
+          "old": "docs/v5_motion_only_study_closure.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_motion_only_study_closure.md"
+        },
+        {
+          "old": "docs/paper/adaptation_execution_direction.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/paper/adaptation_execution_direction.md"
+        },
+        {
+          "old": "docs/v5_runtime_paper_evidence_handoff.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_runtime_paper_evidence_handoff.md"
+        },
+        {
+          "old": "docs/v5_native_e4_repeatability.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_native_e4_repeatability.md"
+        },
+        {
+          "old": "docs/v5_paper_runtime_evidence.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_paper_runtime_evidence.md"
+        },
+        {
+          "old": "docs/v5_ready_full_task_extension_plan.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_ready_full_task_extension_plan.md"
+        },
+        {
+          "old": "docs/v5_b2_o3_e2_capability_expansion_program.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_b2_o3_e2_capability_expansion_program.md"
+        },
+        {
+          "old": "docs/v5_coherent_e4_original96.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e4_original96.md"
+        },
+        {
+          "old": "docs/v5_ready_pick_place_e4_diagnostic.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_ready_pick_place_e4_diagnostic.md"
+        },
+        {
+          "old": "docs/v5_coherent_e3_e4_confirmation.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_coherent_e3_e4_confirmation.md"
+        },
+        {
+          "old": "docs/smolvla_v5_local_interaction_contract.md",
+          "new": "smolvla_v5_local_interaction_contract.md"
+        },
+        {
+          "old": "docs/v5_async_collector.md",
+          "new": "/home/nir-sassy/SAIL/PandaSim/docs/v5_async_collector.md"
+        },
+        {
+          "old": "docs/persistent_isaac_evaluation.md",
+          "new": "persistent_isaac_evaluation.md"
+        }
+      ]
+    },
+    {
+      "source": "/home/nir-sassy/.codex/attachments/3818e718-bdf8-4506-aeb6-0fd63b09641c/Pasted text.txt",
+      "destination": "docs/source/CONSENSUS_REPLY.md",
+      "source_sha256": "650f8267a42db9090ad0b73606f470c79465c033f3d3e3b3ea5b336472736b79",
+      "copied_sha256": "650f8267a42db9090ad0b73606f470c79465c033f3d3e3b3ea5b336472736b79",
+      "link_changes": []
+    }
+  ]
+}

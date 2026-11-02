@@ -1,0 +1,111 @@
+{
+  "checked_date": "2026-11-02",
+  "status": "Source-qualified stack choice; nothing cloned, installed or executed",
+  "selected": [
+    {
+      "repository": "https://github.com/NVlabs/cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "planned_location": "external/cosmos-policy",
+      "role": "Frozen policy, predicted future and value; official preprocessing/action interface"
+    },
+    {
+      "repository": "https://github.com/moojink/robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "planned_location": "external/robocasa-cosmos-policy",
+      "role": "Checkpoint-compatible simulator/task fork from official recipe"
+    }
+  ],
+  "runtime_recipe": {
+    "python": "3.10 per official recipe; not installed",
+    "profile": "cu128 / PyTorch2.7 profile in inspected pyproject",
+    "robosuite": "1.5.1",
+    "mujoco": "3.2.6",
+    "complete_lock_validated": false
+  },
+  "checkpoint": {
+    "repo": "nvidia/Cosmos-Policy-RoboCasa-Predict2-2B",
+    "revision": null,
+    "downloaded": false,
+    "access_and_license": "Unverified; resolve exact artifact hashes, metadata and terms before use",
+    "datasets_for_training_required": false
+  },
+  "reference_only": [
+    {
+      "repository": "https://github.com/YuanJianhao508/Beyond-Visual-Quality",
+      "role": "Minimal pairing/scoring example; not a full experiment release; README disclaims GPU validation",
+      "source_checked_upstream_commit_in_readme": "18a2accadf4e7a3531e56754102af5a24d2316da"
+    }
+  ],
+  "local_source": {
+    "path": "/home/nir-sassy/SAIL/PandaSim",
+    "head": "4caeb3dd9ef73b1b505d5113cc6469ab51dbe0a0",
+    "status": "Read-only context; file hashes in IMPORT_MANIFEST.json; HEAD alone does not establish a clean working tree"
+  },
+  "reads": [
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/README.md",
+      "blob_sha": "f7e8dfb762ac595c4612343f88352351936d5a81",
+      "depth": "full README"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/ROBOCASA.md",
+      "blob_sha": "3d816e64b8a5dc0f44dfb47655430c6b5dd093bd",
+      "depth": "full RoboCasa guide"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/SETUP.md",
+      "blob_sha": "5cb6aa0414c6eced3597c036f53bcf2afebeca32",
+      "depth": "full setup guide"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py",
+      "blob_sha": "982df9b724e97648a7b7d46bc8678aab2833ec3f",
+      "depth": "selected config, observation preparation, candidate selection and execution lines; not full file"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/robocasa_utils.py",
+      "blob_sha": "e2bb9847caf75c52d308cbb67e36d871dd2dfd89",
+      "depth": "function and symbol inventory only"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/pyproject.toml",
+      "blob_sha": "a6d1b3d827cc55c191c0f4ca90e619a7b956d9d6",
+      "depth": "selected environment and dependency declarations"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "url": "https://github.com/moojink/robocasa-cosmos-policy/blob/edd9a328b3ec98050f42d194c1419307a79c4d87/README.md",
+      "blob_sha": "1a5eceac55cb226fa20d796a22e6fb249aa12085",
+      "depth": "full README; local installation untested"
+    },
+    {
+      "repo": "Beyond-Visual-Quality",
+      "commit": null,
+      "url": "https://github.com/YuanJianhao508/Beyond-Visual-Quality/blob/main/README.md",
+      "blob_sha": "a552e418548205dc420d1953e2d80c3ae6c3ed62",
+      "depth": "full README; no adapter code or GPU validation"
+    }
+  ],
+  "open_questions": [
+    "Exact prediction-frame target offset from training loader",
+    "Complete snapshot of simulator, controllers, wrappers, RNGs and episode state",
+    "Rendering integrity under actual inference/restore lifecycle",
+    "Checkpoint license/access and immutable revision",
+    "GPU availability, compatibility, memory and latency measured on actual requested path",
+    "Independent repeatability and selection opportunity; do not assume from paper panel",
+    "Locate and audit claimed detector/fix code for arXiv2610.41970; no release URL established in bounded check"
+  ]
+}

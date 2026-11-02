@@ -1,0 +1,128 @@
+{
+  "scope": "Exact constructed decision examples and read-only artifact inspection; not WM, policy, simulation or hardware evidence.",
+  "python": "3.12.3",
+  "script_sha256": "0fda9f4a7bf49840855597e819d8c1048ef201663c709b9828c16d0b98948951",
+  "outcome_prediction_counterexample": {
+    "A": {
+      "classification_accuracy": 0.91,
+      "brier": 0.08200000000000002,
+      "success_failure_auc": 0.91,
+      "selected_success": 1.0
+    },
+    "B": {
+      "classification_accuracy": 0.99,
+      "brier": 0.019700999999999996,
+      "success_failure_auc": 0.98,
+      "selected_success": 0.0
+    },
+    "candidate_count": 100
+  },
+  "candidate_count_sweep_exact": [
+    {
+      "N": 1,
+      "A_success": 0.5,
+      "B_success": 0.5,
+      "candidate_oracle_coverage": 0.5
+    },
+    {
+      "N": 2,
+      "A_success": 0.7070707070707071,
+      "B_success": 0.7424242424242424,
+      "candidate_oracle_coverage": 0.7525252525252525
+    },
+    {
+      "N": 4,
+      "A_success": 0.9016378810193243,
+      "B_success": 0.9059668853483287,
+      "candidate_oracle_coverage": 0.9412683536394877
+    },
+    {
+      "N": 8,
+      "A_success": 0.9899014760897319,
+      "B_success": 0.9175765319517617,
+      "candidate_oracle_coverage": 0.9971149189901924
+    },
+    {
+      "N": 16,
+      "A_success": 0.99993091635587,
+      "B_success": 0.8399975122914507,
+      "candidate_oracle_coverage": 0.9999963416050747
+    },
+    {
+      "N": 32,
+      "A_success": 0.9999999997131777,
+      "B_success": 0.6799999999999545,
+      "candidate_oracle_coverage": 0.9999999999998738
+    },
+    {
+      "N": 64,
+      "A_success": 1.0,
+      "B_success": 0.36,
+      "candidate_oracle_coverage": 1.0
+    },
+    {
+      "N": 100,
+      "A_success": 1.0,
+      "B_success": 0.0,
+      "candidate_oracle_coverage": 1.0
+    }
+  ],
+  "subset_formula_exhaustive_max_error": 0.0,
+  "monotone_score_change": {
+    "before": {
+      "classification_accuracy": 0.99,
+      "brier": 0.019700999999999996,
+      "success_failure_auc": 0.98,
+      "selected_success": 0.0
+    },
+    "after": {
+      "classification_accuracy": 0.99,
+      "brier": 0.010145193493573477,
+      "success_failure_auc": 0.98,
+      "selected_success": 0.0
+    }
+  },
+  "continuation_contract_counterexample": {
+    "full_plan_labels": [
+      1,
+      0
+    ],
+    "actual_continuation_labels": [
+      0,
+      1
+    ],
+    "old_full_plan_brier": 0.36,
+    "new_full_plan_brier": 0.0,
+    "old_executed_success": 1.0,
+    "new_executed_success": 0.0,
+    "matched_continuation_oracle_success": 1.0
+  },
+  "preserved_positive_baseline": {
+    "source": "diagnostics/baseline_qualification/jepa_wms/contact_comparison_v3_2026-11-01.json",
+    "sha256": "f55d6d05c4dceeedb313c2e1a127b636eaac980908985227077ca1378276e057",
+    "scope": "Fixed custom matched-pusher contact/action-ranking diagnostic; not benchmark reproduction or a proposed method",
+    "models": {
+      "jepa-wm": {
+        "combined": 1.0,
+        "visual_only": 1.0,
+        "proprio_only": 0.4444444444444444,
+        "oracle": 1.0,
+        "persistence": 0.40740740740740744,
+        "uniform_random": 0.40740740740740744
+      },
+      "dino-wm": {
+        "combined": 1.0,
+        "visual_only": 1.0,
+        "proprio_only": 0.4166666666666667,
+        "oracle": 1.0,
+        "persistence": 0.40740740740740744,
+        "uniform_random": 0.40740740740740744
+      }
+    },
+    "interpretation": "Positive saturated supplied-candidate check; no before/after learned improvement and no control-gain signs to infer."
+  },
+  "new_model_inference": 0,
+  "new_simulator_runs": 0,
+  "training_runs": 0,
+  "gpu_runs": 0
+}

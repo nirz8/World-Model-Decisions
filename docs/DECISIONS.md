@@ -1,0 +1,23 @@
+# Project decisions
+
+## 2 November 2026 Create a dedicated project
+
+User request: keep all relevant documentation, create a separate project under `~/SAIL/<project name>`, initialize Git and investigate whether to reuse PandaSim, build from scratch or use an existing stack.
+
+Decision: create `~/SAIL/World-Model-Decisions`. Copy the relevant research, critique, history, supplied Consensus text, PandaSim context and small executed diagnostics, with hashes and adjusted links. Keep the discovery workspace for direction comparison. No source evidence is moved or deleted. Local Git tracks the handoff; no remote publication is requested.
+
+## 2 November 2026 Choose the first foundation
+
+Select the released Cosmos Policy/RoboCasa pair for qualification, with a thin owned experiment harness. Reject scratch robotics-stack development and defer PandaSim runtime migration. The pretrained pair supplies the relevant visual/action interface without a new-domain training prerequisite. Exact source revisions, inspected files and open questions are in UPSTREAM_SOURCES.json; this is not runtime qualification.
+
+Use the public Beyond Visual Quality package as an interface reference only. Its README explicitly says it lacks the full experimental infrastructure and has not validated real GPU inference. No upstream dependency was cloned or installed during the handoff. Code-only checkouts can follow the recorded plan when implementation begins; model downloads and GPU runs remain deferred.
+
+## 2 November 2026 Add the latest integrity and opportunity objection
+
+A newly encountered 30 October paper, 2610.41970v1,  reports limited repeatable selection headroom and an OpenGL-context corruption in its Cosmos/RoboCasa configuration. Add repeated candidate outcomes and rendering integrity to the qualification gate. Do not copy its headline into a universal failure claim or assume its claimed fix is available. The inspected release URL remains unresolved. Full source depth is recorded in STACK_DECISION.md.
+
+## Scientific decisions carried forward
+
+The user promoted the broader prediction-to-decision relationship. A ready method is not required. E1 evidence/evaluator attribution is first priority; E2 can share its bank. Min/Wei/Yuan and classical work occupy many underlying controls. Positive data-based solutions and direct outcome predictors are mandatory objections. The six experiments are conditional, not a committed matrix. Retain useful attributions or boundaries for joint brainstorming without requiring a repair or universal predictor.
+
+No simulator, model, training, GPU or hardware experiment accompanies this project setup. PandaSim and VLA-Rule-Transfer remain intact, with historical studies closed.

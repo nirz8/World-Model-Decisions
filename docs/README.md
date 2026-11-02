@@ -1,0 +1,25 @@
+# Documentation map
+
+## Active project documents
+
+- [Current state](../CURRENT_STATE.md) and [continuation handoff](../CONTINUE_HERE.md)
+- [Stack decision](STACK_DECISION.md), [implementation plan](IMPLEMENTATION_PLAN.md) and [conditional PandaSim migration](PANDASIM_MIGRATION_PLAN.md)
+- [Decisions](DECISIONS.md), [research context](RESEARCH_CONTEXT.md) and [upstream source pins](UPSTREAM_SOURCES.json)
+- [Experiment program](../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md), [claim audit](../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md) and [scientific critique](../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md)
+- [Import manifest](IMPORT_MANIFEST.json), [stack review](STACK_REVIEW.md) and [verification report](HANDOFF_VERIFICATION.md)
+
+## Imported context
+
+[Consensus reply](source/CONSENSUS_REPLY.md) is the user's supplied synthesis, not verified primary evidence. The literature folder also preserves the earlier problem shortlist, critic and exemplar calibration.
+
+`history/research_directions/` contains dated copies of the former project's entrypoints, protocol, candidate register, decisions and asset context. These are history, not live instructions. Root documents and current decisions supersede their old active/paused wording.
+
+`pandasim_context/` contains read-only snapshots of PandaSim operating notes, current state, evaluation and V5 interface documentation. These describe that source project's evidence and restrictions; they do not establish that its stack is installed here. Links to non-copied PandaSim material intentionally point to the original source project.
+
+[CPU checks](../diagnostics/prediction_decision_logic/README.md) and their positive-baseline fixture are self-contained. Their mathematical examples are not robotics measurements.
+
+## Provenance and maintenance
+
+IMPORT_MANIFEST.json records every imported source path, original SHA256, destination SHA256 and adjusted relative Markdown link. Core investigation files are included locally. Optional broader historical references remain explicit links to the original discovery project rather than duplicating every rejected direction's code and artifacts.
+
+Keep new source claims in dated notes and add source revisions/reading depth. Keep current decisions and next actions in the root entrypoints. Preserve original imported evidence; append a qualified correction when new reading changes an interpretation.
