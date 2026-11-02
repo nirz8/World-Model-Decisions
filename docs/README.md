@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Latest forecast and branch contract](COSMOS_FORECAST_CONTRACT.md), [source reading ledger](COSMOS_SOURCE_AUDIT_2026-11-02.json) and [CPU record checks](../diagnostics/candidate_contract/README.md)
+
 - [Current state](../CURRENT_STATE.md) and [continuation handoff](../CONTINUE_HERE.md)
 - [Stack decision](STACK_DECISION.md), [implementation plan](IMPLEMENTATION_PLAN.md) and [conditional PandaSim migration](PANDASIM_MIGRATION_PLAN.md)
 - [Decisions](DECISIONS.md), [research context](RESEARCH_CONTEXT.md) and [upstream source pins](UPSTREAM_SOURCES.json)

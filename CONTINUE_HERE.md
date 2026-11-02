@@ -1,20 +1,17 @@
 # Continue this investigation
 
-Read AGENTS.md, README.md and CURRENT_STATE.md first, then:
+Read AGENTS.md, README.md and CURRENT_STATE.md, then [COSMOS_FORECAST_CONTRACT.md](docs/COSMOS_FORECAST_CONTRACT.md), [STACK_DECISION.md](docs/STACK_DECISION.md), [IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md) and the [experiment program](literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md). The [claim audit](literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md) and [scientific critique](literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md) preserve prior overlap.
 
-1. [Stack decision](docs/STACK_DECISION.md) and [implementation plan](docs/IMPLEMENTATION_PLAN.md).
-2. [Experiment program](literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md).
-3. [Claim audit](literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md) and [scientific critique](literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md).
-4. [Research context](docs/RESEARCH_CONTEXT.md), [decisions](docs/DECISIONS.md) and conditional [PandaSim migration](docs/PANDASIM_MIGRATION_PLAN.md).
+## Latest work completed
 
-The user's question is: **what makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?** Do not narrow this into an assumption that more accurate consequences automatically yield better choices.
+The user resumed work in this project and requested the documented next step. Pinned source now establishes nominal 32-row prediction, 16-action default execution, pre-action stored observations and a target clamped to the final stored row. The complete note records the exact boundary cases and limitations. Do not repeat this source investigation from scratch or call source inspection an actual checkpoint/data reproduction.
 
-The first experiment compares imagined and realized futures for identical candidate actions under controlled evaluators. Start with opportunity and repeatability qualification; no useful candidate differences means no measured selection gain to explain. The October 30 audit adds an important repetition/rendering objection. Most diagnostic principles have prior work; a new algorithm is not yet specified.
+A small standalone [CPU contract prototype](diagnostics/candidate_contract/README.md) and synthetic fixture are implemented. 13 tests pass, including negative controls for changed conditioning/state, swapped pairs, partial action chunks, outcome fields, split leakage and observation-time mismatch. These verify draft bookkeeping only. No model, simulator, GPU or training run occurred.
 
-Engineering decision: qualify official Cosmos Policy in its compatible RoboCasa environment and add a small owned harness. Do not port it to PandaSim first. Do not treat the public Beyond Visual Quality example as a complete branch collector. No upstream checkout, model download or large stack is installed here. Pins and remaining questions are recorded.
+## Next action
 
-Next concrete action: inspect the forecast-frame target in the pinned Cosmos training loader/config and specify the branch snapshot and candidate record. In plain words: establish exactly which future the model predicts and which robot behavior we will compare it with. Then use CPU fake-backend fixtures for pairing, label separation and record validation. Live GPU work remains deferred by the user; no training or hardware experiment is authorized by this handoff.
+Resolve immutable checkpoint/statistics/embedding metadata and finish the exact controller/snapshot inventory from source. In plain words: establish which released model assets are needed and which persistent state must be restored so each candidate starts from the same situation. Model revision/license/access, actual controller composition, cached observations, random generators and rendering lifecycle remain unqualified. GPU work remains deferred.
 
-Only numerical constructions and read-only artifact checks ran. The earlier JEPA/DINO bank is positive 36/36 for both. PPO remains shelved, and prior scoped method rejections remain recorded in imported history. Never manufacture failure by changing that old panel.
+A later collector must retain full 32-action samples before truncation. A 16-action prefix followed by a new policy does not realize the original full-chunk forecast even if the final observation has the same step number. Retain early-ended and setup-invalid records; missing nominal-horizon images are not failures. Report eligibility and outcome accounting for all states. The flat MuJoCo state API alone omits controller/gripper state.
 
-All relevant research notes, the user-supplied Consensus text, source audits, critique, PandaSim context and small diagnostics are included. [IMPORT_MANIFEST.json](docs/IMPORT_MANIFEST.json) records source paths, hashes and link adjustments. Optional broader historical crosslinks point back to the discovery project. Imported instructions are historical; this root's instructions control this investigation.
+Keep the native Cosmos/RoboCasa foundation. No PandaSim migration or scratch stack is needed now. The question remains problem-first; useful attribution can justify brainstorming without a ready method. E3–E6 are conditional, not allocated. Preserve the positive 36/36 JEPA/DINO evidence and all scoped method rejections. No new autonomous research goal is implied by these files.

@@ -1,29 +1,29 @@
 # Current state
 
-Updated 2 November 2026. The user explicitly separated this investigation from general research-direction discovery and requested complete documentation, a local Git project and an investigated stack choice. This repository is the active home for this specific question; `/home/nir-sassy/SAIL/Robot-Research-Directions` remains the discovery workspace.
+Updated 2 November 2026. Work is now in this dedicated project. The user asked to read AGENTS.md/CONTINUE_HERE.md and execute the documented next source-inspection and CPU-contract step. No new unrestricted goal pursuit, GPU run or policy training was requested.
 
-## Scientific position
+## Latest completed step
 
-The prior bounded goal-pursuit task is complete: primary-source qualification, six conditional experiments, dedicated criticism and cheap CPU logic checks. This does not mean the fundamental question is answered or an algorithm is selected.
+[Source inspection](docs/COSMOS_FORECAST_CONTRACT.md) traced the pinned RoboCasa loader, training config, observation-recording code, inference prefix and selected simulator/controller definitions. The target is `min(t + 32, T - 1)` in stored rows. Observations precede their actions; end-of-episode image clamping and action padding are distinct. Even with exactly 32 actions left, the last stored image is only 31 transitions ahead. The checkpoint and actual training dataset artifacts have not been verified against this source contract.
 
-First investigate missing prediction evidence versus evaluator limitations. Min's endpoint substitution, Wei's planner/query controls and Yuan's candidate studies are close prior work. The potential value is a consequential attribution or boundary in a current WAM, not novelty of the diagnostic table. A useful result can justify method brainstorming without already supplying a repair or passing every later experiment.
+The default evaluator executes 16 of 32 proposed actions and keeps the original future/value. Full-chunk forecast fidelity and prefix-plus-replanning utility are different comparisons. Record early terminations and missing future images explicitly; do not derive a deployable timestamp from hindsight episode length or silently drop successful early-ended states.
 
-A new 30 October preprint, 2610.41970v1, adds close prior work on Cosmos/RoboCasa candidate selection, repeated replay and rendering integrity. Its narrow audit reports uncertain repeatable selection headroom. Read the [stack decision](docs/STACK_DECISION.md) before treating the earlier Yuan panel as a guaranteed opportunity. The new paper's claimed code release was not located in this bounded check; its findings have not been reproduced here.
+The pinned robosuite flat state includes time/qpos/qvel, while controller goals/references and gripper commands also retain state. Complete arbitrary branching is still unqualified. Source defaults suggest 20 Hz and OSC delta control, but merged runtime configuration and actual device behavior remain unverified.
 
-## Stack choice
+## Executed CPU work
 
-Selected foundation for qualification: official Cosmos Policy + the official-recipe RoboCasa fork, pinned in docs/UPSTREAM_SOURCES.json. Develop only the small experiment harness needed for matched candidate evidence. No scratch simulator/model, no immediate PandaSim migration, and no dependency installation or clone has occurred. The minimal Beyond Visual Quality release is an interface reference, not a complete experimental stack.
+A [draft candidate-record prototype](diagnostics/candidate_contract/README.md), synthetic fixture and 13 passing stdlib tests check full action/image pairing, candidate-generation invariance, scorer input separation, grouped splits, finite scores and matched observation/execution contracts. Tests include deliberately broken fake samplers and records. These are bookkeeping checks, not Cosmos inference, image data, robot performance or proof of complete simulator-state isolation. Source/code hashes and results are saved.
 
-PandaSim remains read-only context and a potential later hardware-facing backend. Its wrist RGB/state32, h4 × 5 planner-mediated V5 commands differ from Cosmos/RoboCasa's camera/action conventions. Scene restoration does not establish arbitrary mid-episode replay equivalence. See the conditional migration plan.
+Imported scientific evidence is unchanged: the original metric counterexamples remain constructions, and the prior JEPA/DINO panel remains 36/36 for both. No new simulator, inference, training, GPU or hardware run. No heavyweight stack or checkpoint was installed.
 
-## Executed evidence
+## Scientific and engineering position
 
-Imported stdlib checks demonstrate a possibility: success-prediction accuracy 91→99%, Brier 0.082→0.019701 and AUC 0.91→0.98 while the highest-scored action switches success→failure. They also check candidate-count effects and continuation mismatch. These are constructions, not trained-model findings.
+The problem remains what makes prediction improvements improve physical decisions. E1 missing-evidence versus evaluator attribution is first priority, with E2 on the same bank where justified. Extensive prior overlap remains; no new algorithm or paper claim is established. The October 30 audit's opportunity/rendering objections still apply.
 
-The positive supplied-candidate JEPA/DINO result remains 36/36 for both. The script and source artifact are copied together with hashes. No new inference, simulator, training, GPU or hardware run occurred in this handoff.
+Retain official Cosmos Policy + compatible RoboCasa as the foundation to qualify, with a small owned harness. No PandaSim runtime migration. The earlier design goal is complete; the scientific question and runtime qualification remain open.
 
-## Next step
+## Next bounded step
 
-Resolve the exact Cosmos forecast timestamp from its training loader/configuration and draft the candidate-bank/branch contract in [IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md). The official RoboCasa recipe generates32 actions and executes 16; matching the frame target to the executed intervention cannot be assumed. Source inspection and CPU schema fixtures can proceed without GPU work. GPU deferral still stands.
+Resolve the immutable checkpoint/statistics/text-embedding metadata and complete a source-level controller/snapshot inventory for the pinned runtime. In plain words: verify exactly which released model inputs we will use and what must be restored between candidate actions. Then implement a simulator adapter only within an explicitly allocated runtime stage; GPU deferral still stands. Full training-data and rendering integrity remain separate runtime qualifications.
 
-No automatic goal resumption is encoded by these files. The previous research/design goal was marked complete; a new chat should use the user's new instructions to define its next bounded task.
+Read [CONTINUE_HERE.md](CONTINUE_HERE.md), the [source contract](docs/COSMOS_FORECAST_CONTRACT.md) and [implementation plan](docs/IMPLEMENTATION_PLAN.md). Root instructions control; imported discovery/PandaSim snapshots remain historical context.

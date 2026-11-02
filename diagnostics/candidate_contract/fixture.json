@@ -1,0 +1,757 @@
+{
+  "scope": "Synthetic CPU contract fixture; no model, images or physical execution",
+  "branch": {
+    "id": "branch-a",
+    "origin_episode_id": "episode-a",
+    "start_step": 5,
+    "split": "development",
+    "snapshot_sha256": "15f5d656569c5866b02ccdae6e9e00ff3f93b46588670853e64451708775a2d6",
+    "conditioning": {
+      "raw_sha256": "89f87aedd1614867403a371f4a20764e1a452a6e02bbc57beda62098c03bbab9",
+      "preprocessed_sha256": "2686be2a51e26739100ce67576437bdd4571e2539a9bf08d10714fce3e937092",
+      "instruction_sha256": "90613ee0def62f3e1cce60fa8ab99196193965a3a42ebafc855fdac9aea22045"
+    }
+  },
+  "candidates": [
+    {
+      "actions": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      ],
+      "future": [
+        {
+          "camera": "wrist",
+          "image_sha256": "51be06a37a84becebb10d2986af107f96f34b41b19e3a2731b789db562c621e7",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "left",
+          "image_sha256": "0f3b2ca3ecc2cbae1eac4a791df7df96d26d68137c7b052be2247209aaf7dfe4",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "right",
+          "image_sha256": "8952372631f75b3a335cb8ce004a61e58b8962a3dd46b8c7fdf8c5948359e12a",
+          "preprocess_id": "fixture-image-v0"
+        }
+      ],
+      "native_value": 0.5,
+      "id": "branch-a:0",
+      "branch_id": "branch-a",
+      "sampling_seed": 10,
+      "conditioning_sha256": "759e1fb286bef0f7e79503289f6c0bf1dc5f0af6d953b3f92ff4eac65238dceb",
+      "horizon": 32,
+      "actions_sha256": "a2b9bf4214663347c6542c67fff212c50d1c28ee9c4a694b88e52b17b92eb12d",
+      "future_sha256": "8b162cd1104373c1655d9592bd976466614a404045a4d90204e11b8e77024c8c",
+      "pair_sha256": "2b42d3417c010fe7715580087e9706f5ccbc9528152538c27419e0ae24dbf8aa"
+    },
+    {
+      "actions": [
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ],
+      "future": [
+        {
+          "camera": "wrist",
+          "image_sha256": "016dda8395db79f692608870a32849c7fa7161e45912094c4110ccd5e0717454",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "left",
+          "image_sha256": "9b1320b811ac049ae6f59da8402a43526ebfc77b452bd2974ff2f517fb934f98",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "right",
+          "image_sha256": "5df2af2ff30fa0a72d413b74e4992fcf3e8bbc0cb2393fe3de1bf3462e16cd47",
+          "preprocess_id": "fixture-image-v0"
+        }
+      ],
+      "native_value": 0.5,
+      "id": "branch-a:1",
+      "branch_id": "branch-a",
+      "sampling_seed": 20,
+      "conditioning_sha256": "759e1fb286bef0f7e79503289f6c0bf1dc5f0af6d953b3f92ff4eac65238dceb",
+      "horizon": 32,
+      "actions_sha256": "8fd16aaca0a2853fdc4ec2d7d5dfd605cdc1e45dd9aa46a2df1faa08ad9a1859",
+      "future_sha256": "85d90bef2d770fef3806dc016b724953409c983b728900b706a3bd7301a31c36",
+      "pair_sha256": "48c7dc57f2052f8f7144e1d1bc92ffe3373106b4582b7e7fbd8030e90726db9d"
+    }
+  ],
+  "outcomes_private": [
+    {
+      "candidate_id": "branch-a:0",
+      "branch_id": "branch-a",
+      "pair_sha256": "2b42d3417c010fe7715580087e9706f5ccbc9528152538c27419e0ae24dbf8aa",
+      "executed_steps": 32,
+      "executed_proposal_sha256": "a2b9bf4214663347c6542c67fff212c50d1c28ee9c4a694b88e52b17b92eb12d",
+      "observed_step": 37,
+      "continuation_id": "none_before_forecast",
+      "termination": "none",
+      "validity": "valid",
+      "utility": 1,
+      "realized_future": [
+        {
+          "camera": "wrist",
+          "image_sha256": "b9dd47e6c72852d711458e049589941caf4b09db0c7e00f64425118de8833a3f",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "left",
+          "image_sha256": "7ae4238692d8c7c9ed7a137d90923a6a2c0bf6e4df741d6d322f13c2186fbdce",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "right",
+          "image_sha256": "672944c5bf35b8dcda2e2b5d20ad4b1ae6cedbe56439626ec62be00dcfc2cd3a",
+          "preprocess_id": "fixture-image-v0"
+        }
+      ]
+    },
+    {
+      "candidate_id": "branch-a:1",
+      "branch_id": "branch-a",
+      "pair_sha256": "48c7dc57f2052f8f7144e1d1bc92ffe3373106b4582b7e7fbd8030e90726db9d",
+      "executed_steps": 32,
+      "executed_proposal_sha256": "8fd16aaca0a2853fdc4ec2d7d5dfd605cdc1e45dd9aa46a2df1faa08ad9a1859",
+      "observed_step": 37,
+      "continuation_id": "none_before_forecast",
+      "termination": "none",
+      "validity": "valid",
+      "utility": 0,
+      "realized_future": [
+        {
+          "camera": "wrist",
+          "image_sha256": "b9dd47e6c72852d711458e049589941caf4b09db0c7e00f64425118de8833a3f",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "left",
+          "image_sha256": "7ae4238692d8c7c9ed7a137d90923a6a2c0bf6e4df741d6d322f13c2186fbdce",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "right",
+          "image_sha256": "672944c5bf35b8dcda2e2b5d20ad4b1ae6cedbe56439626ec62be00dcfc2cd3a",
+          "preprocess_id": "fixture-image-v0"
+        }
+      ]
+    }
+  ],
+  "scorer_inputs": [
+    {
+      "current_image_sha256": "2686be2a51e26739100ce67576437bdd4571e2539a9bf08d10714fce3e937092",
+      "instruction_sha256": "90613ee0def62f3e1cce60fa8ab99196193965a3a42ebafc855fdac9aea22045",
+      "future": [
+        {
+          "camera": "wrist",
+          "image_sha256": "51be06a37a84becebb10d2986af107f96f34b41b19e3a2731b789db562c621e7",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "left",
+          "image_sha256": "0f3b2ca3ecc2cbae1eac4a791df7df96d26d68137c7b052be2247209aaf7dfe4",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "right",
+          "image_sha256": "8952372631f75b3a335cb8ce004a61e58b8962a3dd46b8c7fdf8c5948359e12a",
+          "preprocess_id": "fixture-image-v0"
+        }
+      ]
+    },
+    {
+      "current_image_sha256": "2686be2a51e26739100ce67576437bdd4571e2539a9bf08d10714fce3e937092",
+      "instruction_sha256": "90613ee0def62f3e1cce60fa8ab99196193965a3a42ebafc855fdac9aea22045",
+      "future": [
+        {
+          "camera": "wrist",
+          "image_sha256": "016dda8395db79f692608870a32849c7fa7161e45912094c4110ccd5e0717454",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "left",
+          "image_sha256": "9b1320b811ac049ae6f59da8402a43526ebfc77b452bd2974ff2f517fb934f98",
+          "preprocess_id": "fixture-image-v0"
+        },
+        {
+          "camera": "right",
+          "image_sha256": "5df2af2ff30fa0a72d413b74e4992fcf3e8bbc0cb2393fe3de1bf3462e16cd47",
+          "preprocess_id": "fixture-image-v0"
+        }
+      ]
+    }
+  ]
+}

@@ -20,7 +20,7 @@ Start with matched predicted/realized candidate evidence crossed with controlled
 
 ## Current authorization and boundaries
 
-The user requested a separate documented project, Git initialization, and an investigated stack decision with a conditional PandaSim migration plan. Small CPU/artifact checks and source inspection remain permitted. Policy training, large-stack construction and GPU experiments were explicitly deferred; this handoff does not lift that deferral. Do not start services, install a heavyweight stack, download large checkpoints, run hardware or revive old studies merely because a plan exists.
+The user resumed work in this dedicated project and requested continuation from the documented source-inspection and CPU-record step. Small CPU/artifact checks and source inspection remain permitted. The first target-contract pass is complete; read its saved findings before repeating work. Policy training, large-stack construction and GPU experiments were explicitly deferred; this handoff does not lift that deferral. Do not start services, install a heavyweight stack, download large checkpoints, run hardware or revive old studies merely because a plan exists.
 
 Use official Cosmos Policy plus its RoboCasa fork as the first foundation to qualify, with a thin owned harness. No PandaSim code migration now. Preserve `/home/nir-sassy/SAIL/PandaSim`, `/home/nir-sassy/SAIL/VLA-Rule-Transfer` and the discovery project's existing evidence. A future Panda backend should use versioned interfaces; consult PandaSim's then-current instructions before changing it.
 

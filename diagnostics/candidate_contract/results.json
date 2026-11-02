@@ -1,0 +1,15 @@
+{
+  "scope": "CPU record and fake-backend negative controls; no real model or simulator",
+  "python": "3.12.3",
+  "tests_run": 13,
+  "failures": 0,
+  "errors": 0,
+  "source_hashes": {
+    "contract.py": "8d4064519ec7e3ee3b69502fc8e9561f07c6930970ccddade7440a7be9f65fd3",
+    "test_contract.py": "3c5f59e8a112b792819aad7839b0fbf16773def8aaa31cd70133bf163689247f",
+    "fixture.json": "de2f8ebf15bc0396e9b9781aeb81035505730f51a5ea05d0d47733a3d2c5bb13"
+  },
+  "robotics_or_model_imports": false,
+  "gpu_runs": 0,
+  "training_runs": 0
+}

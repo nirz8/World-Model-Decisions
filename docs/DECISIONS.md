@@ -1,5 +1,13 @@
 # Project decisions
 
+## 2 November 2026 Complete source target and draft record checks
+
+The user explicitly continued in this project. Traced the pinned loader/config and pre-action recording convention: future row `min(t+32,T-1)`, 32-action chunk with final-action padding, 16-action default execution. Preserve these source findings without asserting that actual training artifacts/checkpoint behavior have been reproduced. End clamping is distinct from action padding and can target the last pre-success observation.
+
+Adopt separate nominal full-chunk forecast and prefix-plus-continuation outcome records. Keep early termination, missing images and setup-invalid measurements explicit. Do not put hindsight episode length or outcome labels into scorer inputs. The flat simulator-state API is insufficient as a claimed complete snapshot because controller/gripper state exists separately.
+
+Implemented a small CPU-only candidate-record draft and synthetic fixture; 13 tests pass. The helpers check bookkeeping and declared state fingerprints, not real simulator integrity. [Source contract](COSMOS_FORECAST_CONTRACT.md) and [reading ledger](COSMOS_SOURCE_AUDIT_2026-11-02.json) preserve source revisions, ranges and unknowns. Next resolve checkpoint metadata and exact controller/snapshot inventory. No GPU, policy training, simulator, hardware run or PandaSim source change.
+
 ## 2 November 2026 Create a dedicated project
 
 User request: keep all relevant documentation, create a separate project under `~/SAIL/<project name>`, initialize Git and investigate whether to reuse PandaSim, build from scratch or use an existing stack.

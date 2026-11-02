@@ -1,6 +1,6 @@
 {
   "checked_date": "2026-11-02",
-  "status": "Source-qualified stack choice; nothing cloned, installed or executed",
+  "status": "Target source trace and CPU record draft completed; no model or simulator installation/inference",
   "selected": [
     {
       "repository": "https://github.com/NVlabs/cosmos-policy",
@@ -20,7 +20,8 @@
     "profile": "cu128 / PyTorch2.7 profile in inspected pyproject",
     "robosuite": "1.5.1",
     "mujoco": "3.2.6",
-    "complete_lock_validated": false
+    "complete_lock_validated": false,
+    "robosuite_source_commit": "a071383d53568ab798eb315c0e95357911be922d"
   },
   "checkpoint": {
     "repo": "nvidia/Cosmos-Policy-RoboCasa-Predict2-2B",
@@ -100,12 +101,13 @@
     }
   ],
   "open_questions": [
-    "Exact prediction-frame target offset from training loader",
+    "Verify immutable checkpoint/training-artifact metadata against source-defined nominal32/pre-action/end-clamped target",
     "Complete snapshot of simulator, controllers, wrappers, RNGs and episode state",
     "Rendering integrity under actual inference/restore lifecycle",
     "Checkpoint license/access and immutable revision",
     "GPU availability, compatibility, memory and latency measured on actual requested path",
     "Independent repeatability and selection opportunity; do not assume from paper panel",
     "Locate and audit claimed detector/fix code for arXiv2610.41970; no release URL established in bounded check"
-  ]
+  ],
+  "target_contract_audit": "COSMOS_SOURCE_AUDIT_2026-11-02.json"
 }

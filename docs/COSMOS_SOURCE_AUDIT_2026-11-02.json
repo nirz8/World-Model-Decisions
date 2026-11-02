@@ -1,0 +1,239 @@
+{
+  "checked_date": "2026-11-02",
+  "scope": "Source-level target and draft record qualification, not checkpoint/runtime reproduction",
+  "reads": [
+    {
+      "repository": "NVlabs/cosmos-policy",
+      "revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/datasets/robocasa_dataset.py",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/datasets/robocasa_dataset.py",
+      "blob_sha": "63d21e4f3fc7405ac2a7bc20ab46188373c6f9e8",
+      "lines": [
+        [
+          710,
+          830
+        ],
+        [
+          833,
+          978
+        ],
+        [
+          996,
+          1038
+        ]
+      ],
+      "depth": "Selected sample, future-image/proprio target and action-padding/value-target paths; not full dataset or artifacts"
+    },
+    {
+      "repository": "NVlabs/cosmos-policy",
+      "revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/config/experiment/cosmos_policy_experiment_configs.py",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/config/experiment/cosmos_policy_experiment_configs.py",
+      "blob_sha": "ba4f98edcb9ed9f9ee0c9985058c71de3c56528a",
+      "lines": [
+        [
+          204,
+          283
+        ]
+      ],
+      "depth": "RoboCasa training and inference configurations"
+    },
+    {
+      "repository": "NVlabs/cosmos-policy",
+      "revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/experiments/robot/robocasa/regenerate_robocasa_dataset.py",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/regenerate_robocasa_dataset.py",
+      "blob_sha": "c42fccdce2a60bae3a6a2ae0a8f1e16469ba578f",
+      "lines": [
+        [
+          420,
+          424
+        ],
+        [
+          455,
+          538
+        ],
+        [
+          566,
+          638
+        ]
+      ],
+      "depth": "Selected observation-before-action recording, termination and save paths; not all regeneration paths"
+    },
+    {
+      "repository": "NVlabs/cosmos-policy",
+      "revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py",
+      "blob_sha": "982df9b724e97648a7b7d46bc8678aab2833ec3f",
+      "lines": [
+        [
+          168,
+          215
+        ],
+        [
+          268,
+          358
+        ],
+        [
+          373,
+          420
+        ],
+        [
+          695,
+          745
+        ],
+        [
+          987,
+          1017
+        ]
+      ],
+      "depth": "Defaults, cameras, environment, prefix selection, execution, termination, config assertion"
+    },
+    {
+      "repository": "NVlabs/cosmos-policy",
+      "revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/experiments/robot/cosmos_utils.py",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/cosmos_utils.py",
+      "blob_sha": "00c2845bc9f45e4ef4b333e5e88897b59df142db",
+      "lines": [
+        [
+          497,
+          554
+        ],
+        [
+          623,
+          648
+        ],
+        [
+          851,
+          927
+        ],
+        [
+          1123,
+          1138
+        ],
+        [
+          1179,
+          1184
+        ]
+      ],
+      "depth": "Selected input processing, normalization, generation signature and value extraction"
+    },
+    {
+      "repository": "ARISE-Initiative/robosuite",
+      "revision": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/parts/arm/osc.py",
+      "url": "https://github.com/ARISE-Initiative/robosuite/blob/a071383d53568ab798eb315c0e95357911be922d/robosuite/controllers/parts/arm/osc.py",
+      "blob_sha": "6197b6d34a67aa8514eace5cf4122eedf44c74a4",
+      "lines": [
+        [
+          125,
+          145
+        ],
+        [
+          204,
+          223
+        ],
+        [
+          304,
+          343
+        ]
+      ],
+      "depth": "Selected controller defaults and persistent goal/reference state; runtime class/config conversion not qualified"
+    },
+    {
+      "repository": "ARISE-Initiative/robosuite",
+      "revision": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/parts/controller.py",
+      "url": "https://github.com/ARISE-Initiative/robosuite/blob/a071383d53568ab798eb315c0e95357911be922d/robosuite/controllers/parts/controller.py",
+      "blob_sha": "2b3b4f58b78cb7515c6b444340ac2d5d7f87411c",
+      "lines": [
+        [
+          149,
+          168
+        ]
+      ],
+      "depth": "Action clipping and rescaling"
+    },
+    {
+      "repository": "ARISE-Initiative/robosuite",
+      "revision": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/models/grippers/panda_gripper.py",
+      "url": "https://github.com/ARISE-Initiative/robosuite/blob/a071383d53568ab798eb315c0e95357911be922d/robosuite/models/grippers/panda_gripper.py",
+      "blob_sha": "738d49f9502b253d674511b54d032ae0dae9e473",
+      "lines": [
+        [
+          38,
+          67
+        ]
+      ],
+      "depth": "Panda gripper stateful command mapping, conditional on this class being instantiated"
+    },
+    {
+      "repository": "ARISE-Initiative/robosuite",
+      "revision": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/utils/binding_utils.py",
+      "url": "https://github.com/ARISE-Initiative/robosuite/blob/a071383d53568ab798eb315c0e95357911be922d/robosuite/utils/binding_utils.py",
+      "blob_sha": "ad09297f4a535a67a3daf59ed36cc6ce0286f377",
+      "lines": [
+        [
+          217,
+          245
+        ],
+        [
+          1150,
+          1175
+        ]
+      ],
+      "depth": "Flat state contains time/qpos/qvel; setter synchronization note"
+    },
+    {
+      "repository": "moojink/robocasa-cosmos-policy",
+      "revision": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "robocasa/environments/kitchen/kitchen.py",
+      "url": "https://github.com/moojink/robocasa-cosmos-policy/blob/edd9a328b3ec98050f42d194c1419307a79c4d87/robocasa/environments/kitchen/kitchen.py",
+      "blob_sha": "34132a5338a8e33590beee3c6329cecee1cbd468",
+      "lines": [
+        [
+          204,
+          235
+        ],
+        [
+          879,
+          905
+        ]
+      ],
+      "depth": "Constructor default control frequency and selected reset behavior"
+    },
+    {
+      "repository": "NVlabs/cosmos-policy",
+      "revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/experiments/robot/robocasa/robocasa_controller_configs.pkl",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/robocasa_controller_configs.pkl",
+      "blob_sha": "a10fa060e40483d78cad3312e7040e14156a4478",
+      "depth": "Complete 426-byte pickle disassembled with pickletools; no unpickling or execution"
+    }
+  ],
+  "findings": {
+    "action_chunk": 32,
+    "default_execution_prefix": 16,
+    "offline_target": "min(t + 32, T - 1)",
+    "observation_convention": "pre-action row in inspected regeneration/evaluation collectors",
+    "padding": "repeat final action to fill 32",
+    "value_target": "discounted return at the future-frame row; not an established calibrated success probability",
+    "nominal_control_hz": 20,
+    "flat_sim_state": [
+      "time",
+      "qpos",
+      "qvel"
+    ]
+  },
+  "unresolved": [
+    "Actual checkpoint/model-card revision and data artifact consistency",
+    "Instantiated controller/gripper types and merged configuration",
+    "Complete simulator/controller/wrapper/random-state restore",
+    "Runtime image alignment and rendering integrity",
+    "Large rollout bank, statistical effect/precision criterion and GPU availability"
+  ]
+}

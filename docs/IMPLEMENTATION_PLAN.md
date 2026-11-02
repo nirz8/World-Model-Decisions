@@ -1,12 +1,12 @@
 # Bounded implementation plan
 
-The first deliverable is a trustworthy matched candidate bank, followed by a controlled evidence/evaluator comparison. We do not need to build a new robotics stack or train a policy. This plan is conceptual; no backend or collector is implemented.
+The first deliverable is a trustworthy matched candidate bank, followed by a controlled evidence/evaluator comparison. We do not need to build a new robotics stack or train a policy. No robotics backend or collector is implemented. The source target trace and draft CPU record checks are complete; the remaining qualification stages below are still open.
 
 ## Stage 0 Source and record qualification
 
-Can proceed with source reading and CPU fixtures while GPU work remains deferred.
+Source reading and CPU fixtures proceed while GPU work remains deferred. Completed: [nominal target/pre-action/end-clamp trace](COSMOS_FORECAST_CONTRACT.md), proposed snapshot inventory, and 13 [record tests](../diagnostics/candidate_contract/README.md). Open: immutable checkpoint metadata, full instantiated controller/state coverage and the rendering-fix release audit.
 
-- Trace the pinned Cosmos training loader/configuration to establish the future-image target relative to the 32-action chunk. Keep that target distinct from the official 16-action execution prefix and eventual episode success.
+- Completed source trace: the image target is min(t+32,T−1), with pre-action observation rows and separate final-action padding. Verify actual dataset/checkpoint metadata against this convention. Keep that target distinct from the official 16-action execution prefix and eventual episode success.
 - Pin checkpoint revision, statistics, text embeddings and preprocessing together. The current repository pins are established; the checkpoint revision, access and complete runtime lock are not.
 - Complete the execution contract: controller type/rate, action repetition, coordinate frames, normalization/clipping, gripper semantics, seven-to-twelve-coordinate conversion, observation timing and termination.
 - Specify separate candidate and outcome records. Validate action/future pairing, finite scores, stable ties, identifiers, missing observations and label exclusion using a fake backend. A fixture is not a simulator qualification.
@@ -33,7 +33,7 @@ Choose starting states by a declared development procedure, not by looking for t
 
 Separate two questions that share data but have different targets:
 
-- **Forecast fidelity:** the realized image must correspond to exactly the action prefix/full sequence and time predicted by the model. Full 32-action execution is one possible arm only if the source establishes that target; early termination and terminal-frame handling must be declared.
+- **Forecast fidelity:** the realized image must correspond to exactly the action prefix/full sequence and time predicted by the model. Source establishes a nominal 32-action target with episode-end clamping. A full-chunk arm supplies a nominal reference only where matching observation/execution can be qualified; explicitly retain early termination, missing images and hindsight-length restrictions.
 - **Decision utility:** the outcome can be eventual task success under a specified continuation. A frame at the prediction horizon need not contain enough information to identify that outcome. Realized-image insufficiency is a result about this information contract, not necessarily a bad world model.
 
 Estimate repeatable opportunity before a large bank: repeated outcome estimates, a held-out-repeat or cross-fitted oracle, and an uncertainty unit aligned to originating episodes/tasks. Different actions need not lead to reliably different outcomes. Low opportunity is preserved as evidence, not repaired by silently replacing the panel.

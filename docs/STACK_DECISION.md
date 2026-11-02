@@ -18,7 +18,7 @@ The first experiment needs competent frozen proposals and their predicted visual
 
 The [Cosmos README](https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/README.md) exposes actions, future proprioception/images and predicted value. The [RoboCasa recipe](https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/ROBOCASA.md) supplies a pretrained checkpoint and names the compatible RoboCasa fork. Training-data download is optional for pretrained evaluation. Repository revisions are pinned in [UPSTREAM_SOURCES.json](UPSTREAM_SOURCES.json); model revision, exact runtime lock and local compatibility remain unresolved.
 
-The [evaluation source](https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py) prepares two external camera views, one wrist view and proprioception. It handles seven manipulation action coordinates, appending mobile-base controls when the environment expects twelve. It preserves paired action/future/value returns. The official recipe predicts 32 actions and executes 16 before querying again. Decoded camera slots are not a temporal video. We must trace the training loader's target timestamp before assigning a forecast horizon.
+The [evaluation source](https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py) prepares two external camera views, one wrist view and proprioception. It handles seven manipulation action coordinates, appending mobile-base controls when the environment expects twelve. It preserves paired action/future/value returns. The official recipe predicts 32 actions and executes 16 before querying again. Decoded camera slots are not a temporal video. The subsequent [source audit](COSMOS_FORECAST_CONTRACT.md) resolves the nominal 32-row target and end-of-episode clamping. Actual checkpoint/data consistency remains unverified.
 
 The official README reports 8.9 GB for RoboCasa base-policy inference. Its 10 GB planning figure concerns serial ALOHA planning, not a measured budget for our candidate-bank path. These are upstream claims, not local measurements. Cached serial candidates may avoid parallel model copies, but actual memory, renderer coexistence and throughput need measurement once GPU work is resumed. No full-policy training is needed for the first attribution experiment; scorer fitting would be a separately specified later step.
 
@@ -41,7 +41,7 @@ Keep simulator/model code upstream and versioned. Own only the research-specific
 - Separate deployable scorer inputs from privileged outcomes; evaluate existing/shared stronger scorers and a direct history-and-action baseline with matched data budgets.
 - Estimate repeatable candidate opportunity and clustered uncertainty; do not select an oracle from one noisy repeat and evaluate it on the same repeat as though it were deployable.
 
-These are planned components, not implemented assets. The complete evidence schema and sequence are in [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
+These remain planned runtime components. The [CPU record prototype](../diagnostics/candidate_contract/README.md) implements bookkeeping checks with a fake backend only. The complete evidence schema and sequence are in [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
 
 ## Conditions that change the decision
 

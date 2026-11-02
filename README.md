@@ -21,6 +21,10 @@ Use the released **Cosmos Policy with its compatible RoboCasa fork** as the firs
 
 Do not build a simulator or world model from scratch. Do not migrate PandaSim runtime packages now. Retain PandaSim as a later Panda-validation backend, with a [conditional capability migration plan](docs/PANDASIM_MIGRATION_PLAN.md). Its existing V5 policies are not compatible Cosmos checkpoints.
 
+## Latest source and CPU qualification
+
+The [forecast contract](docs/COSMOS_FORECAST_CONTRACT.md) resolves the nominal 32-step target,16-step execution prefix and end-of-episode target clamping. A [draft record prototype](diagnostics/candidate_contract/README.md) has 13 passing CPU tests for pairing, scorer inputs, splits and execution/observation matching. Source inspection and fake-backend checks do not qualify a real rollout.
+
 ## What is available
 
 The repository contains research notes, criticism, source provenance, an implementation plan and small executed CPU logic checks. It contains no installed robotics stack, model checkpoint, training data or new robot result. The positive earlier JEPA/DINO 36/36 supplied-candidate check is preserved.
