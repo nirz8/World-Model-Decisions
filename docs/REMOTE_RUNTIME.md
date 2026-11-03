@@ -22,6 +22,8 @@ All three upstream repositories are fetched, clean and exactly match their pinne
 
 ## Required next conditions
 
+The [unattended-access guide](UNATTENDED_ACCESS.md) describes replacing password-opened masters with a dedicated SSH key. Fresh key-only login currently fails on both lab hosts. This guide is a proposal; authentication configuration remains unchanged.
+
 The user answered on 3 November: **prepare files only for now; wait for a free GPU window**. Runtime work is deferred; do not start concurrent GPU checks or change account permissions. Docker access and a free window must both be available before resuming qualification. The 11.4 GiB free snapshot is not a validated joint-inference memory budget. Never stop or change existing jobs as a workaround.
 
 A subsequent read-only owner check at 12:33 UTC on 3 November found all four Python GPU jobs owned by `amintz`: PIDs 1332873, 1334672, 3892056 and 374783, approximately 5 GiB each. This is a dated observation, not a current availability guarantee.

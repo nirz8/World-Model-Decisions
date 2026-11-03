@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Unattended SSH access and persistent-job setup proposal](UNATTENDED_ACCESS.md)
+
 - [AMD workstation assessment and conditional qualification](AMD_WORKSTATION_ASSESSMENT.md)
 
 - [Remote 5090 preparation and blockers](REMOTE_RUNTIME.md)

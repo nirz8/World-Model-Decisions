@@ -10,6 +10,8 @@ The user granted tokenizer access. Local `hf download --dry-run` now succeeds; e
 
 ## Immediate continuation
 
+The user asked about reconnecting while away. Read [UNATTENDED_ACCESS.md](docs/UNATTENDED_ACCESS.md): dedicated key plus local SSH agent is recommended; new authentication has not been configured. Fresh key-only logins to both lab hosts failed. Keep authentication, persistent jobs and agent availability separate; no scheduling or runtime resumption is implied.
+
 The user also provided lab-amd; its [read-only assessment](docs/AMD_WORKSTATION_ASSESSMENT.md) is saved. It is a prospective simulator/scorer worker, not a qualified Cosmos replacement. The AMD GPU was busy and Docker denied at inspection. No runtime work or AMD migration is authorized by that suitability question. Preserve the file-only restriction; recheck access/allocation before any later qualification. The user-opened AMD socket is `/tmp/wmd-lab-amd-%C` and may expire; passwords remain in the user's terminal only.
 
 The SSH master is verified and a dedicated remote checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Read [REMOTE_RUNTIME.md](docs/REMOTE_RUNTIME.md) and its exact preflight evidence. The remote 21 CPU tests and Compose config check pass. The source-only setup is independent of Docker permissions.
