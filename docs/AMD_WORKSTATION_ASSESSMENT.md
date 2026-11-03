@@ -22,6 +22,8 @@ The user supplied the host alias and opened an SSH master. Only read-only host m
 
 AMD SMI's process query reported no running processes despite high device activity and substantial allocated memory. Process visibility is therefore unresolved; it does **not** establish an idle GPU or identify an owner. No attempt was made to escalate process access. These observations are a point-in-time snapshot, not a reservation or benchmark. The SMI version string does not establish a complete, usable development SDK or PyTorch installation.
 
+Follow-up at 12:55 UTC on 3 November: `rocm-smi --showpids` successfully exposed two KFD compute processes, and `ps` identified both as owned by **amintz**: PID 2495604 (10057134080 bytes VRAM) and PID 2496905 (10017357824 bytes). `amd-smi process` still reported none, so use the successful ROCm SMI query for this snapshot. See [ownership evidence](../diagnostics/amd_2026-11-03/process_owners.json). No process was changed.
+
 ## Workload fit and recommendation
 
 | Workload | Fit | Required qualification |

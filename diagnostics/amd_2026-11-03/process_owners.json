@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-11-03T12:55:51.308273+00:00",
+  "host_alias": "lab-amd",
+  "scope": "read-only process ownership lookup",
+  "sources": [
+    "rocm-smi --showpids",
+    "ps -eo user:24,pid,ppid,pcpu,pmem,comm --sort=-pcpu"
+  ],
+  "processes": [
+    {
+      "pid": 2495604,
+      "owner": "amintz",
+      "command": "python",
+      "vram_bytes": 10057134080
+    },
+    {
+      "pid": 2496905,
+      "owner": "amintz",
+      "command": "python",
+      "vram_bytes": 10017357824
+    }
+  ],
+  "limitations": "amd-smi process reported no running processes; fuser returned no rows. The successful rocm-smi output supplied these GPU PIDs. Point-in-time observation; no job changes."
+}
