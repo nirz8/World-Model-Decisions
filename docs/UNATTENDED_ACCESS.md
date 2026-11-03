@@ -1,14 +1,22 @@
 # Reconnecting and running work while the user is away
 
-3 November 2026. This is a setup recommendation, not an installed authentication change or an authorization to resume GPU experiments. The user asked how the agent can reconnect without a manually opened SSH connection. No keys, authorized_keys entries, SSH settings, services, schedules or permissions were changed.
+3 November 2026 update: the user completed the SSH-key setup. Fresh public-key-only connections from the agent execution environment now succeed to both lab hosts as nirsassy, with connection sharing disabled. This verifies reconnection without the previous password-opened masters in the current local session. No GPU work, scheduling or Docker permission change is implied. The agent performed verification and documentation only; the user made the authentication changes.
 
-## Verified current state
+## Successful verification after user setup
+
+- lab-5090 returned hostname `csms-286712-sail` and user `nirsassy`.
+- lab-amd returned hostname `amd-workstation` and user `nirsassy`.
+- Both checks used `ControlPath=none`, `ControlMaster=no`, `BatchMode=yes`, `PreferredAuthentications=publickey` and an 8-second connection timeout; both exited 0.
+- The first AMD tool attempt did not run because automatic approval review timed out; its single allowed retry succeeded. This was not an SSH failure.
+- [Verification record](../diagnostics/ssh_2026-11-03/key_auth.json) preserves the exact command options and outputs. Key availability after reboot/logout and a future agent session remains untested.
+
+## Historical state before user setup
 
 Both lab aliases resolve to nirsassy with public-key authentication enabled on the client. One existing lab-franka key is loaded in the local SSH agent, but fresh key-only logins to both lab-5090 and lab-amd failed. The checks explicitly disabled connection sharing and password prompts and ran only `true`. Thus existing password-authenticated masters remain the working route; a live master is not evidence that a new connection can authenticate. No private-key bytes were read or printed.
 
 The two-hour ControlPersist value is an idle timeout, not an absolute connection lifetime. Increasing it can keep an existing session available longer, but cannot authenticate a new session after it is lost. [OpenSSH configuration](https://man.openbsd.org/ssh_config#ControlPersist).
 
-## Recommended setup: dedicated key and SSH agent
+## Setup instructions retained for reference
 
 Create a dedicated Ed25519 key outside the repository, install only its public half in the user's account on each lab host, and configure the two aliases to select it. Prefer a passphrase-protected key loaded into the local SSH agent for the user's login session. The user unlocks it locally; the agent can then authenticate new SSH connections without asking for the server password. Availability ends if the key expires from the agent, the agent/session ends, or the computer restarts without another unlock. Local desktop keyring auto-unlock behavior has not been qualified.
 
@@ -41,7 +49,7 @@ ssh -o ControlPath=none -o ControlMaster=no -o BatchMode=yes -o PreferredAuthent
 ssh -o ControlPath=none -o ControlMaster=no -o BatchMode=yes -o PreferredAuthentications=publickey lab-amd hostname
 ```
 
-These are proposed setup/check commands and have not been executed with a new key. [OpenSSH key generation](https://man.openbsd.org/ssh-keygen) and [authorized-key format](https://man.openbsd.org/sshd#AUTHORIZED_KEYS_FILE_FORMAT) are the primary references.
+The user reported completing these setup instructions; the agent independently executed the fresh-login checks successfully. Do not regenerate or overwrite the working key merely to follow this guide again. [OpenSSH key generation](https://man.openbsd.org/ssh-keygen) and [authorized-key format](https://man.openbsd.org/sshd#AUTHORIZED_KEYS_FILE_FORMAT) are the primary references.
 
 ## If unattended access must survive client reboots
 

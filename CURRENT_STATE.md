@@ -18,6 +18,8 @@ The local RTX5070 Laptop has 8151 MiB VRAM and driver 580.95.05. A small BF16 ma
 
 ## Remote status and next action
 
+The user completed SSH-key configuration. Fresh key-only connections from the agent execution environment now succeed to lab-5090 and lab-amd as nirsassy, independently of previous SSH masters. See [verification](diagnostics/ssh_2026-11-03/key_auth.json) and [access guide](docs/UNATTENDED_ACCESS.md). Key availability after reboot/logout remains untested. Runtime deferral and Docker/GPU prerequisites remain in force.
+
 Additional resource assessed: [lab-amd](docs/AMD_WORKSTATION_ASSESSMENT.md) has a 32 GB R9700, Ryzen 9950X and about 64 GB RAM. Read-only metadata shows 100% GPU activity, about 19 GB allocated and Docker socket denial. It is a prospective simulator/ROCm evaluator worker; keep the 5090 as the first Cosmos target. No AMD project, container or compute experiment was started. The assessment records custom-kernel risks and conditional qualification steps.
 
 The reusable SSH connection now works. Created `/home/nirsassy/SAIL/World-Model-Decisions` from committed snapshot 7db8d93, with no remote Git endpoint. Host-side 21 CPU tests and Compose config validation pass. Ignored .env sets UID/GID 1006 for container output ownership. All three source dependencies are fetched, clean and pinned; verification is recorded in [remote preparation](docs/REMOTE_RUNTIME.md).

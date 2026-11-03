@@ -1,5 +1,9 @@
 # Project decisions
 
+## 3 November 2026 Verify user-configured key authentication
+
+The user completed the documented SSH-key setup. Independent fresh key-only logins from the agent execution environment passed for lab-5090 and lab-amd as nirsassy. Use batch-mode SSH without requiring the old password-authenticated master sockets. Do not infer access after local reboot/agent expiry, Docker permission changes, GPU allocation or authorization to resume experiments. No GPU job or authentication mutation was performed by the agent. See UNATTENDED_ACCESS.md and diagnostics/ssh_2026-11-03/key_auth.json.
+
 ## 3 November 2026 Add AMD as a prospective auxiliary worker
 
 The user supplied lab-amd and authenticated SSH. Read-only inspection confirms one 32 GB Radeon AI PRO R9700, Ryzen 9950X and about 64 GB RAM. The snapshot shows 100% GPU activity and Docker socket denial; empty process reporting does not prove idleness. Recommend AMD for qualified simulator/evaluator work while retaining the 5090 for native Cosmos. Transformer Engine support and CUDA-specific dependencies make a full Cosmos port a separate effort. No AMD project/runtime was installed and no workload ran. File-only/free-window restrictions remain. See [assessment and bounded follow-up](AMD_WORKSTATION_ASSESSMENT.md).

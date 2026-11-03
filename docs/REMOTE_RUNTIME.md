@@ -22,7 +22,7 @@ All three upstream repositories are fetched, clean and exactly match their pinne
 
 ## Required next conditions
 
-The [unattended-access guide](UNATTENDED_ACCESS.md) describes replacing password-opened masters with a dedicated SSH key. Fresh key-only login currently fails on both lab hosts. This guide is a proposal; authentication configuration remains unchanged.
+The user completed the [SSH-key setup](UNATTENDED_ACCESS.md). Fresh public-key-only connections from the agent now succeed to both lab hosts with master sharing disabled. The old password-opened masters are optional; prefer `ssh -o BatchMode=yes lab-5090 ...`. This verification applies to the current local key/agent session, not to unattended access after a reboot. Docker/resource prerequisites remain unchanged.
 
 The user answered on 3 November: **prepare files only for now; wait for a free GPU window**. Runtime work is deferred; do not start concurrent GPU checks or change account permissions. Docker access and a free window must both be available before resuming qualification. The 11.4 GiB free snapshot is not a validated joint-inference memory budget. Never stop or change existing jobs as a workaround.
 

@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-03",
+  "purpose": "Verify user-completed key setup from the agent execution environment",
+  "common_options": [
+    "-o",
+    "ControlPath=none",
+    "-o",
+    "ControlMaster=no",
+    "-o",
+    "BatchMode=yes",
+    "-o",
+    "PreferredAuthentications=publickey",
+    "-o",
+    "ConnectTimeout=8"
+  ],
+  "remote_command": "hostname; id -un",
+  "checks": [
+    {
+      "host": "lab-5090",
+      "exit_code": 0,
+      "hostname": "csms-286712-sail",
+      "user": "nirsassy"
+    },
+    {
+      "host": "lab-amd",
+      "exit_code": 0,
+      "hostname": "amd-workstation",
+      "user": "nirsassy"
+    }
+  ],
+  "tool_review_note": "Initial AMD tool call did not execute: automatic approval review exceeded its deadline. Single permitted retry completed successfully.",
+  "limitations": [
+    "Current local session only; post-reboot key availability untested.",
+    "No GPU workloads, Docker changes, key generation or server authentication edits performed by the agent."
+  ]
+}
