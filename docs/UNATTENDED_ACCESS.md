@@ -10,6 +10,10 @@
 - The first AMD tool attempt did not run because automatic approval review timed out; its single allowed retry succeeded. This was not an SSH failure.
 - [Verification record](../diagnostics/ssh_2026-11-03/key_auth.json) preserves the exact command options and outputs. Key availability after reboot/logout and a future agent session remains untested.
 
+## Recheck after reported inactivity logout
+
+On 3 November 2026 the user reported an inactivity logout. Fresh key-only checks from the agent still succeeded for both lab-5090 (csms-286712-sail) and lab-amd (amd-workstation), each as nirsassy with exit status 0 and empty stderr. The checks disabled ControlMaster/ControlPath sharing and password prompts. No connection manually reopened by the user was needed for these checks. This establishes access after this reported event, not after a reboot or confirmed destruction of the local SSH agent; the exact session/logout mechanism was not inspected. No GPU work was started.
+
 ## Historical state before user setup
 
 Both lab aliases resolve to nirsassy with public-key authentication enabled on the client. One existing lab-franka key is loaded in the local SSH agent, but fresh key-only logins to both lab-5090 and lab-amd failed. The checks explicitly disabled connection sharing and password prompts and ran only `true`. Thus existing password-authenticated masters remain the working route; a live master is not evidence that a new connection can authenticate. No private-key bytes were read or printed.
