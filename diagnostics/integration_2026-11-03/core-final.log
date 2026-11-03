@@ -1,0 +1,15 @@
+ Container world-model-decisions-core-run-3903cf1847ad Creating
+ Container world-model-decisions-core-run-3903cf1847ad Created
+test_action_mapping_keeps_arm_mode (test_boundaries.Boundaries) ... ok
+test_asset_integrity_fails_closed (test_boundaries.Boundaries) ... ok
+test_collection_fails_closed (test_boundaries.Boundaries) ... ok
+test_core_has_no_robotics_import_side_effect (test_boundaries.Boundaries) ... ok
+test_incompatible_semantics_even_when_dimensions_match (test_boundaries.Boundaries) ... ok
+test_no_destructive_artifact_overwrite (test_boundaries.Boundaries) ... ok
+test_prefix_is_not_original_forecast (test_boundaries.Boundaries) ... ok
+test_selector_stable_ties_and_invalid_scores (test_boundaries.Boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.111s
+
+OK

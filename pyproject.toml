@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "world-model-decisions"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Versioned experiment boundaries and qualification tools for prediction-to-decision studies"
+dependencies = []
+
+[project.scripts]
+wmd = "wmd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

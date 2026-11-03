@@ -1,6 +1,6 @@
 {
-  "checked_date": "2026-11-02",
-  "status": "Target source trace and CPU record draft completed; no model or simulator installation/inference",
+  "checked_date": "2026-11-03",
+  "status": "Pinned sources fetched; core/sim Docker images built;21 CPU tests,local CUDA and primitive NVIDIA EGL checks pass. No model inference or kitchen rollout.",
   "selected": [
     {
       "repository": "https://github.com/NVlabs/cosmos-policy",
@@ -16,7 +16,7 @@
     }
   ],
   "runtime_recipe": {
-    "python": "3.10 per official recipe; not installed",
+    "python": "Python3.10.18 in core/sim Docker images; model profile not yet built",
     "profile": "cu128 / PyTorch2.7 profile in inspected pyproject",
     "robosuite": "1.5.1",
     "mujoco": "3.2.6",
@@ -25,10 +25,11 @@
   },
   "checkpoint": {
     "repo": "nvidia/Cosmos-Policy-RoboCasa-Predict2-2B",
-    "revision": null,
+    "revision": "4b2a04c80d97202f86127ebec80461e8016ec1dc",
     "downloaded": false,
-    "access_and_license": "Unverified; resolve exact artifact hashes, metadata and terms before use",
-    "datasets_for_training_required": false
+    "access_and_license": "Public policy, NSCLv1 per model card; separate gated tokenizer access granted and locally verified. Exact revisions/content hashes in ../configs/assets.lock.json",
+    "datasets_for_training_required": false,
+    "metadata_verified": true
   },
   "reference_only": [
     {
@@ -104,10 +105,12 @@
     "Verify immutable checkpoint/training-artifact metadata against source-defined nominal32/pre-action/end-clamped target",
     "Complete snapshot of simulator, controllers, wrappers, RNGs and episode state",
     "Rendering integrity under actual inference/restore lifecycle",
-    "Checkpoint license/access and immutable revision",
     "GPU availability, compatibility, memory and latency measured on actual requested path",
     "Independent repeatability and selection opportunity; do not assume from paper panel",
-    "Locate and audit claimed detector/fix code for arXiv2610.41970; no release URL established in bounded check"
+    "Locate and audit claimed detector/fix code for arXiv2610.41970; no release URL established in bounded check",
+    "Target-machine account access and full artifact verification before deserialization",
+    "User confirmed lab-5090 password access; reusable socket not yet ready; current hardware/kernel compatibility unknown"
   ],
-  "target_contract_audit": "COSMOS_SOURCE_AUDIT_2026-11-02.json"
+  "target_contract_audit": "COSMOS_SOURCE_AUDIT_2026-11-02.json",
+  "runtime_asset_audit": "RUNTIME_SOURCE_AUDIT_2026-11-03.json"
 }

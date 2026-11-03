@@ -2,6 +2,10 @@
 
 ## Active project documents
 
+- [Executed integration/GPU checks](../diagnostics/integration_2026-11-03/README.md)
+
+- [Modular Docker architecture](ARCHITECTURE.md), [runtime/source audit](RUNTIME_SOURCE_AUDIT_2026-11-03.md), [reading ledger](RUNTIME_SOURCE_AUDIT_2026-11-03.json) and [next runtime stage](NEXT_RUNTIME_STAGE.md)
+
 - [Latest forecast and branch contract](COSMOS_FORECAST_CONTRACT.md), [source reading ledger](COSMOS_SOURCE_AUDIT_2026-11-02.json) and [CPU record checks](../diagnostics/candidate_contract/README.md)
 
 - [Current state](../CURRENT_STATE.md) and [continuation handoff](../CONTINUE_HERE.md)

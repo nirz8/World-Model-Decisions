@@ -1,0 +1,20 @@
+ Container world-model-decisions-core-run-117624ad3353 Creating
+ Container world-model-decisions-core-run-117624ad3353 Created
+test_early_success_kept_without_imputed_future (test_contract.ContractTests) ... ok
+test_episode_grouping_rejects_split_leakage (test_contract.ContractTests) ... ok
+test_full_action_and_future_pair_are_preserved (test_contract.ContractTests) ... ok
+test_matched_future_and_wrong_join (test_contract.ContractTests) ... ok
+test_nonfinite_actions_and_duplicate_seeds_rejected (test_contract.ContractTests) ... ok
+test_outcome_fields_rejected_at_candidate_boundary (test_contract.ContractTests) ... ok
+test_prefix_and_replanning_are_not_full_chunk_future (test_contract.ContractTests) ... ok
+test_sampler_cannot_change_conditioning (test_contract.ContractTests) ... ok
+test_sampler_cannot_step_environment (test_contract.ContractTests) ... ok
+test_selection_ties_and_invalid_scores (test_contract.ContractTests) ... ok
+test_serialized_fixture_round_trip (test_contract.ContractTests) ... ok
+test_target_against_independently_constructed_pre_action_timeline (test_contract.ContractTests) ... ok
+test_timestamp_and_camera_mismatches (test_contract.ContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.009s
+
+OK

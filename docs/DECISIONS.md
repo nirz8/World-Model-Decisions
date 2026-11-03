@@ -1,5 +1,13 @@
 # Project decisions
 
+## 3 November 2026 Integrate modular workers and qualify the GPU boundary
+
+The user explicitly requested codebase integration, GPU checks and a modular Docker architecture, then selected the RTX5090 for full-model checks. This supersedes the prior GPU deferral for bounded qualification, without allocating policy training or research sweeps. Use separate batch containers for simulator/model/core and versioned semantic interfaces. No ROS or general service framework is needed. Preserve upstream source pins and explicit patch provenance.
+
+Resolved the public RoboCasa policy/statistics/embedding revision and file hashes; discovered the separately required gated video tokenizer. Its first access dry run was denied; after the user granted access, the second passed and the tokenizer content hash was resolved. Read-only SSH to the documented lab-5090 alias timed out; historical occupancy is not current evidence. Local Docker/CUDA checks are feasible; local 8 GB VRAM is below the publisher's 8.9 GB base-inference figure. Do not force a smaller/different model just to fit.
+
+Source inventory identifies controller goals, observable sampling caches and the microwave on/off latch outside flat physics state. Choose fresh-process episode/prefix reconstruction as the first procedure to qualify; no arbitrary snapshot capability is asserted. Patch two eager unused checkpoint resolutions only inside the model image. The code adapters remain unqualified for research collection. See ARCHITECTURE.md, RUNTIME_SOURCE_AUDIT_2026-11-03.md and NEXT_RUNTIME_STAGE.md.
+
 ## 2 November 2026 Complete source target and draft record checks
 
 The user explicitly continued in this project. Traced the pinned loader/config and pre-action recording convention: future row `min(t+32,T-1)`, 32-action chunk with final-action padding, 16-action default execution. Preserve these source findings without asserting that actual training artifacts/checkpoint behavior have been reproduced. End clamping is distinct from action padding and can target the last pre-success observation.

@@ -1,0 +1,56 @@
+name: world-model-decisions
+services:
+  core:
+    build:
+      context: .
+      dockerfile: docker/core.Dockerfile
+    image: wmd-core:dev
+    network_mode: none
+    read_only: true
+    tmpfs: [/tmp]
+    user: "${WMD_UID:-1000}:${WMD_GID:-1000}"
+  sim:
+    profiles: [sim]
+    build:
+      context: .
+      dockerfile: docker/sim.Dockerfile
+    image: wmd-sim:dev
+    network_mode: none
+    read_only: true
+    tmpfs: [/tmp]
+    user: "${WMD_UID:-1000}:${WMD_GID:-1000}"
+    shm_size: 1gb
+    environment:
+      NVIDIA_DRIVER_CAPABILITIES: graphics,utility,compute
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${WMD_GPU_DEVICE:-0}"]
+              capabilities: [gpu]
+    volumes:
+      - ./outputs:/outputs
+  model:
+    profiles: [model]
+    build:
+      context: .
+      dockerfile: docker/model.Dockerfile
+    image: wmd-model:dev
+    network_mode: none
+    read_only: true
+    tmpfs: [/tmp]
+    user: "${WMD_UID:-1000}:${WMD_GID:-1000}"
+    shm_size: 2gb
+    environment:
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${WMD_GPU_DEVICE:-0}"]
+              capabilities: [gpu]
+    volumes:
+      - ./models:/models:ro
+      - ./outputs:/outputs

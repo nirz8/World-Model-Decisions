@@ -1,0 +1,20 @@
+{
+  "schema_version": "wmd.artifact.v1",
+  "kind": "gpu-probe",
+  "payload": {
+    "scope": "small BF16 matmul, not Cosmos",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "capability": [
+      12,
+      0
+    ],
+    "peak_allocated_bytes": 8847872,
+    "passed": true
+  },
+  "provenance": {
+    "scope": "engineering qualification only"
+  },
+  "digest": "6ddfa46f8ec1ce2d4a6256344652052541951c47ab710c1fdd7eb9d26652323b"
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "wmd.sources.v1",
+  "checked_date": "2026-11-03",
+  "sources": [
+    {
+      "repository": "https://github.com/NVlabs/cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "planned_location": "external/cosmos-policy",
+      "role": "Frozen policy, predicted future and value; official preprocessing/action interface"
+    },
+    {
+      "repository": "https://github.com/moojink/robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "planned_location": "external/robocasa-cosmos-policy",
+      "role": "Checkpoint-compatible simulator/task fork from official recipe"
+    },
+    {
+      "repository": "https://github.com/ARISE-Initiative/robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "planned_location": "external/robosuite",
+      "role": "source-pinned controllers/simulator support"
+    }
+  ]
+}

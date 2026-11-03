@@ -1,0 +1,14 @@
+**
+!src/**
+!tests/**
+!configs/**
+!docker/**
+!patches/**
+!diagnostics/candidate_contract/**
+!external/cosmos-policy/**
+!external/robocasa-cosmos-policy/**
+!external/robosuite/**
+**/.git
+**/__pycache__
+**/.venv
+**/*.pyc

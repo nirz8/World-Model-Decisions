@@ -1,0 +1,45 @@
+{
+  "checked_date": "2026-11-03",
+  "purpose": "bounded engineering qualification, not scientific experiment",
+  "tests": {
+    "core": 8,
+    "candidate_records": 13,
+    "failures": 0
+  },
+  "host_gpu": "RTX5070 Laptop,8151MiB,SM12.0,driver580.95.05",
+  "local_gpu_probe": "passed under existing pinned PyTorch2.11.0+cu130 image; not model runtime",
+  "sim_import": "passed; constructor configuration composition only",
+  "egl_probe": "passed; NVIDIA vendor,3 fresh contexts,identical original/restored RGB,motion difference5.021199544270833,physics integration state max error0",
+  "model_runtime": "Dockerfile and adapter source only; not built/inferred",
+  "kitchen_runtime": "assets not downloaded; no task constructed or rollout",
+  "remote": "User confirmed lab-5090 alias/password access; first read-only batch SSH timed out; awaiting reusable user-authenticated socket",
+  "hf_access": "first tokenizer dry-run denied; user granted; second passed; exactSHA256 resolved",
+  "policy_training": false,
+  "hardware_actuation": false,
+  "controller_data_parity": "owned dictionary exactly equals pinned426-byte pickle under no-globals unpickler",
+  "small_metadata": "HF config and stats bytes matched published Git blob IDs; action7/proprio9 finite nonzero min/max ranges",
+  "artifacts": {
+    "sim-python-freeze.txt": "690a6c54485d691304eff28ecc836a0b6b59630b2760291900bf5858d3818b9b",
+    "sim-import-2026-11-03.json": "e374922d7796ce5683c612b2df2f19a39d7888ade9aafb275ecb667c73595338",
+    "core-final.log": "17883d5cf97056386a16a63903f2aec961e4124d503abf21c3ed54fb2c4be9a6",
+    "policy_statistics.json": "5b9882c8fcf6a0ea623965a3c7adfd628f6972c962ebcab665a07198a5d6db87",
+    "records-final.log": "4b16654a1fab7a4d57269be6845fce645dee1934681b9530dd0a0ffaa4954d2f",
+    "image-identities.txt": "663789b1406c03f9a065ff858e5e9b7f67a02a98a6007c579052b641023975c5",
+    "render-2026-11-03.json": "fae29031667d0ee702cf6a6acbb339bbb642498600961abcaf80d3e24cb6b529",
+    "local-gpu-2026-11-03.json": "73acd4608500772b6be47496b8300e3bcc098cda4171a78fe7ee503a501aa3f4",
+    "policy_config.json": "b1690dc208de42596feb867e13ab71bc4ef508988316ffc148e6f6d0bc073521",
+    "host-probe-2026-11-03.json": "3aeda0d02774bb5ff94c471bb4131d08660bf4c5a2a821cf552c37f826becf81"
+  },
+  "source_code_sha256": {
+    "src/wmd/cli.py": "6da6136877868ad35bfe7032f4ec5ec94122f0fb6c6806b4c47e2ee63efccaf7",
+    "src/wmd/core.py": "665037e78b8600b41ef54a259778a1120d5db56cb02d20dd0e9b64cf29d2110a",
+    "src/wmd/ports.py": "9f21d02034af8606b8ce901f60dff212b1ed4302b520b90cc6b2e60b125917a6",
+    "src/wmd/probes.py": "b195cce797a3b76ef3590111d177af557eabf26ca2cad80476ec9675a46adb43",
+    "src/wmd/__init__.py": "b1a5d3b9fbc94cbfc2d8f1f257dc1242df9ff179ad92e0effd45606029a58a76",
+    "src/wmd/assets.py": "e10e3eb80459b625595e1f7dc97e2d0c0fdef390566c0adaa868d9997d9408f0",
+    "src/wmd/adapters/cosmos.py": "7f8cac707bf5b9f80d6c645fa43f82463e1718036a1c3556665e4414cc28c6d7",
+    "src/wmd/adapters/robocasa.py": "b6db9d52fea0100e38b609ae3f5969a3faac0d0d9bb2f7260ac779ee2b464475",
+    "src/wmd/adapters/__init__.py": "7bb3874ac33248f5b8ed77487f9320b29998c95e4d118e20209d72f3443ea929"
+  },
+  "log_normalization": "Versioned test logs trim trailing whitespace; raw logs remain under ignored outputs/"
+}

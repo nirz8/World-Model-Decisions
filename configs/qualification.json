@@ -1,0 +1,49 @@
+{
+  "schema_version": "wmd.plan.v1",
+  "purpose": "matched_forecast",
+  "model": {
+    "plugin": "wmd.adapters.cosmos:CosmosCandidateModel",
+    "interface": {
+      "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+      "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+      "forecast_steps": 32
+    }
+  },
+  "simulator": {
+    "plugin": "wmd.adapters.robocasa:RoboCasaSimulator",
+    "interface": {
+      "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+      "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+      "forecast_steps": 32
+    },
+    "task": "TurnOffMicrowave",
+    "layout_and_style_ids": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "selector": {
+    "plugin": "wmd.core:ArgmaxSelector"
+  },
+  "execution": {
+    "steps": 32,
+    "continuation": "none",
+    "early_termination": "retain_outcome_mark_nominal_image_unavailable"
+  },
+  "qualification": {
+    "status": "unqualified",
+    "evidence": {}
+  },
+  "budget": {
+    "development_states": 3,
+    "candidates_per_state": 2,
+    "identical_stream_repeats": 3
+  },
+  "seeds": [
+    195,
+    196,
+    197
+  ]
+}

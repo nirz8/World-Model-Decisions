@@ -1,0 +1,198 @@
+{
+  "checked_date": "2026-11-03",
+  "scope": "Source and published metadata; no checkpoint deserialization or kitchen task execution",
+  "files": [
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "pyproject.toml",
+      "git_blob_sha1": "a6d1b3d827cc55c191c0f4ca90e619a7b956d9d6",
+      "sha256": "30232e4bbac1e9a71019e14c677fcdc7acd13f12c8b280f7ff60248be6ddaa6f",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "uv.lock",
+      "git_blob_sha1": "93faf1f02cf0588eb36af5c11fcf23b65252e829",
+      "sha256": "84e0d36e15cec8e9287c177d6ce458bb206de77d3c1a8fb1c0450fc8f5caaa13",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/config/config_v2.py",
+      "git_blob_sha1": "28ed9fa46a64c12f6493b342cdf296ab1599fcf2",
+      "sha256": "1b3a92e03f7a7794292c000497be043d51b347cd3ebab468f8cb5f6f0c3873c6",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/config/defaults/tokenizer.py",
+      "git_blob_sha1": "ca2834d7f32a74a933e85ad6f73599e578fc5329",
+      "sha256": "f6c9799ac73d2f4008a2b22cc5a773222291409d0f75e07c74bc45559776ebb9",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/config/experiment/cosmos_policy_experiment_configs.py",
+      "git_blob_sha1": "ba4f98edcb9ed9f9ee0c9985058c71de3c56528a",
+      "sha256": "16b8c0d1e2112ebf09cc5393f3f38f07cbc82b9ee2844ad79f35fd6532a566fb",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/_src/predict2/utils/model_loader.py",
+      "git_blob_sha1": "5b8c909567398f38e985f5ffb5b27cb375b23a3b",
+      "sha256": "625dc3bf8c9c8d6295c3bf6762acd0d70b5fc692e8f6e81ba51f8753ebc3170b",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/_src/imaginaire/utils/checkpoint_db.py",
+      "git_blob_sha1": "d7d0785328447ccec6f894a9a27ef600ac54de3f",
+      "sha256": "290413a08605894967647cdd2fac10cd731eadbfa99243edcc49b629b4543aa3",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/experiments/robot/cosmos_utils.py",
+      "git_blob_sha1": "00c2845bc9f45e4ef4b333e5e88897b59df142db",
+      "sha256": "a95c74f33f519f4c0ce048c3ba2694989d3a7c431bf0f324a274413cde4c0b47",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "path": "cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py",
+      "git_blob_sha1": "982df9b724e97648a7b7d46bc8678aab2833ec3f",
+      "sha256": "32aa3b78ff33c9d159a91bba880953f467740f611d756a2b48223de80d8e59d7",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "setup.py",
+      "git_blob_sha1": "961dab131c9391e3b94e112d16277fbdfa91b821",
+      "sha256": "32f17f8c77ddf6771f53357ad62678d31e8f916877b194f2dbe60161d380b38f",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "robocasa/utils/config_utils.py",
+      "git_blob_sha1": "bbb5faf04fbc0f37967b7c99b124f5c80307cb1b",
+      "sha256": "2088ee777257e598a5eb7336bf093b5521ac2d2aad3789eff52e55f9751d85d4",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "robocasa/environments/kitchen/kitchen.py",
+      "git_blob_sha1": "34132a5338a8e33590beee3c6329cecee1cbd468",
+      "sha256": "64bf6b842dccd2a3f22041414245b179fb786cea217a751e74648d1842beb632",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "robocasa/environments/kitchen/single_stage/kitchen_microwave.py",
+      "git_blob_sha1": "f5519eb21d92da672454b5f814d5fb0a5f32c016",
+      "sha256": "8b8082f1bd48bfe3733337a940e66e0a5420455b8fd821e184a5fb091ef88990",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "robocasa/models/fixtures/microwave.py",
+      "git_blob_sha1": "30a74ec1730fc968230101402a7278f991b026fd",
+      "sha256": "a657413b30034365faf63c4a177c1014b6fb19fcc341aa7381828efbe1bab992",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "path": "robocasa/scripts/download_kitchen_assets.py",
+      "git_blob_sha1": "1cc412d9999c6b63a9eb1d88a185f759c0dca743",
+      "sha256": "42657f0a0329ccbff3d193e4b65a554c9c87739d185632dd9cc7ce689259c513",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/config/robots/default_pandaomron.json",
+      "git_blob_sha1": "bbe7ed9effebf21df3338b85d213fdcd9789d6c5",
+      "sha256": "4f91b12b904e8907005393e45dbb5576af470f7f3d16da017de3826fa22e8dcb",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/composite/composite_controller.py",
+      "git_blob_sha1": "b832827c386ec3499427409e142f46416f723bc1",
+      "sha256": "335147a75b4a7fca6b79456037723bfab953536a9fef60086532af20f6ce695e",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/environments/base.py",
+      "git_blob_sha1": "043f8f6ff130e34731de0462c99ed1cdf6f07f36",
+      "sha256": "d28f5c6cd07d23a650f585c3aa2b17122b2abc234c4f327619eca6de0d5fcecc",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/utils/observables.py",
+      "git_blob_sha1": "2c23e8189bcdc1d84a47efe14299a661e11de468",
+      "sha256": "83e7bc67745477d207c09c4a5eb86e280909b06531ab7346595a45a84200dcfd",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/parts/arm/osc.py",
+      "git_blob_sha1": "6197b6d34a67aa8514eace5cf4122eedf44c74a4",
+      "sha256": "bcc238dbe7a95fe64f48469ef4d6a4f3ed3869992c8805452e0c881ae457873b",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/parts/mobile_base/joint_vel.py",
+      "git_blob_sha1": "4ed0eb80c6a402450fa584d20c3000f1eea54aa7",
+      "sha256": "bd99413dee93b9a510e2ec68f72900ddbf6382d228af767fc9fb8acb4afb876d",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/parts/generic/joint_pos.py",
+      "git_blob_sha1": "6d55ef0ae59c5f398abc8efef988bf0194606959",
+      "sha256": "7c56c31fd426fe496f7adf3ed5bc22667ec6c5f7fe910d7d561b8e27cc0a1484",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/controllers/parts/generic/joint_vel.py",
+      "git_blob_sha1": "727d92f21da8db33373e1d75b68cc0704d605f05",
+      "sha256": "c6b1bf3c6c18245ef03934e8ebc5c634fcd0f37f233070dcab28739f6c3db76e",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    },
+    {
+      "repo": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "path": "robosuite/macros.py",
+      "git_blob_sha1": "917bfb4cb93585c96a8af402668b3e8f0921c5c7",
+      "sha256": "009ad8b13bca8860f43d082a1841d38a382b3f213c0cb549dfe5e90fb286dabc",
+      "reading_depth": "selected symbols/sections for asset/config/controller/state audit; not a full dependency or security audit"
+    }
+  ]
+}

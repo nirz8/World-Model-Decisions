@@ -1,0 +1,83 @@
+{
+  "schema_version": "wmd.artifact.v1",
+  "kind": "sim-import-probe",
+  "payload": {
+    "passed": true,
+    "scope": "package imports and source controller composition, no environment instantiated",
+    "robosuite": "1.5.1",
+    "robocasa_path": "/opt/robocasa/robocasa/__init__.py",
+    "controller": {
+      "type": "HYBRID_MOBILE_BASE",
+      "body_parts": {
+        "right": {
+          "type": "OSC_POSE",
+          "input_max": 1,
+          "input_min": -1,
+          "output_max": [
+            0.05,
+            0.05,
+            0.05,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "output_min": [
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "kp": 150,
+          "damping_ratio": 1,
+          "impedance_mode": "fixed",
+          "kp_limits": [
+            0,
+            300
+          ],
+          "damping_ratio_limits": [
+            0,
+            10
+          ],
+          "position_limits": null,
+          "orientation_limits": null,
+          "uncouple_pos_ori": true,
+          "control_delta": true,
+          "interpolation": null,
+          "ramp_ratio": 0.2,
+          "gripper": {
+            "type": "GRIP"
+          }
+        },
+        "torso": {
+          "type": "JOINT_POSITION",
+          "interpolation": "null",
+          "kp": 2000
+        },
+        "base": {
+          "type": "JOINT_VELOCITY",
+          "interpolation": "null"
+        }
+      },
+      "composite_controller_specific_configs": {
+        "body_part_ordering": [
+          "right",
+          "right_gripper",
+          "base",
+          "torso"
+        ]
+      }
+    },
+    "runtime": {
+      "mujoco": "3.2.6",
+      "numpy": "2.2.6",
+      "numba": "0.63.1",
+      "scipy": "1.15.3"
+    }
+  },
+  "provenance": {
+    "scope": "engineering qualification only"
+  },
+  "digest": "bff01be71f63f8d7a9dd978da6bac71a30f2d212f777d1fc25b4823525029e0e"
+}

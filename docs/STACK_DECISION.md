@@ -1,5 +1,7 @@
 # Foundation for the first world model decision experiment
 
+**3 November 2026 update:** the user authorized modular Docker integration and GPU qualification. The earlier deferral statements below describe the 2 November handoff and are superseded for this bounded engineering stage. See [current architecture](ARCHITECTURE.md), [new source/asset audit](RUNTIME_SOURCE_AUDIT_2026-11-03.md), [next runtime stage](NEXT_RUNTIME_STAGE.md) and the root current state. Policy training and large experiment campaigns remain outside this allocation.
+
 Decision, 2 November 2026: **qualify the released Cosmos Policy model in its compatible RoboCasa environment, then implement a small experiment harness around it.** Do not build a simulator/model stack from scratch or migrate PandaSim first. No installation, clone, model download or live run is part of this documentation handoff.
 
 ## Comparison

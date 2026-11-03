@@ -1,0 +1,31 @@
+{
+  "schema_version": "wmd.artifact.v1",
+  "kind": "render-probe",
+  "payload": {
+    "scope": "MuJoCo known scene only; not RoboCasa/inference coexistence",
+    "passed": true,
+    "mujoco": "3.2.6",
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 5070 Laptop GPU/PCIe/SSE2",
+    "recreated_contexts": 3,
+    "image_sha256": [
+      "f079b15cb0c708a5aa1b44eb700c5b1aa10c28850c15754f3c7b2065ae51439a",
+      "f079b15cb0c708a5aa1b44eb700c5b1aa10c28850c15754f3c7b2065ae51439a",
+      "f079b15cb0c708a5aa1b44eb700c5b1aa10c28850c15754f3c7b2065ae51439a"
+    ],
+    "motion_mean_absolute_pixel_change": [
+      5.021199544270833,
+      5.021199544270833,
+      5.021199544270833
+    ],
+    "integration_state_max_abs_error": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "provenance": {
+    "scope": "engineering qualification only"
+  },
+  "digest": "703a07cae398f9af2eebfd486a3d31e3318469a63839989b64240a9b9bf26e4c"
+}

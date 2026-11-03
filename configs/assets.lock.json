@@ -1,0 +1,97 @@
+{
+  "schema_version": "wmd.assets.v1",
+  "checked_date": "2026-11-03",
+  "policy": {
+    "repo": "nvidia/Cosmos-Policy-RoboCasa-Predict2-2B",
+    "revision": "4b2a04c80d97202f86127ebec80461e8016ec1dc",
+    "gated": false,
+    "license": "NVIDIA One-Way Noncommercial License NSCLv1 per pinned model card",
+    "files": [
+      {
+        "type": "file",
+        "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+        "size": 1519,
+        "path": ".gitattributes",
+        "downloaded": false
+      },
+      {
+        "type": "file",
+        "oid": "8b9357c365611bcb21860d6ac12576fbe57680eb",
+        "size": 3913017345,
+        "lfs": {
+          "oid": "ed4b991612b0d75e5e633fb2ca821e54c66a3b89973eb361e6ca50ba4984506f",
+          "size": 3913017345,
+          "pointerSize": 135
+        },
+        "xetHash": "5abf2715b6f8d38fcac976384ece9217e36fe9be5cda526888b4a7613bcd2992",
+        "path": "Cosmos-Policy-RoboCasa-Predict2-2B.pt",
+        "sha256": "ed4b991612b0d75e5e633fb2ca821e54c66a3b89973eb361e6ca50ba4984506f",
+        "downloaded": false
+      },
+      {
+        "type": "file",
+        "oid": "e48cea4f37e54ef40c5c9828028de8b6c01740b6",
+        "size": 11973,
+        "path": "README.md",
+        "sha256": "1dc2d06184df442de0c0c3c3575a797b2e7355be389023b2c7f6edd21f1f7af9",
+        "downloaded": true
+      },
+      {
+        "type": "file",
+        "oid": "1ba30addd09a5bc99ea742d1ef8fa889122653d7",
+        "size": 1418,
+        "path": "config.json",
+        "sha256": "b1690dc208de42596feb867e13ab71bc4ef508988316ffc148e6f6d0bc073521",
+        "downloaded": true
+      },
+      {
+        "type": "file",
+        "oid": "e26f345d495dae86845dd8fd8fd7c6670cb6cff3",
+        "size": 2314,
+        "path": "robocasa_dataset_statistics.json",
+        "sha256": "5b9882c8fcf6a0ea623965a3c7adfd628f6972c962ebcab665a07198a5d6db87",
+        "downloaded": true
+      },
+      {
+        "type": "file",
+        "oid": "446d6ab1cf455eeaa977e140ce16c79f70538a56",
+        "size": 463599495,
+        "lfs": {
+          "oid": "d7f067f0c2c8480e6a400fc1ad3cef87c6c8d42f252169dc537fb6d03f5a68fc",
+          "size": 463599495,
+          "pointerSize": 134
+        },
+        "xetHash": "2feda9dee33f38d1adbacd1ac8cc5d96461b91ab0199937d77a05a90ab91fceb",
+        "path": "robocasa_t5_embeddings.pkl",
+        "sha256": "d7f067f0c2c8480e6a400fc1ad3cef87c6c8d42f252169dc537fb6d03f5a68fc",
+        "downloaded": false
+      }
+    ]
+  },
+  "tokenizer": {
+    "repo": "nvidia/Cosmos-Predict2-2B-Video2World",
+    "revision": "f50c09f5d8ab133a90cac3f4886a6471e9ba3f18",
+    "gated": "auto",
+    "files": [
+      {
+        "type": "file",
+        "oid": "5897fba405232a6b07a947d6188d19a8e050ccfb",
+        "size": 507609880,
+        "lfs": {
+          "oid": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+          "size": 507609880,
+          "pointerSize": 134
+        },
+        "path": "tokenizer/tokenizer.pth",
+        "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981"
+      }
+    ],
+    "access_check": "Initial dry run denied; user granted access; second dry run succeeded and authenticated metadata supplied SHA256 on 2026-11-03",
+    "license": "NVIDIA Open Model License per model metadata; account acceptance required"
+  },
+  "complete": false,
+  "blockers": [
+    "weights and embedding contents not downloaded or locally verified"
+  ],
+  "metadata_complete": true
+}

@@ -17,20 +17,22 @@ Distinguish a world model that omits useful outcome evidence from an evaluator t
 
 ## Engineering decision
 
-Use the released **Cosmos Policy with its compatible RoboCasa fork** as the first simulator/model foundation, surrounded by a small project-owned experiment harness. Keep the official environment, action convention and preprocessing together. This is a source-qualified choice, not a locally validated installation. Pinned repository revisions and open dependency questions are in [UPSTREAM_SOURCES.json](docs/UPSTREAM_SOURCES.json).
+Use the released **Cosmos Policy with its compatible RoboCasa fork** as the first simulator/model foundation, surrounded by a small project-owned experiment harness. Keep the official environment, action convention and preprocessing together. Pinned sources and the first container integration are available; full model/environment behavior remains unqualified. Pinned repository revisions and open dependency questions are in [UPSTREAM_SOURCES.json](docs/UPSTREAM_SOURCES.json).
 
 Do not build a simulator or world model from scratch. Do not migrate PandaSim runtime packages now. Retain PandaSim as a later Panda-validation backend, with a [conditional capability migration plan](docs/PANDASIM_MIGRATION_PLAN.md). Its existing V5 policies are not compatible Cosmos checkpoints.
 
-## Latest source and CPU qualification
+## Integration and qualification
 
-The [forecast contract](docs/COSMOS_FORECAST_CONTRACT.md) resolves the nominal 32-step target,16-step execution prefix and end-of-episode target clamping. A [draft record prototype](diagnostics/candidate_contract/README.md) has 13 passing CPU tests for pairing, scorer inputs, splits and execution/observation matching. Source inspection and fake-backend checks do not qualify a real rollout.
+The first code integration is available: separate Docker images for the CPU core, pinned RoboCasa simulator and Cosmos model, with explicit Python ports and versioned semantic contracts. Read the [architecture](docs/ARCHITECTURE.md), [source/asset audit](docs/RUNTIME_SOURCE_AUDIT_2026-11-03.md), and [next runtime stage](docs/NEXT_RUNTIME_STAGE.md). `configs/qualification.json` remains unqualified until model, replay and rendering evidence is recorded.
 
-## What is available
-
-The repository contains research notes, criticism, source provenance, an implementation plan and small executed CPU logic checks. It contains no installed robotics stack, model checkpoint, training data or new robot result. The positive earlier JEPA/DINO 36/36 supplied-candidate check is preserved.
+The [forecast contract](docs/COSMOS_FORECAST_CONTRACT.md) resolves nominal 32-step prediction, 16-step execution and end-clamped pre-action targets. The [earlier13-test record diagnostic](diagnostics/candidate_contract/README.md) remains a synthetic bookkeeping check. The new core adds semantic-interface, asset-integrity and job-record checks. Both Docker images build; all 21 CPU tests and local CUDA/primitive EGL checks pass. See [executed qualification results](diagnostics/integration_2026-11-03/README.md). No model inference, policy training or robot experiment has been completed.
 
 ```bash
-python3 diagnostics/prediction_decision_logic/checks.py
+PYTHONPATH=src python3 -B -m unittest discover -s tests -v
+python3 -B -m unittest discover -s diagnostics/candidate_contract -p 'test_*.py' -v
+python3 scripts/bootstrap_sources.py
+docker compose build core sim
+docker compose run --rm core
 ```
 
-This command runs constructed numerical examples and reads the copied positive artifact; it does not run inference or simulation. Large artifacts and future upstream checkouts belong in ignored directories. Git is local; no remote publication is part of this handoff.
+`external/`, `models/` and `outputs/` are ignored. Git is local; no remote publication is authorized. The original positive JEPA/DINO 36/36 result and numerical logic diagnostics are preserved without reinterpretation.

@@ -1,5 +1,7 @@
 # Bounded implementation plan
 
+**3 November 2026 update:** the user authorized modular Docker integration and GPU qualification. The earlier deferral statements below describe the 2 November handoff and are superseded for this bounded engineering stage. See [current architecture](ARCHITECTURE.md), [new source/asset audit](RUNTIME_SOURCE_AUDIT_2026-11-03.md), [next runtime stage](NEXT_RUNTIME_STAGE.md) and the root current state. Policy training and large experiment campaigns remain outside this allocation.
+
 The first deliverable is a trustworthy matched candidate bank, followed by a controlled evidence/evaluator comparison. We do not need to build a new robotics stack or train a policy. No robotics backend or collector is implemented. The source target trace and draft CPU record checks are complete; the remaining qualification stages below are still open.
 
 ## Stage 0 Source and record qualification

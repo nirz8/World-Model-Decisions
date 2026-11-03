@@ -1,5 +1,7 @@
 # Cosmos forecast and branch record contract
 
+**3 November 2026 update:** the user authorized modular Docker integration and GPU qualification. The earlier deferral statements below describe the 2 November handoff and are superseded for this bounded engineering stage. See [current architecture](ARCHITECTURE.md), [new source/asset audit](RUNTIME_SOURCE_AUDIT_2026-11-03.md), [next runtime stage](NEXT_RUNTIME_STAGE.md) and the root current state. Policy training and large experiment campaigns remain outside this allocation.
+
 Checked 2 November 2026 against pinned source revisions. **The nominal RoboCasa forecast target is 32 recorded actions ahead, while the default execution prefix is 16. Near the end of a stored episode, the target image is clamped to the last stored observation.** These source-defined semantics must be kept separate from actual checkpoint behavior, which has not been tested here.
 
 ## Target and recording convention
