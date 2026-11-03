@@ -1,0 +1,108 @@
+{
+  "checked_date": "2026-11-03",
+  "project_path": "/home/nirsassy/SAIL/World-Model-Decisions",
+  "uid": 1006,
+  "gid": 1006,
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "head": "7db8d9340252583f333fadd0b054613ec7299d14",
+  "commands": [
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=name,memory.total,memory.free,utilization.gpu,driver_version,compute_cap",
+        "--format=csv,noheader"
+      ],
+      "returncode": 0,
+      "stdout": "NVIDIA GeForce RTX 5090, 32607 MiB, 11651 MiB, 95 %, 595.91.07, 12.0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-compute-apps=pid,used_memory",
+        "--format=csv,noheader"
+      ],
+      "returncode": 0,
+      "stdout": "1332873, 5086 MiB\n1334672, 5084 MiB\n3892056, 5088 MiB\n374783, 5164 MiB\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-B1",
+        "/home/nirsassy/SAIL/World-Model-Decisions"
+      ],
+      "returncode": 0,
+      "stdout": "Filesystem         1B-blocks         Used     Available Use% Mounted on\n/dev/nvme0n1p2 4030220222464 413573828608 3411845820416  11% /\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "id",
+        "-nG"
+      ],
+      "returncode": 0,
+      "stdout": "nirsassy users\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "docker",
+        "version",
+        "--format",
+        "{{json .}}"
+      ],
+      "returncode": 1,
+      "stdout": "{\"Client\":{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.7.2\",\"ApiVersion\":\"1.55\",\"DefaultAPIVersion\":\"1.55\",\"GitCommit\":\"a7dcaa6\",\"GoVersion\":\"go1.26.5\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"BuildTime\":\"Wed Aug  5 18:28:40 2026\",\"Context\":\"default\"},\"Server\":null}\n",
+      "stderr": "permission denied while trying to connect to the docker API at unix:///var/run/docker.sock\n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "version"
+      ],
+      "returncode": 0,
+      "stdout": "Docker Compose version v5.5.0\n",
+      "stderr": ""
+    }
+  ],
+  "sudo_check": {
+    "command": "sudo -n docker version",
+    "earlier_result": "denied; no privilege or permission changes attempted"
+  },
+  "tests": {
+    "core-host-tests.log": {
+      "expected": 8,
+      "passed": true
+    },
+    "record-host-tests.log": {
+      "expected": 13,
+      "passed": true
+    }
+  },
+  "compose_config": "WMD_UID=1006 WMD_GID=1006 docker compose --profile model config --quiet passed",
+  "gpu_jobs_started": false,
+  "source_verification": [
+    {
+      "path": "external/cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "clean": true
+    },
+    {
+      "path": "external/robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "clean": true
+    },
+    {
+      "path": "external/robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "clean": true
+    }
+  ],
+  "ignored_compose_user_configuration": {
+    "WMD_UID": 1006,
+    "WMD_GID": 1006,
+    "WMD_GPU_DEVICE": 0
+  }
+}

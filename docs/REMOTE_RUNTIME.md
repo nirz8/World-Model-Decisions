@@ -1,0 +1,33 @@
+# RTX5090 remote preparation
+
+Checked 3 November 2026 after the user opened the SSH master. The reusable connection works; no password was supplied to or handled by the agent.
+
+| Item | Observed state |
+|---|---|
+| SSH target/account | lab-5090 / nirsassy |
+| Dedicated project | /home/nirsassy/SAIL/World-Model-Decisions |
+| Creation | Local committed snapshot 7db8d9340252583f333fadd0b054613ec7299d14 transferred as a Git bundle and cloned; no remote configured |
+| GPU | NVIDIA GeForce RTX 5090, 32607 MiB, SM12.0, driver 595.91.07 |
+| Current use | Four compute jobs; 11651 MiB free;95–96% utilization during checks |
+| Disk | More than 3 TB available on the project filesystem |
+| Account | UID/GID 1006; groups nirsassy,users |
+| Docker | Client 29.7.2 and Compose 5.5.0 installed; daemon socket access denied |
+| Privilege check | Existing sudo path denied; no permissions, groups, daemon or jobs changed |
+| Host CPU tests | 8 core + 13 record tests passed under Python 3.14.4 |
+| Compose | Client-only config validation passed; ignored .env sets UID/GID 1006 and device 0 |
+
+The exact read-only [preflight report](../diagnostics/remote_2026-11-03/preflight.json) is preserved. Observed utilization and memory are a point-in-time snapshot, not a reservation or promise of availability. No remote CUDA/model/simulator container job has been started. Docker builds are not possible under the current account permissions. Rootless Docker is not configured; we have not attempted a new privilege mechanism or changed system setup.
+
+All three upstream repositories are fetched, clean and exactly match their pinned commits. The original local checkouts and previous lab projects remain untouched. No model or kitchen assets were downloaded and no credentials were copied. The project snapshot includes source, research documentation and small qualification artifacts only.
+
+## Required next conditions
+
+The user was asked to arrange administrator-enabled Docker access for nirsassy, or limit this stage to file preparation. The user was also asked whether to wait for a free GPU window or permit concurrent checks. Those answers remain pending. Even if concurrency is allowed, loaded-GPU timings cannot serve as isolated latency measurements, and the 11.4 GiB free snapshot is not a validated joint-inference memory budget. Never stop or change existing jobs as a workaround.
+
+After access changes, check `docker version`, `id -nG` and current GPU use again. A fresh SSH login/control connection may be needed for changed group membership. The reusable master command remains:
+
+```bash
+ssh -M -S /tmp/wmd-lab-5090-%C -o ControlPersist=2h -fnN lab-5090
+```
+
+When the connection exists, agent commands use `ssh -S /tmp/wmd-lab-5090-%C -o BatchMode=yes lab-5090 ...`. Do not request the password in chat or disable host-key verification. Keep account access and credentials out of source control. Follow [NEXT_RUNTIME_STAGE.md](NEXT_RUNTIME_STAGE.md) once the permission/resource prerequisites are met. Tokenizer access is verified locally; target-machine access or credential-free transfer of already verified artifact bytes is still to be arranged. Do not copy a local authentication token into the project or image.

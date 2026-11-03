@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Remote 5090 preparation and blockers](REMOTE_RUNTIME.md)
+
 - [Executed integration/GPU checks](../diagnostics/integration_2026-11-03/README.md)
 
 - [Modular Docker architecture](ARCHITECTURE.md), [runtime/source audit](RUNTIME_SOURCE_AUDIT_2026-11-03.md), [reading ledger](RUNTIME_SOURCE_AUDIT_2026-11-03.json) and [next runtime stage](NEXT_RUNTIME_STAGE.md)

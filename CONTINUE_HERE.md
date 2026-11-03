@@ -10,14 +10,10 @@ The user granted tokenizer access. Local `hf download --dry-run` now succeeds; e
 
 ## Immediate continuation
 
-The user confirmed `lab-5090` uses their account/password and authorized a suitable new remote work directory. A direct SSH attempt timed out; the historical notes say VPN is needed. They were instructed to run this in their own terminal:
+The SSH master is verified and a dedicated remote checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Read [REMOTE_RUNTIME.md](docs/REMOTE_RUNTIME.md) and its exact preflight evidence. The remote 21 CPU tests and Compose config check pass. The source-only setup is independent of Docker permissions.
 
-```bash
-ssh -M -S /tmp/wmd-lab-5090-%C -o ControlPersist=2h -fnN lab-5090
-```
+Current blockers: Docker socket access is denied for nirsassy, and `sudo -n docker` is denied; the 5090 is 95–96% busy with four compute jobs. User questions about administrator-enabled Docker access and a free GPU window/concurrent checks are pending. Do not silently start a heavy shared-GPU run, change permissions or stop existing jobs. No remote container/model inference has executed. Do not repeat the password question: the user enters it only in their own terminal, using the documented master command if the connection expires.
 
-The last control check found no socket; wait for their connection or recheck when they report it ready. Never ask for or print the password. Use `ssh -S /tmp/wmd-lab-5090-%C -o BatchMode=yes lab-5090 ...` once the socket is available. It expires after two hours idle. If it expires, have the user reopen it rather than requesting credentials in chat. Do not disable SSH host-key verification.
+Use `ssh -S /tmp/wmd-lab-5090-%C -o BatchMode=yes lab-5090 ...` for the current connection. Once Docker/resource access is resolved, recheck current state, then follow NEXT_RUNTIME_STAGE.md: build the frozen model profile, qualify kernels, provision verified assets, run one native joint sample and qualify reconstruction/render lifecycle. Remote .env already sets UID/GID 1006. Keep local and remote project commits synchronized without overwriting remote edits. Preserve VLA-Rule-Transfer-screen and other jobs/workspaces.
 
-Then follow NEXT_RUNTIME_STAGE.md in order: read-only host resource checks; create a new World-Model-Decisions directory under the remote home if absent; transfer only this project's source/config/docs and bootstrap exact upstream pins; build/qualify the model profile and kernel path; provision verified inference and kitchen assets; execute one native joint sample; qualify identical-prefix reconstruction and actual rendering lifecycle. Preserve existing remote jobs and old research workspaces. Source-only/Docker/GPU qualification is authorized; no repeat permission question is needed for these routine steps.
-
-Keep full 32-action samples before truncation, distinguish nominal forecast from 16-step+continuation utility, and retain early terminations/invalid measurements. Do not add a large task sweep or begin E1 collection before the small qualification gates. The source-integrated adapters and declarative guards are scaffolding, not a completed collector. Training and hardware actuation are not allocated. There is no new autonomous goal.
+Keep full 32-action samples before truncation; distinguish full-chunk forecasts from 16-step+continuation utility; retain early terminations and invalid attempts. No research collection before qualification, no policy training, hardware actuation or autonomous goal is allocated.
