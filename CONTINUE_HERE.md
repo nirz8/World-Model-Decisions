@@ -8,13 +8,13 @@ Continue file/asset preparation and bounded CPU tooling while Docker is pending.
 
 ## Do not redo completed work
 
-Sources, metadata, target/timestamp audit and controller inventory are saved. The earlier core/sim images, 21 CPU tests, source-controller parity, imports, local BF16 arithmetic and primitive EGL lifecycle checks passed. The four inference files are now locally downloaded and checksum-verified on both machines; no HF credential transfer or repeat license acceptance is needed. The original kitchen assets are pinned and assembled locally. Consult the [new diagnostic](diagnostics/preparation_2026-11-03/README.md) for the remote kitchen and host-job checks; do not substitute the newer archive set.
+Sources, metadata, target/timestamp audit and controller inventory are saved. The earlier core/sim images, 21 CPU tests, source-controller parity, imports, local BF16 arithmetic and primitive EGL lifecycle checks passed. The four inference files are now locally downloaded and checksum-verified on both machines; no HF credential transfer or repeat license acceptance is needed. The original kitchen assets are pinned, assembled and separately verified on both machines with matching tree identities. All 30 remote CPU tests and Compose validation passed in a detached job. Consult the [new diagnostic](diagnostics/preparation_2026-11-03/README.md) for those checks; do not substitute the newer archive set.
 
 `scripts/run_job.py` provides bounded foreground CPU jobs and optional tmux persistence with logs/status. It does not yet provide Docker-container cleanup, reboot persistence or a scheduler. Missing results mean unknown/incomplete. Use a unique job ID for every run.
 
 ## Next bounded steps
 
-1. Finish/verify remote kitchen staging if the dated diagnostic does not yet mark it complete. Keep ignored assets outside clean upstream checkouts and mount them through `compose.assets.yaml`.
+1. Asset staging is complete on both machines. Keep ignored assets outside clean upstream checkouts and mount them through `compose.assets.yaml`; verify again before later environment qualification if the assets may have changed.
 2. Once Docker access and GPU allocation are confirmed, follow NEXT_RUNTIME_STAGE.md. Build the frozen model profile, qualify kernels, then run one serial native joint sample and measure peak VRAM. The model image is unbuilt and actual model/kitchen/replay behavior remains unqualified.
 3. Qualify named-container timeout cleanup before unattended Docker jobs. Qualify prefix reconstruction, camera processing and teardown/recreation before research collection.
 

@@ -1,0 +1,59 @@
+{
+  "host": "csms-286712-sail",
+  "job": {
+    "schema_version": "wmd.job.v1",
+    "job_id": "remote-kitchen-preparation",
+    "argv": [
+      "nice",
+      "-n",
+      "10",
+      "python3",
+      "-B",
+      "scripts/provision_kitchen_assets.py",
+      "--download",
+      "--assemble"
+    ],
+    "cwd": "/home/nirsassy/SAIL/World-Model-Decisions",
+    "timeout_seconds": 1800.0,
+    "created_at": "2026-11-03T14:57:28.110265+00:00",
+    "git_commit": "b8795a245c5409b091bcfad2370e5ce5b1c5d771",
+    "git_status": "",
+    "scope": "host foreground process group; Docker daemon cleanup not qualified"
+  },
+  "result": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "succeeded",
+    "exit_code": 0,
+    "error": null,
+    "finished_at": "2026-11-03T15:04:09.908100+00:00",
+    "elapsed_seconds": 401.75873007485643
+  },
+  "manifest": {
+    "schema_version": "wmd.kitchen-prepared.v1",
+    "source_commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+    "lock_digest": "c50a0ff4ca8706221f194caa542c513f0ff22cb095aa313e6c26c124a3f3b26b",
+    "tree_digest": "e415f62596f14291ec8b08a04f49a3ed3fe867a294fdcbcb2ee3dad2c0db06f3",
+    "file_count": 34675,
+    "total_bytes": 8458643680,
+    "scope": "file integrity only; no environment/render qualification"
+  },
+  "verified": true,
+  "verification_seconds": 4.133386641042307,
+  "source_checkouts": [
+    {
+      "name": "cosmos-policy",
+      "commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "clean": true
+    },
+    {
+      "name": "robocasa-cosmos-policy",
+      "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+      "clean": true
+    },
+    {
+      "name": "robosuite",
+      "commit": "a071383d53568ab798eb315c0e95357911be922d",
+      "clean": true
+    }
+  ]
+}

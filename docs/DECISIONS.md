@@ -4,9 +4,9 @@
 
 The user reported 15–16 GB free on the 5090 and asked what could be set up. Continue downloads, file staging, CPU checks and host-job tooling. A fresh snapshot showed 16,743 MiB free but 92% utilization; preserve the wait-for-window restriction for GPU work and do not change Docker permissions.
 
-Verified the four inference files locally and on the 5090 without copying credentials. Retain the pinned fork's original kitchen archives: actual file GET requests work even though HEAD returns 404, and the newer official HF mirror has different bytes. Add observed archive hashes, isolated extraction/tree provenance and a read-only asset override. These establish file identity, not scene validity.
+Verified the four inference files locally and on the 5090 without copying credentials. Retain the pinned fork's original kitchen archives: actual file GET requests work even though HEAD returns 404, and the newer official HF mirror has different bytes. Add observed archive hashes, isolated extraction/tree provenance and a read-only asset override. Local and remote assembled trees match and pass full-file verification. These establish file identity, not scene validity.
 
-Implement a small optional tmux host runner with exclusive job IDs, explicit timeouts, logs and exit records. It handles owned foreground process groups only; Docker daemon cleanup needs separate qualification. No scheduler or automatic GPU resumption. See [preparation](PRE_GPU_PREPARATION.md) and its dated checks. No model/kernel/kitchen qualification is inferred from CPU checks.
+Implement a small optional tmux host runner with exclusive job IDs, explicit timeouts, logs and exit records. All 30 remote CPU tests and Compose validation passed after launch-SSH disconnection. It handles owned foreground process groups only; Docker daemon cleanup needs separate qualification. No scheduler or automatic GPU resumption. See [preparation](PRE_GPU_PREPARATION.md) and its dated checks. No model/kernel/kitchen qualification is inferred from CPU checks.
 
 ## 3 November 2026 Verify user-configured key authentication
 

@@ -8,9 +8,9 @@ The four inference files (policy, statistics, cached instruction embeddings and 
 
 The original four kitchen archives from the pinned RoboCasa fork total 3,719,651,425 bytes. Their original Box URLs work for actual GET requests despite returning 404 for metadata-only HEAD requests. The newer official Hugging Face archive set has different sizes and hashes; it was not substituted. `configs/kitchen-assets.lock.json` records the original URLs and locally observed SHA256 pins. These are reproducible snapshot identities, not publisher-authenticated checksums. The optional AI-generated object pack remains omitted, matching the pinned downloader defaults.
 
-The provisioner uses only the Python standard library. It verifies archives before extraction, rejects unsafe paths and links, skips macOS archive metadata, records overwritten source files, and assembles an isolated asset tree using the clean pinned source checkout. The source XML overlay order follows the original downloader. Local output has 34,675 files / 8,458,643,680 bytes, with tree digest `e415f62596f14291ec8b08a04f49a3ed3fe867a294fdcbcb2ee3dad2c0db06f3`. The full per-file index and extraction details remain beside the ignored assets.
+The provisioner uses only the Python standard library. It verifies archives before extraction, rejects unsafe paths and links, skips macOS archive metadata, records overwritten source files, and assembles an isolated asset tree using the clean pinned source checkout. The source XML overlay order follows the original downloader. Local output has 34,675 files / 8,458,643,680 bytes, with tree digest `e415f62596f14291ec8b08a04f49a3ed3fe867a294fdcbcb2ee3dad2c0db06f3`. A separate full-tree verification also passed locally. The full per-file index and extraction details remain beside the ignored assets.
 
-Remote kitchen provisioning is the next file-preparation step; it has not yet been certified by this record. See the dated diagnostic for the final per-host result.
+Remote kitchen provisioning and a separate full-tree verification also passed. The local and 5090 trees have identical lock/tree digests, file counts and byte totals. The download/assembly job completed after the launch SSH connection had closed. See the dated diagnostic for per-host evidence.
 
 From the project root, provisioning is explicit and repeatable:
 
@@ -37,7 +37,7 @@ cat outputs/jobs/cpu-check-001/result.json
 
 Detached mode uses a dedicated `tmux -L wmd` server and named session. A successful launch is not a successful job: inspect `result.json` and logs. Missing, incomplete or malformed results are unknown, never inferred success. There is no scheduler, GPU polling loop or automatic experiment resumption.
 
-The local detached smoke passed. Remote persistence must also be checked by launching a short CPU job, closing that SSH connection, and reading its result from a new connection. This tests SSH-disconnect survival, not host reboot or every server logout policy.
+Local and remote detached CPU checks passed. The remote launch SSH connection closed before a separate fresh, non-multiplexed connection retrieved the successful result: 17 core tests, 13 candidate-record tests and Compose configuration validation. This tests SSH-disconnect survival, not host reboot or every server logout policy.
 
 Timeout/interruption cleanup covers foreground processes in the owned process group, including children that ignore SIGTERM. It does not control daemon-owned Docker containers or children that deliberately detach into another session. Do not use this as a qualified Docker experiment timeout yet: the next runtime stage needs named-container cleanup and a measured timeout/interrupt check. Hard termination of the worker or host loss can leave an incomplete record.
 

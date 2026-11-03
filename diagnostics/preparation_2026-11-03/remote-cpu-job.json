@@ -1,0 +1,33 @@
+{
+  "job": {
+    "schema_version": "wmd.job.v1",
+    "job_id": "remote-cpu-preparation",
+    "argv": [
+      "python3",
+      "-B",
+      "-c",
+      "import os,subprocess,time\nfrom pathlib import Path\ntime.sleep(4)\nenv=os.environ.copy();env['PYTHONPATH']='src';env['PYTHONDONTWRITEBYTECODE']='1'\nfor cmd in [\n ['python3','-B','-m','unittest','discover','-s','tests','-v'],\n ['python3','-B','-m','unittest','discover','-s','diagnostics/candidate_contract','-p','test_*.py','-v'],\n ['docker','compose','-f','compose.yaml','-f','compose.assets.yaml','--profile','sim','config','--quiet']]:\n subprocess.run(cmd,env=env,check=True)\nprint('17 core tests, 13 candidate-record tests and Compose configuration passed',flush=True)\n"
+    ],
+    "cwd": "/home/nirsassy/SAIL/World-Model-Decisions",
+    "timeout_seconds": 90.0,
+    "created_at": "2026-11-03T14:57:28.060760+00:00",
+    "git_commit": "b8795a245c5409b091bcfad2370e5ce5b1c5d771",
+    "git_status": "",
+    "scope": "host foreground process group; Docker daemon cleanup not qualified"
+  },
+  "worker": {
+    "pid": 491076,
+    "started_at": "2026-11-03T14:57:28.140517+00:00"
+  },
+  "result": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "succeeded",
+    "exit_code": 0,
+    "error": null,
+    "finished_at": "2026-11-03T14:57:35.529297+00:00",
+    "elapsed_seconds": 7.388710733037442
+  },
+  "stdout": "17 core tests, 13 candidate-record tests and Compose configuration passed\n",
+  "stderr": "test_action_mapping_keeps_arm_mode (test_boundaries.Boundaries.test_action_mapping_keeps_arm_mode) ... ok\ntest_asset_integrity_fails_closed (test_boundaries.Boundaries.test_asset_integrity_fails_closed) ... ok\ntest_collection_fails_closed (test_boundaries.Boundaries.test_collection_fails_closed) ... ok\ntest_core_has_no_robotics_import_side_effect (test_boundaries.Boundaries.test_core_has_no_robotics_import_side_effect) ... ok\ntest_incompatible_semantics_even_when_dimensions_match (test_boundaries.Boundaries.test_incompatible_semantics_even_when_dimensions_match) ... ok\ntest_no_destructive_artifact_overwrite (test_boundaries.Boundaries.test_no_destructive_artifact_overwrite) ... ok\ntest_prefix_is_not_original_forecast (test_boundaries.Boundaries.test_prefix_is_not_original_forecast) ... ok\ntest_selector_stable_ties_and_invalid_scores (test_boundaries.Boundaries.test_selector_stable_ties_and_invalid_scores) ... ok\ntest_duplicate_job_cannot_rerun_or_overwrite (test_jobs.Jobs.test_duplicate_job_cannot_rerun_or_overwrite) ... ok\ntest_failed_exec_is_recorded (test_jobs.Jobs.test_failed_exec_is_recorded) ... ok\ntest_invalid_limits_or_job_paths_rejected_before_launch (test_jobs.Jobs.test_invalid_limits_or_job_paths_rejected_before_launch) ... ok\ntest_literal_arguments_and_exit_status (test_jobs.Jobs.test_literal_arguments_and_exit_status) ... ok\ntest_missing_git_does_not_block_a_cpu_job (test_jobs.Jobs.test_missing_git_does_not_block_a_cpu_job) ... ok\ntest_timeout_kills_child_that_ignores_term (test_jobs.Jobs.test_timeout_kills_child_that_ignores_term) ... ok\ntest_metadata_skipped_and_source_overlays_recorded (test_kitchen_assets.KitchenAssets.test_metadata_skipped_and_source_overlays_recorded) ... ok\ntest_prepared_tree_detects_mutation_and_extra_files (test_kitchen_assets.KitchenAssets.test_prepared_tree_detects_mutation_and_extra_files) ... ok\ntest_traversal_symlinks_and_wrong_roots_rejected (test_kitchen_assets.KitchenAssets.test_traversal_symlinks_and_wrong_roots_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 3.192s\n\nOK\ntest_early_success_kept_without_imputed_future (test_contract.ContractTests.test_early_success_kept_without_imputed_future) ... ok\ntest_episode_grouping_rejects_split_leakage (test_contract.ContractTests.test_episode_grouping_rejects_split_leakage) ... ok\ntest_full_action_and_future_pair_are_preserved (test_contract.ContractTests.test_full_action_and_future_pair_are_preserved) ... ok\ntest_matched_future_and_wrong_join (test_contract.ContractTests.test_matched_future_and_wrong_join) ... ok\ntest_nonfinite_actions_and_duplicate_seeds_rejected (test_contract.ContractTests.test_nonfinite_actions_and_duplicate_seeds_rejected) ... ok\ntest_outcome_fields_rejected_at_candidate_boundary (test_contract.ContractTests.test_outcome_fields_rejected_at_candidate_boundary) ... ok\ntest_prefix_and_replanning_are_not_full_chunk_future (test_contract.ContractTests.test_prefix_and_replanning_are_not_full_chunk_future) ... ok\ntest_sampler_cannot_change_conditioning (test_contract.ContractTests.test_sampler_cannot_change_conditioning) ... ok\ntest_sampler_cannot_step_environment (test_contract.ContractTests.test_sampler_cannot_step_environment) ... ok\ntest_selection_ties_and_invalid_scores (test_contract.ContractTests.test_selection_ties_and_invalid_scores) ... ok\ntest_serialized_fixture_round_trip (test_contract.ContractTests.test_serialized_fixture_round_trip) ... ok\ntest_target_against_independently_constructed_pre_action_timeline (test_contract.ContractTests.test_target_against_independently_constructed_pre_action_timeline) ... ok\ntest_timestamp_and_camera_mismatches (test_contract.ContractTests.test_timestamp_and_camera_mismatches) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.006s\n\nOK\n",
+  "verification": "launch SSH exited before a separate fresh non-multiplexed SSH connection read this successful result; host reboot not tested"
+}
