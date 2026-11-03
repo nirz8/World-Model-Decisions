@@ -20,6 +20,8 @@ Start with matched predicted/realized candidate evidence crossed with controlled
 
 ## Current authorization and boundaries
 
+**Latest user instruction, 3 November 2026: prepare files only for now and wait for a free GPU window.** Limit current work to source/configuration/documentation preparation. Container builds and GPU/runtime experiments are deferred until Docker access and a free window are available. Concurrent GPU checks were not selected. The earlier authorization below is historical context and does not override this restriction.
+
 On 3 November 2026 the user explicitly authorized codebase integration, Docker architecture and GPU checks, superseding the earlier deferral for those tasks. The RTX5090 is the selected full-model target. Local host/Docker/CUDA and bounded simulator/render qualification are authorized. Read docs/ARCHITECTURE.md, docs/RUNTIME_SOURCE_AUDIT_2026-11-03.md and docs/NEXT_RUNTIME_STAGE.md before continuing. Proceed with the documented bounded engineering stage; no policy training, large experiment sweeps, hardware actuation or unrelated study revival is authorized by this request. Do not treat account-gated assets or unreachable remote hardware as available. No new autonomous research goal is implied.
 
 Keep model, simulator, scorer and coordinator dependencies separate. All upstream edits must be explicit patches against pinned source; preserve clean external checkouts. Runtime jobs use isolated containers with versioned semantic interfaces and artifact provenance. Run appropriate CPU and runtime checks after changes. The current adapters and synthetic tests are not a qualified collector; arbitrary restoration remains unsupported until measured.

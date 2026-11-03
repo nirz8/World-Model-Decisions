@@ -1,6 +1,6 @@
 # Current state
 
-Updated 3 November 2026. The user authorized modular Docker integration and GPU checks, then selected the RTX5090 machine. This supersedes the earlier GPU deferral for the bounded qualification stage. Policy training, large research sweeps and physical robot experiments remain outside this allocation.
+Updated 3 November 2026. **Latest instruction: file preparation only for now; wait for a free GPU window. Runtime work is deferred.** The user authorized modular Docker integration and GPU checks, then selected the RTX5090 machine. This supersedes the earlier GPU deferral for the bounded qualification stage. Policy training, large research sweeps and physical robot experiments remain outside this allocation.
 
 ## Completed source and integration step
 
@@ -20,7 +20,7 @@ The local RTX5070 Laptop has 8151 MiB VRAM and driver 580.95.05. A small BF16 ma
 
 The reusable SSH connection now works. Created `/home/nirsassy/SAIL/World-Model-Decisions` from committed snapshot 7db8d93, with no remote Git endpoint. Host-side 21 CPU tests and Compose config validation pass. Ignored .env sets UID/GID 1006 for container output ownership. All three source dependencies are fetched, clean and pinned; verification is recorded in [remote preparation](docs/REMOTE_RUNTIME.md).
 
-Current 5090 checks show 32607 MiB total, 11651 MiB free, 95–96% utilization and four compute jobs. Docker client/Compose are installed, but the account cannot access the daemon socket; the existing sudo check was denied. No permissions or running jobs were changed. Asked the user to arrange Docker access and clarify the GPU window/concurrency. No remote GPU or container job has run.
+The last 5090 checks showed 32607 MiB total, 11651 MiB free, 95–96% utilization and four compute jobs. Docker client/Compose are installed, but the account cannot access the daemon socket; the existing sudo check was denied. No permissions or running jobs were changed. The user selected file preparation only and waiting for a free GPU window; concurrent GPU checks are not authorized by that response. No remote GPU or container job has run.
 
 Continue from [NEXT_RUNTIME_STAGE.md](docs/NEXT_RUNTIME_STAGE.md) when Docker access and a suitable GPU allocation are available: qualify the frozen model runtime, provision hash-verified inference and kitchen assets, run one native joint prediction, then qualify reconstruction/rendering. Local tokenizer access is already granted; verify the execution account or transfer verified artifact bytes without copying credentials. Research collection remains unqualified.
 

@@ -1,5 +1,9 @@
 # Project decisions
 
+## 3 November 2026 Restrict current work to file preparation
+
+The user selected “Prepare files only for now” and “Wait for a free GPU window.” Preserve the prepared local/remote checkouts and documentation. Defer container builds and GPU/runtime experiments until Docker access and a free window are available; do not interpret unused VRAM as permission for concurrent checks. No job, permission or background monitoring changes are requested. The earlier questions are resolved.
+
 ## 3 November 2026 Prepare the reachable 5090 without changing shared-machine permissions
 
 Verified the user-opened SSH master and created an isolated Git checkout at /home/nirsassy/SAIL/World-Model-Decisions. Native 21 CPU tests and Compose config validation pass. The machine has a 32 GB 5090 but four active compute jobs leave about 11.4 GiB free at 95–96% utilization. Docker access is denied to the account, including the tested existing sudo path. Do not change permissions, stop jobs or reinterpret shared-device timing as isolated performance. Ask the user to arrange Docker access and clarify a GPU window while completing source-only preparation. No remote GPU/container workload is started. Exact evidence and continuation conditions are in REMOTE_RUNTIME.md.

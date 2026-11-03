@@ -1,6 +1,6 @@
 # Next stage: qualify the native model/environment boundary
 
-Plan updated 3 November 2026. The user authorizes code integration and GPU checks and selected the RTX5090 machine for full qualification. The reusable SSH connection now works and the isolated checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Docker socket access is denied for the account and the GPU is currently heavily occupied. See [remote preflight](REMOTE_RUNTIME.md); user responses about Docker access and a GPU window are pending. Local CUDA and primitive EGL checks passed; policy training, large experiment sweeps and hardware experiments are not part of this stage.
+Plan updated 3 November 2026. The user authorizes code integration and GPU checks and selected the RTX5090 machine for full qualification. The reusable SSH connection now works and the isolated checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Docker socket access is denied for the account and the GPU is currently heavily occupied. See [remote preflight](REMOTE_RUNTIME.md); the user selected **file preparation only for now** and **waiting for a free GPU window**. The runtime stages below are deferred until Docker access and that window are available. Local CUDA and primitive EGL checks passed; policy training, large experiment sweeps and hardware experiments are not part of this stage.
 
 ## 1. Reproduce the container foundation on the 5090
 
