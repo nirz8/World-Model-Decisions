@@ -35,6 +35,8 @@ The diagram describes the target flow. This commit supplies ports, configuration
 
 ## Container boundaries
 
+The additional lab-amd workstation motivates separate future AMD simulator and ROCm scorer profiles, with unchanged semantic artifacts. No such profiles or cross-host transport are implemented yet; the current Compose GPU reservations and render probe are NVIDIA-specific. Retain CUDA Cosmos first. See [AMD suitability and qualification conditions](AMD_WORKSTATION_ASSESSMENT.md).
+
 - `core`: stdlib CPU tests and plan validation; no GPU or model dependencies.
 - `sim`: MuJoCo 3.2.6, pinned RoboCasa/robosuite source, scientific dependencies. GPU access is for EGL rendering. Sources are baked into the image; large kitchen assets will be separately provisioned and hashed.
 - `model`: upstream Python3.10 / CUDA12.8 / Torch2.7 frozen-lock profile, plus a recorded configuration patch. This image is prepared but not yet built or qualified on the RTX5090. Source adapter inference is unexecuted.

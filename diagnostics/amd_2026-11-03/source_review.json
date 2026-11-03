@@ -1,0 +1,58 @@
+{
+  "checked_date": "2026-11-03",
+  "project_commit_before_review": "47cfe4dc2182cdac398644d712340e66826c92d4",
+  "cosmos_revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+  "scope": "static source review; no runtime import/config composition or GPU workload",
+  "files": [
+    {
+      "path": "external/cosmos-policy/pyproject.toml",
+      "sha256": "30232e4bbac1e9a71019e14c677fcdc7acd13f12c8b280f7ff60248be6ddaa6f",
+      "reading_depth": "GPU optional-dependency/version blocks (154\u2013191); package source entries located."
+    },
+    {
+      "path": "external/cosmos-policy/cosmos_policy/_src/predict2/networks/minimal_v4_dit.py",
+      "sha256": "8d517d7e8ff1ed5cd4777cf6551ad0db89358a72f62bc52b6603d4d05cae8be6",
+      "reading_depth": "Imports 24\u201378, attention constructor 430\u2013485; TE/RMSNorm/backend occurrences located. Not a full-file read."
+    },
+    {
+      "path": "external/cosmos-policy/cosmos_policy/_src/predict2/modules/neighborhood_attn.py",
+      "sha256": "d5418a22eb4abf22fbd8eed166b28ceeac620cb75d1c0f6911079d38169292e5",
+      "reading_depth": "1\u2013105: optional NATTEN import and hardware guard."
+    },
+    {
+      "path": "external/cosmos-policy/cosmos_policy/_src/predict2/networks/a2a_cp.py",
+      "sha256": "4cd47d70281919b706e32f4732bbd127d0fa6f94e075818eeb2e20936aa439b0",
+      "reading_depth": "15\u201358 and 200\u2013260: imports and attention wrapper."
+    },
+    {
+      "path": "external/cosmos-policy/cosmos_policy/_src/predict2/networks/attention.py",
+      "sha256": "9879fc59c62b4b5a958ebaf8588da1402ee48ddfe7df1979ad986d8a56a34d91",
+      "reading_depth": "15\u2013185: device detection and SDPA dispatch."
+    },
+    {
+      "path": "external/cosmos-policy/cosmos_policy/_src/predict2/configs/video2world/defaults/net.py",
+      "sha256": "fe9c9660eaaa3ba6814e62fa5e3b86f3064d9ceac6882a7e90862d933302f64f",
+      "reading_depth": "15\u201385: illustrative network defaults; not proof of composed policy config."
+    },
+    {
+      "path": "external/cosmos-policy/cosmos_policy/config/experiment/cosmos_policy_experiment_configs.py",
+      "sha256": "16b8c0d1e2112ebf09cc5393f3f38f07cbc82b9ee2844ad79f35fd6532a566fb",
+      "reading_depth": "60\u2013148 and 228\u2013288: LIBERO/RoboCasa inheritance and inference config."
+    },
+    {
+      "path": "src/wmd/probes.py",
+      "sha256": "b195cce797a3b76ef3590111d177af557eabf26ca2cad80476ec9675a46adb43",
+      "reading_depth": "Render probe vendor restriction and integrity checks 40\u201382; NVIDIA host-probe occurrences located."
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "ac953b6c45eb5368d311f6a03c1513cfd697aea108e038915a05f7021b5ab270",
+      "reading_depth": "Full file: container devices and isolation."
+    },
+    {
+      "path": "docker/model.Dockerfile",
+      "sha256": "ed673a7dbe2c0e15eb043457b27ab39e2aed53f4602075d37265277c136dd37d",
+      "reading_depth": "CUDA base line; prior full integration audit supplies remaining context."
+    }
+  ]
+}

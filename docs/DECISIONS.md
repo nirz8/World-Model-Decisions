@@ -1,5 +1,9 @@
 # Project decisions
 
+## 3 November 2026 Add AMD as a prospective auxiliary worker
+
+The user supplied lab-amd and authenticated SSH. Read-only inspection confirms one 32 GB Radeon AI PRO R9700, Ryzen 9950X and about 64 GB RAM. The snapshot shows 100% GPU activity and Docker socket denial; empty process reporting does not prove idleness. Recommend AMD for qualified simulator/evaluator work while retaining the 5090 for native Cosmos. Transformer Engine support and CUDA-specific dependencies make a full Cosmos port a separate effort. No AMD project/runtime was installed and no workload ran. File-only/free-window restrictions remain. See [assessment and bounded follow-up](AMD_WORKSTATION_ASSESSMENT.md).
+
 ## 3 November 2026 Restrict current work to file preparation
 
 The user selected “Prepare files only for now” and “Wait for a free GPU window.” Preserve the prepared local/remote checkouts and documentation. Defer container builds and GPU/runtime experiments until Docker access and a free window are available; do not interpret unused VRAM as permission for concurrent checks. No job, permission or background monitoring changes are requested. The earlier questions are resolved.

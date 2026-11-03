@@ -1,0 +1,244 @@
+{
+  "checked_at_utc": "2026-11-03T12:41:02.764701+00:00",
+  "scope": "read-only metadata; no GPU arithmetic, renderer, container or policy started",
+  "host_alias": "lab-amd",
+  "hostname": "amd-workstation",
+  "uid": 1008,
+  "gid": 1008,
+  "groups": [
+    "video",
+    "users",
+    "render",
+    "sshusers",
+    "nirsassy"
+  ],
+  "kernel": "7.0.0-38-generic",
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.4 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+  "cpu": {
+    "CPU(s):": "32",
+    "Model name:": "AMD Ryzen 9 9950X 16-Core Processor",
+    "Thread(s) per core:": "2",
+    "Core(s) per socket:": "16"
+  },
+  "memory": {
+    "MemTotal": "65329668 kB",
+    "MemAvailable": "54803060 kB"
+  },
+  "home_disk": {
+    "total": 3935709487104,
+    "used": 252442058752,
+    "free": 3483267809280
+  },
+  "amd_smi_version": {
+    "exit_code": 0,
+    "stdout": "AMDSMI Tool: 26.5.0+2b22ab01 | AMDSMI Library version: 26.5.0 | ROCm version: 7.14.0 | amdgpu version: N/A | ionic version: N/A",
+    "stderr": ""
+  },
+  "gpu_static": [
+    {
+      "gpu": 0,
+      "driver": {
+        "name": "amdgpu",
+        "version": "N/A",
+        "os_kernel_version": "7.0.0-38-generic"
+      },
+      "vram": {
+        "type": "GDDR6",
+        "vendor": "SAMSUNG",
+        "size": {
+          "value": 32624,
+          "unit": "MB"
+        },
+        "bit_width": 256,
+        "max_bandwidth": {
+          "value": "N/A",
+          "unit": "GB/s"
+        }
+      },
+      "asic": {
+        "market_name": "AMD Radeon AI PRO R9700",
+        "target_graphics_version": "gfx1201",
+        "num_compute_units": 64
+      }
+    }
+  ],
+  "gpu_metric": [
+    {
+      "gpu": 0,
+      "usage": {
+        "gfx_activity": {
+          "value": 100,
+          "unit": "%"
+        },
+        "umc_activity": {
+          "value": 1,
+          "unit": "%"
+        },
+        "mm_activity": {
+          "value": 0,
+          "unit": "%"
+        },
+        "vcn_activity": [
+          {
+            "value": 0,
+            "unit": "%"
+          },
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "jpeg_activity": [
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "gfx_busy_inst": "N/A",
+        "jpeg_busy": "N/A",
+        "vcn_busy": "N/A"
+      },
+      "mem_usage": {
+        "total_vram": {
+          "value": 32624,
+          "unit": "MB"
+        },
+        "used_vram": {
+          "value": 19301,
+          "unit": "MB"
+        },
+        "free_vram": {
+          "value": 13323,
+          "unit": "MB"
+        },
+        "total_visible_vram": {
+          "value": 32624,
+          "unit": "MB"
+        },
+        "used_visible_vram": {
+          "value": 19301,
+          "unit": "MB"
+        },
+        "free_visible_vram": {
+          "value": 13323,
+          "unit": "MB"
+        },
+        "total_gtt": {
+          "value": 31899,
+          "unit": "MB"
+        },
+        "used_gtt": {
+          "value": 89,
+          "unit": "MB"
+        },
+        "free_gtt": {
+          "value": 31810,
+          "unit": "MB"
+        }
+      },
+      "temperature": {
+        "edge": {
+          "value": 72,
+          "unit": "C"
+        },
+        "hotspot": {
+          "value": 79,
+          "unit": "C"
+        },
+        "mem": {
+          "value": 74,
+          "unit": "C"
+        },
+        "hbm_stacks": [
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "mid": [
+          "N/A",
+          "N/A"
+        ],
+        "aid": [
+          "N/A",
+          "N/A"
+        ],
+        "xcd": "N/A"
+      }
+    }
+  ],
+  "gpu_process_reporting": [
+    {
+      "gpu": 0,
+      "process_list": [
+        {
+          "process_info": "No running processes detected"
+        }
+      ]
+    }
+  ],
+  "device_access": {
+    "/dev/kfd": {
+      "exists": true,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/dri/renderD128": {
+      "exists": true,
+      "readable": true,
+      "writable": true
+    },
+    "/var/run/docker.sock": {
+      "exists": true,
+      "readable": false,
+      "writable": false
+    }
+  },
+  "docker": {
+    "exit_code": 1,
+    "stdout": "{\"Client\":{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.7.1\",\"ApiVersion\":\"1.55\",\"DefaultAPIVersion\":\"1.55\",\"GitCommit\":\"e9452d6\",\"GoVersion\":\"go1.26.5\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"BuildTime\":\"Fri Jul 31 17:06:34 2026\",\"Context\":\"default\"},\"Server\":null}",
+    "stderr": "permission denied while trying to connect to the docker API at unix:///var/run/docker.sock"
+  },
+  "compose": {
+    "exit_code": 0,
+    "stdout": "Docker Compose version v5.3.1",
+    "stderr": ""
+  },
+  "system_python": "3.12.3",
+  "system_python_torch_distribution": null
+}

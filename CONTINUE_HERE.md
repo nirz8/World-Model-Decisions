@@ -10,6 +10,8 @@ The user granted tokenizer access. Local `hf download --dry-run` now succeeds; e
 
 ## Immediate continuation
 
+The user also provided lab-amd; its [read-only assessment](docs/AMD_WORKSTATION_ASSESSMENT.md) is saved. It is a prospective simulator/scorer worker, not a qualified Cosmos replacement. The AMD GPU was busy and Docker denied at inspection. No runtime work or AMD migration is authorized by that suitability question. Preserve the file-only restriction; recheck access/allocation before any later qualification. The user-opened AMD socket is `/tmp/wmd-lab-amd-%C` and may expire; passwords remain in the user's terminal only.
+
 The SSH master is verified and a dedicated remote checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Read [REMOTE_RUNTIME.md](docs/REMOTE_RUNTIME.md) and its exact preflight evidence. The remote 21 CPU tests and Compose config check pass. The source-only setup is independent of Docker permissions.
 
 Current blockers: Docker socket access is denied for nirsassy, and `sudo -n docker` is denied; the 5090 is 95–96% busy with four compute jobs. The user answered: prepare files only for now, and wait for a free GPU window. These questions are resolved; do not re-ask them or start concurrent checks. Do not silently start a heavy shared-GPU run, change permissions or stop existing jobs. No remote container/model inference has executed. Do not repeat the password question: the user enters it only in their own terminal, using the documented master command if the connection expires.

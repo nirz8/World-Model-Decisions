@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [AMD workstation assessment and conditional qualification](AMD_WORKSTATION_ASSESSMENT.md)
+
 - [Remote 5090 preparation and blockers](REMOTE_RUNTIME.md)
 
 - [Executed integration/GPU checks](../diagnostics/integration_2026-11-03/README.md)
