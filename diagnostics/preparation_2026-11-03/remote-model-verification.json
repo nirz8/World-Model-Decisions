@@ -1,0 +1,11 @@
+{
+  "host": "csms-286712-sail",
+  "scope": "hash verification only; no model deserialization",
+  "files": {
+    "models/policy/Cosmos-Policy-RoboCasa-Predict2-2B.pt": "ed4b991612b0d75e5e633fb2ca821e54c66a3b89973eb361e6ca50ba4984506f",
+    "models/policy/robocasa_dataset_statistics.json": "5b9882c8fcf6a0ea623965a3c7adfd628f6972c962ebcab665a07198a5d6db87",
+    "models/policy/robocasa_t5_embeddings.pkl": "d7f067f0c2c8480e6a400fc1ad3cef87c6c8d42f252169dc537fb6d03f5a68fc",
+    "models/tokenizer/tokenizer.pth": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981"
+  },
+  "verified": true
+}

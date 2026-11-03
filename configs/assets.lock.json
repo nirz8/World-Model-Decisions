@@ -26,7 +26,7 @@
         "xetHash": "5abf2715b6f8d38fcac976384ece9217e36fe9be5cda526888b4a7613bcd2992",
         "path": "Cosmos-Policy-RoboCasa-Predict2-2B.pt",
         "sha256": "ed4b991612b0d75e5e633fb2ca821e54c66a3b89973eb361e6ca50ba4984506f",
-        "downloaded": false
+        "downloaded": true
       },
       {
         "type": "file",
@@ -64,7 +64,7 @@
         "xetHash": "2feda9dee33f38d1adbacd1ac8cc5d96461b91ab0199937d77a05a90ab91fceb",
         "path": "robocasa_t5_embeddings.pkl",
         "sha256": "d7f067f0c2c8480e6a400fc1ad3cef87c6c8d42f252169dc537fb6d03f5a68fc",
-        "downloaded": false
+        "downloaded": true
       }
     ]
   },
@@ -83,15 +83,15 @@
           "pointerSize": 134
         },
         "path": "tokenizer/tokenizer.pth",
-        "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981"
+        "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+        "downloaded": true
       }
     ],
     "access_check": "Initial dry run denied; user granted access; second dry run succeeded and authenticated metadata supplied SHA256 on 2026-11-03",
     "license": "NVIDIA Open Model License per model metadata; account acceptance required"
   },
-  "complete": false,
-  "blockers": [
-    "weights and embedding contents not downloaded or locally verified"
-  ],
-  "metadata_complete": true
+  "complete": true,
+  "blockers": [],
+  "metadata_complete": true,
+  "verification_scope": "Four inference files checksum-verified locally and on lab-5090 on 2026-11-03; not runtime qualification or all repository files"
 }

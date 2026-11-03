@@ -38,7 +38,7 @@ The diagram describes the target flow. This commit supplies ports, configuration
 The additional lab-amd workstation motivates separate future AMD simulator and ROCm scorer profiles, with unchanged semantic artifacts. No such profiles or cross-host transport are implemented yet; the current Compose GPU reservations and render probe are NVIDIA-specific. Retain CUDA Cosmos first. See [AMD suitability and qualification conditions](AMD_WORKSTATION_ASSESSMENT.md).
 
 - `core`: stdlib CPU tests and plan validation; no GPU or model dependencies.
-- `sim`: MuJoCo 3.2.6, pinned RoboCasa/robosuite source, scientific dependencies. GPU access is for EGL rendering. Sources are baked into the image; large kitchen assets will be separately provisioned and hashed.
+- `sim`: MuJoCo 3.2.6, pinned RoboCasa/robosuite source, scientific dependencies. GPU access is for EGL rendering. Sources are baked into the image; large kitchen assets are separately provisioned and hashed; `compose.assets.yaml` mounts the assembled tree read-only without rebuilding the simulator image.
 - `model`: upstream Python3.10 / CUDA12.8 / Torch2.7 frozen-lock profile, plus a recorded configuration patch. This image is prepared but not yet built or qualified on the RTX5090. Source adapter inference is unexecuted.
 - A future scorer can use `core` for simple scores or its own image for learned evaluation. It must receive only exported legal evidence. Do not mount the whole private run directory into that worker.
 
@@ -53,3 +53,7 @@ Source pins live in `sources.lock.json`; model revisions and content hashes in `
 The model adapter reuses official observation preprocessing, statistics loading and joint generation. It retains all 32 actions, without default 16-step truncation. It verifies artifact hashes before deserialization, requires a precomputed instruction embedding, and does not invoke an online text-encoder fallback. It loads the verified embedding dictionary into the same upstream cache directly because upstream initialization writes a lock adjacent to the pickle, incompatible with read-only assets. This deviation is explicit and still needs runtime parity validation. No learned weights, action denormalization formula or image transformation is modified here.
 
 The simulator adapter mirrors the source constructor and action conversion. It does not pretend to implement complete snapshots: `restore` raises. The next step qualifies fresh-process reconstruction and identical recorded-prefix replay before considering a selective snapshot optimization. PandaSim remains a conditional future backend; no migration is currently justified.
+
+## Preparation utilities
+
+The stdlib kitchen provisioner separates immutable archive/tree identities from source pins, leaves external checkouts clean, and exposes a read-only Compose override. The host job runner records bounded commands and optionally survives SSH disconnection through a dedicated tmux server. It is not a scheduler or a Docker-container lifecycle manager. These utilities do not add model/simulator imports to the CPU core. See [operation and limits](PRE_GPU_PREPARATION.md).

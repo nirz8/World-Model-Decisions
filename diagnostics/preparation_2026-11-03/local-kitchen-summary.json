@@ -1,0 +1,35 @@
+{
+  "schema_version": "wmd.kitchen-prepared.v1",
+  "source_commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+  "lock_digest": "c50a0ff4ca8706221f194caa542c513f0ff22cb095aa313e6c26c124a3f3b26b",
+  "tree_digest": "e415f62596f14291ec8b08a04f49a3ed3fe867a294fdcbcb2ee3dad2c0db06f3",
+  "file_count": 34675,
+  "total_bytes": 8458643680,
+  "scope": "file integrity only; no environment/render qualification",
+  "archives": [
+    {
+      "filename": "textures.zip",
+      "files": 219,
+      "metadata_members_skipped": 2,
+      "overwritten_source_paths_count": 0
+    },
+    {
+      "filename": "fixtures.zip",
+      "files": 782,
+      "metadata_members_skipped": 111,
+      "overwritten_source_paths_count": 127
+    },
+    {
+      "filename": "objaverse.zip",
+      "files": 33199,
+      "metadata_members_skipped": 35406,
+      "overwritten_source_paths_count": 0
+    },
+    {
+      "filename": "generative_textures.zip",
+      "files": 450,
+      "metadata_members_skipped": 240,
+      "overwritten_source_paths_count": 0
+    }
+  ]
+}

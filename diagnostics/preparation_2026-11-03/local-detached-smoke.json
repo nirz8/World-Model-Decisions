@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python3",
+    "-c",
+    "import time; time.sleep(3); print(\"detached CPU smoke complete\")"
+  ],
+  "timeout_seconds": 15,
+  "result": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "succeeded",
+    "exit_code": 0,
+    "error": null,
+    "finished_at": "2026-11-03T14:49:28.264838+00:00",
+    "elapsed_seconds": 3.0214715329930186
+  },
+  "stdout": "detached CPU smoke complete\n"
+}

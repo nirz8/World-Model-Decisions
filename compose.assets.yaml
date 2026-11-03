@@ -1,0 +1,11 @@
+# After provisioning: docker compose -f compose.yaml -f compose.assets.yaml ...
+# Missing host assets fail rather than silently mounting an empty directory.
+services:
+  sim:
+    volumes:
+      - type: bind
+        source: ./data/robocasa/prepared/assets
+        target: /opt/robocasa/robocasa/models/assets
+        read_only: true
+        bind:
+          create_host_path: false

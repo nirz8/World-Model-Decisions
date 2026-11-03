@@ -2,6 +2,8 @@
 
 Plan updated 3 November 2026. The user authorizes code integration and GPU checks and selected the RTX5090 machine for full qualification. The reusable SSH connection now works and the isolated checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Docker socket access is denied for the account and the GPU is currently heavily occupied. See [remote preflight](REMOTE_RUNTIME.md); the user selected **file preparation only for now** and **waiting for a free GPU window**. The runtime stages below are deferred until Docker access and that window are available. Local CUDA and primitive EGL checks passed; policy training, large experiment sweeps and hardware experiments are not part of this stage.
 
+Non-GPU asset provisioning and host-job preparation have since been authorized and executed; see [current preparation](PRE_GPU_PREPARATION.md). The runtime deferral remains. Before unattended Docker jobs, add and qualify named-container cleanup: the host runner only controls process groups.
+
 ## 1. Reproduce the container foundation on the 5090
 
 Inspect host GPU/driver/free memory, Docker/NVIDIA toolkit, disk and current jobs without modifying their state. Copy the project source/configs/patches and bootstrap the pinned upstream repos. Do not copy credentials or another project's runtime. Build the model image against the official frozen cu128/Torch2.7 profile; record source/patch hashes, resulting image digest and package freeze. Run the GPU arithmetic test and import/kernel probes for Torch, transformer-engine, flash-attn and NATTEN before loading the policy. A BF16 matmul under local Torch2.11/CUDA13 does not qualify the different model runtime. Blackwell compatibility of this older binary stack remains an empirical check.
@@ -18,11 +20,11 @@ docker compose run --rm sim python -m wmd.cli render-probe --output /outputs/ren
 
 Unique output paths are required for repeat runs. Set `WMD_GPU_DEVICE`, `WMD_UID` and `WMD_GID` for that host. The commands launch short jobs, not services. If the frozen model profile cannot execute on 5090, diagnose the failing wheel/kernel first. A cu130 profile is an available upstream alternative, but switching profiles creates a new runtime qualification; do not silently present it as H100/Torch2.7 reproduction. V100s are not an automatic fallback for BF16/modern-attention code.
 
-## 2. Resolve and provision assets explicitly
+## 2. Verify already staged assets
 
-The user granted tokenizer access; the repeated local dry run and authenticated hash lookup passed. Target-machine account access still needs checking. Do not ask for repeat license acceptance if the same account already has access. Exact revision and SHA256 are now saved in `configs/assets.lock.json`. Then `scripts/provision_models.py --download` fetches the selected policy/statistics/embeddings/tokenizer and verifies hashes. Default invocation is a dry run. No training dataset is needed. The four inference assets total roughly 4.9 GB; download size is not inference VRAM.
+The four inference files have now been downloaded under the granted local account, checksum-verified, copied without credentials and reverified on lab-5090. Do not repeat license acceptance or download them unnecessarily. Source revisions and hashes remain in `configs/assets.lock.json`; size on disk is not inference VRAM.
 
-Provision RoboCasa textures/fixtures/object assets outside Git using the pinned downloader's registry. It advertises roughly 5 GB and skips the largest AI-generated object package. Record actual archive URLs, byte sizes, SHA256 and extracted tree identities; provision a dedicated simulator image/asset mount without changing the read-only source checkout. The published links are mutable external asset endpoints, so code pins alone do not pin scene content. Prepare the exact mount layout against XML relative paths before creating environments. No new large kitchen assets were downloaded in the source/scaffold step.
+The original RoboCasa archive set is pinned in `configs/kitchen-assets.lock.json`. The isolated provisioner and read-only Compose asset mount are implemented. See [preparation guide](PRE_GPU_PREPARATION.md) and its dated evidence for per-host assembly status. Use `python3 scripts/provision_kitchen_assets.py --verify` before environment qualification and include `-f compose.yaml -f compose.assets.yaml` for kitchen runs. No training dataset is needed. File integrity does not qualify environment construction or task behavior.
 
 ## 3. One environment and one joint model call
 

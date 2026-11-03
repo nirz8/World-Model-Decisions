@@ -1,5 +1,13 @@
 # Project decisions
 
+## 3 November 2026 Prepare assets and bounded CPU jobs while Docker is pending
+
+The user reported 15–16 GB free on the 5090 and asked what could be set up. Continue downloads, file staging, CPU checks and host-job tooling. A fresh snapshot showed 16,743 MiB free but 92% utilization; preserve the wait-for-window restriction for GPU work and do not change Docker permissions.
+
+Verified the four inference files locally and on the 5090 without copying credentials. Retain the pinned fork's original kitchen archives: actual file GET requests work even though HEAD returns 404, and the newer official HF mirror has different bytes. Add observed archive hashes, isolated extraction/tree provenance and a read-only asset override. These establish file identity, not scene validity.
+
+Implement a small optional tmux host runner with exclusive job IDs, explicit timeouts, logs and exit records. It handles owned foreground process groups only; Docker daemon cleanup needs separate qualification. No scheduler or automatic GPU resumption. See [preparation](PRE_GPU_PREPARATION.md) and its dated checks. No model/kernel/kitchen qualification is inferred from CPU checks.
+
 ## 3 November 2026 Verify user-configured key authentication
 
 The user completed the documented SSH-key setup. Independent fresh key-only logins from the agent execution environment passed for lab-5090 and lab-amd as nirsassy. Use batch-mode SSH without requiring the old password-authenticated master sockets. Do not infer access after local reboot/agent expiry, Docker permission changes, GPU allocation or authorization to resume experiments. No GPU job or authentication mutation was performed by the agent. See UNATTENDED_ACCESS.md and diagnostics/ssh_2026-11-03/key_auth.json.

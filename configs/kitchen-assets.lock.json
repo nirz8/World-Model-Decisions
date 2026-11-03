@@ -1,0 +1,47 @@
+{
+  "schema_version": "wmd.kitchen-assets.v1",
+  "checked_date": "2026-11-03",
+  "source": {
+    "location": "external/robocasa-cosmos-policy",
+    "commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+    "registry": "robocasa/scripts/download_kitchen_assets.py"
+  },
+  "archives": [
+    {
+      "filename": "textures.zip",
+      "root": "textures",
+      "parent": ".",
+      "url": "https://utexas.box.com/shared/static/otdsyfjontk17jdp24bkhy2hgalofbh4.zip",
+      "size": 538397915,
+      "sha256": "d36bf23cec4ce33c83eb59dfd34faeb13d8f45f9844866a654569659fc9be23d"
+    },
+    {
+      "filename": "fixtures.zip",
+      "root": "fixtures",
+      "parent": ".",
+      "url": "https://utexas.box.com/shared/static/pobhbsjyacahg2mx8x4rm5fkz3wlmyzp.zip",
+      "size": 472441720,
+      "sha256": "27905b494e7bf12826a8d67c167c73d95eade467841f5d2ddbdd87efc15b4c5a"
+    },
+    {
+      "filename": "objaverse.zip",
+      "root": "objaverse",
+      "parent": "objects",
+      "url": "https://utexas.box.com/shared/static/ejt1kc2v5vhae1rl4k5697i4xvpbjcox.zip",
+      "size": 2115607481,
+      "sha256": "519f989588c7e67f818ee823e1abeb7e08a34d9ec4977395a712dc8ce80c284c"
+    },
+    {
+      "filename": "generative_textures.zip",
+      "root": "generative_textures",
+      "parent": ".",
+      "url": "https://utexas.box.com/shared/static/gf9nkadvfrowkb9lmkcx58jwt4d6c1g3.zip",
+      "size": 593204309,
+      "sha256": "a90d8ce74511120b19c859b326e3263e86be0a32eab10d6877e8a002d1b98c3d"
+    }
+  ],
+  "omitted": [
+    "aigen_objs, as in the official default downloader"
+  ],
+  "provenance": "SHA256 values measured from the original source-linked Box archives on the checked date. These are snapshot content pins, not publisher-signed checksums. Official HF mirror archives at 1b92c3d02ca4354984fec961357db0bff7b32166 have different sizes; no substitution made."
+}

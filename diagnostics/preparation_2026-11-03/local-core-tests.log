@@ -1,0 +1,22 @@
+test_action_mapping_keeps_arm_mode (test_boundaries.Boundaries.test_action_mapping_keeps_arm_mode) ... ok
+test_asset_integrity_fails_closed (test_boundaries.Boundaries.test_asset_integrity_fails_closed) ... ok
+test_collection_fails_closed (test_boundaries.Boundaries.test_collection_fails_closed) ... ok
+test_core_has_no_robotics_import_side_effect (test_boundaries.Boundaries.test_core_has_no_robotics_import_side_effect) ... ok
+test_incompatible_semantics_even_when_dimensions_match (test_boundaries.Boundaries.test_incompatible_semantics_even_when_dimensions_match) ... ok
+test_no_destructive_artifact_overwrite (test_boundaries.Boundaries.test_no_destructive_artifact_overwrite) ... ok
+test_prefix_is_not_original_forecast (test_boundaries.Boundaries.test_prefix_is_not_original_forecast) ... ok
+test_selector_stable_ties_and_invalid_scores (test_boundaries.Boundaries.test_selector_stable_ties_and_invalid_scores) ... ok
+test_duplicate_job_cannot_rerun_or_overwrite (test_jobs.Jobs.test_duplicate_job_cannot_rerun_or_overwrite) ... ok
+test_failed_exec_is_recorded (test_jobs.Jobs.test_failed_exec_is_recorded) ... ok
+test_invalid_limits_or_job_paths_rejected_before_launch (test_jobs.Jobs.test_invalid_limits_or_job_paths_rejected_before_launch) ... ok
+test_literal_arguments_and_exit_status (test_jobs.Jobs.test_literal_arguments_and_exit_status) ... ok
+test_missing_git_does_not_block_a_cpu_job (test_jobs.Jobs.test_missing_git_does_not_block_a_cpu_job) ... ok
+test_timeout_kills_child_that_ignores_term (test_jobs.Jobs.test_timeout_kills_child_that_ignores_term) ... ok
+test_metadata_skipped_and_source_overlays_recorded (test_kitchen_assets.KitchenAssets.test_metadata_skipped_and_source_overlays_recorded) ... ok
+test_prepared_tree_detects_mutation_and_extra_files (test_kitchen_assets.KitchenAssets.test_prepared_tree_detects_mutation_and_extra_files) ... ok
+test_traversal_symlinks_and_wrong_roots_rejected (test_kitchen_assets.KitchenAssets.test_traversal_symlinks_and_wrong_roots_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.203s
+
+OK

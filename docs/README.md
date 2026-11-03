@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Pre-GPU preparation, verified assets and bounded host jobs](PRE_GPU_PREPARATION.md) and [measured evidence](../diagnostics/preparation_2026-11-03/README.md)
+
 - [Unattended SSH access and persistent-job setup proposal](UNATTENDED_ACCESS.md)
 
 - [AMD workstation assessment and conditional qualification](AMD_WORKSTATION_ASSESSMENT.md)

@@ -23,6 +23,8 @@ Do not build a simulator or world model from scratch. Do not migrate PandaSim ru
 
 ## Integration and qualification
 
+Latest: [non-GPU preparation](docs/PRE_GPU_PREPARATION.md) adds verified inference/kitchen assets, an independent read-only asset mount and bounded host-job tooling. Docker access and an agreed GPU window still gate remote runtime work.
+
 The first code integration is available: separate Docker images for the CPU core, pinned RoboCasa simulator and Cosmos model, with explicit Python ports and versioned semantic contracts. Read the [architecture](docs/ARCHITECTURE.md), [source/asset audit](docs/RUNTIME_SOURCE_AUDIT_2026-11-03.md), and [next runtime stage](docs/NEXT_RUNTIME_STAGE.md). `configs/qualification.json` remains unqualified until model, replay and rendering evidence is recorded.
 
 The [forecast contract](docs/COSMOS_FORECAST_CONTRACT.md) resolves nominal 32-step prediction, 16-step execution and end-clamped pre-action targets. The [earlier13-test record diagnostic](diagnostics/candidate_contract/README.md) remains a synthetic bookkeeping check. The new core adds semantic-interface, asset-integrity and job-record checks. Both Docker images build; all 21 CPU tests and local CUDA/primitive EGL checks pass. See [executed qualification results](diagnostics/integration_2026-11-03/README.md). No model inference, policy training or robot experiment has been completed.
