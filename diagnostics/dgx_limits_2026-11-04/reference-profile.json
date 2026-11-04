@@ -1,0 +1,54 @@
+{
+  "scope": "prepared but unexecuted reference compatibility profile; no native parity claimed",
+  "upstream_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+  "changes": [
+    {
+      "path": "cosmos_policy/_src/predict2/networks/minimal_v4_dit.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    },
+    {
+      "path": "cosmos_policy/_src/imaginaire/utils/optim_instantiate.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/utils/optim_instantiate.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/configs/video2world/defaults/net.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    },
+    {
+      "path": "cosmos_policy/experiments/robot/cosmos_utils.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    },
+    {
+      "path": "cosmos_policy/tokenizers/wan2pt1.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/tokenizers/wan2pt1.py",
+      "purpose": "explicit reference operator / lazy unused import / declared dtype; see patch"
+    }
+  ],
+  "reference": "https://raw.githubusercontent.com/NVIDIA/TransformerEngine/v2.2/transformer_engine/pytorch/dot_product_attention/rope.py",
+  "reading_depth": "RoPE shape contract and fused dispatch/unfused formula, lines87-210; own reference implementation",
+  "required_overrides": [
+    "model.config.net.atten_backend=torch",
+    "model.config.precision=<explicit WMD_REFERENCE_DTYPE>"
+  ],
+  "unchanged": [
+    "checkpoint bytes",
+    "action denormalization",
+    "camera preprocessing",
+    "sampling schedule",
+    "full32-action pairing"
+  ],
+  "unqualified": [
+    "operator parity against native TE kernels",
+    "full imports",
+    "model execution",
+    "numerical/behavioral equivalence",
+    "throughput"
+  ]
+}

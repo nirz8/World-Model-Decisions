@@ -1,0 +1,203 @@
+--- a/cosmos_policy/_src/predict2/networks/minimal_v4_dit.py
++++ b/cosmos_policy/_src/predict2/networks/minimal_v4_dit.py
+@@ -33,7 +33,7 @@
+ import numpy as np
+ import torch
+ import torch.amp as amp
+-import transformer_engine as te
++from wmd.compat.torch_reference import RMSNorm as WmdRMSNorm, apply_rotary_pos_emb
+ from einops import rearrange, repeat
+ from einops.layers.torch import Rearrange
+ from packaging.version import Version
+@@ -49,10 +49,6 @@
+ 
+ from torchvision import transforms
+ 
+-if Version(te.__version__) >= Version("2.8.0"):
+-    from transformer_engine.pytorch.attention.rope import apply_rotary_pos_emb
+-else:
+-    from transformer_engine.pytorch.attention import apply_rotary_pos_emb
+ from torch.nn.attention.flex_attention import BlockMask, create_block_mask, flex_attention
+ 
+ from cosmos_policy._src.imaginaire.attention import attention
+@@ -452,10 +448,10 @@
+         self.use_wan_fp32_strategy = use_wan_fp32_strategy
+ 
+         self.q_proj = nn.Linear(query_dim, inner_dim, bias=False)
+-        self.q_norm = te.pytorch.RMSNorm(self.head_dim, eps=1e-6)
++        self.q_norm = WmdRMSNorm(self.head_dim, eps=1e-6)
+ 
+         self.k_proj = nn.Linear(context_dim, inner_dim, bias=False)
+-        self.k_norm = te.pytorch.RMSNorm(self.head_dim, eps=1e-6)
++        self.k_norm = WmdRMSNorm(self.head_dim, eps=1e-6)
+ 
+         self.v_proj = nn.Linear(context_dim, inner_dim, bias=False)
+         self.v_norm = nn.Identity()
+@@ -586,7 +582,7 @@
+         inner_dim = self.head_dim * self.n_heads
+         self.k_img = nn.Linear(img_latent_dim, inner_dim, bias=False)
+         self.v_img = nn.Linear(img_latent_dim, inner_dim, bias=False)
+-        self.k_img_norm = te.pytorch.RMSNorm(self.head_dim, eps=1e-6)
++        self.k_img_norm = WmdRMSNorm(self.head_dim, eps=1e-6)
+ 
+     def init_weights(self) -> None:
+         super().init_weights()
+@@ -1554,7 +1550,7 @@
+             use_wan_fp32_strategy=self.use_wan_fp32_strategy,
+         )
+ 
+-        self.t_embedding_norm = te.pytorch.RMSNorm(model_channels, eps=1e-6)
++        self.t_embedding_norm = WmdRMSNorm(model_channels, eps=1e-6)
+         if extra_image_context_dim is not None:
+             self.img_context_proj = nn.Sequential(
+                 nn.Linear(
+--- a/cosmos_policy/_src/imaginaire/utils/optim_instantiate.py
++++ b/cosmos_policy/_src/imaginaire/utils/optim_instantiate.py
+@@ -18,7 +18,6 @@
+ from torch import nn
+ 
+ from cosmos_policy._src.imaginaire.utils import log
+-from cosmos_policy._src.imaginaire.utils.fused_adam import FusedAdam
+ 
+ 
+ def get_regular_param_group(net: nn.Module):
+@@ -60,6 +59,8 @@
+     if optim_type == "adamw":
+         opt_cls = torch.optim.AdamW
+     elif optim_type == "fusedadam":
++        from cosmos_policy._src.imaginaire.utils.fused_adam import FusedAdam
++
+         opt_cls = FusedAdam
+     else:
+         raise ValueError(f"Unknown optimizer type: {optim_type}")
+--- a/cosmos_policy/_src/predict2/utils/optim_instantiate.py
++++ b/cosmos_policy/_src/predict2/utils/optim_instantiate.py
+@@ -20,7 +20,6 @@
+ from torch import nn
+ 
+ from cosmos_policy._src.imaginaire.utils import log
+-from cosmos_policy._src.predict2.utils.fused_adam_dtensor import FusedAdam
+ 
+ 
+ def get_regular_param_group(net: nn.Module):
+@@ -61,6 +60,8 @@
+     if optim_type == "adamw":
+         opt_cls = torch.optim.AdamW
+     elif optim_type == "fusedadam":
++        from cosmos_policy._src.predict2.utils.fused_adam_dtensor import FusedAdam
++
+         opt_cls = FusedAdam
+     else:
+         raise ValueError(f"Unknown optimizer type: {optim_type}")
+--- a/cosmos_policy/_src/predict2/configs/video2world/defaults/net.py
++++ b/cosmos_policy/_src/predict2/configs/video2world/defaults/net.py
+@@ -21,7 +21,11 @@
+ from cosmos_policy._src.imaginaire.lazy_config import LazyDict
+ from cosmos_policy._src.predict2.networks.minimal_v1_lvg_dit import MinimalV1LVGDiT
+ from cosmos_policy._src.predict2.networks.minimal_v4_dit import SACConfig
+-from cosmos_policy._src.predict2.networks.wan2pt1 import WanModel
++def WanModel(**kwargs):
++    # Unselected WAN architecture: retain deferred construction without TE import.
++    from cosmos_policy._src.predict2.networks.wan2pt1 import WanModel as implementation
++    return implementation(**kwargs)
++
+ 
+ WAN2PT1_1PT3B: LazyDict = L(WanModel)(
+     dim=1536,
+--- a/cosmos_policy/experiments/robot/cosmos_utils.py
++++ b/cosmos_policy/experiments/robot/cosmos_utils.py
+@@ -29,6 +29,7 @@
+ import numpy as np
+ import requests
+ import torch
++from wmd.compat.torch_reference import reference_dtype
+ import torchvision.transforms.functional as F
+ from filelock import FileLock
+ from filelock import Timeout as FileLockTimeout
+@@ -889,7 +890,7 @@
+         if isinstance(task_label_or_embedding, str):
+             text_embedding = get_t5_embedding_from_cache(task_label_or_embedding)
+         elif isinstance(task_label_or_embedding, np.ndarray):
+-            text_embedding = torch.tensor(task_label_or_embedding, dtype=torch.bfloat16).cuda()
++            text_embedding = torch.tensor(task_label_or_embedding, dtype=reference_dtype()).cuda()
+ 
+         # Collect all input images
+         # Examples:
+@@ -1039,17 +1040,17 @@
+         if cfg.use_proprio:
+             # Convert proprio to tensor so that it can be injected into latent later
+             proprio_tensor = (
+-                torch.from_numpy(proprio).reshape(batch_size, -1).to(dtype=torch.bfloat16).cuda()
++                torch.from_numpy(proprio).reshape(batch_size, -1).to(dtype=reference_dtype()).cuda()
+             )  # (B, proprio_dim)
+         data_batch = {
+             "dataset_name": "video_data",
+             "video": raw_image_sequence,  # (B, C, T, H, W)
+-            "t5_text_embeddings": text_embedding.repeat(batch_size, 1, 1).to(dtype=torch.bfloat16).cuda(),
++            "t5_text_embeddings": text_embedding.repeat(batch_size, 1, 1).to(dtype=reference_dtype()).cuda(),
+             "fps": torch.tensor(
+-                [16] * batch_size, dtype=torch.bfloat16
++                [16] * batch_size, dtype=reference_dtype()
+             ).cuda(),  # Just match the training config (always 16 FPS)
+             "padding_mask": torch.zeros(
+-                (batch_size, 1, COSMOS_IMAGE_SIZE, COSMOS_IMAGE_SIZE), dtype=torch.bfloat16
++                (batch_size, 1, COSMOS_IMAGE_SIZE, COSMOS_IMAGE_SIZE), dtype=reference_dtype()
+             ).cuda(),  # Padding mask (assume no padding here)
+             "num_conditional_frames": model.config.min_num_conditional_frames,  # Number of latent frames used as conditioning
+             "proprio": proprio_tensor if cfg.use_proprio else None,
+--- a/cosmos_policy/tokenizers/wan2pt1.py
++++ b/cosmos_policy/tokenizers/wan2pt1.py
+@@ -27,6 +27,7 @@
+ from typing import Optional
+ 
+ import torch
++from wmd.compat.torch_reference import reference_dtype
+ import torch.distributed as distributed
+ from megatron.core import parallel_state
+ 
+@@ -209,7 +210,7 @@
+         s3_credential_path: str = "credentials/s3_training.secret",
+         load_mean_std=False,
+         mean_std_path: str = "hf://nvidia/Cosmos-Predict2-2B-Video2World/tokenizer/mean_std.pt",
+-        dtype=torch.bfloat16,
++        dtype=reference_dtype(),
+         device="cuda",
+         is_amp=True,
+         benchmark: bool = False,
+@@ -473,7 +474,7 @@
+         self.keep_encoder_cache = kwargs.get("keep_encoder_cache", False)
+         # Use our CosmosPolicyWanVAE instead of the base WanVAE
+         self.model = CosmosPolicyWanVAE(
+-            dtype=torch.bfloat16,
++            dtype=reference_dtype(),
+             is_amp=False,
+             load_mean_std=load_mean_std,
+             vae_pth=kwargs.get(
+--- a/cosmos_policy/_src/predict2/tokenizers/wan2pt1.py
++++ b/cosmos_policy/_src/predict2/tokenizers/wan2pt1.py
+@@ -20,6 +20,7 @@
+ from typing import Optional
+ 
+ import torch
++from wmd.compat.torch_reference import reference_dtype
+ import torch.distributed as distributed
+ import torch.nn as nn
+ import torch.nn.functional as F
+@@ -706,7 +707,7 @@
+         s3_credential_path: str = "credentials/s3_training.secret",
+         load_mean_std=False,
+         mean_std_path: str = "s3://bucket/cosmos_diffusion_v2/pretrain_weights/tokenizer/wan2pt1/mean_std.pt",
+-        dtype=torch.bfloat16,
++        dtype=reference_dtype(),
+         device="cuda",
+         is_amp=True,
+         benchmark: bool = False,
+@@ -963,7 +964,7 @@
+         self.keep_decoder_cache = kwargs.get("keep_decoder_cache", False)
+         self.keep_encoder_cache = kwargs.get("keep_encoder_cache", False)
+         self.model = WanVAE(
+-            dtype=torch.bfloat16,
++            dtype=reference_dtype(),
+             is_amp=False,
+             load_mean_std=load_mean_std,
+             vae_pth=kwargs.get(

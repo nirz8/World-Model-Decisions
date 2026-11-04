@@ -21,6 +21,7 @@ def main():
  p.add_argument('--timeout',type=int,default=120)
  p.add_argument('--kitchen',action='store_true')
  p.add_argument('--models',action='store_true')
+ p.add_argument('--reference',choices=['float32','float16','bfloat16'])
  p.add_argument('program')
  p.add_argument('arguments',nargs=argparse.REMAINDER)
  a=p.parse_args()
@@ -68,7 +69,16 @@ def main():
   cmd+=['--bind',f'{assets}:/opt/robocasa/robocasa/models/assets:ro']
  if a.models:
   models=ROOT/'models';assert models.is_dir();cmd+=['--bind',f'{models}:/models:ro']
- cmd+=[str(image),'python','-B','/workspace/'+str(program),*a.arguments]
+ python='python'
+ if a.reference:
+  assert a.image=='torch'
+  env=ROOT/'containers/python/cosmos-torch270';source=ROOT/'containers/source/cosmos-policy-reference'
+  assert (env/'provenance.json').is_file() and (source/'wmd-patches.json').is_file()
+  for origin,destination in [(env,'/opt/wmd-python'),(source,'/opt/cosmos-policy'),(ROOT/'external/robocasa-cosmos-policy','/opt/robocasa'),(ROOT/'external/robosuite','/opt/robosuite')]:
+   cmd+=['--bind',f'{origin}:{destination}:ro']
+  cmd+=['--env',f'WMD_REFERENCE_DTYPE={a.reference}']
+  python='/opt/wmd-python/bin/python'
+ cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
    'scope':'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})

@@ -26,3 +26,5 @@ Status: started; no new stage is qualified yet. See CURRENT_STATE.md and the dat
 ## First measured update
 
 `dgx-shadow-01`: three default contexts still have one-level variations (up to35 pixels in the longer20-frame test), while three shadow-disabled contexts have exact stationary/restored RGB and exact physics. This localizes the observed primitive variability to shadow rendering in this configuration. It does not qualify changing the model observation domain. Proceed to kitchen construction and default-profile characterization; preserve both profiles and compare before adopting any change.
+
+`dgx-torch-kernels-01`: Torch2.7.0+cu126 includes sm70 and successfully executed FP32/FP16/BF16 matmul, conv3d and SDPA. BF16 native support is false but emulated support true. These are small cold operation checks, not throughput benchmarks or full-model qualification. Try the declared reference operator path with BF16 first, preserving the original precision choice before considering FP32/FP16 alternatives.
