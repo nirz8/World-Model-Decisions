@@ -6,7 +6,12 @@ p=argparse.ArgumentParser();p.add_argument('--wait-seconds',type=int,default=360
 assert ROOT==Path('/home/nirsassy/SAIL/World-Model-Decisions') and os.getuid()==1006 and 30<=a.wait_seconds<=21600
 import re
 assert re.fullmatch(r'wmd-[a-z0-9-]{1,55}',a.build_id)
-build=json.loads((ROOT/'outputs/builds'/a.build_id/'result.json').read_text());assert build['state']=='succeeded' and build['builder_stopped']
+build_path=ROOT/'outputs/builds'/a.build_id/'result.json'
+build_deadline=time.monotonic()+2100
+while not build_path.exists():
+ if time.monotonic()>=build_deadline:raise TimeoutError('Native image did not finish within the preparation window')
+ time.sleep(30)
+build=json.loads(build_path.read_text());assert build['state']=='succeeded' and build['builder_stopped']
 image='wmd-model:native-cu128';actual=json.loads(subprocess.check_output(['docker','image','inspect',image],text=True))[0]['Id'];assert actual==build['image']
 incoming=ROOT/'outputs/transfers/dgx-minimal-20261104-01/observation';ref=ROOT/'containers/source/cosmos-policy-reference-v3';assert incoming.is_dir() and (ref/'wmd-patches.json').is_file()
 steps=[('parity-operators-01','native','native_operator_parity.py',False),('parity-native-bank-01','native','model_bank_probe.py',True),('parity-reference-bank-01','torch-reference','model_bank_probe.py',True)]
@@ -26,7 +31,7 @@ try:
    free,snapshot=idle();consecutive=consecutive+1 if free else 0
    print(json.dumps({'waiting_for':name,'gpu':snapshot,'idle':free}),flush=True)
    if consecutive<2:time.sleep(30)
-  cmd=[sys.executable,str(ROOT/'scripts/docker_worker.py'),'--job-id',name,'--image',image,'--gpu','0','--timeout','300','--profile',profile,'--program','diagnostics/dgx_limits_2026-11-04/'+program]
+  cmd=[sys.executable,str(ROOT/'scripts/docker_worker.py'),'--job-id',name,'--image',image,'--expected-image-id',actual,'--gpu','0','--timeout','300','--profile',profile,'--program','diagnostics/dgx_limits_2026-11-04/'+program]
   if needs_input:cmd+=['--input',str(incoming)]
   if profile=='torch-reference':cmd+=['--reference-source',str(ref)]
   # docker_worker independently rechecks idle state immediately before creation.

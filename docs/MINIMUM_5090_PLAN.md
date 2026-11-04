@@ -46,3 +46,5 @@ The reference profile has a pinned Docker base, constrained successful dependenc
 ## Bounded idle-window runner
 
 `scripts/run_parity_when_idle.py` is prepared to run exactly the operator check, native two-seed/repeat bank and same-image reference bank, failing closed on the first error. It requires a successfully built native image, waits for two idle snapshots30s apart, and each worker independently rechecks immediately before creation. It waits at most its explicit budget and each GPU stage has a300s timeout. It never enumerates processes/containers for termination; cleanup uses only its own newly created immutable container ID. Preparation is not evidence it has been armed or executed; consult CURRENT_STATE.md/job records.
+
+The worker also monitors compute PID ownership during its own run. If another process appears on the selectedGPU, it yields by stopping only its own immutable containerID; it never signals the discoveredPID. A failed inventory check also fails closed. Comparison stages pin the exact built imageID rather than trusting a mutable tag. The watcher is bounded, is not a reservation, and cannot prevent another user from starting a job.
