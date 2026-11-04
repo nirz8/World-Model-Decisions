@@ -1,0 +1,24 @@
+# DGX-first pipeline goal — 4 November 2026
+
+Latest user instruction: 5090 access will be partial and occasional. Pursue implementation and tests until the DGX's practical limits and the smallest necessary 5090 stage are understood. This supersedes the earlier decision not to investigate a Cosmos port and the completed initial-assessment scope. A goal is active. No policy training, hardware actuation, broad research collection, system privilege changes or interference with others' jobs is implied.
+
+## Required deliverable
+
+For each pipeline stage, record executable implementation, measured correctness, latency/memory, container/source identity and remaining limitations. Separate a missing implementation from a hardware limit. Test a declared compatibility path before assigning a stage to the 5090. If full model execution can run on DGX, compare its semantics/numerics to the official path when a modern-GPU window is available; successful shape checks alone do not qualify a substituted kernel/dtype. State if the remaining minimum 5090 need is validation rather than routine execution.
+
+1. Resolve or characterize primitive rendering under a predeclared setting comparison, then qualify one actual kitchen, camera/action contract and repeated fresh-process replay. Retain strict failures; no outcome-dependent tolerance changes.
+2. Establish a Volta-capable Torch container, directly test FP32/FP16/BF16 arithmetic and SDPA at relevant sizes, then inspect the exact active Cosmos dependency path. Record unsupported native kernels separately from a tested Torch implementation.
+3. Stage verified existing model assets only as needed. Implement any port as explicit patches against pinned source, with independent small mathematical checks, no changed weights and explicit precision/backend identity. Attempt one bounded joint sample and measure peak VRAM/time. Numerical/behavioral parity remains a separate gate.
+4. Implement/test simulator-to-model artifact exchange, candidate replay, scoring/analysis interfaces and a basic legal-input scorer path on DGX. Use an engineering fixture, not a claimed E1 result or trained policy.
+5. Exercise bounded job cleanup and the minimum batch-transfer interface for occasional 5090 use. Measure actual artifact sizes; distinguish fixed-bank inference from online continuation calls.
+
+## Initial predeclarations
+
+- Rendering: compare unchanged default versus disabling only MuJoCo scene shadows. Three fresh contexts per arm, 20 stationary frames, one moved frame and restored repeats. Save maximum/mean pixel changes and state error. This is a localization test, not adoption of a changed observation domain. No dithering change and no relaxed tolerance.
+- Torch: prefer a version-pinned official PyTorch2.7 runtime image, record the registry digest before pulling, and measure actual compiled architectures. Use CUDA12.6 as the explicit Volta-compatible diagnostic profile; this differs from upstream CUDA12.8 and is not itself a Cosmos reproduction.
+- One selected idle GPU initially, two CPU cores for build/import tooling, explicit per-job timeout, exclusive output IDs, RAID-only bulk data. Recheck idleness before every GPU launch. Keep Docker restrictions; use installed Singularity. No automatic all-eight-GPU job.
+- Preserve all failures and do not escalate indefinitely around one boundary: after a diagnosed repair and control, either continue with an explicitly qualified profile or record the practical limitation and test the next independent stage.
+
+The strongest objection is that porting a model can consume time while changing the scientific baseline. Kernel/dtype changes must be visible and independently checked. The reason to investigate now is the user's changed access constraint; the earlier support-table assessment remains evidence, not a measured impossibility.
+
+Status: started; no new stage is qualified yet. See CURRENT_STATE.md and the dated diagnostics for updates.

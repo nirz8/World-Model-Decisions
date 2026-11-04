@@ -1,0 +1,79 @@
+"""Run one bounded, isolated DGX diagnostic with exclusive local GPU selection."""
+import argparse
+import fcntl
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'src'))
+from wmd.assets import sha256_file
+from wmd.jobs import launch,write_once
+
+def main():
+ p=argparse.ArgumentParser(description=__doc__)
+ p.add_argument('--job-id',required=True)
+ p.add_argument('--image',choices=['core','sim','torch'],required=True)
+ p.add_argument('--gpu',type=int)
+ p.add_argument('--timeout',type=int,default=120)
+ p.add_argument('--kitchen',action='store_true')
+ p.add_argument('--models',action='store_true')
+ p.add_argument('program')
+ p.add_argument('arguments',nargs=argparse.REMAINDER)
+ a=p.parse_args()
+ assert ROOT==Path('/raid/users_data/nsassy/World-Model-Decisions') and os.getuid()==1005
+ assert 0<a.timeout<=1800 and re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,63}',a.job_id)
+ program=Path(a.program)
+ assert not program.is_absolute() and '..' not in program.parts and program.parts[0]=='diagnostics'
+ assert (ROOT/program).is_file()
+ for k in ['SINGULARITY_BIND','SINGULARITY_BINDPATH','SINGULARITY_MOUNT']:
+  assert not os.environ.get(k), 'Unexpected inherited bind configuration'
+ os.sched_setaffinity(0,sorted(os.sched_getaffinity(0))[:2])
+ for k,v in [('SINGULARITY_CACHEDIR','cache/singularity'),('SINGULARITY_TMPDIR','tmp')]:os.environ[k]=str(ROOT/v)
+ names={'core':'wmd-core-ec9ae1312cd7','sim':'wmd-sim-f32f0febcb93','torch':'pytorch-2.7.0-cu126'}
+ image=ROOT/'containers/sif'/(names[a.image]+'.sif')
+ identity=json.loads(image.with_suffix('.json').read_text())
+ assert sha256_file(image)==identity['sif_sha256'],'Image integrity failure'
+ lock=None;gpu_before=None
+ if a.gpu is not None:
+  assert 0<=a.gpu<8
+  lock=(ROOT/'tmp'/f'gpu-{a.gpu}.lock').open('a')
+  fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+  gpu_before=subprocess.check_output(['nvidia-smi','-i',str(a.gpu),'--query-gpu=uuid,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True).strip()
+  uuid,used,util=[x.strip() for x in gpu_before.split(',')]
+  apps=subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid','--format=csv,noheader'],text=True)
+  assert int(used)<=512 and int(util)==0 and uuid not in apps,'Selected GPU not idle'
+ out=ROOT/'outputs/dgx_limits_2026-11-04'/a.job_id;out.mkdir(parents=True,exist_ok=False)
+ work=ROOT/'tmp'/a.job_id;work.mkdir()
+ cmd=['singularity','exec','--cleanenv','--containall','--no-home','--no-mount','hostfs,bind-paths,cwd',
+      '--net','--network','none','--pwd','/workspace','--workdir',str(work)]
+ for source,target in [(ROOT/'src','/workspace/src'),(ROOT/'configs','/workspace/configs'),(ROOT/'diagnostics','/workspace/diagnostics')]:
+  cmd+=['--bind',f'{source}:{target}:ro']
+ cmd+=['--bind',f'{out}:/outputs:rw','--env','PYTHONPATH=/workspace/src:/opt/robocasa:/opt/robosuite:/opt/cosmos-policy,OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1,HF_HUB_OFFLINE=1,TRANSFORMERS_OFFLINE=1,WANDB_MODE=disabled']
+ extra=None
+ if a.gpu is not None:
+  cmd+=['--nv','--env',f'CUDA_VISIBLE_DEVICES={a.gpu},MUJOCO_EGL_DEVICE_ID={a.gpu},MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl']
+  if a.image=='sim':
+   libs={Path(line.split('=>',1)[1].strip()).resolve() for line in subprocess.check_output(['/sbin/ldconfig','-p'],text=True).splitlines() if 'libnvidia-gpucomp.so' in line and '=>' in line}
+   assert len(libs)==1
+   lib=libs.pop();extra={'path':str(lib),'sha256':sha256_file(lib)}
+   vendor=Path('/usr/share/glvnd/egl_vendor.d/10_nvidia.json');assert vendor.is_file()
+   cmd+=['--bind',f'{lib}:/opt/wmd-nvidia/{lib.name}:ro','--bind',f'{vendor}:{vendor}:ro',
+         '--env',f'LD_LIBRARY_PATH=/opt/wmd-nvidia:/.singularity.d/libs,__EGL_VENDOR_LIBRARY_FILENAMES={vendor}']
+ if a.kitchen:
+  assets=ROOT/'data/robocasa/prepared/assets';assert assets.is_dir()
+  cmd+=['--bind',f'{assets}:/opt/robocasa/robocasa/models/assets:ro']
+ if a.models:
+  models=ROOT/'models';assert models.is_dir();cmd+=['--bind',f'{models}:/models:ro']
+ cmd+=[str(image),'python','-B','/workspace/'+str(program),*a.arguments]
+ write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,
+   'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
+   'scope':'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})
+ _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
+ print(json.dumps({'job_id':a.job_id,'result':result}))
+ return 0 if result['state']=='succeeded' else 1
+
+if __name__=='__main__':raise SystemExit(main())

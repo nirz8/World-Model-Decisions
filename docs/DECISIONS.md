@@ -1,5 +1,10 @@
 # Project decisions
 
+## 4 November 2026 Reopen model compatibility under DGX-first access constraints
+
+The user clarified that the 5090 is only occasionally and partially available, and explicitly requested goal pursuit to implement/test DGX limits and minimize the 5090 pipeline. Treat the earlier native-support rejection as a source-level warning, not a final hardware boundary. Authorize isolated compatible-runtime construction, explicit upstream patches, bounded inference/kernel/replay tests and artifact exchange while preserving model identity and comparison controls. The key risk is a port that changes predictions or consumes the research budget; record numerics and latency rather than promise equivalence. No policy training or hardware actuation. See [active goal plan](DGX_PIPELINE_GOAL.md).
+
+
 ## 4 November 2026 Qualify DGX as an auxiliary worker; preserve the Cosmos foundation
 
 The user requested suitability investigation, supplied home/data paths, and explicitly allowed direct idle-GPU checks. Create the isolated project on RAID; place runtime images/cache/temp/outputs there, leaving home for configuration. This is a placement choice, not an inferred home prohibition or unlimited quota. Preserve intentional Docker restrictions and use installed Singularity. Existing core/simulator Docker images converted to SIF; 30 CPU tests/isolation checks and simulator imports passed.

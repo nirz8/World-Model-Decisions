@@ -1,5 +1,8 @@
 # Current state
 
+**Latest user instruction, 4 November 2026: active DGX-first pipeline goal.** The 5090 will be available only partially and occasionally. Implement and test DGX limits, including a bounded Cosmos compatibility/port attempt, and establish the minimum necessary 5090 stage and why. This supersedes earlier “no port allocated”, “no autonomous goal”, and “keep 5090 as the default” statements below. Follow [DGX pipeline goal](docs/DGX_PIPELINE_GOAL.md). Use idle GPUs and bounded jobs; preserve shared-machine restrictions and all failed evidence. Model execution/engineering is now in scope; policy training and physical actuation remain outside it.
+
+
 Updated 4 November 2026. **Latest completed work: DGX suitability investigation, including user-authorized short checks on an idle GPU.** The 5090's Docker access is user-verified, but its agreed GPU window remains unresolved. No autonomous goal is active. No policy training, large research sweep or physical robot work is allocated.
 
 ## Foundation and measured checks

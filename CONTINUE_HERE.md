@@ -1,5 +1,8 @@
 # Continue this investigation
 
+**Latest user instruction, 4 November 2026: active DGX-first pipeline goal.** The 5090 will be available only partially and occasionally. Implement and test DGX limits, including a bounded Cosmos compatibility/port attempt, and establish the minimum necessary 5090 stage and why. This supersedes earlier “no port allocated”, “no autonomous goal”, and “keep 5090 as the default” statements below. Follow [DGX pipeline goal](docs/DGX_PIPELINE_GOAL.md). Use idle GPUs and bounded jobs; preserve shared-machine restrictions and all failed evidence. Model execution/engineering is now in scope; policy training and physical actuation remain outside it.
+
+
 Read AGENTS.md, README.md, CURRENT_STATE.md, [DGX assessment](docs/DGX_WORKSTATION_ASSESSMENT.md), [measured DGX evidence](diagnostics/dgx_2026-11-04/README.md), [architecture](docs/ARCHITECTURE.md), [next runtime stage](docs/NEXT_RUNTIME_STAGE.md) and the [experiment program](literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md).
 
 ## Current authorization and completed assessment
