@@ -24,3 +24,8 @@ __pycache__/
 *.tmp
 *.swp
 .DS_Store
+
+# Host-specific container artifacts and caches (including DGX RAID storage)
+/containers/
+/cache/
+/tmp/
