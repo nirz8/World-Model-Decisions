@@ -9,6 +9,7 @@ RUN git apply --check /opt/wmd-patches/0001-defer-unused-training-checkpoints.pa
 ENV UV_PYTHON_INSTALL_DIR=/opt/python
 RUN --mount=type=cache,target=/root/.cache/uv uv sync --frozen --extra cu128 --group robocasa --no-dev --python 3.10.18
 RUN uv pip freeze > /opt/python-freeze.txt
+RUN git apply --check /opt/wmd-patches/0005-defer-simulator-imports.patch && git apply /opt/wmd-patches/0005-defer-simulator-imports.patch
 COPY external/robocasa-cosmos-policy/ /opt/robocasa/
 COPY external/robosuite/ /opt/robosuite/
 COPY src/ /workspace/src/
