@@ -1,0 +1,18 @@
+--- a/cosmos_policy/_src/predict2/text_encoders/text_encoder.py
++++ b/cosmos_policy/_src/predict2/text_encoders/text_encoder.py
+@@ -27,9 +27,14 @@
+     EmbeddingConcatStrategy as EmbeddingConcatStrategy,
+ )
+ from cosmos_policy._src.predict2.models.utils import load_state_dict, load_state_dict_from_folder
+-from cosmos_policy._src.predict2.text_encoders.reason1 import QwenVLBaseModel
+ from cosmos_policy._src.reason1.configs.default.model_config_qwen import QwenModelConfig, QwenVisionConfig
+ from cosmos_policy._src.reason1.tokenizer.processor import build_tokenizer
++
++def QwenVLBaseModel(**kwargs):
++    # Offline RoboCasa inference consumes the pinned T5 embedding cache.
++    from cosmos_policy._src.predict2.text_encoders.reason1 import QwenVLBaseModel as NativeQwen
++    return NativeQwen(**kwargs)
++
+ 
+ NUM_EMBEDDING_PADDING_TOKENS = 512
+ 
