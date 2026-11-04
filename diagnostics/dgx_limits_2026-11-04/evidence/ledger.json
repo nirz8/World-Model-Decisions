@@ -2968,7 +2968,8 @@
     "comparator-known-match.json",
     "parallel-capacity.json",
     "parallel-job-records.json",
-    "idle-window-blocked-audit.json"
+    "idle-window-blocked-audit.json",
+    "sealed-deployment-attempt1.json"
   ],
   "supplement_note": "Later reports have their own timestamps; original collected_at and historical GPU snapshots are unchanged."
 }

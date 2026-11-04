@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-11-04T14:48:40.039661+00:00",
+  "scope": "bounded sealed-model deployment attempt; no GPU workload or scientific collection",
+  "state": "conversion_timed_out",
+  "docker_archive": {
+    "image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+    "archive_size": 3917754368,
+    "archive_sha256": "64a668b3b9e43475e26de3ef6b5629fe00a7aaf453b70738ccb7b44ced85fbb2",
+    "seconds": 40.795922089997475,
+    "gpu_used": false,
+    "cpu_affinity": [
+      0,
+      1
+    ]
+  },
+  "build_provenance": {
+    "stage": "build-reference",
+    "cpu_affinity": [
+      0,
+      1
+    ],
+    "source_commit": "b6ecb22264bd40620fbb446815afa26b1fabe62d",
+    "docker_image": {
+      "image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+      "archive_size": 3917754368,
+      "archive_sha256": "64a668b3b9e43475e26de3ef6b5629fe00a7aaf453b70738ccb7b44ced85fbb2",
+      "seconds": 40.795922089997475,
+      "gpu_used": false,
+      "cpu_affinity": [
+        0,
+        1
+      ]
+    },
+    "scope": "engineering check only; no research collection"
+  },
+  "build_result": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "timed_out",
+    "exit_code": -9,
+    "error": null,
+    "finished_at": "2026-11-04T14:47:50.702789+00:00",
+    "elapsed_seconds": 601.0236461916938
+  },
+  "failure_stage": "mksquashfs compression after layer unpacking",
+  "gpu_used": false,
+  "cpu_import_executed": false,
+  "model_bank_executed": false,
+  "runtime_equivalence_measured": false,
+  "sealed_sif_exists": false,
+  "sealed_identity_exists": false,
+  "stderr_tail": "sha256:f93ce9402408ee87da6329fd9a50ecb421211e833eec301aa83b130cde25dde6\nCopying blob sha256:77591f0ac65452036e00d228b4185a2d200b7e2b4b48663af6eede951c2a2685\nCopying blob sha256:a2d24f27d6b24a2a17fc9b75cba1260b4dde909e34b05ed76e04e360cb6b6f00\nCopying blob sha256:5f794a9885c691bd7cc1c07720baaa4f3a2d26f56e3c6956fe85e2c6c01d04a5\nCopying blob sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\nCopying blob sha256:616206ff984c59bd2ba679eae27fc8c095f1aab6631414f789ff0f0c858d60e2\nCopying blob sha256:9c84443a939900c3ce8ea3b3847b856ea6f7a39289612053e9ab9436564c8107\nCopying blob sha256:6a66ec2f10ae209c72a9da45b0a87438ac50950cefaa03724a3b5b435b3580c8\nCopying blob sha256:b851728f0ecc8a1a8a2fc46ed2d81847562a4facc6ef339fd20e149a605917fb\nCopying blob sha256:f127c6fd367d9cea0f2abe1174e3bd1c447701935c6a777eda8151878b691531\nCopying blob sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\nCopying config sha256:96f49bb659ea51b7d1966f4cdaa4bafbeabac2d785d9676e2b219d2825d00b19\nWriting manifest to image destination\nStoring signatures\n2026/11/04 16:41:20  info unpack layer: sha256:060e488826be09f2e6aff4bb292d879563a905489cb7dcae9840567c07ffb615\n2026/11/04 16:41:21  info unpack layer: sha256:b71b1961efd2d30d0cf55909141aca493120ee5ce99d139a50cd84914791cd41\n2026/11/04 16:41:21  info unpack layer: sha256:a13fd7a65d83030eaa0c22e94e085bee6829b5f5120f6e42c12936241969b7e7\n2026/11/04 16:42:22  info unpack layer: sha256:bd9ddc54bea929a22b334e73e026d4136e5b73f5cc29942896c72e4ece69b13d\n2026/11/04 16:42:22  info unpack layer: sha256:0ae3df9e587e9b533040aba5f50b0c0adf75b4bd0258d72c2ad60b831193d2fb\n2026/11/04 16:42:22  info unpack layer: sha256:4c0404e943513253033e66ec9fd3f011042c48ca12dec06f6fa08178fbb72ccb\n2026/11/04 16:42:22  info unpack layer: sha256:c1fd877d7e091a3597f9eb91b8c99bc027b8199bd22c2058149a2ab3f898865e\n2026/11/04 16:42:35  info unpack layer: sha256:bbede97b7b00fe9fce655123376caa44ece672d26b0dffe3f49e3244dbd5ad5c\n2026/11/04 16:42:36  info unpack layer: sha256:1d726304b8ca5cce925f303da0c5094fdf7514b9dea5e4898d580826e6778527\n2026/11/04 16:42:36  info unpack layer: sha256:9ed83fa9bef6d63e10b53a78d9eae4384f58e7813282ad4262eaa2112f6c87cf\n2026/11/04 16:42:36  info unpack layer: sha256:bd9ddc54bea929a22b334e73e026d4136e5b73f5cc29942896c72e4ece69b13d\n2026/11/04 16:42:36  info unpack layer: sha256:b5a49d79bc3dcdf1e2aaa36fa1b4c2d1ac296b96303bef1c79084d1fcfd7c51f\n2026/11/04 16:42:36  info unpack layer: sha256:8eb27ec599e070485b96c254cf056a84c1ebd15cdc3d381aa7532825bfe4ca27\n2026/11/04 16:42:36  info unpack layer: sha256:0972978ceed86bc44a13eeb888bac424f46aea96405fed0ce6e4a2d8da4eb5d7\n2026/11/04 16:42:36  info unpack layer: sha256:b785c3ebce86a41f02b4066daa233ad195382f5321d89309358a9a4d437799bd\n2026/11/04 16:42:36  info unpack layer: sha256:247e2d03787e284d5a4265185461a242e604db851faa0aca14b192e661bc8a42\n2026/11/04 16:42:36  info unpack layer: sha256:bd9ddc54bea929a22b334e73e026d4136e5b73f5cc29942896c72e4ece69b13d\nINFO:    Creating SIF file...\n",
+  "owned_process_checks": {
+    "953076": {
+      "exists": false,
+      "comm": null
+    },
+    "955185": {
+      "exists": false,
+      "comm": null
+    }
+  },
+  "working_deployment": "Existing pinned base SIF plus read-only reference environment/source; previous BF16 evidence remains intact",
+  "next_bounded_repair": "Predeclare explicit two-worker, faster compression settings for a fresh conversion attempt; preserve this timeout. No runtime parity claim from conversion alone.",
+  "transfer": {
+    "first_attempt": {
+      "state": "timed_out",
+      "timeout_seconds": 300,
+      "partial_archive_bytes": 3179658240,
+      "error": "scp exceeded its explicit transfer time limit; no GPU used"
+    },
+    "resume_started_at": "2026-11-04T14:36:08.062912+00:00",
+    "gpu_used": false,
+    "cpu_affinity": [
+      0,
+      1
+    ],
+    "state": "succeeded",
+    "exit_code": 0,
+    "resume_seconds": 68.90641359500296
+  }
+}

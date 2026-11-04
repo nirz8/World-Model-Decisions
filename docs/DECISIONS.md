@@ -4,6 +4,8 @@
 
 The user asks whether DGX integration can continue while the5090 comparison waits. Yes: the idle-window dependency gates native-baseline validation, not all engineering. Convert the already-built sealed reference image to SIF and compare its CPU imports and bounded BF16 bank against the existing mounted-environment DGX bank, using the same frozen input and195/195/196 seeds. Preserve GPU0's exclusion, failed attempts and strict rendering failures. Do not duplicate the5090 watcher.
 
+Measured continuation: all21 core tests pass. Archive transfer first hit300s, then a bounded resume succeeded and integrity passed. The two-core SIF conversion reached600s during compression; both owned processes stopped, no SIF/identity exists and no CPU/model test ran from the sealed deployment. Preserve [attempt evidence](../diagnostics/dgx_limits_2026-11-04/evidence/sealed-deployment-attempt1.json). This is a packaging limit for the attempted job, not a new model failure. The existing mounted BF16 path remains usable. Strict initial-conditioning and the ordinary16-action coordinator also remain independent integration tasks.
+
 The strongest objection is spending effort on packaging before knowing native parity. This bounded check addresses an explicit remaining deployment gate using an existing image, without another port or throughput sweep. Even exact outputs would qualify only this packaging change on the fixture; native equivalence, scientific collection and policy competence remain separate.
 
 ## 4 November,14:04 UTC: block goal pursuit on external GPU availability

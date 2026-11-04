@@ -39,7 +39,7 @@ The additional lab-amd workstation motivates separate future AMD simulator and R
 
 - `core`: stdlib CPU tests and plan validation; no GPU or model dependencies.
 - `sim`: MuJoCo 3.2.6, pinned RoboCasa/robosuite source, scientific dependencies. GPU access is for EGL rendering. Sources are baked into the image; large kitchen assets are separately provisioned and hashed; `compose.assets.yaml` mounts the assembled tree read-only without rebuilding the simulator image.
-- `model`: upstream Python3.10 / CUDA12.8 / Torch2.7 frozen-lock profile, plus a recorded configuration patch. This image is prepared but not yet built or qualified on the RTX5090. Source adapter inference is unexecuted.
+- `model`: upstream Python3.10 / CUDA12.8 / Torch2.7 frozen-lock profile, with recorded import/checkpoint patches. The native image builds and passes CPU imports on RTX5090; native GPU execution is awaiting an idle window. The separate BF16 Torch reference profile already executes on DGX.
 - A future scorer can use `core` for simple scores or its own image for learned evaluation. It must receive only exported legal evidence. Do not mount the whole private run directory into that worker.
 
 Inference workers have network access disabled, no published ports, read-only root filesystems and bounded writable temporary/output mounts. Runtime model assets are mounted read-only. Provisioning is a separate explicit network operation. No host Docker socket, credentials directory or entire home directory is mounted. One GPU device is selected through `WMD_GPU_DEVICE`; no assumption that eight GPUs' memory pools into one device. Compose device reservations follow [Docker's documented interface](https://docs.docker.com/compose/how-tos/gpu-support/).
@@ -60,9 +60,11 @@ The stdlib kitchen provisioner separates immutable archive/tree identities from 
 
 ## DGX execution backend
 
-Docker-derived Singularity images execute without changing DGX Docker restrictions. The initial core/simulator images and later pinned Torch2.7+CUDA12.6 base are hashed; the active model profile adds a read-only versioned Python environment and explicit patched source. A sealed equivalent Docker recipe has now built locally and is undergoing separate runtime checks. Model, simulator and scorer remain separate workers joined by versioned files.
+Docker-derived Singularity images execute without changing DGX Docker restrictions. The initial core/simulator images and later pinned Torch2.7+CUDA12.6 base are hashed; the active model profile adds a read-only versioned Python environment and explicit patched source. A sealed equivalent Docker recipe builds locally; its first DGX SIF conversion timed out during compression, before runtime checks. The mounted deployment remains the executed working profile. Model, simulator and scorer remain separate workers joined by versioned files.
 
 Full BF16 reference inference works on V100, including the official initialization flags. Independent mathematical operator checks and exact repeated outputs do not establish equivalence to native TE. The minimum5090 stage is currently a native/reference validation comparison, with routine generation onDGX conditional on that result. CPU diagnostic scoring does not establish an implemented learned/task evaluator.
+
+Native parity does not block independent DGX integration. Sealed deployment qualification, strict initial-observation reproducibility and the bounded observe/infer/execute16/reobserve coordinator can proceed separately. The current engineering join executes complete32-action candidates; it does not implement the ordinary repeated16-action policy loop. Keep that loop distinct from full-chunk forecast realization and keep research collection unqualified.
 
 The simulator needs explicit driver-library binding plus read-only XML and offscreen-context cleanup patches. Physics and repaired post-prefix rendering repeat in the fixed kitchen; initial images differ slightly. Keep scientific collection unqualified. GPU0 is excluded after unresolved anomalous telemetry following the FP32 control; GPU1 ran the successful BF16 path normally. Selection conventions are not hardware partitions.
 

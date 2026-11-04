@@ -1,6 +1,8 @@
 # DGX pipeline limits — executed engineering evidence
 
-Latest continuation: native image preparation and CPU imports now pass; one idle-only watcher03 is live. The5090 remains occupied and noGPU stage has run. See `evidence/native-ready-and-watcher.json`, preserved packaging/import failures, and `comparator-known-match.json`. The bank comparator is descriptive; native equivalence remains open.
+Latest independent DGX continuation: sealed-image archive transfer/integrity passed, but the two-core conversion hit600s during compression. Both owned processes stopped; no SIF or new GPU evidence. See `evidence/sealed-deployment-attempt1.json`. Existing mounted BF16 execution remains usable. Native parity waits separately; it does not block all DGX integration.
+
+Native preparation checkpoint: native image preparation and CPU imports now pass; one idle-only watcher03 is live. The5090 remains occupied and noGPU stage has run. See `evidence/native-ready-and-watcher.json`, preserved packaging/import failures, and `comparator-known-match.json`. The bank comparator is descriptive; native equivalence remains open.
 
 4 November 2026. This follows the initial assessment in `../dgx_2026-11-04/`. The new user goal authorizes a bounded compatibility implementation and tests because RTX5090 access is occasional. No policy training or research campaign is represented here.
 

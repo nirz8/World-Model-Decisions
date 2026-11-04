@@ -21,7 +21,7 @@ For each pipeline stage, record executable implementation, measured correctness,
 
 The strongest objection is that porting a model can consume time while changing the scientific baseline. Kernel/dtype changes must be visible and independently checked. The reason to investigate now is the user's changed access constraint; the earlier support-table assessment remains evidence, not a measured impossibility.
 
-Status: started; no new stage is qualified yet. See CURRENT_STATE.md and the dated diagnostics for updates.
+Status: engineering execution is measured in the updates below; native equivalence and research collection remain unqualified. The5090 validation wait does not block independent DGX integration. See CURRENT_STATE.md and the dated diagnostics for current gates.
 
 ## First measured update
 
@@ -64,3 +64,7 @@ Two-worker capacity result: both bounded jobs succeed in66.6–67.1s including w
 ## Native preparation checkpoint, 13:58 UTC
 
 Dependency downloads needed two bounded attempts; preserve both timeouts. The subsequent cached build succeeded. CPU checks then diagnosed an inaccessible Python installation and an unnecessary simulator import. Both repairs are isolated in the native Dockerfile; successful build05 is `wmd-native-parity-20261104-retry04`, image `sha256:20e0478ee2b79d4cd23b5d9b2db9c4bc7505fdf8f542f414a58e15621fa97909`. `native-cpu-import-03` passes. The builder is stopped. Exactly one live watcher (`parity-idle-window-20261104-03`) waits for idle5090; earlier watchers exited. No5090 GPU execution yet. Read `evidence/native-ready-and-watcher.json` for the checked timestamp and live process evidence; this paragraph does not establish later availability.
+
+## Independent DGX deployment continuation,14:48 UTC
+
+The user asks whether integration can continue while native5090 validation waits. Yes: sealed packaging, initial-conditioning reproducibility and the ordinary16-action coordinator remain independent tasks. The first sealed conversion rehashed the transferred pinned Docker archive, unpacked it, then reached its600s bound during final compression. Both owned converter/compressor processes stopped; no SIF or new GPU evidence resulted. Preserve `evidence/sealed-deployment-attempt1.json`. Keep the already-working mounted BF16 profile. A future compression repair needs a new bounded declaration/job ID, followed by actual CPU/model comparisons; do not assign packaging to5090 or infer native parity.
