@@ -15,7 +15,8 @@ build=json.loads(build_path.read_text());assert build['state']=='succeeded' and 
 image='wmd-model:native-cu128';actual=json.loads(subprocess.check_output(['docker','image','inspect',image],text=True,timeout=10))[0]['Id'];assert actual==build['image']
 incoming=ROOT/'outputs/transfers/dgx-minimal-20261104-01/observation';ref=ROOT/'containers/source/cosmos-policy-reference-v3';assert incoming.is_dir() and (ref/'wmd-patches.json').is_file()
 steps=[('parity-operators-01','native','native_operator_parity.py',False),('parity-native-bank-01','native','model_bank_probe.py',True),('parity-reference-bank-01','torch-reference','model_bank_probe.py',True)]
-for name,*_ in steps:assert not (ROOT/'outputs/docker-workers'/name).exists(),'Do not repeat completed/failed comparisons automatically'
+cpu_job='native-cpu-import-02'
+for name in [cpu_job, *(x[0] for x in steps)]:assert not (ROOT/'outputs/docker-workers'/name).exists(),'Do not repeat completed/failed comparisons automatically'
 report={'scope':'one predeclared comparison; no training, rollout or process interference','image_id':actual,'stages':[]}
 output=ROOT/'outputs/parity-window-20261104.json';assert not output.exists();deadline=time.monotonic()+a.wait_seconds
 
@@ -24,6 +25,11 @@ def idle():
  apps=subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid','--format=csv,noheader'],text=True,timeout=10)
  return int(mem)<=512 and int(util)==0 and uuid not in apps,line
 try:
+ # Catch packaging/import defects without exposing an occupied GPU.
+ cpu_cmd=[sys.executable,str(ROOT/'scripts/docker_worker.py'),'--job-id',cpu_job,'--image',image,'--expected-image-id',actual,'--timeout','120','--program','diagnostics/dgx_limits_2026-11-04/import_worker_cpu.py']
+ cpu=subprocess.run(cpu_cmd,cwd=ROOT)
+ report['stages'].append({'job_id':cpu_job,'gpu_used':False,'exit_code':cpu.returncode})
+ if cpu.returncode:raise RuntimeError('CPU import failed; inspect before any GPU stage')
  for name,profile,program,needs_input in steps:
   consecutive=0
   while consecutive<2:

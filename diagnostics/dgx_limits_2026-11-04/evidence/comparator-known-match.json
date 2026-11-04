@@ -1,0 +1,265 @@
+{
+  "scope": "One frozen observation, two seeds and one repeat; descriptive numerical comparison only",
+  "practical_or_behavioral_equivalence_established": false,
+  "banks": {
+    "serial": {
+      "source": "/home/nir-sassy/SAIL/World-Model-Decisions/outputs/bank-comparator-check-01/dgx-model-bank-bf16-01",
+      "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+      "runtime_profile": {
+        "execution_profile": "torch-reference",
+        "precision": "bfloat16",
+        "patch_record": {
+          "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+          "patches": [
+            {
+              "name": "0001-defer-unused-training-checkpoints.patch",
+              "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+            },
+            {
+              "name": "0002-dgx-torch-reference.patch",
+              "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+            },
+            {
+              "name": "0005-defer-simulator-imports.patch",
+              "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+            },
+            {
+              "name": "0006-defer-unused-reason-model.patch",
+              "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+            }
+          ],
+          "scope": "explicit reference source; numerical/native parity unqualified"
+        },
+        "native_parity_qualified": false
+      },
+      "load_seconds": 31.386700296774507,
+      "generation_seconds": [
+        9.724345974624157,
+        9.16227357648313,
+        9.165720278397202
+      ],
+      "peak_allocated_bytes": [
+        9672426496,
+        9673700352,
+        9673700352
+      ],
+      "same_seed_arrays_exact": true,
+      "same_seed_value_exact": true
+    },
+    "concurrent": {
+      "source": "/home/nir-sassy/SAIL/World-Model-Decisions/outputs/bank-comparator-check-01/dgx-parallel-gpu1-01",
+      "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+      "runtime_profile": {
+        "execution_profile": "torch-reference",
+        "precision": "bfloat16",
+        "patch_record": {
+          "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+          "patches": [
+            {
+              "name": "0001-defer-unused-training-checkpoints.patch",
+              "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+            },
+            {
+              "name": "0002-dgx-torch-reference.patch",
+              "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+            },
+            {
+              "name": "0005-defer-simulator-imports.patch",
+              "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+            },
+            {
+              "name": "0006-defer-unused-reason-model.patch",
+              "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+            }
+          ],
+          "scope": "explicit reference source; numerical/native parity unqualified"
+        },
+        "native_parity_qualified": false,
+        "initialization_seed": 195,
+        "deterministic": true,
+        "cudnn_deterministic": true,
+        "cudnn_benchmark": false
+      },
+      "load_seconds": 32.566596522927284,
+      "generation_seconds": [
+        9.803043601103127,
+        9.227338761091232,
+        9.269798767752945
+      ],
+      "peak_allocated_bytes": [
+        9672426496,
+        9673700352,
+        9673700352
+      ],
+      "same_seed_arrays_exact": true,
+      "same_seed_value_exact": true
+    }
+  },
+  "comparisons": {
+    "serial__vs__concurrent": {
+      "samples": [
+        {
+          "index": 0,
+          "seed": 195,
+          "arrays": {
+            "actions": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0,
+              "per_coordinate_max_abs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "per_coordinate_mean_abs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "future_wrist_image": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            },
+            "future_image": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            },
+            "future_image2": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            }
+          },
+          "left_value": 0.1781521737575531,
+          "right_value": 0.1781521737575531,
+          "value_abs_difference": 0.0
+        },
+        {
+          "index": 1,
+          "seed": 195,
+          "arrays": {
+            "actions": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0,
+              "per_coordinate_max_abs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "per_coordinate_mean_abs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "future_wrist_image": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            },
+            "future_image": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            },
+            "future_image2": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            }
+          },
+          "left_value": 0.1781521737575531,
+          "right_value": 0.1781521737575531,
+          "value_abs_difference": 0.0
+        },
+        {
+          "index": 2,
+          "seed": 196,
+          "arrays": {
+            "actions": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0,
+              "per_coordinate_max_abs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "per_coordinate_mean_abs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "future_wrist_image": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            },
+            "future_image": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            },
+            "future_image2": {
+              "exact": true,
+              "max_abs": 0.0,
+              "mean_abs": 0.0,
+              "different_elements": 0
+            }
+          },
+          "left_value": 0.17437228560447693,
+          "right_value": 0.17437228560447693,
+          "value_abs_difference": 0.0
+        }
+      ],
+      "two_seed_value_order_sign": [
+        -1,
+        -1
+      ],
+      "selected_seed": [
+        195,
+        195
+      ]
+    }
+  }
+}
