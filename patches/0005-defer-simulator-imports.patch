@@ -1,0 +1,29 @@
+--- a/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py
++++ b/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py
+@@ -74,10 +74,8 @@
+ import draccus
+ import h5py
+ import numpy as np
+-import robosuite
+ import torch
+ import wandb
+-from robocasa.utils.dataset_registry import MULTI_STAGE_TASK_DATASETS, SINGLE_STAGE_TASK_DATASETS
+ 
+ from cosmos_policy.experiments.robot.cosmos_utils import (
+     ACTION_DIM,
+@@ -242,6 +240,7 @@
+ def validate_config(cfg: PolicyEvalConfig) -> None:
+     """Validate that the evaluation configuration is valid."""
+     # Check that the task name is valid
++    from robocasa.utils.dataset_registry import MULTI_STAGE_TASK_DATASETS, SINGLE_STAGE_TASK_DATASETS
+     all_tasks = {**SINGLE_STAGE_TASK_DATASETS, **MULTI_STAGE_TASK_DATASETS}
+     if cfg.task_name not in all_tasks:
+         raise ValueError(
+@@ -354,6 +353,7 @@
+         layout_and_style_ids=layout_and_style_ids,
+         translucent_robot=False,
+     )
++    import robosuite
+     env = robosuite.make(**env_kwargs)
+     return env, env_kwargs
+ 
