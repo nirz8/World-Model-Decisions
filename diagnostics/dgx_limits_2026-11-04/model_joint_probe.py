@@ -30,6 +30,9 @@ try:
   arrays[name]=value;future_info[name]={'shape':list(value.shape),'original_dtype':original_dtype,'stored_dtype':str(value.dtype),'min':float(value.min()),'max':float(value.max())}
  assert set(future_info)=={'future_wrist_image','future_image','future_image2'}, 'Unexpected decoded camera slots'
  score=float(result['value_prediction']);assert np.isfinite(score) and 0<=score<=1
+ from wmd.candidate_bundle import write_candidate
+ candidate_manifest=write_candidate(out/'candidate-bundle',arrays,manifest['digest'],195,score,model.runtime_profile)
+ report['candidate_manifest']=candidate_manifest
  np.savez_compressed(out/'candidate.npz',**arrays)
  report.update(completed=True,forecast_steps=32,actions_shape=list(arrays['actions'].shape),value_prediction=score,
   future_images=future_info,candidate_bytes=(out/'candidate.npz').stat().st_size,candidate_sha256=sha256_file(out/'candidate.npz'))

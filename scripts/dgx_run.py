@@ -25,6 +25,7 @@ def main():
  p.add_argument('--models',action='store_true')
  p.add_argument('--reference',choices=['float32','float16','bfloat16'])
  p.add_argument('--input-bundle',type=Path)
+ p.add_argument('--candidate-bundle',type=Path)
  p.add_argument('program')
  p.add_argument('arguments',nargs=argparse.REMAINDER)
  a=p.parse_args()
@@ -56,7 +57,7 @@ def main():
       '--net','--network','none','--pwd','/workspace','--workdir',str(work)]
  for source,target in [(ROOT/'src','/workspace/src'),(ROOT/'configs','/workspace/configs'),(ROOT/'diagnostics','/workspace/diagnostics')]:
   cmd+=['--bind',f'{source}:{target}:ro']
- cmd+=['--bind',f'{out}:/outputs:rw','--env','PYTHONPATH=/workspace/src:/opt/robocasa:/opt/robosuite:/opt/cosmos-policy,OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1,HF_HUB_OFFLINE=1,TRANSFORMERS_OFFLINE=1,WANDB_MODE=disabled']
+ cmd+=['--bind',f'{out}:/outputs:rw','--env','PYTHONPATH=/workspace/src:/opt/robocasa:/opt/robosuite:/opt/cosmos-policy,OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1,HF_HUB_OFFLINE=1,TRANSFORMERS_OFFLINE=1,WANDB_MODE=disabled,MPLCONFIGDIR=/tmp/mpl,PYTORCH_KERNEL_CACHE_PATH=/tmp/torch-kernels']
  extra=None
  if a.gpu is not None:
   cmd+=['--nv','--env',f'CUDA_VISIBLE_DEVICES={a.gpu},MUJOCO_EGL_DEVICE_ID={a.gpu},MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl']
@@ -95,6 +96,11 @@ def main():
   assert incoming.is_relative_to(ROOT/'outputs') and incoming.name=='legal-model-input'
   assert {p.name for p in incoming.iterdir()}=={'manifest.json','observation.npz'}
   cmd+=['--bind',f'{incoming}:/inputs:ro']
+ if a.candidate_bundle:
+  candidate=a.candidate_bundle.resolve(strict=True)
+  assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
+  assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
+  cmd+=['--bind',f'{candidate}:/candidate:ro']
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
  write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
