@@ -24,7 +24,7 @@ The reference profile replaces active TE RMSNorm/RoPE and attention with explici
 
 The 5090 was 96% occupied in the latest observed snapshot. Its native-image preparation is a CPU-only job in an owned, bounded BuildKit container; no 5090 GPU job has run. The user now authorizes the prepared comparison when idle. Exactly one remote watcher (`parity-idle-window-20261104-01`) is armed, waiting for successful image preparation then up to6h for an idle window; each of its three comparison stages is bounded 300s. Do not terminate existing work to obtain a window.
 
-`configs/qualification.json` remains unqualified. Full task coverage, candidate opportunity, arbitrary snapshots, learned evaluator fitting, multi-GPU scaling, native-baseline equivalence and real robot use remain untested. These engineering results do not establish the research hypothesis.
+`configs/qualification.json` remains unqualified. Full task coverage, candidate opportunity, arbitrary snapshots, learned evaluator fitting, scaling beyond two workers, native-baseline equivalence and real robot use remain untested. These engineering results do not establish the research hypothesis.
 
 ## Locations
 
