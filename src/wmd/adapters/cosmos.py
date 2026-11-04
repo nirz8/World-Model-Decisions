@@ -6,10 +6,26 @@ from ..ports import COSMOS_ROBOCASA_V1
 class CosmosCandidateModel:
     interface = COSMOS_ROBOCASA_V1
 
-    def __init__(self, asset_root="/models", workspace="/opt/cosmos-policy", lock_path="/workspace/configs/assets.lock.json"):
+    def __init__(self, asset_root="/models", workspace="/opt/cosmos-policy", lock_path="/workspace/configs/assets.lock.json",
+                 execution_profile="native", precision="bfloat16"):
         import os
         import pickle
         import torch
+        import json
+        if execution_profile not in {"native", "torch-reference"}:
+            raise ValueError("Unknown model execution profile")
+        patch_file = Path(workspace) / "wmd-patches.json"
+        patch_record = json.loads(patch_file.read_text()) if patch_file.is_file() else None
+        is_reference = patch_record and any(p["name"] == "0002-dgx-torch-reference.patch" for p in patch_record["patches"])
+        overrides = []
+        if execution_profile == "torch-reference":
+            if not is_reference or precision not in {"bfloat16", "float16", "float32"} or os.environ.get("WMD_REFERENCE_DTYPE") != precision:
+                raise ValueError("Reference source, explicit dtype and environment must agree")
+            overrides = ["model.config.net.atten_backend=torch", f"model.config.precision={precision}"]
+        elif is_reference or precision != "bfloat16":
+            raise ValueError("Native profile cannot silently use reference patches or changed precision")
+        self.runtime_profile = {"execution_profile": execution_profile, "precision": precision,
+                                "patch_record": patch_record, "native_parity_qualified": False}
         from ..assets import verify_model_assets
         verify_model_assets(asset_root, lock_path)
         from cosmos_policy.experiments.robot.robocasa.run_robocasa_eval import PolicyEvalConfig
@@ -34,7 +50,7 @@ class CosmosCandidateModel:
         self.model, self.config = load_model_from_checkpoint(
             experiment_name=self.cfg.config, s3_checkpoint_dir=self.cfg.ckpt_path,
             config_file=self.cfg.config_file, load_ema_to_reg=False,
-            experiment_opts=[f"model.config.tokenizer.vae_pth={paths['tokenizer']}"],
+            experiment_opts=[f"model.config.tokenizer.vae_pth={paths['tokenizer']}", *overrides],
         )
         self.model.eval().to("cuda")
         self.stats = load_dataset_stats(str(paths["stats"]))
@@ -66,4 +82,4 @@ class CosmosCandidateModel:
             raise ValueError(f"Unexpected complete action chunk {actions.shape}")
         # No truncation here. Preserve native future/value slots for qualified decoding later.
         return {"actions": actions, "future_image_predictions": result["future_image_predictions"],
-                "value_prediction": result["value_prediction"], "seed": seed}
+                "value_prediction": result["value_prediction"], "seed": seed, "runtime_profile": self.runtime_profile}
