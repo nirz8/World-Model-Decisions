@@ -1,0 +1,117 @@
+{
+  "checked_date": "2026-11-04",
+  "cosmos_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+  "local_source_readings": [
+    {
+      "path": "pyproject.toml",
+      "line_span_read": [
+        149,
+        190
+      ],
+      "sha256": "30232e4bbac1e9a71019e14c677fcdc7acd13f12c8b280f7ff60248be6ddaa6f",
+      "establishes": "Frozen cu128/cu130 dependency versions"
+    },
+    {
+      "path": "cosmos_policy/experiments/robot/cosmos_utils.py",
+      "line_span_read": [
+        1030,
+        1054
+      ],
+      "sha256": "a95c74f33f519f4c0ce048c3ba2694989d3a7c431bf0f324a274413cde4c0b47",
+      "establishes": "Explicit BF16 proprio, embeddings and conditioning tensors"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/models/text2world_model.py",
+      "line_span_read": [
+        86,
+        101
+      ],
+      "sha256": "d70db982a6220fafd3b3867772f0af0175d470d62f4a114c1e4621349b53dd4c",
+      "establishes": "Inherited model precision default is BF16"
+    },
+    {
+      "path": "cosmos_policy/models/policy_text2world_model.py",
+      "line_span_read": [
+        172,
+        187
+      ],
+      "sha256": "d2d6af812e2241fa0d3d8c68620447bd0f23d236412ada9bad5c849df5b848f5",
+      "establishes": "Policy config inherits base precision config"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/networks/minimal_v4_dit.py",
+      "line_span_read": [
+        425,
+        490
+      ],
+      "sha256": "8d517d7e8ff1ed5cd4777cf6551ad0db89358a72f62bc52b6603d4d05cae8be6",
+      "establishes": "TE RMSNorm remains even with Torch attention selected"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/configs/video2world/defaults/net.py",
+      "line_span_read": [
+        55,
+        84
+      ],
+      "sha256": "fe9c9660eaaa3ba6814e62fa5e3b86f3064d9ceac6882a7e90862d933302f64f",
+      "establishes": "Minimal network default attention backend"
+    },
+    {
+      "path": "cosmos_policy/_src/predict2/networks/a2a_cp.py",
+      "line_span_read": [
+        208,
+        220
+      ],
+      "sha256": "4cd47d70281919b706e32f4732bbd127d0fa6f94e075818eeb2e20936aa439b0",
+      "establishes": "MinimalA2A delegates to common attention frontend"
+    }
+  ],
+  "primary_web_readings": [
+    {
+      "url": "https://raw.githubusercontent.com/NVIDIA/TransformerEngine/v2.2/README.rst",
+      "depth": "version-pinned overview and Highlights; FP16/BF16 optimization support Ampere and later"
+    },
+    {
+      "url": "https://github.com/Dao-AILab/flash-attention/tree/v2.7.3",
+      "depth": "NVIDIA CUDA support subsection; supported architectures and dtypes"
+    },
+    {
+      "url": "https://developer.nvidia.com/cuda/gpus/legacy",
+      "depth": "compute capability table entry for V100 (7.0)"
+    },
+    {
+      "url": "https://dev-discuss.pytorch.org/t/dropping-volta-support-from-cuda-12-8-binaries-for-release-2-11/3290",
+      "depth": "maintainer announcement and complete release-2.11 matrix; do not apply this later cutoff to our pinned Torch2.7 without verification"
+    },
+    {
+      "url": "https://docs.sylabs.io/guides/3.11/user-guide/singularity_and_docker.html",
+      "depth": "Docker archive conversion and native-format/read-only differences"
+    },
+    {
+      "url": "https://docs.sylabs.io/guides/3.11/user-guide/build_env.html",
+      "depth": "cache and temporary-folder placement"
+    },
+    {
+      "url": "https://docs.sylabs.io/guides/3.11/user-guide/bind_paths_and_mounts.html",
+      "depth": "default/user binds, read-only mounts and disabling host binds"
+    },
+    {
+      "url": "https://docs.sylabs.io/guides/3.11/user-guide/networking.html",
+      "depth": "unprivileged none network namespace"
+    },
+    {
+      "url": "https://docs.sylabs.io/guides/3.11/user-guide/gpu.html",
+      "depth": "legacy --nv GPU support and requirements"
+    }
+  ],
+  "source_access_limitations": [
+    "NVIDIA TE archived release-2.2 installation page could not be retrieved; version-tagged official README used instead"
+  ],
+  "inference": "Do not qualify unchanged Cosmos on V100: its pinned optimized stack is outside documented supported architectures. A validated port remains possible in principle but is not a one-flag change.",
+  "not_executed": [
+    "Full Cosmos model import/inference on V100",
+    "Standalone Torch2.7 CUDA12.8 V100 arithmetic",
+    "Precision/backend port",
+    "Learned scorer runtime"
+  ]
+}

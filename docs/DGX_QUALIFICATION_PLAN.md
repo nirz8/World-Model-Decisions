@@ -28,3 +28,7 @@ No GPU reservation is implied by the immediate-idleness check; recheck before ea
 ## Required evidence and follow-up
 
 Keep image/archive/SIF identities, exact commands, versions, output logs and stage status. Save failures and diagnose them before a bounded retry. A successful primitive renderer makes full RoboCasa reconstruction/render qualification the next step, not a completed scientific collector. Any later learned scorer needs its own model, dtype and dependency qualification; use a Volta-supported runtime rather than blindly upgrading to CUDA 13.
+
+## Diagnosed first rendering failure
+
+The first rendering run failed during EGL display initialization. A host/container library diagnostic found that `libnvidia-eglcore.so.580.178.04` loads on the host but fails in the container because `libnvidia-gpucomp.so.580.178.04` is absent. The installed Singularity nvliblist predates that dependency. The bounded retry adds only that host library as a read-only bind under `/opt/wmd-nvidia`, records its hash, and adds that location to the container library search path. No system driver or Singularity configuration is changed. Preserve the failed run and diagnostic; a successful retry will establish only the primitive-render boundary.

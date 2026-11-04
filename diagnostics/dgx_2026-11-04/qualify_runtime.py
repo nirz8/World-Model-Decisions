@@ -107,7 +107,19 @@ Path('/outputs/cpu-check.json').write_text(json.dumps(result,indent=2)+'\\n');pr
                 raise SystemExit("NVIDIA EGL vendor manifest missing")
             provenance["gpu_before"] = query
             provenance["egl_vendor_manifest_sha256"] = sha256_file(vendor)
+            # Driver 580 EGL depends on gpucomp, absent from Singularity 3.11's
+            # installed nvliblist. Bind the host's actual dependency explicitly.
+            cache = subprocess.check_output(["/sbin/ldconfig", "-p"], text=True)
+            extra = {Path(line.split("=>", 1)[1].strip()).resolve()
+                     for line in cache.splitlines()
+                     if "libnvidia-gpucomp.so" in line and "=>" in line}
+            if len(extra) != 1:
+                raise SystemExit("Expected one unambiguous NVIDIA gpucomp library")
+            extra = extra.pop()
+            provenance["nvidia_extra_library"] = {"path": str(extra), "sha256": sha256_file(extra)}
             command += ["--nv", "--bind", f"{vendor}:{vendor}:ro",
+                        "--bind", f"{extra}:/opt/wmd-nvidia/{extra.name}:ro",
+                        "--env", "LD_LIBRARY_PATH=/opt/wmd-nvidia:/.singularity.d/libs",
                         "--env", f"CUDA_VISIBLE_DEVICES={args.gpu},MUJOCO_EGL_DEVICE_ID={args.gpu},MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl,__EGL_VENDOR_LIBRARY_FILENAMES={vendor}",
                         str(image), "python", "-B", "-m", "wmd.cli", "render-probe", "--output", "/outputs/render.json"]
             timeout = 60
