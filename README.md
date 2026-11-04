@@ -23,7 +23,7 @@ Do not build a simulator or world model from scratch. Do not migrate PandaSim ru
 
 ## Integration and qualification
 
-Latest: [non-GPU preparation](docs/PRE_GPU_PREPARATION.md) adds verified inference/kitchen assets, an independent read-only asset mount and bounded host-job tooling. Docker access and an agreed GPU window still gate remote runtime work.
+Latest: [DGX assessment](docs/DGX_WORKSTATION_ASSESSMENT.md) establishes Docker-derived Singularity execution and 30 passing CPU checks. V100 rendering runs, but exact RGB repeatability remains unqualified. Keep 5090 for native Cosmos; its Docker access is verified and its GPU window remains unresolved. Earlier [asset preparation](docs/PRE_GPU_PREPARATION.md) remains valid.
 
 The first code integration is available: separate Docker images for the CPU core, pinned RoboCasa simulator and Cosmos model, with explicit Python ports and versioned semantic contracts. Read the [architecture](docs/ARCHITECTURE.md), [source/asset audit](docs/RUNTIME_SOURCE_AUDIT_2026-11-03.md), and [next runtime stage](docs/NEXT_RUNTIME_STAGE.md). `configs/qualification.json` remains unqualified until model, replay and rendering evidence is recorded.
 

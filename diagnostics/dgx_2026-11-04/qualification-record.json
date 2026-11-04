@@ -1,0 +1,1902 @@
+{
+  "checked_date": "2026-11-04",
+  "scope": "small engineering qualification record; no model inference or research collection",
+  "project": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions",
+  "raw_evidence_local": "outputs/dgx_qualification_2026-11-04/collected-runtime (ignored)",
+  "strict_render_qualified": false,
+  "dithering_explanation_supported": false,
+  "jobs": [
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-build-core-01",
+        "argv": [
+          "nice",
+          "-n",
+          "10",
+          "singularity",
+          "build",
+          "--notest",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-core-ec9ae1312cd7.sif",
+          "docker-archive:/raid/users_data/nsassy/World-Model-Decisions/containers/archives/wmd-core-ec9ae1312cd7.tar"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 300,
+        "created_at": "2026-11-04T10:47:22.260723+00:00",
+        "git_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T10:47:38.992978+00:00",
+        "elapsed_seconds": 16.728367384523153
+      },
+      "artifacts": {
+        "provenance.json": {
+          "stage": "build-core",
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "source_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+          "docker_image": {
+            "tag": "wmd-core:dev",
+            "image_id": "sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3",
+            "repo_digests": [
+              "wmd-core@sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3"
+            ],
+            "archive": "wmd-core-ec9ae1312cd7.tar",
+            "archive_size": 47443456,
+            "archive_sha256": "5b2bc502f3ff66dfb2f3443ea41bf00e61593b8603af04b81ba08400c8908bd0",
+            "scope": "export of existing image; not rebuilt during DGX investigation"
+          },
+          "scope": "engineering check only; no research collection"
+        }
+      }
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-build-sim-01",
+        "argv": [
+          "nice",
+          "-n",
+          "10",
+          "singularity",
+          "build",
+          "--notest",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.sif",
+          "docker-archive:/raid/users_data/nsassy/World-Model-Decisions/containers/archives/wmd-sim-f32f0febcb93.tar"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 300,
+        "created_at": "2026-11-04T10:48:16.483479+00:00",
+        "git_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T10:51:05.360115+00:00",
+        "elapsed_seconds": 168.8732330854982
+      },
+      "artifacts": {
+        "provenance.json": {
+          "stage": "build-sim",
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "source_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+          "docker_image": {
+            "tag": "wmd-sim:dev",
+            "image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "repo_digests": [
+              "wmd-sim@sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56"
+            ],
+            "archive": "wmd-sim-f32f0febcb93.tar",
+            "archive_size": 691441152,
+            "archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "scope": "export of existing image; not rebuilt during DGX investigation"
+          },
+          "scope": "engineering check only; no research collection"
+        }
+      }
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-cpu-01",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--net",
+          "--network",
+          "none",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-cpu-01",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-cpu-01:/outputs:rw",
+          "--env",
+          "OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tests:/workspace/tests:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/diagnostics/candidate_contract:/workspace/diagnostics/candidate_contract:ro",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-core-ec9ae1312cd7.sif",
+          "python",
+          "-B",
+          "-c",
+          "import os,json,socket,subprocess,sys\nfrom pathlib import Path\nassert not Path('/home/nsassy/.ssh').exists(), 'Host SSH directory visible'\nassert not Path('/raid/users_data/nsassy/World-Model-Decisions').exists(), 'Host project mounted implicitly'\nassert os.environ.get('WMD_HOST_ONLY_SENTINEL') is None, 'Host environment leaked'\nassert os.readlink('/proc/self/ns/net') != 'net:[4026531840]', 'Network namespace unchanged'\nassert all(name == 'lo' for _,name in socket.if_nameindex()), 'External network interface visible'\nassert not Path('/dev/nvidia0').exists(), 'GPU device exposed to CPU worker'\nprobe=Path('/workspace/src/.wmd-readonly-probe')\ntry:\n probe.write_text('unexpected write')\nexcept OSError:\n pass\nelse:\n probe.unlink();raise AssertionError('Source mount is writable')\nfor command in [[sys.executable,'-B','-m','unittest','discover','-s','tests','-v'],[sys.executable,'-B','-m','unittest','discover','-s','diagnostics/candidate_contract','-p','test_*.py','-v']]:\n subprocess.run(command,check=True)\nresult={'passed':True,'scope':'30 CPU tests and launch-isolation checks','uid':os.getuid(),'host_home_hidden':True,'implicit_project_mount_absent':True,'source_read_only':True,'host_environment_hidden':True,'network_interfaces':socket.if_nameindex(),'network_namespace':os.readlink('/proc/self/ns/net'),'gpu_device_hidden':True}\nPath('/outputs/cpu-check.json').write_text(json.dumps(result,indent=2)+'\\n');print(json.dumps(result))\n"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 90,
+        "created_at": "2026-11-04T10:48:17.248024+00:00",
+        "git_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T10:48:21.974726+00:00",
+        "elapsed_seconds": 4.7229779455810785
+      },
+      "artifacts": {
+        "cpu-check.json": {
+          "passed": true,
+          "scope": "30 CPU tests and launch-isolation checks",
+          "uid": 1005,
+          "host_home_hidden": true,
+          "implicit_project_mount_absent": true,
+          "source_read_only": true,
+          "host_environment_hidden": true,
+          "network_interfaces": [
+            [
+              1,
+              "lo"
+            ]
+          ],
+          "network_namespace": "net:[4026536240]",
+          "gpu_device_hidden": true
+        },
+        "provenance.json": {
+          "stage": "cpu",
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "source_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+          "docker_image": {
+            "tag": "wmd-core:dev",
+            "image_id": "sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3",
+            "repo_digests": [
+              "wmd-core@sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3"
+            ],
+            "archive": "wmd-core-ec9ae1312cd7.tar",
+            "archive_size": 47443456,
+            "archive_sha256": "5b2bc502f3ff66dfb2f3443ea41bf00e61593b8603af04b81ba08400c8908bd0",
+            "scope": "export of existing image; not rebuilt during DGX investigation"
+          },
+          "scope": "engineering check only; no research collection",
+          "sif": {
+            "sif_sha256": "4693106a4a60e2993885ca1e214b80536c869251931041ab65e64870ce9af00a",
+            "sif_bytes": 46141440,
+            "docker_archive_sha256": "5b2bc502f3ff66dfb2f3443ea41bf00e61593b8603af04b81ba08400c8908bd0",
+            "docker_image_id": "sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3",
+            "build_job": "dgx-build-core-01"
+          }
+        }
+      }
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-imports-01",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--net",
+          "--network",
+          "none",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-imports-01",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-imports-01:/outputs:rw",
+          "--env",
+          "OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.sif",
+          "python",
+          "-B",
+          "-m",
+          "wmd.cli",
+          "sim-import-probe",
+          "--output",
+          "/outputs/sim-import.json"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 120,
+        "created_at": "2026-11-04T10:52:00.413779+00:00",
+        "git_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T10:52:03.543912+00:00",
+        "elapsed_seconds": 3.1263885516673326
+      },
+      "artifacts": {
+        "provenance.json": {
+          "stage": "imports",
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "source_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+          "docker_image": {
+            "tag": "wmd-sim:dev",
+            "image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "repo_digests": [
+              "wmd-sim@sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56"
+            ],
+            "archive": "wmd-sim-f32f0febcb93.tar",
+            "archive_size": 691441152,
+            "archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "scope": "export of existing image; not rebuilt during DGX investigation"
+          },
+          "scope": "engineering check only; no research collection",
+          "sif": {
+            "sif_sha256": "2b48be71cea6fedc5192f45b067cab8384249c90755b9b743ba17bb5913e4b85",
+            "sif_bytes": 674783232,
+            "docker_archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "docker_image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "build_job": "dgx-build-sim-01"
+          }
+        },
+        "sim-import.json": {
+          "schema_version": "wmd.artifact.v1",
+          "kind": "sim-import-probe",
+          "payload": {
+            "passed": true,
+            "scope": "package imports and source controller composition, no environment instantiated",
+            "robosuite": "1.5.1",
+            "robocasa_path": "/opt/robocasa/robocasa/__init__.py",
+            "controller": {
+              "type": "HYBRID_MOBILE_BASE",
+              "body_parts": {
+                "right": {
+                  "type": "OSC_POSE",
+                  "input_max": 1,
+                  "input_min": -1,
+                  "output_max": [
+                    0.05,
+                    0.05,
+                    0.05,
+                    0.5,
+                    0.5,
+                    0.5
+                  ],
+                  "output_min": [
+                    -0.05,
+                    -0.05,
+                    -0.05,
+                    -0.5,
+                    -0.5,
+                    -0.5
+                  ],
+                  "kp": 150,
+                  "damping_ratio": 1,
+                  "impedance_mode": "fixed",
+                  "kp_limits": [
+                    0,
+                    300
+                  ],
+                  "damping_ratio_limits": [
+                    0,
+                    10
+                  ],
+                  "position_limits": null,
+                  "orientation_limits": null,
+                  "uncouple_pos_ori": true,
+                  "control_delta": true,
+                  "interpolation": null,
+                  "ramp_ratio": 0.2,
+                  "gripper": {
+                    "type": "GRIP"
+                  }
+                },
+                "torso": {
+                  "type": "JOINT_POSITION",
+                  "interpolation": "null",
+                  "kp": 2000
+                },
+                "base": {
+                  "type": "JOINT_VELOCITY",
+                  "interpolation": "null"
+                }
+              },
+              "composite_controller_specific_configs": {
+                "body_part_ordering": [
+                  "right",
+                  "right_gripper",
+                  "base",
+                  "torso"
+                ]
+              }
+            },
+            "runtime": {
+              "mujoco": "3.2.6",
+              "numpy": "2.2.6",
+              "numba": "0.63.1",
+              "scipy": "1.15.3"
+            }
+          },
+          "provenance": {
+            "scope": "engineering qualification only"
+          },
+          "digest": "bff01be71f63f8d7a9dd978da6bac71a30f2d212f777d1fc25b4823525029e0e"
+        }
+      }
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-render-01",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--net",
+          "--network",
+          "none",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-render-01",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-01:/outputs:rw",
+          "--env",
+          "OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1",
+          "--nv",
+          "--bind",
+          "/usr/share/glvnd/egl_vendor.d/10_nvidia.json:/usr/share/glvnd/egl_vendor.d/10_nvidia.json:ro",
+          "--env",
+          "CUDA_VISIBLE_DEVICES=0,MUJOCO_EGL_DEVICE_ID=0,MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl,__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.sif",
+          "python",
+          "-B",
+          "-m",
+          "wmd.cli",
+          "render-probe",
+          "--output",
+          "/outputs/render.json"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 60,
+        "created_at": "2026-11-04T10:52:00.792108+00:00",
+        "git_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T10:52:02.164135+00:00",
+        "elapsed_seconds": 1.3685153219848871
+      },
+      "artifacts": {
+        "provenance.json": {
+          "stage": "render",
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "source_commit": "d4a6d2a523639bba795cd2e2cd49c10300473cfe",
+          "docker_image": {
+            "tag": "wmd-sim:dev",
+            "image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "repo_digests": [
+              "wmd-sim@sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56"
+            ],
+            "archive": "wmd-sim-f32f0febcb93.tar",
+            "archive_size": 691441152,
+            "archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "scope": "export of existing image; not rebuilt during DGX investigation"
+          },
+          "scope": "engineering check only; no research collection",
+          "sif": {
+            "sif_sha256": "2b48be71cea6fedc5192f45b067cab8384249c90755b9b743ba17bb5913e4b85",
+            "sif_bytes": 674783232,
+            "docker_archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "docker_image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "build_job": "dgx-build-sim-01"
+          },
+          "gpu_before": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 0, 0",
+          "egl_vendor_manifest_sha256": "9e6f14afaa7523370ad96e6675d3357441ee3985e60405cb3e0ced30b2ddaf76"
+        }
+      },
+      "failure_stderr_excerpt": "  File \"/usr/local/lib/python3.10/site-packages/mujoco/egl/__init__.py\", line 138, in __del__\n    self.free()\n  File \"/usr/local/lib/python3.10/site-packages/mujoco/egl/__init__.py\", line 128, in free\n    if self._context:\nAttributeError: 'GLContext' object has no attribute '_context'\nException ignored in: <function Renderer.__del__ at 0x7f1e46cf2200>\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.10/site-packages/mujoco/renderer.py\", line 335, in __del__\n    self.close()\n  File \"/usr/local/lib/python3.10/site-packages/mujoco/renderer.py\", line 323, in close\n    if self._mjr_context:\nAttributeError: 'Renderer' object has no attribute '_mjr_context'"
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-render-02",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--net",
+          "--network",
+          "none",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-render-02",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-02:/outputs:rw",
+          "--env",
+          "OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1",
+          "--nv",
+          "--bind",
+          "/usr/share/glvnd/egl_vendor.d/10_nvidia.json:/usr/share/glvnd/egl_vendor.d/10_nvidia.json:ro",
+          "--bind",
+          "/usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.178.04:/opt/wmd-nvidia/libnvidia-gpucomp.so.580.178.04:ro",
+          "--env",
+          "LD_LIBRARY_PATH=/opt/wmd-nvidia:/.singularity.d/libs",
+          "--env",
+          "CUDA_VISIBLE_DEVICES=0,MUJOCO_EGL_DEVICE_ID=0,MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl,__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.sif",
+          "python",
+          "-B",
+          "-m",
+          "wmd.cli",
+          "render-probe",
+          "--output",
+          "/outputs/render.json"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 60,
+        "created_at": "2026-11-04T10:56:19.488610+00:00",
+        "git_commit": "135f3722cbf791546f37fc2d140bac83fca3e7e4",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T10:56:20.809161+00:00",
+        "elapsed_seconds": 1.316544072702527
+      },
+      "artifacts": {
+        "provenance.json": {
+          "stage": "render",
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "source_commit": "135f3722cbf791546f37fc2d140bac83fca3e7e4",
+          "docker_image": {
+            "tag": "wmd-sim:dev",
+            "image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "repo_digests": [
+              "wmd-sim@sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56"
+            ],
+            "archive": "wmd-sim-f32f0febcb93.tar",
+            "archive_size": 691441152,
+            "archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "scope": "export of existing image; not rebuilt during DGX investigation"
+          },
+          "scope": "engineering check only; no research collection",
+          "sif": {
+            "sif_sha256": "2b48be71cea6fedc5192f45b067cab8384249c90755b9b743ba17bb5913e4b85",
+            "sif_bytes": 674783232,
+            "docker_archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+            "docker_image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+            "build_job": "dgx-build-sim-01"
+          },
+          "gpu_before": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 0, 0",
+          "egl_vendor_manifest_sha256": "9e6f14afaa7523370ad96e6675d3357441ee3985e60405cb3e0ced30b2ddaf76",
+          "nvidia_extra_library": {
+            "path": "/usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.178.04",
+            "sha256": "0334f98aef57fb9f0fc16a404f01a09f4f1a644daa0a769cc4b2162372b9d12a"
+          }
+        }
+      },
+      "failure_stderr_excerpt": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.10/runpy.py\", line 196, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"/usr/local/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/workspace/src/wmd/cli.py\", line 25, in <module>\n    main()\n  File \"/workspace/src/wmd/cli.py\", line 18, in main\n    result = getattr(probes, args.command.replace(\"-\", \"_\"))()\n  File \"/workspace/src/wmd/probes.py\", line 83, in render_probe\n    raise RuntimeError(\"Known-scene restored image mismatch\")\nRuntimeError: Known-scene restored image mismatch"
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-render-dither-01",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--net",
+          "--network",
+          "none",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-render-dither-01",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-dither-01:/outputs:rw",
+          "--env",
+          "OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1",
+          "--nv",
+          "--bind",
+          "/usr/share/glvnd/egl_vendor.d/10_nvidia.json:/usr/share/glvnd/egl_vendor.d/10_nvidia.json:ro",
+          "--bind",
+          "/usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.178.04:/opt/wmd-nvidia/libnvidia-gpucomp.so.580.178.04:ro",
+          "--env",
+          "LD_LIBRARY_PATH=/opt/wmd-nvidia:/.singularity.d/libs",
+          "--env",
+          "CUDA_VISIBLE_DEVICES=0,MUJOCO_EGL_DEVICE_ID=0,MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl,__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/diagnostics/dgx_2026-11-04:/opt/wmd-diagnostics:ro",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.sif",
+          "python",
+          "-B",
+          "/opt/wmd-diagnostics/render_stability.py",
+          "--disable-dither"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 60,
+        "created_at": "2026-11-04T11:06:10.022658+00:00",
+        "git_commit": "2a7acba8cfa0374ed581086ba7691237826daa4f",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T11:06:11.444580+00:00",
+        "elapsed_seconds": 1.4170280424878001
+      },
+      "artifacts": {
+        "provenance.json": {
+          "source_commit": "2a7acba8cfa0374ed581086ba7691237826daa4f",
+          "gpu_before": "GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 0, 0",
+          "base_launch": "dgx-render-02",
+          "intervention": "GL_DITHER disabled before first frame; no tolerance changes",
+          "scope": "diagnostic only"
+        },
+        "render-stability.json": {
+          "scope": "diagnostic only; original strict render probe failed; no tolerance changed",
+          "mujoco": "3.2.6",
+          "disable_dither_requested": true,
+          "reports": [
+            {
+              "repeat": 0,
+              "vendor": "NVIDIA Corporation",
+              "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+              "dither_enabled": false,
+              "state_max_abs_error": 0.0,
+              "first_vs_stationary": {
+                "exact": true,
+                "maximum": 0,
+                "mean_absolute": 0.0,
+                "changed_pixels": 0,
+                "changed_channels": 0,
+                "bbox_yx": null
+              },
+              "stationary_vs_stationary_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "first_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "restored_vs_restored_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_moved": {
+                "exact": false,
+                "maximum": 229,
+                "mean_absolute": 5.021931966145833,
+                "changed_pixels": 1667,
+                "changed_channels": 4997,
+                "bbox_yx": [
+                  [
+                    32,
+                    40
+                  ],
+                  [
+                    70,
+                    111
+                  ]
+                ]
+              },
+              "frame_hashes": {
+                "first": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary_again": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "moved": "64876fce2f16c74707a5bd03753ea0ec5309c21821c0353497785c2318d02c1a",
+                "restored": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "restored_again": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c"
+              }
+            },
+            {
+              "repeat": 1,
+              "vendor": "NVIDIA Corporation",
+              "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+              "dither_enabled": false,
+              "state_max_abs_error": 0.0,
+              "first_vs_stationary": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0001220703125,
+                "changed_pixels": 2,
+                "changed_channels": 6,
+                "bbox_yx": [
+                  [
+                    45,
+                    29
+                  ],
+                  [
+                    45,
+                    30
+                  ]
+                ]
+              },
+              "stationary_vs_stationary_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "first_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.000732421875,
+                "changed_pixels": 12,
+                "changed_channels": 36,
+                "bbox_yx": [
+                  [
+                    32,
+                    40
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "restored_vs_restored_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.000732421875,
+                "changed_pixels": 12,
+                "changed_channels": 36,
+                "bbox_yx": [
+                  [
+                    32,
+                    40
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_moved": {
+                "exact": false,
+                "maximum": 229,
+                "mean_absolute": 5.021809895833333,
+                "changed_pixels": 1665,
+                "changed_channels": 4991,
+                "bbox_yx": [
+                  [
+                    33,
+                    29
+                  ],
+                  [
+                    70,
+                    111
+                  ]
+                ]
+              },
+              "frame_hashes": {
+                "first": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary": "c680a243fd68b268c395f98ed33dba305feb5dc852717953b3b2fd36e494e622",
+                "stationary_again": "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+                "moved": "02dd0bf71ad964d921795c1351896d2f1a2a2f04746ab0c68f07b0fe6bf2e2db",
+                "restored": "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+                "restored_again": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c"
+              }
+            },
+            {
+              "repeat": 2,
+              "vendor": "NVIDIA Corporation",
+              "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+              "dither_enabled": false,
+              "state_max_abs_error": 0.0,
+              "first_vs_stationary": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.000732421875,
+                "changed_pixels": 12,
+                "changed_channels": 36,
+                "bbox_yx": [
+                  [
+                    32,
+                    40
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_stationary_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0001220703125,
+                "changed_pixels": 2,
+                "changed_channels": 6,
+                "bbox_yx": [
+                  [
+                    45,
+                    29
+                  ],
+                  [
+                    45,
+                    30
+                  ]
+                ]
+              },
+              "first_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0001220703125,
+                "changed_pixels": 2,
+                "changed_channels": 6,
+                "bbox_yx": [
+                  [
+                    45,
+                    29
+                  ],
+                  [
+                    45,
+                    30
+                  ]
+                ]
+              },
+              "restored_vs_restored_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00054931640625,
+                "changed_pixels": 9,
+                "changed_channels": 27,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    45,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_moved": {
+                "exact": false,
+                "maximum": 229,
+                "mean_absolute": 5.021321614583333,
+                "changed_pixels": 1657,
+                "changed_channels": 4967,
+                "bbox_yx": [
+                  [
+                    33,
+                    29
+                  ],
+                  [
+                    70,
+                    111
+                  ]
+                ]
+              },
+              "frame_hashes": {
+                "first": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary": "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+                "stationary_again": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "moved": "881b4d575a672b36643e90962d1123e6275ab9b70953bcdd594d84d44c65a526",
+                "restored": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "restored_again": "9d895598352949ea1dbdef9fc42e092b463fb8b1c31208a7d6d3238c8479f7e6"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "dgx-render-stability-01",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--net",
+          "--network",
+          "none",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-render-stability-01",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-stability-01:/outputs:rw",
+          "--env",
+          "OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1",
+          "--nv",
+          "--bind",
+          "/usr/share/glvnd/egl_vendor.d/10_nvidia.json:/usr/share/glvnd/egl_vendor.d/10_nvidia.json:ro",
+          "--bind",
+          "/usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.178.04:/opt/wmd-nvidia/libnvidia-gpucomp.so.580.178.04:ro",
+          "--env",
+          "LD_LIBRARY_PATH=/opt/wmd-nvidia:/.singularity.d/libs",
+          "--env",
+          "CUDA_VISIBLE_DEVICES=0,MUJOCO_EGL_DEVICE_ID=0,MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl,__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/diagnostics/dgx_2026-11-04:/opt/wmd-diagnostics:ro",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.sif",
+          "python",
+          "-B",
+          "/opt/wmd-diagnostics/render_stability.py"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 60,
+        "created_at": "2026-11-04T10:59:28.119922+00:00",
+        "git_commit": "449faba31263a896737a2593dc7a7f632c34c21c",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T10:59:29.492905+00:00",
+        "elapsed_seconds": 1.366872951388359
+      },
+      "artifacts": {
+        "render-stability.json": {
+          "scope": "diagnostic only; original strict render probe failed; no tolerance changed",
+          "mujoco": "3.2.6",
+          "reports": [
+            {
+              "repeat": 0,
+              "vendor": "NVIDIA Corporation",
+              "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+              "state_max_abs_error": 0.0,
+              "first_vs_stationary": {
+                "exact": true,
+                "maximum": 0,
+                "mean_absolute": 0.0,
+                "changed_pixels": 0,
+                "changed_channels": 0,
+                "bbox_yx": null
+              },
+              "stationary_vs_stationary_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "first_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "restored_vs_restored_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0001220703125,
+                "changed_pixels": 2,
+                "changed_channels": 6,
+                "bbox_yx": [
+                  [
+                    45,
+                    29
+                  ],
+                  [
+                    45,
+                    30
+                  ]
+                ]
+              },
+              "stationary_vs_moved": {
+                "exact": false,
+                "maximum": 229,
+                "mean_absolute": 5.021931966145833,
+                "changed_pixels": 1667,
+                "changed_channels": 4997,
+                "bbox_yx": [
+                  [
+                    32,
+                    40
+                  ],
+                  [
+                    70,
+                    111
+                  ]
+                ]
+              },
+              "frame_hashes": {
+                "first": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary_again": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "moved": "64876fce2f16c74707a5bd03753ea0ec5309c21821c0353497785c2318d02c1a",
+                "restored": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "restored_again": "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f"
+              }
+            },
+            {
+              "repeat": 1,
+              "vendor": "NVIDIA Corporation",
+              "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+              "state_max_abs_error": 0.0,
+              "first_vs_stationary": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00042724609375,
+                "changed_pixels": 7,
+                "changed_channels": 21,
+                "bbox_yx": [
+                  [
+                    40,
+                    29
+                  ],
+                  [
+                    47,
+                    43
+                  ]
+                ]
+              },
+              "stationary_vs_stationary_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00042724609375,
+                "changed_pixels": 7,
+                "changed_channels": 21,
+                "bbox_yx": [
+                  [
+                    32,
+                    44
+                  ],
+                  [
+                    39,
+                    47
+                  ]
+                ]
+              },
+              "first_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00042724609375,
+                "changed_pixels": 7,
+                "changed_channels": 21,
+                "bbox_yx": [
+                  [
+                    32,
+                    44
+                  ],
+                  [
+                    39,
+                    47
+                  ]
+                ]
+              },
+              "restored_vs_restored_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0001220703125,
+                "changed_pixels": 2,
+                "changed_channels": 6,
+                "bbox_yx": [
+                  [
+                    45,
+                    29
+                  ],
+                  [
+                    45,
+                    30
+                  ]
+                ]
+              },
+              "stationary_vs_moved": {
+                "exact": false,
+                "maximum": 229,
+                "mean_absolute": 5.021748860677083,
+                "changed_pixels": 1664,
+                "changed_channels": 4988,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    70,
+                    111
+                  ]
+                ]
+              },
+              "frame_hashes": {
+                "first": "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+                "stationary": "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+                "stationary_again": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "moved": "64876fce2f16c74707a5bd03753ea0ec5309c21821c0353497785c2318d02c1a",
+                "restored": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+                "restored_again": "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f"
+              }
+            },
+            {
+              "repeat": 2,
+              "vendor": "NVIDIA Corporation",
+              "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+              "state_max_abs_error": 0.0,
+              "first_vs_stationary": {
+                "exact": true,
+                "maximum": 0,
+                "mean_absolute": 0.0,
+                "changed_pixels": 0,
+                "changed_channels": 0,
+                "bbox_yx": null
+              },
+              "stationary_vs_stationary_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.0008544921875,
+                "changed_pixels": 14,
+                "changed_channels": 42,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ]
+              },
+              "first_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00042724609375,
+                "changed_pixels": 7,
+                "changed_channels": 21,
+                "bbox_yx": [
+                  [
+                    40,
+                    29
+                  ],
+                  [
+                    47,
+                    43
+                  ]
+                ]
+              },
+              "stationary_vs_restored": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00042724609375,
+                "changed_pixels": 7,
+                "changed_channels": 21,
+                "bbox_yx": [
+                  [
+                    40,
+                    29
+                  ],
+                  [
+                    47,
+                    43
+                  ]
+                ]
+              },
+              "restored_vs_restored_again": {
+                "exact": false,
+                "maximum": 1,
+                "mean_absolute": 0.00054931640625,
+                "changed_pixels": 9,
+                "changed_channels": 27,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    45,
+                    47
+                  ]
+                ]
+              },
+              "stationary_vs_moved": {
+                "exact": false,
+                "maximum": 229,
+                "mean_absolute": 5.022054036458333,
+                "changed_pixels": 1669,
+                "changed_channels": 5003,
+                "bbox_yx": [
+                  [
+                    32,
+                    29
+                  ],
+                  [
+                    70,
+                    111
+                  ]
+                ]
+              },
+              "frame_hashes": {
+                "first": "c680a243fd68b268c395f98ed33dba305feb5dc852717953b3b2fd36e494e622",
+                "stationary": "c680a243fd68b268c395f98ed33dba305feb5dc852717953b3b2fd36e494e622",
+                "stationary_again": "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+                "moved": "64876fce2f16c74707a5bd03753ea0ec5309c21821c0353497785c2318d02c1a",
+                "restored": "9d895598352949ea1dbdef9fc42e092b463fb8b1c31208a7d6d3238c8479f7e6",
+                "restored_again": "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "images": {
+    "wmd-core-ec9ae1312cd7.json": {
+      "sif_sha256": "4693106a4a60e2993885ca1e214b80536c869251931041ab65e64870ce9af00a",
+      "sif_bytes": 46141440,
+      "docker_archive_sha256": "5b2bc502f3ff66dfb2f3443ea41bf00e61593b8603af04b81ba08400c8908bd0",
+      "docker_image_id": "sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3",
+      "build_job": "dgx-build-core-01"
+    },
+    "wmd-sim-f32f0febcb93.json": {
+      "sif_sha256": "2b48be71cea6fedc5192f45b067cab8384249c90755b9b743ba17bb5913e4b85",
+      "sif_bytes": 674783232,
+      "docker_archive_sha256": "14dd891a82d9b247aa42c76816d874974262e5e6b6117cafed7f2ec53af9cad7",
+      "docker_image_id": "sha256:f32f0febcb93a50adfd7f742677b42d17d91cdb38375efea0bf077987a3a7a56",
+      "build_job": "dgx-build-sim-01"
+    }
+  },
+  "storage_bootstrap": {
+    "project": "/raid/users_data/nsassy/World-Model-Decisions",
+    "source_commit": "00d62e8d0f6778d54777f9686fb8c390ca43ff71",
+    "write_fsync_read_unlink_passed": true,
+    "bulk_storage": "RAID",
+    "home_configuration_preserved": true
+  },
+  "final_snapshot": [
+    {
+      "argv": [
+        "date",
+        "-u",
+        "+%Y-%m-%dT%H:%M:%SZ"
+      ],
+      "returncode": 0,
+      "stdout": "2026-11-04T11:06:51Z\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "df",
+        "-B1",
+        "/home/nsassy",
+        "/raid/users_data/nsassy"
+      ],
+      "returncode": 0,
+      "stdout": "Filesystem         1B-blocks          Used     Available Use% Mounted on\n/dev/sda2       470353559552  244280598528  202105135104  55% /\n/dev/sdb1      7617556590592 3950956240896 3282620264448  55% /raid\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "findmnt",
+        "-T",
+        "/home/nsassy"
+      ],
+      "returncode": 0,
+      "stdout": "TARGET SOURCE    FSTYPE OPTIONS\n/      /dev/sda2 ext4   rw,relatime,errors=remount-ro,stripe=64\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "findmnt",
+        "-T",
+        "/raid/users_data/nsassy"
+      ],
+      "returncode": 0,
+      "stdout": "TARGET SOURCE    FSTYPE OPTIONS\n/raid  /dev/sdb1 ext4   rw,relatime,discard,stripe=256\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "quota",
+        "-s"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "du",
+        "-s",
+        "-B1",
+        "/raid/users_data/nsassy/World-Model-Decisions"
+      ],
+      "returncode": 0,
+      "stdout": "2177114112\t/raid/users_data/nsassy/World-Model-Decisions\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi",
+        "--query-gpu=index,name,memory.total,memory.used,utilization.gpu",
+        "--format=csv"
+      ],
+      "returncode": 0,
+      "stdout": "index, name, memory.total [MiB], memory.used [MiB], utilization.gpu [%]\n0, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n1, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n2, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n3, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n4, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n5, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n6, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n7, Tesla V100-SXM2-32GB, 32768 MiB, 0 MiB, 0 %\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi",
+        "--query-compute-apps=gpu_uuid,pid",
+        "--format=csv"
+      ],
+      "returncode": 0,
+      "stdout": "gpu_uuid, pid\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-C",
+        "/raid/users_data/nsassy/World-Model-Decisions",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "2a7acba8cfa0374ed581086ba7691237826daa4f\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-C",
+        "/raid/users_data/nsassy/World-Model-Decisions",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "raw_evidence_manifest": [
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-core-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-core-01/job.json",
+      "bytes": 671,
+      "sha256": "63ea13cd91e3180b68d5e641c64cdf17e2ea9484e5de38364156b827c428b1f4"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-core-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-core-01/result.json",
+      "bytes": 197,
+      "sha256": "ba4f196e4579b7fa8603d5c063c7b6a97be8f7c3da4922bcd3a70ab4995945b6"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-core-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-core-01/worker.json",
+      "bytes": 72,
+      "sha256": "a338e998cd854270ac3f05dedeb303108714c820503312ea9396646111f81bd6"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-core-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-core-01/stderr.log",
+      "bytes": 2118,
+      "sha256": "b8b4e27da6864e57c1a18f3acd3bd7aa4e52e13b4e77c0673082ab6681287758"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-core-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-core-01/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-build-core-01/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-build-core-01/provenance.json",
+      "bytes": 693,
+      "sha256": "ac51e4718e8115b0fa2fcff8ce611aa595a70d12d9e64a9f9ba68a6653eb394b"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-cpu-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-cpu-01/job.json",
+      "bytes": 2825,
+      "sha256": "11ce4f9981f468a6cbcdbf0164714df2e9274da29b8e2a950a3c7c5598d59d04"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-cpu-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-cpu-01/result.json",
+      "bytes": 197,
+      "sha256": "b3f1a26a608972520f4d4e29b4e49e2a7af7fa759defdac81d71005ef50f0f6d"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-cpu-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-cpu-01/worker.json",
+      "bytes": 72,
+      "sha256": "ef673961efa05adc3dde5ab9dbfa6c81fdc66bcdcb657fccdc2144044d073562"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-cpu-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-cpu-01/stderr.log",
+      "bytes": 2548,
+      "sha256": "e231ed8689ca47547ff95d91af3617d0765e1cdef2ced49df41c57f7b4eb068f"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-cpu-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-cpu-01/stdout.log",
+      "bytes": 310,
+      "sha256": "00b4862037bdc841a428c091aa901141b8a9db23ba82e329ee4b939557de3a84"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-cpu-01/cpu-check.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-cpu-01/cpu-check.json",
+      "bytes": 358,
+      "sha256": "39bfcd2b3a9898f7f69f415a6a1c3834f5ca5979179774eff74a7583ed574042"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-cpu-01/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-cpu-01/provenance.json",
+      "bytes": 1047,
+      "sha256": "62b2a5a66d25eabc804c33793a5fece252ec49753969b95be8a7cb17be4be4df"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-sim-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-sim-01/job.json",
+      "bytes": 668,
+      "sha256": "ef3dce887c98f49a5c110c8917b156ac4a06e274080ad5ba2e9c910d572c4859"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-sim-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-sim-01/result.json",
+      "bytes": 196,
+      "sha256": "46840d76fdeeee17ab2cf6e2d240ea91d8ab8c9dc1bbdcc731e26c413de265f9"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-sim-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-sim-01/worker.json",
+      "bytes": 72,
+      "sha256": "bed280a512489e64e630af91ed14db4a7a9e0e36ff89e2549818c5a8006c3481"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-sim-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-sim-01/stderr.log",
+      "bytes": 2708,
+      "sha256": "b270007028b47cb08b181ff708b25c59b84faa8f823076f76b846d043deed3ae"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-build-sim-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-build-sim-01/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-build-sim-01/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-build-sim-01/provenance.json",
+      "bytes": 690,
+      "sha256": "fbb1d18e5b72a668fd903b7db0325b4dadc0b9a0c9d95b9a218fffd43037b3c8"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-imports-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-imports-01/job.json",
+      "bytes": 1214,
+      "sha256": "88fcec6391f28a1e9cfb68ace41d9730df05c23dbe6d8f301ea7f92726e69d00"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-imports-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-imports-01/result.json",
+      "bytes": 197,
+      "sha256": "761e76f477adb8d3d2bf4f8c08693e3d52311ad5bda9b51798ef9bb75eaca366"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-imports-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-imports-01/worker.json",
+      "bytes": 72,
+      "sha256": "0b0b0eecfb3cfdf20437da4bef80361c148a51292d8590d25ffe78c7af96718b"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-imports-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-imports-01/stderr.log",
+      "bytes": 1147,
+      "sha256": "f79885f054b13dc8982d009a34926c6d7bd80d1160557bc3067969e06590d35f"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-imports-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-imports-01/stdout.log",
+      "bytes": 1658,
+      "sha256": "601b5b5a94f7963ac5d289d6a9a3d34ea7e0de37299dc630f88474b23a04b598"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-imports-01/sim-import.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-imports-01/sim-import.json",
+      "bytes": 1964,
+      "sha256": "e374922d7796ce5683c612b2df2f19a39d7888ade9aafb275ecb667c73595338"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-imports-01/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-imports-01/provenance.json",
+      "bytes": 1049,
+      "sha256": "a75ef9d657b959ab4efdeaca64de51e5e6c33b8b7d149c810e6124f45ece13f5"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-01/job.json",
+      "bytes": 1506,
+      "sha256": "87fe3eba0c4236ce75f1f35ce66ffe681b648d9c6b24e0908187f9f955948da9"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-01/result.json",
+      "bytes": 194,
+      "sha256": "e357482cff7b06a8bf3f850d0773de68ba8f09b166038b5c57b70830781a7c1b"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-01/worker.json",
+      "bytes": 72,
+      "sha256": "68259d8f1116db3df37e7339b654b7d22bf09630d2c2ed31309dfe4484991f9a"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-01/stderr.log",
+      "bytes": 1805,
+      "sha256": "223b485d357adbcee59471af43ddef9eced06035f4025f5f4ec2c6e6768bb7ad"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-01/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-01/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-render-01/provenance.json",
+      "bytes": 1217,
+      "sha256": "f4d6fcb397b895a65ae45e8972b59b9d99b57e2347e7df0b20d4ab6d51dde4cc"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-02/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-02/job.json",
+      "bytes": 1709,
+      "sha256": "e74e7226e23ba9a8cbe0ccfad22c4bfbf39748422b09b96bc419d28ce2ab228b"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-02/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-02/result.json",
+      "bytes": 193,
+      "sha256": "01450ca0b72627a7f084da1d09f0bf6b18936be65fe23fca0f67fdb1edfca9cb"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-02/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-02/worker.json",
+      "bytes": 72,
+      "sha256": "7f9a04793525944c21c35eac171847832a44ef5028f4c0547b918ddc66dfc716"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-02/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-02/stderr.log",
+      "bytes": 615,
+      "sha256": "8b9b461451209cf32830293837cb6b24c4b7f4c534ec25bec90b642b1873967e"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-02/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-02/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-02/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-render-02/provenance.json",
+      "bytes": 1404,
+      "sha256": "9a9c340e09157404bdcfbeb7b57cc172cfee20ca516458b1d639febfeb7b0e0b"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-stability-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-stability-01/job.json",
+      "bytes": 1816,
+      "sha256": "da83e8ee4ca3ee99fe73f722ecb0834b509ff497e5a462e2aac6f344d15af63f"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-stability-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-stability-01/result.json",
+      "bytes": 196,
+      "sha256": "210b1c34c528dbdafda5caed08b9cb937904e9bbaa03ae3d85f0ff6025065bfe"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-stability-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-stability-01/worker.json",
+      "bytes": 72,
+      "sha256": "dc40c969175303531ca1df6f4cfe72bf1a7bb693b8aa6500edeb7894efe06c1e"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-stability-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-stability-01/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-stability-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-stability-01/stdout.log",
+      "bytes": 5049,
+      "sha256": "9e3f35ef0b40cbdb9b1c69ea30581346ef8fc4dcad22edbabe987720d8a41b35"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-stability-01/render-stability.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-render-stability-01/render-stability.json",
+      "bytes": 8097,
+      "sha256": "d4aed3b04ccca5ae76f3fb9b787b942ae0cee1b81416fb33def24fb97a7142b2"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-dither-01/job.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-dither-01/job.json",
+      "bytes": 1831,
+      "sha256": "7e8c7bdb59ca90552c365e0b19a8354d746861b0fb0a1e43d1457d2c3995b8e9"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-dither-01/result.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-dither-01/result.json",
+      "bytes": 197,
+      "sha256": "62c35256b34f335eb144b94a0848480fc47699545059f6565b4648becc809b69"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-dither-01/worker.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-dither-01/worker.json",
+      "bytes": 72,
+      "sha256": "16eddcbbdce6165284bfeab1b3e8877c11869966ac4f05f3ed253c761aa65c83"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-dither-01/stderr.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-dither-01/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/jobs/dgx-render-dither-01/stdout.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/jobs/dgx-render-dither-01/stdout.log",
+      "bytes": 5184,
+      "sha256": "1748ae92431493fabb13b36b66f2ba29ac4fee90bdf15478ff6ccc668c839391"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-dither-01/render-stability.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-render-dither-01/render-stability.json",
+      "bytes": 8354,
+      "sha256": "6a1b27a652e9595b472c8acdec832582ba4c75bd5eeaf9062fd7c4e300d508bb"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/dgx-render-dither-01/provenance.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/outputs/dgx_qualification_2026-11-04/dgx-render-dither-01/provenance.json",
+      "bytes": 277,
+      "sha256": "0c3ea68aac5fb6086548b11b3141d2f8541a1bc7d12ce340544c1570cd290ca1"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-sim-f32f0febcb93.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/containers/sif/wmd-sim-f32f0febcb93.json",
+      "bytes": 339,
+      "sha256": "7c40f01e2244342601f99be8f9ae5486862e2f9cf7358c8bfeda5c1d7a5ed0b1"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/containers/sif/wmd-core-ec9ae1312cd7.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/containers/sif/wmd-core-ec9ae1312cd7.json",
+      "bytes": 339,
+      "sha256": "85610907fbf1bc2e9de9b12a6d77442571fcc1c9612e107f9b75851ae49c9019"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/containers/archives/wmd-sim-f32f0febcb93.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/containers/archives/wmd-sim-f32f0febcb93.json",
+      "bytes": 462,
+      "sha256": "6980725c05b87268e3f0166299c13674534ef45345679cda974e3712a447b314"
+    },
+    {
+      "source": "lab-dgx:/raid/users_data/nsassy/World-Model-Decisions/containers/archives/wmd-core-ec9ae1312cd7.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/containers/archives/wmd-core-ec9ae1312cd7.json",
+      "bytes": 464,
+      "sha256": "356e02cfea691e55a7e856c3f893ce4ae10972ef3d7b588eb90f481dc0d8919a"
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/bootstrap.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/bootstrap.json",
+      "bytes": 236,
+      "sha256": "9ec7c9add7888c0ffaaf8d83e3787143a5518aa7b216380c95111e84eec23338"
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/egl-diagnostic.json",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/egl-diagnostic.json",
+      "bytes": 3927,
+      "sha256": "8fe93aec7a521e7fae9b9284d9213409461a4a0a8eaca03a00bf9f3fc1e97d55"
+    },
+    {
+      "source": "/home/nir-sassy/SAIL/World-Model-Decisions/outputs/dgx_qualification_2026-11-04/image-transfer.log",
+      "local": "outputs/dgx_qualification_2026-11-04/collected-runtime/image-transfer.log",
+      "bytes": 530,
+      "sha256": "6778ed63dc56f752421766e8481da04f397214e12b92daf7a64423e27e096677"
+    }
+  ],
+  "egl_dependency_diagnostic": {
+    "host": {
+      "returncode": 0,
+      "driver_aux_libraries": [
+        {
+          "name": "libEGL.so.1",
+          "load": "ok"
+        },
+        {
+          "name": "libEGL_nvidia.so.0",
+          "load": "ok"
+        },
+        {
+          "name": "libnvidia-eglcore.so.580.178.04",
+          "load": "ok"
+        },
+        {
+          "name": "libnvidia-gpucomp.so.580.178.04",
+          "load": "ok"
+        },
+        {
+          "name": "libnvidia-glsi.so.580.178.04",
+          "load": "ok"
+        }
+      ],
+      "device_count": 17,
+      "stderr": ""
+    },
+    "container": {
+      "returncode": 0,
+      "driver_aux_libraries": [
+        {
+          "name": "libEGL.so.1",
+          "load": "ok"
+        },
+        {
+          "name": "libEGL_nvidia.so.0",
+          "load": "ok"
+        },
+        {
+          "name": "libnvidia-eglcore.so.580.178.04",
+          "load": "libnvidia-gpucomp.so.580.178.04: cannot open shared object file: No such file or directory"
+        },
+        {
+          "name": "libnvidia-gpucomp.so.580.178.04",
+          "load": "libnvidia-gpucomp.so.580.178.04: cannot open shared object file: No such file or directory"
+        },
+        {
+          "name": "libnvidia-glsi.so.580.178.04",
+          "load": "ok"
+        }
+      ],
+      "device_count": 8,
+      "stderr": ""
+    }
+  }
+}

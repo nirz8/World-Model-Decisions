@@ -1,6 +1,6 @@
 # Modular experiment architecture
 
-Decision, 3 November 2026: use independently built batch workers and versioned artifacts. Keep robotics and model dependencies outside the CPU experiment core. Run workers serially initially; do not add a message broker, web API, ROS, or a distributed scheduler before the experiment needs one. Docker is the execution boundary, Python protocols are the implementation boundary, and recorded semantics are the scientific compatibility boundary.
+Decision, 3 November 2026: use independently built batch workers and versioned artifacts. Keep robotics and model dependencies outside the CPU experiment core. Run workers serially initially; do not add a message broker, web API, ROS, or a distributed scheduler before the experiment needs one. Containers are the execution boundary (Docker builds, plus qualified SIF conversion on DGX), Python protocols are the implementation boundary, and recorded semantics are the scientific compatibility boundary.
 
 ```mermaid
 flowchart LR
@@ -58,6 +58,8 @@ The simulator adapter mirrors the source constructor and action conversion. It d
 
 The stdlib kitchen provisioner separates immutable archive/tree identities from source pins, leaves external checkouts clean, and exposes a read-only Compose override. The host job runner records bounded commands and optionally survives SSH disconnection through a dedicated tmux server. It is not a scheduler or a Docker-container lifecycle manager. These utilities do not add model/simulator imports to the CPU core. See [operation and limits](PRE_GPU_PREPARATION.md).
 
-## Conditional DGX execution backend
+## DGX execution backend
 
-SingularityCE 3.11.4 is installed on DGX. We can investigate running images built from the existing Dockerfiles through a separate Singularity batch launcher, preserving Python ports and versioned artifacts. This has not been implemented or executed. Compose launch settings, mounts, private-data separation, GPU exposure and cleanup require explicit translation and qualification. See [DGX evidence and conditions](DGX_WORKSTATION_STATUS.md).
+On 4 November, existing core/simulator Docker image exports were converted to SIF and executed through installed SingularityCE 3.11.4 without Docker-group access. Exact archive/SIF identities, explicit commands, read-only source, hidden host home, clean environment and network isolation are recorded. The bounded diagnostic launcher translates required worker settings; it is not yet a production orchestration backend. Python ports and artifact semantics remain unchanged.
+
+All 30 CPU tests and import/controller checks pass. GPU rendering needs an explicit read-only host gpucomp-library bind; strict pixel repeatability remains failed. Device selection is a convention, not enforced partitioning, and detached cleanup remains unqualified. Keep Cosmos on 5090 rather than port its pinned BF16/optimized dependencies to V100 as part of this stage. See [DGX assessment](DGX_WORKSTATION_ASSESSMENT.md) and [measured evidence](../diagnostics/dgx_2026-11-04/README.md).

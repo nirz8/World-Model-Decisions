@@ -1,5 +1,7 @@
 # Next stage: qualify the native model/environment boundary
 
+**4 November DGX update:** the user separately authorized idle-GPU compatibility checks there. The [initial assessment](DGX_WORKSTATION_ASSESSMENT.md) is complete: SIF/core/import checks pass, exact renderer repeatability does not. Follow its bounded renderer gate before kitchen staging. This does not resume the 5090 GPU path or qualify Cosmos on V100; the 5090 stages below retain their allocation prerequisite.
+
 Plan updated 3 November 2026. The user authorizes code integration and GPU checks and selected the RTX5090 machine for full qualification. The reusable SSH connection now works and the isolated checkout exists at `/home/nirsassy/SAIL/World-Model-Decisions`. Update, 4 November: the user verified Docker socket access with a successful fresh-SSH `docker ps`. The last GPU snapshot was heavily occupied; allocation still needs rechecking. See [remote preflight](REMOTE_RUNTIME.md); the user selected **file preparation only for now** and **waiting for a free GPU window**. The runtime stages below are deferred until Docker access and that window are available. Local CUDA and primitive EGL checks passed; policy training, large experiment sweeps and hardware experiments are not part of this stage.
 
 Non-GPU asset provisioning and host-job preparation have since been authorized and executed; see [current preparation](PRE_GPU_PREPARATION.md). The runtime deferral remains. Before unattended Docker jobs, add and qualify named-container cleanup: the host runner only controls process groups.

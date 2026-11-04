@@ -1,5 +1,13 @@
 # Project decisions
 
+## 4 November 2026 Qualify DGX as an auxiliary worker; preserve the Cosmos foundation
+
+The user requested suitability investigation, supplied home/data paths, and explicitly allowed direct idle-GPU checks. Create the isolated project on RAID; place runtime images/cache/temp/outputs there, leaving home for configuration. This is a placement choice, not an inferred home prohibition or unlimited quota. Preserve intentional Docker restrictions and use installed Singularity. Existing core/simulator Docker images converted to SIF; 30 CPU tests/isolation checks and simulator imports passed.
+
+A missing NVIDIA gpucomp dependency prevented initial EGL rendering; bind the actual host library read-only and record its hash, without changing the host. V100 rendering then ran but failed exact restored-RGB equality. Three-context diagnostics show exact physics and small one-level changes in at most 14 pixels, including stationary frames. Disabling dithering did not fix this; preserve failure and do not relax the criterion. Initial assessment is complete; one bounded rendering diagnosis is the next simulator gate, with 5090 rendering as fallback if unresolved.
+
+Keep 5090 as native Cosmos target. Pinned TE/FlashAttention documented architecture support and BF16 source paths argue against an unchanged V100 deployment; a Torch-attention switch does not remove TE normalization. No actual Cosmos failure or impossible-port claim is made. The strongest objection to further DGX work is diversion from the first experiment; CPU use is established, full simulator/scorer use conditional. No model/kitchen assets, policy inference, training or PandaSim migration were needed. See [assessment](DGX_WORKSTATION_ASSESSMENT.md), [source ledger](../diagnostics/dgx_2026-11-04/source-audit.json) and [executed record](../diagnostics/dgx_2026-11-04/README.md).
+
 ## 4 November 2026 Configure requested persistent DGX key authentication
 
 The user explicitly requested adding lab-dgx to the research-key setup. Reuse the existing key; append only its public half to nsassy's authorized_keys through the authenticated master and extend the existing local identity block while preserving host mappings. Save a local config backup outside Git. Fresh, non-multiplexed, public-key-only login succeeds on DGX; regression checks also pass on lab-5090 and lab-amd. No private key transfer, new key generation, Docker permission change or workload occurred. Key availability after local reboot remains unqualified. See diagnostics/ssh_2026-11-04/key_auth_dgx.json and UNATTENDED_ACCESS.md.
