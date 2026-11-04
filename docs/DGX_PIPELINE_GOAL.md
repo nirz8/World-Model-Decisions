@@ -54,3 +54,7 @@ A sealed reference Docker image builds in274.5s, with its dedicated2-CPU/8GiB bu
 Latest user permission:5090 may be used whenever free; never stop another user's process. A CPU-only native-image build is running there in a dedicated bounded builder. Its GPU remains busy in the latest snapshot; no GPU comparison has run.
 
 The first native5090 Docker build timed out after1200s while downloading dependencies and stopped its own builder. Retry02 reuses that stopped2-CPU/8GiB builder, adds persistentUV cache, and has1800s execution limit. A single idle-window watcher is now armed (`parity-idle-window-20261104-01`): wait≤2100s for a successful image, then≤6h for idle windows, three declaredGPU stages≤300s each, fail-closed on any error. No5090 GPU execution has occurred at this checkpoint. It monitors foreign computePIDs and stops only its own immutable containerID if another job appears.
+
+## Bounded capacity check, continuation
+
+Predeclare two concurrent independent BF16 workers on idle GPU1 and GPU2, excludingGPU0. Each uses the already-tested three-call seed sequence195/195/196, unchanged input/checkpoint/profile, separate two-core CPU affinities and180s timeout. Compare candidate content hashes/values to the serial bank, same-seed repeats, overlapping generation intervals and per-worker latency. This measures two-worker concurrency only; no pooled VRAM, all-eight allocation, training or linear-scaling claim. Stop at this check rather than an unconstrained capacity sweep.

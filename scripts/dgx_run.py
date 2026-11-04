@@ -18,6 +18,7 @@ def main():
  p.add_argument('--job-id',required=True)
  p.add_argument('--image',choices=['core','sim','torch'],required=True)
  p.add_argument('--gpu',type=int)
+ p.add_argument('--cpu-offset',type=int,default=0)
  p.add_argument('--timeout',type=int,default=120)
  p.add_argument('--kitchen',action='store_true')
  p.add_argument('--readonly-xml',action='store_true')
@@ -37,7 +38,9 @@ def main():
  assert (ROOT/program).is_file()
  for k in ['SINGULARITY_BIND','SINGULARITY_BINDPATH','SINGULARITY_MOUNT']:
   assert not os.environ.get(k), 'Unexpected inherited bind configuration'
- os.sched_setaffinity(0,sorted(os.sched_getaffinity(0))[:2])
+ available_cpus=sorted(os.sched_getaffinity(0));assert 0<=a.cpu_offset<=len(available_cpus)-2
+ selected_cpus=available_cpus[a.cpu_offset:a.cpu_offset+2]
+ os.sched_setaffinity(0,selected_cpus)
  for k,v in [('SINGULARITY_CACHEDIR','cache/singularity'),('SINGULARITY_TMPDIR','tmp')]:os.environ[k]=str(ROOT/v)
  names={'core':'wmd-core-ec9ae1312cd7','sim':'wmd-sim-f32f0febcb93','torch':'pytorch-2.7.0-cu126'}
  image=ROOT/'containers/sif'/(names[a.image]+'.sif')
@@ -111,7 +114,7 @@ def main():
   cmd+=['--bind',f'{candidate}:/candidate:ro']
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
- write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
+ write_once(out/'provenance.json',{'cpu_affinity':selected_cpus,'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
    'scope':'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
