@@ -1,6 +1,8 @@
 """Versioned legal model inputs, independent of simulation and model runtimes."""
 import json
 from pathlib import Path
+from dataclasses import asdict
+from .ports import COSMOS_ROBOCASA_V1
 from .assets import sha256_file
 from .core import digest
 
@@ -26,7 +28,7 @@ def write_bundle(destination,observation,instruction,provenance):
  if not isinstance(provenance,dict) or not set(provenance).issubset(PROVENANCE_KEYS):raise ValueError('Unknown/private provenance field')
  path=Path(destination);path.mkdir(parents=True,exist_ok=False)
  np.savez_compressed(path/'observation.npz',**observation)
- manifest={'schema_version':'wmd.observation.v1','interface':'cosmos-robocasa-v1','instruction':instruction,
+ manifest={'schema_version':'wmd.observation.v1','interface':asdict(COSMOS_ROBOCASA_V1),'instruction':instruction,
   'file':'observation.npz','sha256':sha256_file(path/'observation.npz'),'bytes':(path/'observation.npz').stat().st_size,
   'provenance':provenance,'preprocessing':'raw native cameras; official Cosmos adapter performs orientation/JPEG/resize'}
  manifest['digest']=digest(manifest)
@@ -39,7 +41,7 @@ def read_bundle(directory):
  expected={'schema_version','interface','instruction','file','sha256','bytes','provenance','preprocessing','digest'}
  if set(manifest)!=expected:raise ValueError('Unexpected bundle manifest fields')
  recorded=manifest['digest'];plain={k:v for k,v in manifest.items() if k!='digest'}
- if digest(plain)!=recorded or manifest['schema_version']!='wmd.observation.v1' or manifest['interface']!='cosmos-robocasa-v1':raise ValueError('Bundle identity mismatch')
+ if digest(plain)!=recorded or manifest['schema_version']!='wmd.observation.v1' or manifest['interface']!=asdict(COSMOS_ROBOCASA_V1):raise ValueError('Bundle identity mismatch')
  if manifest['file']!='observation.npz' or not set(manifest['provenance']).issubset(PROVENANCE_KEYS):raise ValueError('Invalid bundle fields')
  file=path/'observation.npz'
  if not 0<manifest['bytes']<600000 or file.stat().st_size!=manifest['bytes'] or sha256_file(file)!=manifest['sha256']:raise ValueError('Observation content identity mismatch')
