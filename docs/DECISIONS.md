@@ -1,5 +1,12 @@
 # Project decisions
 
+## 4 November: measured DGX reference execution supersedes support-table allocation
+
+The active goal now prioritizes DGX because5090 access is occasional. Full BF16 reference inference works onone V100 with unchanged weights and explicit kernel/import patches. Retain a conditional DGX-only recurring pipeline; reserve the smallest5090 window for native/reference validation before claiming baseline equivalence. The user authorizes onlyidle 5090 use and explicitly forbids stopping other users' processes. See MINIMUM_5090_PLAN.md and the dated evidence.
+
+The repaired simulator's exact physics and post-prefix images do not erase its small initial image differences. GPU0 is excluded after the FP32 control's CUDA error and unresolved 100%-utilization/no-process telemetry; do not reset or repeat FP32 elsewhere. GPU1 completed BF16 normally. These are measured engineering boundaries, not research conclusions.
+
+
 ## 4 November 2026 Reopen model compatibility under DGX-first access constraints
 
 The user clarified that the 5090 is only occasionally and partially available, and explicitly requested goal pursuit to implement/test DGX limits and minimize the 5090 pipeline. Treat the earlier native-support rejection as a source-level warning, not a final hardware boundary. Authorize isolated compatible-runtime construction, explicit upstream patches, bounded inference/kernel/replay tests and artifact exchange while preserving model identity and comparison controls. The key risk is a port that changes predictions or consumes the research budget; record numerics and latency rather than promise equivalence. No policy training or hardware actuation. See [active goal plan](DGX_PIPELINE_GOAL.md).

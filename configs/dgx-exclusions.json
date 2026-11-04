@@ -1,0 +1,6 @@
+{
+  "checked_date": "2026-11-04",
+  "excluded_gpu_uuids": {
+    "GPU-3c1b6984-f910-e202-17cf-ba0a630b952f": "GPU0 reported sustained 99-100% utilization, no compute PID and zero allocated memory after dgx-model-joint-fp32-01 failed with CUDA misaligned address. Cause unresolved; do not reset or reuse pending administrator/health review."
+  }
+}

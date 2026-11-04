@@ -1,0 +1,38 @@
+# Minimum 5090 use — measured status, 4 November2026
+
+**Current evidence supports a DGX-only routine pipeline as a candidate allocation. It does not yet prove the reference implementation preserves the official baseline.** The smallest remaining5090 job is therefore a comparison/validation job, not necessarily routine proposal generation. No unconditional zero-5090 claim yet.
+
+| Stage | Executed on DGX | Remaining limit / reason for 5090 |
+|---|---|---|
+| CPU coordinator, assets, bookkeeping | Core checks and full asset verification | No observed5090 dependency |
+| RoboCasa construction and full 32 replay | Native settings, explicit lifecycle/XML repairs, exact tested physics | Initial image reproducibility still fails; moving GPUs is not established as its solution |
+| Cosmos actions + visual futures + value | BF16 Torch reference works at9.16s warmed,10.714GB sampled device peak | Compare active replacement kernels to official TE path; support-table objection is no longer an execution impossibility |
+| Scoring and selection | Legal-input diagnostic scorer, native value and argmax paths | Learned/task-grounded evaluator not implemented; no hardware limit inferred from missing implementation |
+| Paired analysis / outcome bookkeeping | CPU diagnostics and isolated simulator outcomes | Research collection gates still open |
+| Full policy competence / large banks | Not tested | Workload size and adaptation needs unknown; do not promise throughput or paper feasibility |
+
+## Prepared modern-GPU comparison
+
+User authorizes using5090 while free and forbids stopping any other user's process. Recheck UUID, utilization, memory and compute-process occupancy immediately before a job; idle selection is not a reservation. Use one owned named container, explicit timeout, two CPU cores, no network and only legal observation/model mounts. Cleanup must target only the immutable ID returned by creating that container.
+
+Use the same pinned checkpoint/tokenizer/statistics/embedding files, frozen observation, candidate seeds, 32-step horizon, original camera preprocessing, five action denoising steps and official deterministic settings:
+
+1. **DGX reference:** existing BF16/Torch2.7+CUDA12.6 evidence.
+2. **5090 native:** upstream pinned Torch2.7+CUDA12.8/TE2.2 path, active patches limited to import/checkpoint-placement necessities. First test actual compiled kernels; Blackwell compatibility is not assumed.
+3. **5090 reference:** same5090 image and precision as2, binding the explicit reference source. This separates replacement-kernel effects from the combined GPU/CUDA difference between1 and2.
+
+Start with independent RMSNorm/RoPE checks, then identical-seed joint outputs and two distinct proposal seeds. Record per-action-coordinate differences, decoded image differences, native-value differences, ordering agreement, peak memory and latency. Do not interpret floating-point differences as acceptable by a threshold selected after seeing them. Exact equality, operator tolerances declared by the existing mathematical probe, and discrete two-candidate ordering are separately reported. A small check can reveal a defect; it cannot establish broad behavioral equivalence. Escalate to a bounded matched rollout/competence comparison only if these checks support proceeding.
+
+If the native profile works and the reference passes the agreed scientific qualification,5090 can leave the recurring loop. If it reveals consequential differences, preserve DGX simulation/scoring/analysis and batch only the frozen model calls on5090. If native Blackwell fails its own kernel check, diagnose its software profile rather than attributing that failure to DGX capability.
+
+## Actual exchange size and computation
+
+The tested observation is88,205bytes including manifest; one full candidate is213,826bytes including its manifest. Combined302,031bytes transferred and rehashed successfully on5090 in0.97s including SSH. The current corrected-profile manifest adds a small amount of metadata. No simulator assets, private states, labels or trajectories are required by this inference job. Model assets are already staged there; they are a one-time4.88GB requirement.
+
+A bank ofM frozen states andN candidates needsM observation bundles andMN candidate bundles. Use measured sizes only as a rough estimate; compression depends on image content. A fixed offline bank can be generated during occasional windows. Online continuation instead needs a new inference request at each executed chunk boundary; it cannot all be precomputed from the initial image. Keep full 32 forecasts distinct from native16-step execution plus continuation.
+
+One V100 takes about 31 s to load,9.6–9.7s first joint call and9.16s warmed calls. These are measured serial timings on one fixture and a resident process. Eight GPUs are separate32GB devices; no pooled-memory or linear-scaling claim. The FP32 control failed at14.46GB allocation, not due to OOM, and was associated with unresolved GPU0 telemetry. Do not retry it across the machine or imply FP32 is needed for routine inference.
+
+## Packaging status
+
+The reference profile has a pinned Docker base, constrained successful dependency freeze and explicit source patches. Its dedicated CPU-limited build succeeded locally and stopped its own builder. Existing DGX execution uses the corresponding base SIF plus read-only environment/source mounts. Full sealed-image runtime parity still needs checking. The official native image is being prepared on5090 without GPU exposure. Build success and import success are separate from GPU/model qualification.

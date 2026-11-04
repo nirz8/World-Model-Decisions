@@ -6,7 +6,7 @@ import torch
 from wmd.adapters.cosmos import CosmosCandidateModel
 from wmd.observation_bundle import read_bundle
 from wmd.candidate_bundle import write_candidate
-out=Path('/outputs');obs,m=read_bundle('/inputs');t=time.monotonic();model=CosmosCandidateModel(execution_profile='torch-reference',precision=os.environ['WMD_REFERENCE_DTYPE'])
+out=Path('/outputs');obs,m=read_bundle('/inputs');t=time.monotonic();model=CosmosCandidateModel(execution_profile=os.environ.get('WMD_EXECUTION_PROFILE','torch-reference'),precision=os.environ['WMD_REFERENCE_DTYPE'],workspace=os.environ.get('WMD_COSMOS_SOURCE','/opt/cosmos-policy'))
 report={'scope':'resident-model engineering repeatability; not a research selection result','load_seconds':time.monotonic()-t,'samples':[]};outputs=[]
 for index,seed in enumerate([195,195,196]):
  torch.cuda.reset_peak_memory_stats();start=time.monotonic();r=model.generate(obs,m['instruction'],seed);torch.cuda.synchronize()

@@ -24,7 +24,7 @@ thread=threading.Thread(target=monitor,daemon=True);thread.start()
 try:
  observation,manifest=read_bundle('/inputs');report['input_digest']=manifest['digest'];report['instruction']=manifest['instruction']
  stage='load_model';start=time.monotonic()
- model=CosmosCandidateModel(execution_profile='torch-reference',precision=report['precision'])
+ model=CosmosCandidateModel(execution_profile=os.environ.get('WMD_EXECUTION_PROFILE','torch-reference'),precision=report['precision'],workspace=os.environ.get('WMD_COSMOS_SOURCE','/opt/cosmos-policy'))
  torch.cuda.synchronize();report['load_seconds']=time.monotonic()-start
  report['runtime_profile']=model.runtime_profile
  stage='generate_joint_candidate';start=time.monotonic();result=model.generate(observation,manifest['instruction'],195)

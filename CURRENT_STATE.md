@@ -1,32 +1,30 @@
 # Current state
 
-**Latest user instruction, 4 November 2026: active DGX-first pipeline goal.** The 5090 will be available only partially and occasionally. Implement and test DGX limits, including a bounded Cosmos compatibility/port attempt, and establish the minimum necessary 5090 stage and why. This supersedes earlier “no port allocated”, “no autonomous goal”, and “keep 5090 as the default” statements below. Follow [DGX pipeline goal](docs/DGX_PIPELINE_GOAL.md). Use idle GPUs and bounded jobs; preserve shared-machine restrictions and all failed evidence. Model execution/engineering is now in scope; policy training and physical actuation remain outside it.
+Updated 4 November 2026. **Active goal: establish DGX pipeline limits and minimize occasional RTX5090 use.** The user permits direct use of idle DGX GPUs and, most recently, idle 5090 use. Never stop another user's process. Recheck immediately before each GPU job. No training, physical actuation or broad research collection is allocated.
 
+The earlier support-table-only conclusion is superseded by execution: **Cosmos joint inference works on a single V100 through an explicit BF16 Torch reference profile.** Keep native-baseline equivalence unqualified. See [DGX goal and progress](docs/DGX_PIPELINE_GOAL.md), [measured evidence](diagnostics/dgx_limits_2026-11-04/README.md) and [minimum 5090 plan](docs/MINIMUM_5090_PLAN.md).
 
-Updated 4 November 2026. **Latest completed work: DGX suitability investigation, including user-authorized short checks on an idle GPU.** The 5090's Docker access is user-verified, but its agreed GPU window remains unresolved. No autonomous goal is active. No policy training, large research sweep or physical robot work is allocated.
+## Measured pipeline
 
-## Foundation and measured checks
+- All four model files and the complete pinned kitchen tree are rehashed on DGX. Clean upstream revisions remain intact; changes are explicit patches in isolated source copies.
+- One fixed RoboCasa kitchen constructs in24–26s. Native camera settings are retained. A read-only XML placement patch and an offscreen-context cleanup patch resolve two concrete failures.
+- Fresh-process physics/proprio repeat exactly. Repaired post-prefix RGB repeats exactly and all three views remain distinct. Initial right-camera RGB differs by one level in18 channels; after official preprocessing the difference is90 channels,max2. Strict initial image/conditioning equality remains failed.
+- Full32-action / three224RGB-future / value inference: about 31 s cold load and9.6–9.7s first generation,9.16s warmed generation. Torch peak allocated9.67GB; sampled whole-device peak10.714GB. These are single-candidate measurements, not a batch-size or eight-GPU throughput claim.
+- Same-seed outputs repeat byte-for-byte across cold runs, resident repetitions and GPU0/GPU1, including the corrected official deterministic initialization. A second seed yields distinct actions.
+- One generated32-action chunk replays in1.25s after24.40s reset. It has not completed the task by that boundary; this is not a full-policy evaluation.
+- Legal observation/candidate artifacts, CPU diagnostic scorer and native-value arm work. The image-change diagnostic is not a task-utility method. CPU-only transfer to 5090 verified302,031bytes for one observation plus one paired candidate. No outcome labels/private simulator state are transferred.
+- Singularity timeout cleanup stopped an owned SIGTERM-ignoring child. A dedicated CPU-limited Docker build sealed the reference image; CPU import/worker cleanup qualification is ongoing.
 
-Pinned Cosmos Policy, compatible RoboCasa and robosuite sources are fetched locally and on lab-5090; external checkouts remain clean. The owned CPU core, versioned semantic interfaces, configuration checks, explicit upstream patch, native simulator adapter and joint Cosmos adapter exist. Model and simulator dependencies remain isolated. The full collector/scorer transport is not implemented and `configs/qualification.json` remains unqualified.
+## Actual failures and unresolved gates
 
-Earlier local core/simulator images, controller parity, imports, BF16 arithmetic and strict primitive EGL lifecycle checks passed. These did not instantiate a kitchen or run Cosmos. The later host-job/asset stage passed all 30 core/candidate tests and Compose validation remotely after SSH disconnect. Four inference files (4.88 GB) and the original assembled kitchen tree (8.46 GB, 34,675 files) are checksum-verified locally and on the 5090. Do not substitute the newer archive set or repeat credential setup. See [integration evidence](diagnostics/integration_2026-11-03/README.md) and [preparation evidence](diagnostics/preparation_2026-11-03/README.md).
+**DGX GPU0 excluded:** after the FP32 sensitivity control failed with CUDA misaligned-address during VAE encoding, GPU0 repeatedly reported 99–100% utilization with no listed compute process and zero allocated memory. Reported ECC counts were zero. Cause is unresolved. No reset or administrator action was attempted. The UUID exclusion is enforced in `configs/dgx-exclusions.json`. Do not repeat FP32 on other GPUs. GPU1 completed the known BF16 path and returned to idle.
 
-The source audit identifies controller state, RNG, observable caches and a task latch outside flat physics state. Fresh-process episode/prefix reconstruction remains the first full-environment procedure to qualify; arbitrary snapshot restoration is unsupported. Preserve paired full 32-action futures, distinguishing them from 16-step execution plus continuation and end-clamped targets.
+The reference profile replaces active TE RMSNorm/RoPE and attention with explicit mathematical/Torch operations, preserving weights, action denormalization, image preprocessing and sampling schedule. Small independent operator checks pass; native TE/full-model parity and policy competence do not yet. The early adapter omitted the official initialization flags; this was repaired and the corrected BF16 run produced the identical candidate bytes. Preserve both provenance records.
 
-## DGX result and allocation decision
+The 5090 was96% occupied in the latest observed snapshot. Its native-image preparation is a CPU-only job in an owned, bounded BuildKit container; no 5090 GPU job has run. The user now authorizes the prepared comparison when idle. Do not terminate existing work to obtain a window.
 
-The user supplied home `/home/nsassy`, data root `/raid/users_data/nsassy`, and confirmed direct idle-GPU use for short compatibility checks. Created the isolated project at `/raid/users_data/nsassy/World-Model-Decisions`, with images/cache/temp/outputs on RAID. Home-storage prohibition, quotas and backup policy were not established.
+`configs/qualification.json` remains unqualified. Full task coverage, candidate opportunity, arbitrary snapshots, learned evaluator fitting, multi-GPU scaling, native-baseline equivalence and real robot use remain untested. These engineering results do not establish the research hypothesis.
 
-Existing Docker core/simulator images were converted to SIF using installed SingularityCE 3.11.4, preserving Docker restrictions. All 30 CPU tests and launch-isolation checks passed; simulator imports/controller composition passed. Only GPU0 was selected after immediate idle checks. A missing NVIDIA driver dependency was fixed with an explicit project-local read-only bind, enabling actual V100 rendering. No system configuration changed.
+## Locations
 
-**Strict render repeatability remains failed:** physics state restored exactly, while stationary/restored RGB comparisons differed by at most one intensity level in at most 14 pixels of 128×128. Disabling dithering did not fix it. Tolerances were not relaxed. Full kitchen/replay and cross-host parity remain unqualified. No model weights or kitchen assets were copied to DGX.
-
-Retain DGX for tested CPU components and prospective simulator/scorer work. Keep 5090 as the native Cosmos target: the pinned BF16/Transformer Engine/FlashAttention stack is outside documented V100 support. This is source/support evidence, not an executed full-model failure or proof a port is impossible. See [DGX assessment](docs/DGX_WORKSTATION_ASSESSMENT.md), [executed evidence](diagnostics/dgx_2026-11-04/README.md) and [source audit](diagnostics/dgx_2026-11-04/source-audit.json).
-
-## Access and next action
-
-Fresh key-only SSH works for nsassy on lab-dgx and nirsassy on lab-5090/lab-amd without old master sockets. Reboot/key-agent lifetime remains unqualified. The 5090 checkout is `/home/nirsassy/SAIL/World-Model-Decisions`, UID/GID 1006. The previous GPU snapshot was heavily occupied; free VRAM alone does not authorize concurrent inference. AMD Docker setup remains deferred and its runtime unqualified. See [access guide](docs/UNATTENDED_ACCESS.md), [5090 status](docs/REMOTE_RUNTIME.md) and [AMD assessment](docs/AMD_WORKSTATION_ASSESSMENT.md).
-
-The initial DGX assessment is complete. The next DGX simulator step is a bounded, predeclared rendering investigation before pinned kitchen staging and reconstruction checks; if unresolved, use DGX for CPU work and qualify rendering on 5090. Separately, once the 5090 GPU window is available, follow [NEXT_RUNTIME_STAGE.md](docs/NEXT_RUNTIME_STAGE.md) for model kernel qualification and one serial joint prediction. Unattended container timeout cleanup still needs qualification; the host runner owns foreground process groups only.
-
-No Cosmos inference, kitchen rollout, training, physical robot experiment or PandaSim migration has occurred. Scientific prior overlap and the positive JEPA/DINO 36/36 evidence remain unchanged. These are engineering checks, not a method or a research result.
+Work here: `/home/nir-sassy/SAIL/World-Model-Decisions`; DGX: `/raid/users_data/nsassy/World-Model-Decisions` as nsassy/1005; 5090: `/home/nirsassy/SAIL/World-Model-Decisions` as nirsassy/1006. Bulk DGX data stay on RAID; Docker restrictions remain intact. Fresh key SSH works. No credentials are in Git. AMD setup is deferred. Preserve the research-discovery, PandaSim and old transfer projects.

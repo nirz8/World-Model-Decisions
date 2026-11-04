@@ -1,0 +1,329 @@
+{
+  "initial": {
+    "physics": {
+      "qpos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "qvel": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "act": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "ctrl": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "qacc_warmstart": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "qfrc_applied": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "xfrc_applied": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "mocap_pos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "mocap_quat": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "userdata": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "time": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      }
+    },
+    "model-input": {
+      "robot0_agentview_left_image": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_agentview_right_image": {
+        "equal": false,
+        "max_abs": 1.0,
+        "changed": 18
+      },
+      "robot0_eye_in_hand_image": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_gripper_qpos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_eef_pos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_eef_quat": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      }
+    },
+    "distinct_views": true
+  },
+  "prefix32": {
+    "physics": {
+      "qpos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "qvel": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "act": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "ctrl": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "qacc_warmstart": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "qfrc_applied": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "xfrc_applied": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "mocap_pos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "mocap_quat": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "userdata": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "time": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      }
+    },
+    "model-input": {
+      "robot0_agentview_left_image": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_agentview_right_image": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_eye_in_hand_image": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_gripper_qpos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_eef_pos": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "robot0_eef_quat": {
+        "equal": true,
+        "max_abs": 0.0,
+        "changed": 0
+      }
+    },
+    "distinct_views": true
+  },
+  "stationary": {
+    "robot0_agentview_left": [
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      }
+    ],
+    "robot0_agentview_right": [
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      }
+    ],
+    "robot0_eye_in_hand": [
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      },
+      {
+        "max": 0,
+        "mean": 0.0,
+        "changed_pixels": 0
+      }
+    ]
+  }
+}

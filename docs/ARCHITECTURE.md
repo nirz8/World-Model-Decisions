@@ -18,7 +18,7 @@ flowchart LR
   P --> A
 ```
 
-The diagram describes the target flow. This commit supplies ports, configuration checks, adapters and qualification jobs; a complete collector, scorer worker and artifact transport are not implemented. Do not mistake a passing synthetic record test for this complete flow.
+The bounded DGX engineering path now exchanges legal observation and full paired candidate bundles, replays an actual candidate, and runs CPU diagnostic scoring. It remains short of a qualified research collector: native model parity, strict initial rendering/reconstruction, task competence and learned evaluator design are open. See MINIMUM_5090_PLAN.md and the dated DGX-limit evidence.
 
 | Layer | Owned interface | First implementation | Replacement rule |
 |---|---|---|---|
@@ -60,6 +60,10 @@ The stdlib kitchen provisioner separates immutable archive/tree identities from 
 
 ## DGX execution backend
 
-On 4 November, existing core/simulator Docker image exports were converted to SIF and executed through installed SingularityCE 3.11.4 without Docker-group access. Exact archive/SIF identities, explicit commands, read-only source, hidden host home, clean environment and network isolation are recorded. The bounded diagnostic launcher translates required worker settings; it is not yet a production orchestration backend. Python ports and artifact semantics remain unchanged.
+Docker-derived Singularity images execute without changing DGX Docker restrictions. The initial core/simulator images and later pinned Torch2.7+CUDA12.6 base are hashed; the active model profile adds a read-only versioned Python environment and explicit patched source. A sealed equivalent Docker recipe has now built locally and is undergoing separate runtime checks. Model, simulator and scorer remain separate workers joined by versioned files.
 
-All 30 CPU tests and import/controller checks pass. GPU rendering needs an explicit read-only host gpucomp-library bind; strict pixel repeatability remains failed. Device selection is a convention, not enforced partitioning, and detached cleanup remains unqualified. Keep Cosmos on 5090 rather than port its pinned BF16/optimized dependencies to V100 as part of this stage. See [DGX assessment](DGX_WORKSTATION_ASSESSMENT.md) and [measured evidence](../diagnostics/dgx_2026-11-04/README.md).
+Full BF16 reference inference works on V100, including the official initialization flags. Independent mathematical operator checks and exact repeated outputs do not establish equivalence to native TE. The minimum5090 stage is currently a native/reference validation comparison, with routine generation onDGX conditional on that result. CPU diagnostic scoring does not establish an implemented learned/task evaluator.
+
+The simulator needs explicit driver-library binding plus read-only XML and offscreen-context cleanup patches. Physics and repaired post-prefix rendering repeat in the fixed kitchen; initial images differ slightly. Keep scientific collection unqualified. GPU0 is excluded after unresolved anomalous telemetry following the FP32 control; GPU1 ran the successful BF16 path normally. Selection conventions are not hardware partitions.
+
+The Singularity process-tree timeout check passed. Docker workers own immutable IDs and clean up only their own container; dedicated CPU-limited builders are stopped separately. No daemon-wide pruning, existing-process termination, host permission change orGPU reset is allowed. Native/reference comparison on5090 requires an immediately idle device. See CURRENT_STATE.md for current jobs and authorization.

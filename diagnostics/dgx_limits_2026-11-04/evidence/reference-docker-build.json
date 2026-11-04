@@ -1,0 +1,9 @@
+{
+  "gpu_used": false,
+  "limits": "2 CPU equivalents, 8GiB, max-parallelism1",
+  "tag": "wmd-model:dgx-reference",
+  "state": "succeeded",
+  "image": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+  "builder_stopped": true,
+  "seconds": 274.53673773399896
+}

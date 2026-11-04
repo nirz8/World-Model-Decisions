@@ -23,11 +23,11 @@ Do not build a simulator or world model from scratch. Do not migrate PandaSim ru
 
 ## Integration and qualification
 
-Latest: [DGX assessment](docs/DGX_WORKSTATION_ASSESSMENT.md) establishes Docker-derived Singularity execution and 30 passing CPU checks. V100 rendering runs, but exact RGB repeatability remains unqualified. Keep 5090 for native Cosmos; its Docker access is verified and its GPU window remains unresolved. Earlier [asset preparation](docs/PRE_GPU_PREPARATION.md) remains valid.
+Latest: [DGX-first execution evidence](diagnostics/dgx_limits_2026-11-04/README.md) establishes full BF16 reference inference, repeatability and actual action replay on V100. [Minimum 5090 allocation](docs/MINIMUM_5090_PLAN.md) now centers on native-baseline validation; routine model calls need not automatically move there. GPU0 is excluded after an unresolved FP32-error/telemetry incident; GPU1 runs the successful BF16 profile. Research collection remains unqualified.
 
 The first code integration is available: separate Docker images for the CPU core, pinned RoboCasa simulator and Cosmos model, with explicit Python ports and versioned semantic contracts. Read the [architecture](docs/ARCHITECTURE.md), [source/asset audit](docs/RUNTIME_SOURCE_AUDIT_2026-11-03.md), and [next runtime stage](docs/NEXT_RUNTIME_STAGE.md). `configs/qualification.json` remains unqualified until model, replay and rendering evidence is recorded.
 
-The [forecast contract](docs/COSMOS_FORECAST_CONTRACT.md) resolves nominal 32-step prediction, 16-step execution and end-clamped pre-action targets. The [earlier13-test record diagnostic](diagnostics/candidate_contract/README.md) remains a synthetic bookkeeping check. The new core adds semantic-interface, asset-integrity and job-record checks. Both Docker images build; all 21 CPU tests and local CUDA/primitive EGL checks pass. See [executed qualification results](diagnostics/integration_2026-11-03/README.md). No model inference, policy training or robot experiment has been completed.
+The [forecast contract](docs/COSMOS_FORECAST_CONTRACT.md) resolves nominal 32-step prediction, 16-step execution and end-clamped pre-action targets. The [earlier13-test record diagnostic](diagnostics/candidate_contract/README.md) remains a synthetic bookkeeping check. The new core adds semantic-interface, asset-integrity and job-record checks. Both Docker images build; all 21 CPU tests and local CUDA/primitive EGL checks pass. See [executed qualification results](diagnostics/integration_2026-11-03/README.md). Full model inference and engineering replay have now run on DGX; no policy training or real robot experiment has run.
 
 ```bash
 PYTHONPATH=src python3 -B -m unittest discover -s tests -v

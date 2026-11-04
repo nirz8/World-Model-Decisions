@@ -50,6 +50,8 @@ def main():
   fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
   gpu_before=subprocess.check_output(['nvidia-smi','-i',str(a.gpu),'--query-gpu=uuid,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True).strip()
   uuid,used,util=[x.strip() for x in gpu_before.split(',')]
+  exclusions=json.loads((ROOT/'configs/dgx-exclusions.json').read_text())['excluded_gpu_uuids']
+  assert uuid not in exclusions,exclusions.get(uuid)
   apps=subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid','--format=csv,noheader'],text=True)
   assert int(used)<=512 and int(util)==0 and uuid not in apps,'Selected GPU not idle'
  out=ROOT/'outputs/dgx_limits_2026-11-04'/a.job_id;out.mkdir(parents=True,exist_ok=False)

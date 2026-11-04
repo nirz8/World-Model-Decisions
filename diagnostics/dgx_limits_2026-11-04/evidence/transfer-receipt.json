@@ -1,0 +1,26 @@
+{
+  "destination": "/home/nirsassy/SAIL/World-Model-Decisions/outputs/transfers/dgx-minimal-20261104-01",
+  "files": {
+    "observation/observation.npz": {
+      "sha256": "e2f1145601db73bd13ff5139681911869f8022abc677a0a039876c7377d6f1b1",
+      "bytes": 87454
+    },
+    "observation/manifest.json": {
+      "sha256": "4cd0dd6cb661dc7a08a7e5cbf1afa9949ebd21e36e8b18883c54dee3b72695e1",
+      "bytes": 751
+    },
+    "candidate/candidate.npz": {
+      "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+      "bytes": 212182
+    },
+    "candidate/manifest.json": {
+      "sha256": "1eef71d3039c9d078b12f172110f5f2759ae9ebf414bd581c4ebd48bb8d4f3c8",
+      "bytes": 1644
+    }
+  },
+  "gpu_used": false,
+  "seconds_including_ssh": 0.9679915880005865,
+  "payload_bytes": 302031,
+  "transport_json_bytes": 403268,
+  "note": "CPU transfer integrity only; native model parity not executed"
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "one observed initial-render perturbation, no equivalence threshold declared",
+  "array_differences": {
+    "actions": {
+      "max_abs": 0.028384685516357422,
+      "mae": 0.000635134839641687,
+      "changed": 224
+    },
+    "future_wrist_image": {
+      "max_abs": 24.0,
+      "mae": 0.3343032525510204,
+      "changed": 37104
+    },
+    "future_image": {
+      "max_abs": 10.0,
+      "mae": 0.305750425170068,
+      "changed": 38815
+    },
+    "future_image2": {
+      "max_abs": 13.0,
+      "mae": 0.3171968005952381,
+      "changed": 40150
+    }
+  },
+  "action_max_abs_by_coordinate": [
+    0.0027469396591186523,
+    0.0012240409851074219,
+    0.0024188756942749023,
+    0.0011184215545654297,
+    0.0010711039100872455,
+    0.00094731125917491,
+    0.028384685516357422
+  ],
+  "value_abs_difference": 2.5451183319091797e-05
+}

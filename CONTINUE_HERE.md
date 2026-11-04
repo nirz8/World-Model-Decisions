@@ -1,31 +1,20 @@
 # Continue this investigation
 
-**Latest user instruction, 4 November 2026: active DGX-first pipeline goal.** The 5090 will be available only partially and occasionally. Implement and test DGX limits, including a bounded Cosmos compatibility/port attempt, and establish the minimum necessary 5090 stage and why. This supersedes earlier “no port allocated”, “no autonomous goal”, and “keep 5090 as the default” statements below. Follow [DGX pipeline goal](docs/DGX_PIPELINE_GOAL.md). Use idle GPUs and bounded jobs; preserve shared-machine restrictions and all failed evidence. Model execution/engineering is now in scope; policy training and physical actuation remain outside it.
+Read AGENTS.md, README.md, CURRENT_STATE.md, [DGX goal](docs/DGX_PIPELINE_GOAL.md), [new evidence](diagnostics/dgx_limits_2026-11-04/README.md), [minimum 5090 plan](docs/MINIMUM_5090_PLAN.md), docs/ARCHITECTURE.md and the experiment program. The active task is engineering qualification, not a new research-direction search.
 
+## Immediate next steps
 
-Read AGENTS.md, README.md, CURRENT_STATE.md, [DGX assessment](docs/DGX_WORKSTATION_ASSESSMENT.md), [measured DGX evidence](diagnostics/dgx_2026-11-04/README.md), [architecture](docs/ARCHITECTURE.md), [next runtime stage](docs/NEXT_RUNTIME_STAGE.md) and the [experiment program](literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md).
+1. Inspect active job records before relaunching. Local `outputs/builds/wmd-dgx-reference-20261104/result.json` reports a successful sealed reference image and stopped dedicated builder. Local CPU worker `outputs/docker-workers/sealed-reference-import-02` is the follow-up import check. The 5090 job `outputs/jobs/native-model-build-20261104-01` runs a bounded CPU-only native Docker build; inspect its result/logs. Do not duplicate downloads/builds while it is running.
+2. Keep DGX GPU0 excluded by UUID. Its anomalous utilization after the failed FP32 check needs administrator/health review. No reset is authorized. Do not repeat FP32 on another device. GPU1 has successfully run the corrected BF16 path; immediately check idleness before any further bounded test.
+3. Inspect and compare `dgx-model-input-sensitivity-01` against `dgx-model-joint-bf16-deterministic-01`. This tests the measured tiny image variation; preserve nonzero differences and do not retroactively relax qualification.
+4. Complete the Docker worker's timeout/cleanup check, then run CPU imports in the native image once built. Prepare the explicit reference-source copy for 5090. Follow the predeclared same-observation/native-versus-reference comparison. User authorization: use5090 only while free; never stop another user's process. The last snapshot was96% busy, so no GPU run has started there.
+5. Seal/recheck the successful reference deployment on DGX after Docker/SIF conversion if needed; existing working SIF+read-only environment/source remains usable. Do not discard failures or claim a sealed build automatically reproduces model outputs.
+6. Update the evidence ledger, current docs and the minimum 5090 decision after new measurements. Keep guarded fast-forward synchronization and exclusive job IDs. The goal remains active until the measured allocation question is resolved; successful engineering inference alone does not establish native equivalence or scientific readiness.
 
-## Current authorization and completed assessment
+## Already completed; do not redo
 
-On 4 November the user requested DGX suitability work and confirmed direct use of an idle GPU for short checks. That initial assessment is now complete. Preserve intentional Docker restrictions and use the installed Singularity route. Recheck a selected GPU immediately before any later short check; no reservation, multi-GPU allocation or autonomous campaign is implied. The 5090 still needs its separately agreed GPU window despite user-verified Docker access. AMD setup remains deferred.
+Pinned source/assets and model files are present on all required hosts. DGX asset revalidation passed. BF16 full joint inference, cold/resident same-seed repeatability, second seed, actual action replay, legal artifact/scorer path, minimal302KB transfer and Singularity process-tree cleanup have run. See the ledger for exact IDs/results. No credentials need retransmission.
 
-DGX project: `/raid/users_data/nsassy/World-Model-Decisions`, account nsassy/1005. Images/cache/temp/outputs are on RAID; `/home/nsassy` remains for account configuration. Existing core/simulator Docker images are converted and hashed as SIFs. All 30 CPU tests and launch-isolation checks passed, as did simulator imports/controller composition. Do not rebuild or recopy these merely to resume.
+The corrected simulator uses patches0003/0004, retaining native shadows. Reference model uses0001/0002/0005/0006 with Torch2.7+CUDA12.6, pinned BF16 and explicit initialization. Native numerical/behavioral parity is unqualified. Small initial image variations persist; repaired stationary and post-prefix images are exact in the tested fixture. Arbitrary restore remains unsupported.
 
-The GPU renderer runs after explicitly binding the missing NVIDIA gpucomp library. **Exact image repeatability is still failed:** physics roundtrips are exact; stationary/restored frames differ by at most one intensity level in 14 pixels of 128×128. The controlled dither test did not fix it. Keep failed probes and both diagnostic outcomes; no acceptance tolerance was changed. A diagnostic exit code 0 is not qualification success.
-
-Keep the 5090 as the Cosmos target. The DGX's V100 architecture is outside the pinned optimized libraries' documented support; no actual Cosmos load was attempted. A dtype/kernel port is a separate task, not the next default action.
-
-## Next bounded work
-
-1. If continuing DGX simulator qualification, predeclare one renderer-setting comparison to diagnose the stationary variation, with independent repeated frames and the existing profile as control. Resolve the cause or justify a criterion before a fresh qualification run. If still unresolved, retain DGX for CPU work and qualify the simulator on 5090. Do not launch a broad rendering search.
-2. After that gate, copy the existing pinned kitchen assets to RAID and verify their tree. Qualify one fixed kitchen and fresh-process prefix reconstruction using the documented camera/action contract. No model weights or PandaSim migration are needed for this DGX step.
-3. Once the 5090 GPU window is available, follow NEXT_RUNTIME_STAGE.md: build the frozen model profile, qualify actual kernels, then one serial native joint sample with peak memory recorded. Blackwell support of that older profile still needs measurement.
-4. Qualify named-container timeout cleanup before unattended container runs. Research collection requires model competence, rendering/reconstruction integrity and repeatable candidate opportunity; these are not yet established.
-
-## Preserve completed preparation
-
-Four inference files and the original kitchen assets are checksum-verified locally and on 5090. Sources, forecast timestamps, controller audit and 30 CPU checks are documented in [preparation](docs/PRE_GPU_PREPARATION.md). No repeat credential/license procedure is needed. Keep external checkouts clean; do not substitute the newer kitchen archives.
-
-Use fresh `ssh -o BatchMode=yes lab-dgx` or `lab-5090`; no manual master connection is required while the local identity remains available. The 5090 checkout is `/home/nirsassy/SAIL/World-Model-Decisions`. Keep all three project checkouts synchronized by guarded fast-forward without overwriting edits. Raw jobs/images remain ignored; version small evidence summaries and source provenance.
-
-Keep all 32 paired actions before truncation. Distinguish full-chunk forecasts from 16-step-plus-continuation utility and retain invalid/early-ended attempts. No policy training, hardware actuation or research campaign has run. Do not modify the discovery workspace or PandaSim as part of this stack work.
+All runtime outputs, weights, source copies and build caches remain ignored. Keep small reports/identities in `diagnostics/dgx_limits_2026-11-04/evidence`. Preserve original unpatched-source checkouts. No training, physical robot actuation, broad experiment sweep or changes to other projects.

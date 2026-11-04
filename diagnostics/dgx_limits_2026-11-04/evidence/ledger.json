@@ -1,0 +1,2962 @@
+{
+  "collected_at": "2026-11-04T12:44:09.695844+00:00",
+  "source_commit": "7e1caa59eb3ad15d11ba38c100ff1b3b844d8f81",
+  "reports": {
+    "assets-verified.json": {
+      "original_sha256": "8c06a007b42326fdd53d1410bdd930136e62a64c595d417bad484395edbf185c",
+      "report": {
+        "model_files": {
+          "/raid/users_data/nsassy/World-Model-Decisions/models/policy/Cosmos-Policy-RoboCasa-Predict2-2B.pt": "ed4b991612b0d75e5e633fb2ca821e54c66a3b89973eb361e6ca50ba4984506f",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/policy/robocasa_dataset_statistics.json": "5b9882c8fcf6a0ea623965a3c7adfd628f6972c962ebcab665a07198a5d6db87",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/policy/robocasa_t5_embeddings.pkl": "d7f067f0c2c8480e6a400fc1ad3cef87c6c8d42f252169dc537fb6d03f5a68fc",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/tokenizer/tokenizer.pth": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981"
+        },
+        "kitchen": {
+          "schema_version": "wmd.kitchen-prepared.v1",
+          "lock_digest": "c50a0ff4ca8706221f194caa542c513f0ff22cb095aa313e6c26c124a3f3b26b",
+          "source_commit": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+          "tree_digest": "e415f62596f14291ec8b08a04f49a3ed3fe867a294fdcbcb2ee3dad2c0db06f3",
+          "file_count": 34675,
+          "total_bytes": 8458643680,
+          "extraction": {
+            "textures.zip": {
+              "files": 219,
+              "metadata_members_skipped": 2,
+              "overwritten_source_paths": []
+            },
+            "fixtures.zip": {
+              "files": 782,
+              "metadata_members_skipped": 111,
+              "overwritten_source_paths": [
+                "fixtures/accessories/knife_blocks/dark_wood/model.xml",
+                "fixtures/accessories/knife_blocks/fuji/model.xml",
+                "fixtures/accessories/knife_blocks/knife_block_1/model.xml",
+                "fixtures/accessories/knife_blocks/light_wood/model.xml",
+                "fixtures/accessories/knife_blocks/light_wood_2/model.xml",
+                "fixtures/accessories/knife_blocks/light_wood_3/model.xml",
+                "fixtures/accessories/light_switches/white_wide_switch/model.xml",
+                "fixtures/accessories/outlets/simple_white/model.xml",
+                "fixtures/accessories/paper_towel_holders/holder_1/model.xml",
+                "fixtures/accessories/paper_towel_holders/holder_2/model.xml",
+                "fixtures/accessories/paper_towel_holders/holder_3/model.xml",
+                "fixtures/accessories/paper_towel_holders/holder_4/model.xml",
+                "fixtures/accessories/paper_towel_holders/holder_5/model.xml",
+                "fixtures/accessories/plants/aloe/model.xml",
+                "fixtures/accessories/plants/dodekaeder/model.xml",
+                "fixtures/accessories/plants/senecio/model.xml",
+                "fixtures/accessories/plants/spikey_in_white_pot/model.xml",
+                "fixtures/accessories/stools/rattan_stool/model.xml",
+                "fixtures/accessories/stools/stool_1_1/model.xml",
+                "fixtures/accessories/stools/stool_1_2/model.xml",
+                "fixtures/accessories/stools/stool_1_3/model.xml",
+                "fixtures/accessories/stools/stool_2/model.xml",
+                "fixtures/accessories/utensil_holders/holder_1/model.xml",
+                "fixtures/accessories/utensil_holders/holder_2/model.xml",
+                "fixtures/accessories/utensil_holders/holder_3/model.xml",
+                "fixtures/accessories/utensil_racks/black_plastic/model.xml",
+                "fixtures/accessories/utensil_racks/metal/model.xml",
+                "fixtures/accessories/utensil_racks/metal_cg/model.xml",
+                "fixtures/accessories/utensil_racks/metal_cg_2/model.xml",
+                "fixtures/accessories/utensil_racks/rack_1/model.xml",
+                "fixtures/cabinets/cabinet_hinge.xml",
+                "fixtures/cabinets/cabinet_housing.xml",
+                "fixtures/cabinets/cabinet_open.xml",
+                "fixtures/cabinets/cabinet_single.xml",
+                "fixtures/cabinets/drawer.xml",
+                "fixtures/cabinets/panel.xml",
+                "fixtures/cabinets/cabinet_panels/divided_window.xml",
+                "fixtures/cabinets/cabinet_panels/full_window.xml",
+                "fixtures/cabinets/cabinet_panels/raised.xml",
+                "fixtures/cabinets/cabinet_panels/shaker.xml",
+                "fixtures/cabinets/cabinet_panels/shelf.xml",
+                "fixtures/cabinets/cabinet_panels/slab.xml",
+                "fixtures/coffee_machines/delonghi_espresso/model.xml",
+                "fixtures/coffee_machines/delonghi_espresso_2/model.xml",
+                "fixtures/coffee_machines/nespresso/model.xml",
+                "fixtures/coffee_machines/white/model.xml",
+                "fixtures/counters/counter/model.xml",
+                "fixtures/counters/counter_with_opening/model.xml",
+                "fixtures/dishwashers/basic_stainless/model.xml",
+                "fixtures/dishwashers/pack_1/model.xml",
+                "fixtures/dishwashers/pack_2/model.xml",
+                "fixtures/fixture_registry/cabinet.yaml",
+                "fixtures/fixture_registry/coffee_machine.yaml",
+                "fixtures/fixture_registry/counter.yaml",
+                "fixtures/fixture_registry/dishwasher.yaml",
+                "fixtures/fixture_registry/floor.yaml",
+                "fixtures/fixture_registry/framed_window.yaml",
+                "fixtures/fixture_registry/fridge.yaml",
+                "fixtures/fixture_registry/hood.yaml",
+                "fixtures/fixture_registry/knife_block.yaml",
+                "fixtures/fixture_registry/microwave.yaml",
+                "fixtures/fixture_registry/oven.yaml",
+                "fixtures/fixture_registry/paper_towel.yaml",
+                "fixtures/fixture_registry/plant.yaml",
+                "fixtures/fixture_registry/sink.yaml",
+                "fixtures/fixture_registry/stool.yaml",
+                "fixtures/fixture_registry/stove.yaml",
+                "fixtures/fixture_registry/stovetop.yaml",
+                "fixtures/fixture_registry/toaster.yaml",
+                "fixtures/fixture_registry/utensil_holder.yaml",
+                "fixtures/fixture_registry/utensil_rack.yaml",
+                "fixtures/fixture_registry/wall.yaml",
+                "fixtures/fixture_registry/wall_accessory.yaml",
+                "fixtures/fridges/four_doors/model.xml",
+                "fixtures/fridges/full_height_doors/model.xml",
+                "fixtures/fridges/modern/model.xml",
+                "fixtures/fridges/pack_1/model.xml",
+                "fixtures/fridges/pack_2/model.xml",
+                "fixtures/handles/bar_handle.xml",
+                "fixtures/handles/boxed_handle.xml",
+                "fixtures/handles/knob_handle.xml",
+                "fixtures/hoods/pack_1/model.xml",
+                "fixtures/hoods/pack_2/model.xml",
+                "fixtures/hoods/simple_silver/model.xml",
+                "fixtures/hoods/tall_stainless/model.xml",
+                "fixtures/microwaves/curved_door/model.xml",
+                "fixtures/microwaves/gray/model.xml",
+                "fixtures/microwaves/hamilton_beach/model.xml",
+                "fixtures/microwaves/pack_1/model.xml",
+                "fixtures/microwaves/pack_2/model.xml",
+                "fixtures/microwaves/silver_black_metal/model.xml",
+                "fixtures/microwaves/square_with_button/model.xml",
+                "fixtures/microwaves/standard/model.xml",
+                "fixtures/ovens/beko/model.xml",
+                "fixtures/ovens/bosch/model.xml",
+                "fixtures/ovens/gorenje/model.xml",
+                "fixtures/ovens/gorenje_dark/model.xml",
+                "fixtures/ovens/pack_1/model.xml",
+                "fixtures/ovens/westerfeld/model.xml",
+                "fixtures/sinks/1.5_bins_storage_left_stainless/model.xml",
+                "fixtures/sinks/1_bin_storage_left_white_silver/model.xml",
+                "fixtures/sinks/1_bin_storage_right_dark/model.xml",
+                "fixtures/sinks/1_bin_wide_top_handle/model.xml",
+                "fixtures/sinks/2_bins_farmhouse/model.xml",
+                "fixtures/sinks/2_bins_stainless/model.xml",
+                "fixtures/sinks/2_bins_storage_left_stainless/model.xml",
+                "fixtures/sinks/brown_metal_sink/model.xml",
+                "fixtures/sinks/concrete_sink/model.xml",
+                "fixtures/sinks/white_sink/model.xml",
+                "fixtures/stoves/basic_sleek_induc/model.xml",
+                "fixtures/stoves/coil_burners_induc/model.xml",
+                "fixtures/stoves/dual_gas/model.xml",
+                "fixtures/stoves/frigidaire_gas/model.xml",
+                "fixtures/stoves/simple_gas/model.xml",
+                "fixtures/stoves/square_gas/model.xml",
+                "fixtures/stoves/whirlpool_induc/model.xml",
+                "fixtures/stoves/wolf_gas/model.xml",
+                "fixtures/stoves/zline_gas/model.xml",
+                "fixtures/stovetops/alborz_top_gas/model.xml",
+                "fixtures/stovetops/pack_1_top_gas/model.xml",
+                "fixtures/stovetops/pack_1_top_induc/model.xml",
+                "fixtures/stovetops/sleek_silver_top_gas/model.xml",
+                "fixtures/toasters/basic_popup/model.xml",
+                "fixtures/toasters/basic_popup_2/model.xml",
+                "fixtures/toasters/boxy/model.xml",
+                "fixtures/toasters/fancy/model.xml",
+                "fixtures/toasters/vintage/model.xml"
+              ]
+            },
+            "objaverse.zip": {
+              "files": 33199,
+              "metadata_members_skipped": 35406,
+              "overwritten_source_paths": []
+            },
+            "generative_textures.zip": {
+              "files": 450,
+              "metadata_members_skipped": 240,
+              "overwritten_source_paths": []
+            }
+          },
+          "scope": "file integrity only; no environment/render qualification"
+        },
+        "seconds": 34.735633332282305
+      }
+    },
+    "dgx-kitchen-01/kitchen.json": {
+      "original_sha256": "d35cb131442cd40ece48a1a9ee4e62e021761d179759f76ffb7f9f9b46027715",
+      "report": {
+        "task": "TurnOffMicrowave",
+        "layout": 1,
+        "style": 1,
+        "seed": 195,
+        "scope": "engineering fixture; no policy, no selection-opportunity claim",
+        "total_seconds": 8.14934135042131
+      }
+    },
+    "dgx-kitchen-cleanup-01/kitchen.json": {
+      "original_sha256": "f65993ceb99ca5aa64c8b5fefc1708cecae365d628bcf32e1ded488579bfe508",
+      "report": {
+        "task": "TurnOffMicrowave",
+        "layout": 1,
+        "style": 1,
+        "seed": 195,
+        "scope": "engineering fixture; no policy, no selection-opportunity claim",
+        "reset_seconds": 26.074530049227178,
+        "action_dim": 12,
+        "model_nq": 62,
+        "model_nv": 61,
+        "control_freq": 20,
+        "robot_class": "WheeledRobot",
+        "composite_controller": "HybridMobileBase",
+        "instruction": "press the stop button on the microwave",
+        "legal_bundle": {
+          "schema_version": "wmd.observation.v1",
+          "interface": {
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32
+          },
+          "instruction": "press the stop button on the microwave",
+          "file": "observation.npz",
+          "sha256": "e2f1145601db73bd13ff5139681911869f8022abc677a0a039876c7377d6f1b1",
+          "bytes": 87454,
+          "provenance": {
+            "task": "TurnOffMicrowave",
+            "layout": 1,
+            "style": 1,
+            "seed": 195,
+            "boundary": "initial",
+            "settling_steps": 10
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab"
+        },
+        "stationary": {},
+        "render_seconds": 4.9639493227005005e-06,
+        "context_before_gc": true,
+        "forced_gc": true,
+        "context_after_gc": true,
+        "step_seconds": 1.2603737944737077,
+        "context_after_prefix": true,
+        "completed": true,
+        "total_seconds": 30.118481423705816
+      }
+    },
+    "dgx-model-joint-fp32-01/model-joint.json": {
+      "original_sha256": "7c402b50fe2723c63fad1b9ca8e9c25d2bff414b2881d04a2b6931826cd05a50",
+      "report": {
+        "scope": "single engineering joint prediction; native numerical/behavioral parity unqualified",
+        "seed": 195,
+        "torch": "2.7.0+cu126",
+        "cuda": "12.6",
+        "device": "Tesla V100-SXM2-32GB",
+        "precision": "float32",
+        "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+        "instruction": "press the stop button on the microwave",
+        "load_seconds": 33.32856142055243,
+        "runtime_profile": {
+          "execution_profile": "torch-reference",
+          "precision": "float32",
+          "patch_record": {
+            "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+            "patches": [
+              {
+                "name": "0001-defer-unused-training-checkpoints.patch",
+                "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+              },
+              {
+                "name": "0002-dgx-torch-reference.patch",
+                "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+              },
+              {
+                "name": "0005-defer-simulator-imports.patch",
+                "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+              },
+              {
+                "name": "0006-defer-unused-reason-model.patch",
+                "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+              }
+            ],
+            "scope": "explicit reference source; numerical/native parity unqualified"
+          },
+          "native_parity_qualified": false
+        },
+        "completed": false,
+        "failed_stage": "generate_joint_candidate",
+        "error": "RuntimeError: CUDA error: misaligned address\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+        "total_seconds": 38.99566313903779,
+        "peak_torch_allocated_bytes": 14455480320,
+        "peak_torch_reserved_bytes": 14495514624,
+        "memory_scope": "Torch allocator peaks, not sampled whole-device peak"
+      }
+    },
+    "dgx-model-joint-bf16-02/model-joint.json": {
+      "original_sha256": "90d465365589ad8516372e8f25cf2293da960f636ab2da559ad7882ff2bd7a2b",
+      "report": {
+        "scope": "single engineering joint prediction; native numerical/behavioral parity unqualified",
+        "seed": 195,
+        "torch": "2.7.0+cu126",
+        "cuda": "12.6",
+        "device": "Tesla V100-SXM2-32GB",
+        "precision": "bfloat16",
+        "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+        "instruction": "press the stop button on the microwave",
+        "load_seconds": 31.512362523935735,
+        "runtime_profile": {
+          "execution_profile": "torch-reference",
+          "precision": "bfloat16",
+          "patch_record": {
+            "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+            "patches": [
+              {
+                "name": "0001-defer-unused-training-checkpoints.patch",
+                "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+              },
+              {
+                "name": "0002-dgx-torch-reference.patch",
+                "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+              },
+              {
+                "name": "0005-defer-simulator-imports.patch",
+                "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+              },
+              {
+                "name": "0006-defer-unused-reason-model.patch",
+                "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+              }
+            ],
+            "scope": "explicit reference source; numerical/native parity unqualified"
+          },
+          "native_parity_qualified": false
+        },
+        "joint_seconds": 9.637386622838676,
+        "candidate_manifest": {
+          "schema_version": "wmd.candidate.v1",
+          "interface": {
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32
+          },
+          "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+          "seed": 195,
+          "value": 0.1781521737575531,
+          "runtime_profile": {
+            "execution_profile": "torch-reference",
+            "precision": "bfloat16",
+            "patch_record": {
+              "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+              "patches": [
+                {
+                  "name": "0001-defer-unused-training-checkpoints.patch",
+                  "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                },
+                {
+                  "name": "0002-dgx-torch-reference.patch",
+                  "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                },
+                {
+                  "name": "0005-defer-simulator-imports.patch",
+                  "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                },
+                {
+                  "name": "0006-defer-unused-reason-model.patch",
+                  "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                }
+              ],
+              "scope": "explicit reference source; numerical/native parity unqualified"
+            },
+            "native_parity_qualified": false
+          },
+          "file": "candidate.npz",
+          "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+          "bytes": 212182,
+          "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+          "digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89"
+        },
+        "completed": true,
+        "forecast_steps": 32,
+        "actions_shape": [
+          32,
+          7
+        ],
+        "value_prediction": 0.1781521737575531,
+        "future_images": {
+          "future_wrist_image": {
+            "shape": [
+              224,
+              224,
+              3
+            ],
+            "original_dtype": "uint8",
+            "stored_dtype": "uint8",
+            "min": 0.0,
+            "max": 254.0
+          },
+          "future_image": {
+            "shape": [
+              224,
+              224,
+              3
+            ],
+            "original_dtype": "uint8",
+            "stored_dtype": "uint8",
+            "min": 0.0,
+            "max": 255.0
+          },
+          "future_image2": {
+            "shape": [
+              224,
+              224,
+              3
+            ],
+            "original_dtype": "uint8",
+            "stored_dtype": "uint8",
+            "min": 0.0,
+            "max": 255.0
+          }
+        },
+        "candidate_bytes": 212182,
+        "candidate_sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+        "total_seconds": 41.32498077489436,
+        "peak_torch_allocated_bytes": 9672426496,
+        "peak_torch_reserved_bytes": 10005512192,
+        "memory_scope": "Torch allocator peaks, not sampled whole-device peak"
+      }
+    },
+    "dgx-model-bank-bf16-01/model-bank.json": {
+      "original_sha256": "4df8863c5f0ccea91edda5f721240db656fa777f8a270119e58f7b9e4b6e00bc",
+      "report": {
+        "scope": "resident-model engineering repeatability; not a research selection result",
+        "load_seconds": 31.386700296774507,
+        "samples": [
+          {
+            "seed": 195,
+            "seconds": 9.724345974624157,
+            "peak_allocated_bytes": 9672426496,
+            "peak_reserved_bytes": 10005512192,
+            "manifest": {
+              "schema_version": "wmd.candidate.v1",
+              "interface": {
+                "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+                "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+                "forecast_steps": 32
+              },
+              "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+              "seed": 195,
+              "value": 0.1781521737575531,
+              "runtime_profile": {
+                "execution_profile": "torch-reference",
+                "precision": "bfloat16",
+                "patch_record": {
+                  "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                  "patches": [
+                    {
+                      "name": "0001-defer-unused-training-checkpoints.patch",
+                      "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                    },
+                    {
+                      "name": "0002-dgx-torch-reference.patch",
+                      "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                    },
+                    {
+                      "name": "0005-defer-simulator-imports.patch",
+                      "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                    },
+                    {
+                      "name": "0006-defer-unused-reason-model.patch",
+                      "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                    }
+                  ],
+                  "scope": "explicit reference source; numerical/native parity unqualified"
+                },
+                "native_parity_qualified": false
+              },
+              "file": "candidate.npz",
+              "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+              "bytes": 212182,
+              "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+              "digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89"
+            }
+          },
+          {
+            "seed": 195,
+            "seconds": 9.16227357648313,
+            "peak_allocated_bytes": 9673700352,
+            "peak_reserved_bytes": 10005512192,
+            "manifest": {
+              "schema_version": "wmd.candidate.v1",
+              "interface": {
+                "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+                "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+                "forecast_steps": 32
+              },
+              "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+              "seed": 195,
+              "value": 0.1781521737575531,
+              "runtime_profile": {
+                "execution_profile": "torch-reference",
+                "precision": "bfloat16",
+                "patch_record": {
+                  "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                  "patches": [
+                    {
+                      "name": "0001-defer-unused-training-checkpoints.patch",
+                      "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                    },
+                    {
+                      "name": "0002-dgx-torch-reference.patch",
+                      "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                    },
+                    {
+                      "name": "0005-defer-simulator-imports.patch",
+                      "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                    },
+                    {
+                      "name": "0006-defer-unused-reason-model.patch",
+                      "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                    }
+                  ],
+                  "scope": "explicit reference source; numerical/native parity unqualified"
+                },
+                "native_parity_qualified": false
+              },
+              "file": "candidate.npz",
+              "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+              "bytes": 212182,
+              "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+              "digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89"
+            }
+          },
+          {
+            "seed": 196,
+            "seconds": 9.165720278397202,
+            "peak_allocated_bytes": 9673700352,
+            "peak_reserved_bytes": 10005512192,
+            "manifest": {
+              "schema_version": "wmd.candidate.v1",
+              "interface": {
+                "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+                "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+                "forecast_steps": 32
+              },
+              "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+              "seed": 196,
+              "value": 0.17437228560447693,
+              "runtime_profile": {
+                "execution_profile": "torch-reference",
+                "precision": "bfloat16",
+                "patch_record": {
+                  "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                  "patches": [
+                    {
+                      "name": "0001-defer-unused-training-checkpoints.patch",
+                      "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                    },
+                    {
+                      "name": "0002-dgx-torch-reference.patch",
+                      "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                    },
+                    {
+                      "name": "0005-defer-simulator-imports.patch",
+                      "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                    },
+                    {
+                      "name": "0006-defer-unused-reason-model.patch",
+                      "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                    }
+                  ],
+                  "scope": "explicit reference source; numerical/native parity unqualified"
+                },
+                "native_parity_qualified": false
+              },
+              "file": "candidate.npz",
+              "sha256": "dfd4d9849e94fa15239bed69b527e49903ef894356e536077b49ad31d4a33c7b",
+              "bytes": 212775,
+              "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+              "digest": "6d39a890f1536746ef42314421f53b7b381002a5f959a1b26adbded59603085e"
+            }
+          }
+        ],
+        "same_seed_exact": {
+          "actions": true,
+          "future_wrist_image": true,
+          "future_image": true,
+          "future_image2": true
+        },
+        "same_seed_value_exact": true,
+        "different_seed_action_max_abs": 2.041063904762268
+      }
+    },
+    "dgx-bundle-checks-01/bundle-checks.json": {
+      "original_sha256": "8841bb264fab81e772bec543bdebd66986eca25ec0c1a5dd7e5eb4f52edb9feb",
+      "report": {
+        "passed": true,
+        "checks": [
+          "exact legal roundtrip",
+          "private observation rejected",
+          "private provenance rejected",
+          "file corruption rejected"
+        ],
+        "scope": "artifact contract only; not scientific or model qualification"
+      }
+    },
+    "dgx-torch-kernels-01/torch-kernels.json": {
+      "original_sha256": "3767a4b2df6a86bb9a58b6ab015dd0753416ffd9369186743e8c23dfb32f510f",
+      "report": {
+        "torch": "2.7.0+cu126",
+        "cuda": "12.6",
+        "device": "Tesla V100-SXM2-32GB",
+        "capability": [
+          7,
+          0
+        ],
+        "compiled_arches": [
+          "sm_50",
+          "sm_60",
+          "sm_70",
+          "sm_75",
+          "sm_80",
+          "sm_86",
+          "sm_90"
+        ],
+        "native_bf16": false,
+        "emulated_bf16": true,
+        "checks": [
+          {
+            "dtype": "torch.float32",
+            "kind": "matmul",
+            "ok": true,
+            "seconds": 0.20758321043103933,
+            "peak_bytes": 12451840,
+            "shape": [
+              512,
+              512
+            ]
+          },
+          {
+            "dtype": "torch.float32",
+            "kind": "conv3d",
+            "ok": true,
+            "seconds": 0.2942623822018504,
+            "peak_bytes": 10767360,
+            "shape": [
+              1,
+              32,
+              3,
+              28,
+              28
+            ]
+          },
+          {
+            "dtype": "torch.float32",
+            "kind": "sdpa",
+            "ok": true,
+            "seconds": 0.019342261366546154,
+            "peak_bytes": 40032256,
+            "shape": [
+              1,
+              16,
+              1024,
+              128
+            ]
+          },
+          {
+            "dtype": "torch.float16",
+            "kind": "matmul",
+            "ok": true,
+            "seconds": 0.06505111977458,
+            "peak_bytes": 25876480,
+            "shape": [
+              512,
+              512
+            ]
+          },
+          {
+            "dtype": "torch.float16",
+            "kind": "conv3d",
+            "ok": true,
+            "seconds": 0.05449508968740702,
+            "peak_bytes": 9698816,
+            "shape": [
+              1,
+              32,
+              3,
+              28,
+              28
+            ]
+          },
+          {
+            "dtype": "torch.float16",
+            "kind": "sdpa",
+            "ok": true,
+            "seconds": 0.012756165117025375,
+            "peak_bytes": 27421696,
+            "shape": [
+              1,
+              16,
+              1024,
+              128
+            ]
+          },
+          {
+            "dtype": "torch.bfloat16",
+            "kind": "matmul",
+            "ok": true,
+            "seconds": 0.010884755291044712,
+            "peak_bytes": 17460224,
+            "shape": [
+              512,
+              512
+            ]
+          },
+          {
+            "dtype": "torch.bfloat16",
+            "kind": "conv3d",
+            "ok": true,
+            "seconds": 0.025056003592908382,
+            "peak_bytes": 11329536,
+            "shape": [
+              1,
+              32,
+              3,
+              28,
+              28
+            ]
+          },
+          {
+            "dtype": "torch.bfloat16",
+            "kind": "sdpa",
+            "ok": true,
+            "seconds": 0.11438511684536934,
+            "peak_bytes": 197458432,
+            "shape": [
+              1,
+              16,
+              1024,
+              128
+            ]
+          }
+        ]
+      }
+    },
+    "dgx-shadow-01/render-shadow.json": {
+      "original_sha256": "d05d3ee167a75c9b3f926e2740bfc3627e8cfef9c0904e6c2dc2bd1379e869cd",
+      "report": {
+        "scope": "shadow localization only; no production profile or tolerance changed",
+        "rows": [
+          {
+            "shadows": true,
+            "repeat": 0,
+            "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+            "state_max_error": 0.0,
+            "stationary": [
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.0008544921875,
+                "pixels": 14
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.000244140625,
+                "pixels": 4
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.000732421875,
+                "pixels": 12
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "restored": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00213623046875,
+                "pixels": 35
+              }
+            ],
+            "moved": {
+              "max": 229,
+              "mean": 5.021931966145833,
+              "pixels": 1667
+            },
+            "stationary_hashes": [
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "c680a243fd68b268c395f98ed33dba305feb5dc852717953b3b2fd36e494e622",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "8ac95aa9ec0085fd78980e5a48cc7c1f101e88843681ba7d9870e63e852f2398",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f"
+            ],
+            "restored_hashes": [
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+              "797116c66c3acf95c1ac3fed7898b62b9572392f3fdd23a7f13820ee66d74b89"
+            ]
+          },
+          {
+            "shadows": true,
+            "repeat": 1,
+            "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+            "state_max_error": 0.0,
+            "stationary": [
+              {
+                "max": 1,
+                "mean": 0.0008544921875,
+                "pixels": 14
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 6.103515625e-05,
+                "pixels": 1
+              },
+              {
+                "max": 1,
+                "mean": 0.000244140625,
+                "pixels": 4
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "restored": [
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "moved": {
+              "max": 229,
+              "mean": 5.021931966145833,
+              "pixels": 1667
+            },
+            "stationary_hashes": [
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "c680a243fd68b268c395f98ed33dba305feb5dc852717953b3b2fd36e494e622",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "f7e5eadaf7f8d557bf4f596fc4a5d59818a29949e09be63170b87ff95d3f09bc",
+              "8ac95aa9ec0085fd78980e5a48cc7c1f101e88843681ba7d9870e63e852f2398",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f"
+            ],
+            "restored_hashes": [
+              "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f"
+            ]
+          },
+          {
+            "shadows": true,
+            "repeat": 2,
+            "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+            "state_max_error": 0.0,
+            "stationary": [
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 1,
+                "mean": 0.0008544921875,
+                "pixels": 14
+              },
+              {
+                "max": 1,
+                "mean": 0.00030517578125,
+                "pixels": 5
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00030517578125,
+                "pixels": 5
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              }
+            ],
+            "restored": [
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.0001220703125,
+                "pixels": 2
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              },
+              {
+                "max": 1,
+                "mean": 0.00054931640625,
+                "pixels": 9
+              },
+              {
+                "max": 1,
+                "mean": 0.00042724609375,
+                "pixels": 7
+              }
+            ],
+            "moved": {
+              "max": 229,
+              "mean": 5.021626790364583,
+              "pixels": 1662
+            },
+            "stationary_hashes": [
+              "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+              "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "81a103ac95dab046cbbc4508765d47badbd53a2c791566933a2c6889a987aa4d",
+              "26e7d516332c1480c8481949e7290cc810f0761e1eb02efa2c800a0f3f2f923d",
+              "c680a243fd68b268c395f98ed33dba305feb5dc852717953b3b2fd36e494e622",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "8ac95aa9ec0085fd78980e5a48cc7c1f101e88843681ba7d9870e63e852f2398",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea"
+            ],
+            "restored_hashes": [
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "9d895598352949ea1dbdef9fc42e092b463fb8b1c31208a7d6d3238c8479f7e6",
+              "bac569b04df8f36253218afcbe1db1a82908a85049e3d70c08cf719e57b328ea",
+              "5bc2bf93b238efef60d0da4dbd34b49a901c3b2a2558eba604fd5f034fd2458f",
+              "20eb268a4f250f1b2d9b3acda7232a2d5fbbd33c16198c68c473c77c259d485c"
+            ]
+          },
+          {
+            "shadows": false,
+            "repeat": 0,
+            "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+            "state_max_error": 0.0,
+            "stationary": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "restored": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "moved": {
+              "max": 229,
+              "mean": 4.070576985677083,
+              "pixels": 1153
+            },
+            "stationary_hashes": [
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6"
+            ],
+            "restored_hashes": [
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6"
+            ]
+          },
+          {
+            "shadows": false,
+            "repeat": 1,
+            "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+            "state_max_error": 0.0,
+            "stationary": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "restored": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "moved": {
+              "max": 229,
+              "mean": 4.070576985677083,
+              "pixels": 1153
+            },
+            "stationary_hashes": [
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6"
+            ],
+            "restored_hashes": [
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6"
+            ]
+          },
+          {
+            "shadows": false,
+            "repeat": 2,
+            "renderer": "Tesla V100-SXM2-32GB/PCIe/SSE2",
+            "state_max_error": 0.0,
+            "stationary": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "restored": [
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              },
+              {
+                "max": 0,
+                "mean": 0.0,
+                "pixels": 0
+              }
+            ],
+            "moved": {
+              "max": 229,
+              "mean": 4.070576985677083,
+              "pixels": 1153
+            },
+            "stationary_hashes": [
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6"
+            ],
+            "restored_hashes": [
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6",
+              "d8e3712144551d82d41f7b6d26c5061bb0c766bf466b093af41491d1a2fd93e6"
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.6655507432296872
+      }
+    },
+    "dgx-kitchen-gc-control-01/kitchen.json": {
+      "original_sha256": "8fd15169095b29886ef7c32668b5875fc1ef8088a90bbcf7ad127f779afbebe4",
+      "report": {
+        "task": "TurnOffMicrowave",
+        "layout": 1,
+        "style": 1,
+        "seed": 195,
+        "scope": "engineering fixture; no policy, no selection-opportunity claim",
+        "reset_seconds": 25.357645206153393,
+        "action_dim": 12,
+        "model_nq": 62,
+        "model_nv": 61,
+        "control_freq": 20,
+        "robot_class": "WheeledRobot",
+        "composite_controller": "HybridMobileBase",
+        "instruction": "press the stop button on the microwave",
+        "legal_bundle": {
+          "schema_version": "wmd.observation.v1",
+          "interface": {
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32
+          },
+          "instruction": "press the stop button on the microwave",
+          "file": "observation.npz",
+          "sha256": "e2f1145601db73bd13ff5139681911869f8022abc677a0a039876c7377d6f1b1",
+          "bytes": 87454,
+          "provenance": {
+            "task": "TurnOffMicrowave",
+            "layout": 1,
+            "style": 1,
+            "seed": 195,
+            "boundary": "initial",
+            "settling_steps": 10
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab"
+        },
+        "stationary": {},
+        "render_seconds": 2.7632340788841248e-06,
+        "context_before_gc": false,
+        "forced_gc": true,
+        "context_after_gc": false,
+        "step_seconds": 1.158215057104826,
+        "context_after_prefix": false,
+        "completed": true,
+        "total_seconds": 29.359280162490904
+      }
+    },
+    "dgx-model-joint-bf16-01/model-joint.json": {
+      "original_sha256": "62600c64638060dd2ac9df1097784d518b9e3f1800ab8b0b4467432911f71029",
+      "report": {
+        "scope": "single engineering joint prediction; native numerical/behavioral parity unqualified",
+        "seed": 195,
+        "torch": "2.7.0+cu126",
+        "cuda": "12.6",
+        "device": "Tesla V100-SXM2-32GB",
+        "precision": "bfloat16",
+        "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+        "instruction": "press the stop button on the microwave",
+        "load_seconds": 31.608679057098925,
+        "runtime_profile": {
+          "execution_profile": "torch-reference",
+          "precision": "bfloat16",
+          "patch_record": {
+            "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+            "patches": [
+              {
+                "name": "0001-defer-unused-training-checkpoints.patch",
+                "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+              },
+              {
+                "name": "0002-dgx-torch-reference.patch",
+                "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+              },
+              {
+                "name": "0005-defer-simulator-imports.patch",
+                "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+              },
+              {
+                "name": "0006-defer-unused-reason-model.patch",
+                "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+              }
+            ],
+            "scope": "explicit reference source; numerical/native parity unqualified"
+          },
+          "native_parity_qualified": false
+        },
+        "joint_seconds": 9.654786383733153,
+        "completed": true,
+        "forecast_steps": 32,
+        "actions_shape": [
+          32,
+          7
+        ],
+        "value_prediction": 0.1781521737575531,
+        "future_images": {
+          "future_wrist_image": {
+            "shape": [
+              224,
+              224,
+              3
+            ],
+            "original_dtype": "uint8",
+            "stored_dtype": "uint8",
+            "min": 0.0,
+            "max": 254.0
+          },
+          "future_image": {
+            "shape": [
+              224,
+              224,
+              3
+            ],
+            "original_dtype": "uint8",
+            "stored_dtype": "uint8",
+            "min": 0.0,
+            "max": 255.0
+          },
+          "future_image2": {
+            "shape": [
+              224,
+              224,
+              3
+            ],
+            "original_dtype": "uint8",
+            "stored_dtype": "uint8",
+            "min": 0.0,
+            "max": 255.0
+          }
+        },
+        "candidate_bytes": 212182,
+        "candidate_sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+        "total_seconds": 41.419471913948655,
+        "peak_torch_allocated_bytes": 9672426496,
+        "peak_torch_reserved_bytes": 10005512192,
+        "memory_scope": "Torch allocator peaks, not sampled whole-device peak"
+      }
+    },
+    "dgx-candidate-replay-01/replay.json": {
+      "original_sha256": "d7036624655515ea0dc185a7dd1a86b98290c0ffe99d97c140ffa97dce89ef8f",
+      "report": {
+        "scope": "one engineering replay, not policy competence or research evidence",
+        "candidate_digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89",
+        "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+        "forecast_steps": 32,
+        "continuation": "none",
+        "reset_seconds": 24.401961341500282,
+        "initial_differences": {
+          "robot0_agentview_left_image": {
+            "max_abs": 0.0,
+            "changed_channels": 0
+          },
+          "robot0_agentview_right_image": {
+            "max_abs": 1.0,
+            "changed_channels": 18
+          },
+          "robot0_eye_in_hand_image": {
+            "max_abs": 0.0,
+            "changed_channels": 0
+          },
+          "robot0_gripper_qpos": {
+            "max_abs": 0.0,
+            "changed_channels": 0
+          },
+          "robot0_eef_pos": {
+            "max_abs": 0.0,
+            "changed_channels": 0
+          },
+          "robot0_eef_quat": {
+            "max_abs": 0.0,
+            "changed_channels": 0
+          }
+        },
+        "strict_initial_rgb_equal": false,
+        "execution_seconds": 1.2494297660887241,
+        "steps_executed": 32,
+        "terminal_success": false,
+        "early_done": false,
+        "realized_bundle": {
+          "schema_version": "wmd.observation.v1",
+          "interface": {
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32
+          },
+          "instruction": "press the stop button on the microwave",
+          "file": "observation.npz",
+          "sha256": "8a87896bdd1dd07a54c3dbd393617479d91ae72283ccaf5b99ba6991749e3064",
+          "bytes": 87484,
+          "provenance": {
+            "source_job": "candidate-replay",
+            "task": "TurnOffMicrowave",
+            "layout": 1,
+            "style": 1,
+            "seed": 195,
+            "boundary": "after32",
+            "settling_steps": 10
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "digest": "6e51f10912f776cf3d841c284a6e535c53d0ab844ab686f45b6b8f2a428593b8"
+        },
+        "private_physics_sha256": "7cbbdd5fd0bebd5c1dd1320cc7218689b68761d53d1c9300d3497ccdb2e067f9",
+        "completed": true,
+        "total_seconds": 25.750412555411458
+      }
+    },
+    "dgx-scorer-realized-01/scorer.json": {
+      "original_sha256": "74598f981f1ef3896607643679113a389eb48b50e1c03b824bec34b4c6572fea",
+      "report": {
+        "scope": "diagnostic image change; not task utility or scientific evidence",
+        "peer_boundary": "after32",
+        "image_change_predicted": 0.08916157608876885,
+        "image_change_peer": 0.061020250113934464,
+        "native_value": 0.1781521737575531,
+        "private_field_rejected": true,
+        "preprocessed_equal": false,
+        "preprocessed_max_abs": 255,
+        "preprocessed_changed_channels": 209786,
+        "current_vs_peer_proprio_equal": false,
+        "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+        "candidate_digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89",
+        "peer_digest": "6e51f10912f776cf3d841c284a6e535c53d0ab844ab686f45b6b8f2a428593b8",
+        "seconds_excluding_imports": 0.02932071965187788
+      }
+    },
+    "dgx-xml-parity-01/readonly-xml-parity.json": {
+      "original_sha256": "d18c12d83963256cd3ff143363dd81bc735b4c35afd3241f435893e57cd48164",
+      "report": {
+        "passed": true,
+        "scope": "exact constructed MJCF for fixed bagel object and nonuniform scale; full kitchen still requires qualification"
+      }
+    },
+    "dgx-scorer-input-parity-01/scorer.json": {
+      "original_sha256": "5708444262c7893660e506ed6d44a60751bb8f1bec2e45215fd4753bdfaa4b80",
+      "report": {
+        "scope": "diagnostic image change; not task utility or scientific evidence",
+        "peer_boundary": "initial",
+        "image_change_predicted": 0.08916157608876885,
+        "image_change_peer": 8.336668000533546e-07,
+        "native_value": 0.1781521737575531,
+        "private_field_rejected": true,
+        "preprocessed_equal": false,
+        "preprocessed_max_abs": 2,
+        "preprocessed_changed_channels": 90,
+        "current_vs_peer_proprio_equal": true,
+        "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+        "candidate_digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89",
+        "peer_digest": "b0a1344e2e61a88c9ace60ccb5e2df4a2ce7696342f0200aa215ea0113f18f21",
+        "seconds_excluding_imports": 0.02988267783075571
+      }
+    },
+    "dgx-kitchen-02/kitchen.json": {
+      "original_sha256": "8e36c0d009845daa0626ed8453bd2ada6f71bad42771aeb61cb5eb1e0b73f98d",
+      "report": {
+        "task": "TurnOffMicrowave",
+        "layout": 1,
+        "style": 1,
+        "seed": 195,
+        "scope": "engineering fixture; no policy, no selection-opportunity claim",
+        "reset_seconds": 25.39172298833728,
+        "action_dim": 12,
+        "model_nq": 62,
+        "model_nv": 61,
+        "control_freq": 20,
+        "robot_class": "WheeledRobot",
+        "composite_controller": "HybridMobileBase",
+        "instruction": "press the stop button on the microwave",
+        "stationary": {
+          "robot0_agentview_left": [
+            {
+              "max": 129,
+              "mean": 0.002743675595238095,
+              "changed_pixels": 2
+            },
+            {
+              "max": 159,
+              "mean": 0.0026240965136054423,
+              "changed_pixels": 1
+            },
+            {
+              "max": 186,
+              "mean": 0.003009406887755102,
+              "changed_pixels": 3
+            },
+            {
+              "max": 143,
+              "mean": 0.0022852891156462584,
+              "changed_pixels": 2
+            },
+            {
+              "max": 175,
+              "mean": 0.003168845663265306,
+              "changed_pixels": 2
+            },
+            {
+              "max": 150,
+              "mean": 0.002936330782312925,
+              "changed_pixels": 2
+            },
+            {
+              "max": 144,
+              "mean": 0.0026307397959183672,
+              "changed_pixels": 2
+            },
+            {
+              "max": 144,
+              "mean": 0.0026639562074829933,
+              "changed_pixels": 2
+            },
+            {
+              "max": 144,
+              "mean": 0.0029031143707482993,
+              "changed_pixels": 2
+            }
+          ],
+          "robot0_agentview_right": [
+            {
+              "max": 192,
+              "mean": 0.01427641369047619,
+              "changed_pixels": 10
+            },
+            {
+              "max": 231,
+              "mean": 0.015365911989795918,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.014283056972789115,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.014382706207482993,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.014595291241496599,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.013691804846938776,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.014309630102040817,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.014196694302721089,
+              "changed_pixels": 10
+            },
+            {
+              "max": 192,
+              "mean": 0.015093537414965986,
+              "changed_pixels": 10
+            }
+          ],
+          "robot0_eye_in_hand": [
+            {
+              "max": 251,
+              "mean": 0.015438988095238096,
+              "changed_pixels": 9
+            },
+            {
+              "max": 251,
+              "mean": 0.014801232993197279,
+              "changed_pixels": 9
+            },
+            {
+              "max": 251,
+              "mean": 0.014229910714285714,
+              "changed_pixels": 9
+            },
+            {
+              "max": 251,
+              "mean": 0.01602359693877551,
+              "changed_pixels": 9
+            },
+            {
+              "max": 251,
+              "mean": 0.016156462585034014,
+              "changed_pixels": 9
+            },
+            {
+              "max": 251,
+              "mean": 0.01427641369047619,
+              "changed_pixels": 8
+            },
+            {
+              "max": 251,
+              "mean": 0.015452274659863945,
+              "changed_pixels": 9
+            },
+            {
+              "max": 251,
+              "mean": 0.015518707482993197,
+              "changed_pixels": 10
+            },
+            {
+              "max": 251,
+              "mean": 0.015438988095238096,
+              "changed_pixels": 9
+            }
+          ]
+        },
+        "render_seconds": 0.1520531252026558,
+        "step_seconds": 1.1848228620365262,
+        "completed": true,
+        "total_seconds": 29.56740745063871
+      }
+    },
+    "dgx-kitchen-03/kitchen.json": {
+      "original_sha256": "f00ef3406a6bacfcb3605fb69479e2d11860b391d89f449602bb35b3822f75d4",
+      "report": {
+        "task": "TurnOffMicrowave",
+        "layout": 1,
+        "style": 1,
+        "seed": 195,
+        "scope": "engineering fixture; no policy, no selection-opportunity claim",
+        "reset_seconds": 25.613470242358744,
+        "action_dim": 12,
+        "model_nq": 62,
+        "model_nv": 61,
+        "control_freq": 20,
+        "robot_class": "WheeledRobot",
+        "composite_controller": "HybridMobileBase",
+        "instruction": "press the stop button on the microwave",
+        "legal_bundle": {
+          "schema_version": "wmd.observation.v1",
+          "interface": {
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32
+          },
+          "instruction": "press the stop button on the microwave",
+          "file": "observation.npz",
+          "sha256": "e3da4c1deb633532df753d4cb0a869f79b68ee0cb4b6fd52a77787c66fe87fbe",
+          "bytes": 87461,
+          "provenance": {
+            "task": "TurnOffMicrowave",
+            "layout": 1,
+            "style": 1,
+            "seed": 195,
+            "boundary": "initial",
+            "settling_steps": 10
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "digest": "fe5674704c1781c06d392735a336fa554216515c881bceb33580640ced99d951"
+        },
+        "stationary": {
+          "robot0_agentview_left": [
+            {
+              "max": 121,
+              "mean": 0.0038398171768707482,
+              "changed_pixels": 4
+            },
+            {
+              "max": 144,
+              "mean": 0.003334927721088435,
+              "changed_pixels": 5
+            },
+            {
+              "max": 91,
+              "mean": 0.0026307397959183672,
+              "changed_pixels": 4
+            },
+            {
+              "max": 160,
+              "mean": 0.005407631802721089,
+              "changed_pixels": 5
+            },
+            {
+              "max": 190,
+              "mean": 0.006417410714285714,
+              "changed_pixels": 5
+            },
+            {
+              "max": 36,
+              "mean": 0.001368516156462585,
+              "changed_pixels": 4
+            },
+            {
+              "max": 123,
+              "mean": 0.003441220238095238,
+              "changed_pixels": 5
+            },
+            {
+              "max": 208,
+              "mean": 0.00507546768707483,
+              "changed_pixels": 4
+            },
+            {
+              "max": 187,
+              "mean": 0.007334183673469388,
+              "changed_pixels": 7
+            }
+          ],
+          "robot0_agentview_right": [
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 173,
+              "mean": 0.006889083758503401,
+              "changed_pixels": 7
+            }
+          ],
+          "robot0_eye_in_hand": [
+            {
+              "max": 121,
+              "mean": 0.0038398171768707482,
+              "changed_pixels": 4
+            },
+            {
+              "max": 144,
+              "mean": 0.003334927721088435,
+              "changed_pixels": 5
+            },
+            {
+              "max": 91,
+              "mean": 0.0026307397959183672,
+              "changed_pixels": 4
+            },
+            {
+              "max": 160,
+              "mean": 0.005407631802721089,
+              "changed_pixels": 5
+            },
+            {
+              "max": 190,
+              "mean": 0.006417410714285714,
+              "changed_pixels": 5
+            },
+            {
+              "max": 36,
+              "mean": 0.001368516156462585,
+              "changed_pixels": 4
+            },
+            {
+              "max": 123,
+              "mean": 0.003441220238095238,
+              "changed_pixels": 5
+            },
+            {
+              "max": 208,
+              "mean": 0.00507546768707483,
+              "changed_pixels": 4
+            },
+            {
+              "max": 187,
+              "mean": 0.007334183673469388,
+              "changed_pixels": 7
+            }
+          ]
+        },
+        "render_seconds": 0.10052702482789755,
+        "step_seconds": 1.1998363323509693,
+        "completed": true,
+        "total_seconds": 29.74230360146612
+      }
+    },
+    "dgx-reference-import-04/reference-import.json": {
+      "original_sha256": "874761f165fc9cce38a47a9ed81a1394958b4739634d1f340391109f5c4b5de1",
+      "report": {
+        "imports_passed": true,
+        "precision": "bfloat16",
+        "attention": "torch",
+        "model_target": "<class 'cosmos_policy.models.policy_video2world_model.CosmosPolicyVideo2WorldModel'>",
+        "network_target": "<class 'cosmos_policy._src.predict2.networks.minimal_v1_lvg_dit.MinimalV1LVGDiT'>",
+        "seconds": 15.754712496884167
+      }
+    },
+    "dgx-kitchen-cleanup-02/kitchen.json": {
+      "original_sha256": "31535a650c17547ec4a98dda73e16364693059824eed2d84775d984d3d99d21f",
+      "report": {
+        "task": "TurnOffMicrowave",
+        "layout": 1,
+        "style": 1,
+        "seed": 195,
+        "scope": "engineering fixture; no policy, no selection-opportunity claim",
+        "reset_seconds": 24.39487856347114,
+        "action_dim": 12,
+        "model_nq": 62,
+        "model_nv": 61,
+        "control_freq": 20,
+        "robot_class": "WheeledRobot",
+        "composite_controller": "HybridMobileBase",
+        "instruction": "press the stop button on the microwave",
+        "legal_bundle": {
+          "schema_version": "wmd.observation.v1",
+          "interface": {
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32
+          },
+          "instruction": "press the stop button on the microwave",
+          "file": "observation.npz",
+          "sha256": "cc36fa4bc1fb21b5b9b889daea94e30b205bf7062ee7fe4e53e433575fbee8a7",
+          "bytes": 87459,
+          "provenance": {
+            "task": "TurnOffMicrowave",
+            "layout": 1,
+            "style": 1,
+            "seed": 195,
+            "boundary": "initial",
+            "settling_steps": 10
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "digest": "b0a1344e2e61a88c9ace60ccb5e2df4a2ce7696342f0200aa215ea0113f18f21"
+        },
+        "stationary": {
+          "robot0_agentview_left": [
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            }
+          ],
+          "robot0_agentview_right": [
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            }
+          ],
+          "robot0_eye_in_hand": [
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            },
+            {
+              "max": 0,
+              "mean": 0.0,
+              "changed_pixels": 0
+            }
+          ]
+        },
+        "render_seconds": 0.16046717204153538,
+        "context_before_gc": true,
+        "forced_gc": true,
+        "context_after_gc": true,
+        "step_seconds": 1.2179069612175226,
+        "context_after_prefix": true,
+        "completed": true,
+        "total_seconds": 28.438037692569196
+      }
+    },
+    "dgx-reference-operators-01/reference-operators.json": {
+      "original_sha256": "986f87e39ad3efab8831d4ea9f5793203f36ec23eb5e1a7b2567dece443119dc",
+      "report": {
+        "passed": true,
+        "scope": "mathematical correctness on quantized inputs; not native TE/kernel or model-output parity",
+        "rows": [
+          {
+            "dtype": "torch.float32",
+            "rms_max_abs_error_vs_float64": 3.40323092373751e-07,
+            "rope_max_abs_error_vs_dense_float64": 2.022566740755849e-07,
+            "tolerance": 2e-06,
+            "state_keys": [
+              "weight"
+            ],
+            "layout_and_partial_rotation_exact": true
+          },
+          {
+            "dtype": "torch.float16",
+            "rms_max_abs_error_vs_float64": 0.0008171946752528747,
+            "rope_max_abs_error_vs_dense_float64": 0.0009620619126970986,
+            "tolerance": 0.002,
+            "state_keys": [
+              "weight"
+            ],
+            "layout_and_partial_rotation_exact": true
+          },
+          {
+            "dtype": "torch.bfloat16",
+            "rms_max_abs_error_vs_float64": 0.007693121849476903,
+            "rope_max_abs_error_vs_dense_float64": 0.0038952066286144227,
+            "tolerance": 0.02,
+            "state_keys": [
+              "weight"
+            ],
+            "layout_and_partial_rotation_exact": true
+          }
+        ]
+      }
+    }
+  },
+  "jobs": {
+    "dgx-kitchen-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T11:59:11.471082+00:00",
+        "elapsed_seconds": 9.232642378658056
+      },
+      "source_commit": "e0c8578de8f4e805032bfcb981f61f7b2dc1fac9",
+      "timeout_seconds": 180,
+      "stderr_tail": "[robosuite WARNING] No private macro file found! (macros.py:53)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\n[robosuite WARNING] To setup, run: python /opt/robosuite/robosuite/scripts/setup_macros.py (macros.py:55)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite WARNING] No private macro file found! (macros.py:28)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:29)\n[robosuite WARNING] To setup, run: python /opt/robocasa/robocasa/scripts/setup_macros.py (macros.py:30)\n[robosuite INFO] Loading controller configuration from: /opt/robosuite/robosuite/controllers/config/robots/default_pandaomron.json (composite_controller_factory.py:121)\nTraceback (most recent call last):\n  File \"/workspace/diagnostics/dgx_limits_2026-11-04/kitchen_probe.py\", line 49, in <module>\n    sim.reset(195);summary['reset_seconds']=time.monotonic()-started\n  File \"/workspace/src/wmd/adapters/robocasa.py\", line 45, in reset\n    self.env = robosuite.make(\n  File \"/opt/robosuite/robosuite/environments/base.py\", line 41, in make\n    return REGISTERED_ENVS[env_name](*args, **kwargs)\n  File \"/opt/robocasa/robocasa/environments/kitchen/single_stage/kitchen_microwave.py\", line 90, in __init__\n    super().__init__(behavior=\"turn_off\", *args, **kwargs)\n  File \"/opt/robocasa/robocasa/environments/kitchen/single_stage/kitchen_microwave.py\", line 16, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/opt/robocasa/robocasa/environments/kitchen/kitchen.py\", line 307, in __init__\n    super().__init__(\n  File \"/opt/robosuite/robosuite/environments/manipulation/manipulation_env.py\", line 171, in __init__\n    super().__init__(\n  File \"/opt/robosuite/robosuite/environments/robot_env.py\", line 221, in __init__\n    super().__init__(\n  File \"/opt/robosuite/robosuite/environments/base.py\", line 144, in __init__\n    self._load_model()\n  File \"/opt/robocasa/robocasa/environments/kitchen/kitchen.py\", line 463, in _load_model\n    self._create_objects()\n  File \"/opt/robocasa/robocasa/environments/kitchen/kitchen.py\", line 508, in _create_objects\n    model, info = self._create_obj(cfg)\n  File \"/opt/robocasa/robocasa/environments/kitchen/kitchen.py\", line 586, in _create_obj\n    object = MJCFObject(name=cfg[\"name\"], **object_kwargs)\n  File \"/opt/robocasa/robocasa/models/objects/objects.py\", line 61, in __init__\n    f = open(new_xml_path, \"w\")\nOSError: [Errno 30] Read-only file system: '/opt/robocasa/robocasa/models/assets/objects/objaverse/bagel/bagel_7/1793793551_1776888_12.xml'\n"
+    },
+    "dgx-kitchen-cleanup-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:20:18.713689+00:00",
+        "elapsed_seconds": 31.4076583487913
+      },
+      "source_commit": "d31d14ddc0f241e28fce18aedd058fb7f2067787",
+      "timeout_seconds": 180
+    },
+    "dgx-model-joint-fp32-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T12:36:31.897948+00:00",
+        "elapsed_seconds": 46.12806932069361
+      },
+      "source_commit": "3530a92c887549e0589c7e003727f104c0573554",
+      "timeout_seconds": 180,
+      "stderr_tail": "elf.keep_encoder_cache)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/cosmos-policy/cosmos_policy/tokenizers/wan2pt1.py\", line 330, in encode\n    latent = self.model.encode(videos, self.scale, clear_encoder_cache)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/cosmos-policy/cosmos_policy/tokenizers/wan2pt1.py\", line 84, in encode\n    return super().encode(x, scale, clear_encoder_cache)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/tokenizers/wan2pt1.py\", line 515, in encode\n    out = self._i0_encode(x)\n          ^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py\", line 838, in _fn\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/tokenizers/wan2pt1.py\", line 545, in _i0_encode\n    out = self.encoder(x[:, :, :1, :, :], feat_cache=self._enc_feat_map, feat_idx=self._enc_conv_idx)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1751, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/tokenizers/wan2pt1.py\", line 343, in forward\n    x = layer(x)\n        ^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1751, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/tokenizers/wan2pt1.py\", line 249, in forward\n    q, k, v = self.to_qkv(x).reshape(b * t, 1, c * 3, -1).permute(0, 1, 3, 2).contiguous().chunk(3, dim=-1)\n              ^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1751, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/conv.py\", line 554, in forward\n    return self._conv_forward(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/nn/modules/conv.py\", line 549, in _conv_forward\n    return F.conv2d(\n           ^^^^^^^^^\nRuntimeError: CUDA error: misaligned address\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+    },
+    "dgx-python-env-03": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:16:26.669449+00:00",
+        "elapsed_seconds": 90.58667083829641
+      },
+      "source_commit": "815a9a6835867bac9b687b8002f653f1b2daba52",
+      "timeout_seconds": 1200.0
+    },
+    "dgx-model-joint-bf16-02": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:31:22.403721+00:00",
+        "elapsed_seconds": 47.10363586060703
+      },
+      "source_commit": "795da1e2e41e654dfa7d55e7277b6875ed747681",
+      "timeout_seconds": 180
+    },
+    "dgx-reference-import-03": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T12:26:23.185600+00:00",
+        "elapsed_seconds": 13.943488817662
+      },
+      "source_commit": "390ffb4a90bf09f20791c84eb933b015f34383c5",
+      "timeout_seconds": 120,
+      "stderr_tail": "/opt/wmd-python/lib/python3.11/site-packages/megatron/core/distributed/fsdp/src/megatron_fsdp/utils.py:109: UserWarning: Transformer Engine and Apex are not installed. Falling back to local implementations of multi_tensor_applier and multi_tensor_scale\n  warnings.warn(\nTraceback (most recent call last):\n  File \"/workspace/diagnostics/dgx_limits_2026-11-04/import_reference.py\", line 7, in <module>\n    from cosmos_policy.config.config import make_config\n  File \"/opt/cosmos-policy/cosmos_policy/config/config.py\", line 25, in <module>\n    from cosmos_policy.config.config_v2 import ConfigV2, make_config_v2\n  File \"/opt/cosmos-policy/cosmos_policy/config/config_v2.py\", line 25, in <module>\n    from cosmos_policy._src.predict2.configs.common.defaults.ema import register_ema\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/configs/common/defaults/ema.py\", line 18, in <module>\n    from cosmos_policy._src.predict2.models.text2world_model import EMAConfig\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/models/text2world_model.py\", line 62, in <module>\n    from cosmos_policy._src.predict2.text_encoders.text_encoder import TextEncoder, TextEncoderConfig\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/text_encoders/text_encoder.py\", line 30, in <module>\n    from cosmos_policy._src.predict2.text_encoders.reason1 import QwenVLBaseModel\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/text_encoders/reason1.py\", line 26, in <module>\n    from cosmos_policy._src.reason1.models.vlm_qwen import QwenModel\n  File \"/opt/cosmos-policy/cosmos_policy/_src/reason1/models/vlm_qwen.py\", line 24, in <module>\n    from cosmos_policy._src.reason1.models.vlm_base import VLMBaseModel, init_mesh\n  File \"/opt/cosmos-policy/cosmos_policy/_src/reason1/models/vlm_base.py\", line 28, in <module>\n    from cosmos_policy._src.reason1.parallelisms.optimizer import build_lr_schedulers, build_optimizers\n  File \"/opt/cosmos-policy/cosmos_policy/_src/reason1/parallelisms/optimizer.py\", line 31, in <module>\n    from cosmos_policy._src.reason1.utils.fused_adam import FusedAdam\n  File \"/opt/cosmos-policy/cosmos_policy/_src/reason1/utils/fused_adam.py\", line 17, in <module>\n    import transformer_engine as te\nModuleNotFoundError: No module named 'transformer_engine'\n"
+    },
+    "dgx-model-bank-bf16-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:34:23.073049+00:00",
+        "elapsed_seconds": 65.25447929650545
+      },
+      "source_commit": "845e4fc4ddde55b34ddfdf02f121f29d9672cdac",
+      "timeout_seconds": 180
+    },
+    "dgx-bundle-checks-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:07:18.723345+00:00",
+        "elapsed_seconds": 0.7154218098148704
+      },
+      "source_commit": "0b94e57e46f9e097815f9f7258bcccdfe626e038",
+      "timeout_seconds": 60
+    },
+    "dgx-torch-kernels-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T11:57:58.772329+00:00",
+        "elapsed_seconds": 5.284864897839725
+      },
+      "source_commit": "e0c8578de8f4e805032bfcb981f61f7b2dc1fac9",
+      "timeout_seconds": 120
+    },
+    "dgx-shadow-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T11:42:20.962671+00:00",
+        "elapsed_seconds": 1.717513095587492
+      },
+      "source_commit": "4689c2fd215e6f580a59e2cc8fcb63665dd5c5bb",
+      "timeout_seconds": 90
+    },
+    "dgx-kitchen-gc-control-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:15:29.187007+00:00",
+        "elapsed_seconds": 30.792816910892725
+      },
+      "source_commit": "815a9a6835867bac9b687b8002f653f1b2daba52",
+      "timeout_seconds": 180
+    },
+    "dgx-timeout-tree-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "timed_out",
+        "exit_code": 143,
+        "error": null,
+        "finished_at": "2026-11-04T12:27:16.878418+00:00",
+        "elapsed_seconds": 5.064545294269919
+      },
+      "source_commit": "2cd865c2fee4cd89820a7d618fbc8aa5328b93af",
+      "timeout_seconds": 5
+    },
+    "dgx-model-joint-bf16-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:29:11.844354+00:00",
+        "elapsed_seconds": 47.22129854839295
+      },
+      "source_commit": "6a879f7e49db6ad9a8901310186cb7582be87e16",
+      "timeout_seconds": 900
+    },
+    "dgx-kitchen-assets-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T11:55:30.420733+00:00",
+        "elapsed_seconds": 264.3253006692976
+      },
+      "source_commit": "e0c8578de8f4e805032bfcb981f61f7b2dc1fac9",
+      "timeout_seconds": 1200.0
+    },
+    "dgx-reference-import-02": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T12:24:50.620912+00:00",
+        "elapsed_seconds": 0.615329091437161
+      },
+      "source_commit": "7773c94d45c1a95070450a4cd068ee82e23fcc62",
+      "timeout_seconds": 120,
+      "stderr_tail": "[robosuite WARNING] No private macro file found! (macros.py:53)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\n[robosuite WARNING] To setup, run: python /opt/robosuite/robosuite/scripts/setup_macros.py (macros.py:55)\nTraceback (most recent call last):\n  File \"/workspace/diagnostics/dgx_limits_2026-11-04/import_reference.py\", line 5, in <module>\n    from cosmos_policy.experiments.robot.robocasa.run_robocasa_eval import PolicyEvalConfig\n  File \"/opt/cosmos-policy/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py\", line 77, in <module>\n    import robosuite\n  File \"/opt/robosuite/robosuite/__init__.py\", line 1, in <module>\n    from robosuite.environments.base import make\n  File \"/opt/robosuite/robosuite/environments/__init__.py\", line 1, in <module>\n    from .base import REGISTERED_ENVS, MujocoEnv\n  File \"/opt/robosuite/robosuite/environments/base.py\", line 13, in <module>\n    from robosuite.utils.binding_utils import MjRenderContextOffscreen, MjSim\n  File \"/opt/robosuite/robosuite/utils/binding_utils.py\", line 12, in <module>\n    import mujoco\n  File \"/opt/wmd-python/lib/python3.11/site-packages/mujoco/__init__.py\", line 57, in <module>\n    from mujoco.gl_context import *\n  File \"/opt/wmd-python/lib/python3.11/site-packages/mujoco/gl_context.py\", line 41, in <module>\n    from mujoco.egl import GLContext as _GLContext\n  File \"/opt/wmd-python/lib/python3.11/site-packages/mujoco/egl/__init__.py\", line 31, in <module>\n    from mujoco.egl import egl_ext as EGL\n  File \"/opt/wmd-python/lib/python3.11/site-packages/mujoco/egl/egl_ext.py\", line 39, in <module>\n    EGL.eglGetProcAddress('eglQueryDevicesEXT'))\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/wmd-python/lib/python3.11/site-packages/OpenGL/platform/baseplatform.py\", line 487, in __call__\n    return self(*args, **named)\n           ^^^^^^^^^^^^^^^^^^^^\nctypes.ArgumentError: argument 1: AttributeError: 'NoneType' object has no attribute 'glGetError'\n"
+    },
+    "dgx-candidate-replay-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:32:35.882232+00:00",
+        "elapsed_seconds": 26.776621390134096
+      },
+      "source_commit": "845e4fc4ddde55b34ddfdf02f121f29d9672cdac",
+      "timeout_seconds": 180
+    },
+    "dgx-python-env-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T11:58:10.599419+00:00",
+        "elapsed_seconds": 29.539877421222627
+      },
+      "source_commit": "e0c8578de8f4e805032bfcb981f61f7b2dc1fac9",
+      "timeout_seconds": 1200.0,
+      "stderr_tail": "ERROR: Cannot install -r /requirements/dgx-model.requirements.txt (line 12), -r /requirements/dgx-model.requirements.txt (line 16), -r /requirements/dgx-model.requirements.txt (line 19), -r /requirements/dgx-model.requirements.txt (line 2), -r /requirements/dgx-model.requirements.txt (line 20), -r /requirements/dgx-model.requirements.txt (line 8), -r /requirements/dgx-model.requirements.txt (line 9) and numpy==2.2.6 because these package versions have conflicting dependencies.\nERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n\n[notice] A new release of pip is available: 24.0 -> 26.3\n[notice] To update, run: python -m pip install --upgrade pip\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/opt/conda/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/wmd-python/bin/python', '-m', 'pip', 'install', '-c', '/requirements/dgx-model.constraints.txt', '-r', '/requirements/dgx-model.requirements.txt']' returned non-zero exit status 1.\nTraceback (most recent call last):\n  File \"/raid/users_data/nsassy/World-Model-Decisions/diagnostics/dgx_limits_2026-11-04/build_python_env.py\", line 20, in <module>\n    subprocess.run(cmd,check=True)\n  File \"/usr/lib/python3.10/subprocess.py\", line 526, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['singularity', 'exec', '--cleanenv', '--containall', '--no-home', '--no-mount', 'hostfs,bind-paths,cwd', '--pwd', '/tmp', '--workdir', '/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-python-env-01', '--bind', '/raid/users_data/nsassy/World-Model-Decisions/docker:/requirements:ro', '--bind', '/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270:/opt/wmd-python:rw', '--bind', '/raid/users_data/nsassy/World-Model-Decisions/cache/pip:/pip-cache:rw', '--env', 'PIP_CACHE_DIR=/pip-cache,PYTHONDONTWRITEBYTECODE=1,OMP_NUM_THREADS=2', '/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif', 'python', '-c', \"import subprocess,sys; subprocess.run([sys.executable,'-m','venv','--system-site-packages','/opt/wmd-python'],check=True); subprocess.run(['/opt/wmd-python/bin/python','-m','pip','install','-c','/requirements/dgx-model.constraints.txt','-r','/requirements/dgx-model.requirements.txt'],check=True); subprocess.run(['/opt/wmd-python/bin/python','-m','pip','check'],check=True); open('/opt/wmd-python/freeze.txt','w').write(subprocess.check_output(['/opt/wmd-python/bin/python','-m','pip','freeze'],text=True))\"]' returned non-zero exit status 1.\n"
+    },
+    "dgx-reference-import-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T12:17:54.497315+00:00",
+        "elapsed_seconds": 0.515204293653369
+      },
+      "source_commit": "d31d14ddc0f241e28fce18aedd058fb7f2067787",
+      "timeout_seconds": 120,
+      "stderr_tail": "Traceback (most recent call last):\n  File \"/opt/robosuite/robosuite/macros.py\", line 48, in <module>\n    from robosuite.macros_private import *\nModuleNotFoundError: No module named 'robosuite.macros_private'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/workspace/diagnostics/dgx_limits_2026-11-04/import_reference.py\", line 5, in <module>\n    from cosmos_policy.experiments.robot.robocasa.run_robocasa_eval import PolicyEvalConfig\n  File \"/opt/cosmos-policy/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py\", line 77, in <module>\n    import robosuite\n  File \"/opt/robosuite/robosuite/__init__.py\", line 1, in <module>\n    from robosuite.environments.base import make\n  File \"/opt/robosuite/robosuite/environments/__init__.py\", line 1, in <module>\n    from .base import REGISTERED_ENVS, MujocoEnv\n  File \"/opt/robosuite/robosuite/environments/base.py\", line 9, in <module>\n    import robosuite.macros as macros\n  File \"/opt/robosuite/robosuite/macros.py\", line 51, in <module>\n    from robosuite.utils.log_utils import ROBOSUITE_DEFAULT_LOGGER\n  File \"/opt/robosuite/robosuite/utils/__init__.py\", line 3, in <module>\n    from .opencv_renderer import OpenCVRenderer\n  File \"/opt/robosuite/robosuite/utils/opencv_renderer.py\", line 4, in <module>\n    import cv2\n  File \"/opt/wmd-python/lib/python3.11/site-packages/cv2/__init__.py\", line 181, in <module>\n    bootstrap()\n  File \"/opt/wmd-python/lib/python3.11/site-packages/cv2/__init__.py\", line 153, in bootstrap\n    native_module = importlib.import_module(\"cv2\")\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/importlib/__init__.py\", line 126, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nImportError: libgthread-2.0.so.0: cannot open shared object file: No such file or directory\n"
+    },
+    "dgx-scorer-realized-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:41:49.979408+00:00",
+        "elapsed_seconds": 13.750606293790042
+      },
+      "source_commit": "7e1caa59eb3ad15d11ba38c100ff1b3b844d8f81",
+      "timeout_seconds": 120
+    },
+    "dgx-xml-parity-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:03:32.620605+00:00",
+        "elapsed_seconds": 4.729246689938009
+      },
+      "source_commit": "630c976c5a8e22ac80e937e8b0c2a153199ce0ab",
+      "timeout_seconds": 60
+    },
+    "dgx-scorer-input-parity-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:35:55.406258+00:00",
+        "elapsed_seconds": 15.423136486671865
+      },
+      "source_commit": "3530a92c887549e0589c7e003727f104c0573554",
+      "timeout_seconds": 120
+    },
+    "dgx-kitchen-02": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:05:04.633505+00:00",
+        "elapsed_seconds": 30.88839131500572
+      },
+      "source_commit": "630c976c5a8e22ac80e937e8b0c2a153199ce0ab",
+      "timeout_seconds": 180
+    },
+    "dgx-python-env-02": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-04T12:08:41.268323+00:00",
+        "elapsed_seconds": 315.2283487236127
+      },
+      "source_commit": "630c976c5a8e22ac80e937e8b0c2a153199ce0ab",
+      "timeout_seconds": 1200.0,
+      "stderr_tail": "y: byte-compiling is disabled, skipping.\n      \n      running build_ext\n      running build_ecodes\n      writing /tmp/pip-install-zsqhcyve/evdev_dc80943e2a1c4857bbd17a0410c12d51/src/evdev/ecodes.c (using /usr/include/linux/input.h /usr/include/linux/input-event-codes.h /usr/include/linux/uinput.h)\n      building 'evdev._input' extension\n      gcc -pthread -B /opt/conda/compiler_compat -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem /opt/conda/include -fPIC -O2 -isystem /opt/conda/include -fPIC -I/opt/wmd-python/include -I/opt/conda/include/python3.11 -c src/evdev/input.c -o build/temp.linux-x86_64-cpython-311/src/evdev/input.o -std=c99 -Wno-error=declaration-after-statement\n      error: [Errno 2] No such file or directory: 'gcc'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\n  ERROR: Failed building wheel for evdev\nERROR: Could not build wheels for evdev, which is required to install pyproject.toml-based projects\n\n[notice] A new release of pip is available: 24.0 -> 26.3\n[notice] To update, run: python -m pip install --upgrade pip\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/opt/conda/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/wmd-python/bin/python', '-m', 'pip', 'install', '-c', '/requirements/dgx-model.constraints.txt', '-r', '/requirements/dgx-model.requirements.txt']' returned non-zero exit status 1.\nTraceback (most recent call last):\n  File \"/raid/users_data/nsassy/World-Model-Decisions/diagnostics/dgx_limits_2026-11-04/build_python_env.py\", line 20, in <module>\n    subprocess.run(cmd,check=True)\n  File \"/usr/lib/python3.10/subprocess.py\", line 526, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['singularity', 'exec', '--cleanenv', '--containall', '--no-home', '--no-mount', 'hostfs,bind-paths,cwd', '--pwd', '/tmp', '--workdir', '/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-python-env-02', '--bind', '/raid/users_data/nsassy/World-Model-Decisions/docker:/requirements:ro', '--bind', '/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v2:/opt/wmd-python:rw', '--bind', '/raid/users_data/nsassy/World-Model-Decisions/cache/pip:/pip-cache:rw', '--env', 'PIP_CACHE_DIR=/pip-cache,PYTHONDONTWRITEBYTECODE=1,OMP_NUM_THREADS=2', '/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif', 'python', '-c', \"import subprocess,sys; subprocess.run([sys.executable,'-m','venv','--system-site-packages','/opt/wmd-python'],check=True); subprocess.run(['/opt/wmd-python/bin/python','-m','pip','install','-c','/requirements/dgx-model.constraints.txt','-r','/requirements/dgx-model.requirements.txt'],check=True); subprocess.run(['/opt/wmd-python/bin/python','-m','pip','install','--no-deps','megatron-core==0.14.0'],check=True); check=subprocess.run(['/opt/wmd-python/bin/python','-m','pip','check'],capture_output=True,text=True); open('/opt/wmd-python/pip-check.txt','w').write(check.stdout+check.stderr); assert not check.stderr and (check.returncode==0 or check.stdout.strip()=='megatron-core 0.14.0 has requirement numpy<2.0.0, but you have numpy 2.2.6.'), check.stdout+check.stderr; open('/opt/wmd-python/freeze.txt','w').write(subprocess.check_output(['/opt/wmd-python/bin/python','-m','pip','freeze'],text=True))\"]' returned non-zero exit status 1.\n"
+    },
+    "dgx-torch-image-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T11:55:40.695905+00:00",
+        "elapsed_seconds": 695.213961020112
+      },
+      "source_commit": "1d095d726de32f051bc1c60b993c6623e05e2798",
+      "timeout_seconds": 1800.0
+    },
+    "dgx-python-env-04": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:21:15.698356+00:00",
+        "elapsed_seconds": 85.93077324703336
+      },
+      "source_commit": "7773c94d45c1a95070450a4cd068ee82e23fcc62",
+      "timeout_seconds": 1200.0
+    },
+    "dgx-kitchen-03": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:07:51.805066+00:00",
+        "elapsed_seconds": 31.04844193905592
+      },
+      "source_commit": "0b94e57e46f9e097815f9f7258bcccdfe626e038",
+      "timeout_seconds": 180
+    },
+    "dgx-final-assets-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:36:59.960000+00:00",
+        "elapsed_seconds": 34.85126442927867
+      },
+      "source_commit": "3530a92c887549e0589c7e003727f104c0573554",
+      "timeout_seconds": 180.0
+    },
+    "dgx-reference-import-04": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:28:01.798286+00:00",
+        "elapsed_seconds": 18.552661119028926
+      },
+      "source_commit": "6a879f7e49db6ad9a8901310186cb7582be87e16",
+      "timeout_seconds": 120
+    },
+    "dgx-source-bootstrap-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T11:46:55.617909+00:00",
+        "elapsed_seconds": 160.71538856159896
+      },
+      "source_commit": "1d095d726de32f051bc1c60b993c6623e05e2798",
+      "timeout_seconds": 600.0
+    },
+    "dgx-kitchen-cleanup-02": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:25:41.738388+00:00",
+        "elapsed_seconds": 29.696418371982872
+      },
+      "source_commit": "7773c94d45c1a95070450a4cd068ee82e23fcc62",
+      "timeout_seconds": 180
+    },
+    "dgx-reference-operators-01": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-04T12:03:43.519325+00:00",
+        "elapsed_seconds": 5.001197371631861
+      },
+      "source_commit": "630c976c5a8e22ac80e937e8b0c2a153199ce0ab",
+      "timeout_seconds": 90
+    }
+  },
+  "gpu_snapshot": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 0, 100\n1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0\n4, GPU-963aa64d-2ccc-9e78-2c86-d2cd42466654, 0, 0\n5, GPU-603950d2-e2fe-f148-9d18-55374dba8c72, 0, 0\n6, GPU-97784c86-b087-20ec-f118-27df4403ec1e, 0, 0\n7, GPU-7f488246-abf8-f541-cf72-77319ccfe8a4, 0, 0\n",
+  "compute_process_snapshot": "",
+  "environment": {
+    "base_sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+    "requirements_sha256": "32ed4c64993c246829c5706ea39f433636a06c0cca7d37a4b4dbf91259fa6648",
+    "constraints_sha256": "aa46b8b1a080c65b97b1074b00c12ac68555a24a7f8b4f9108ede80177846ab5",
+    "freeze_sha256": "955336e98495ce03bb6353961f5beb7fd242e3ca379f897fd2c218044c6bd383",
+    "scope": "isolated diagnostic environment; not an upstream-frozen reproduction; no TE/FlashAttention/NATTEN installed"
+  }
+}

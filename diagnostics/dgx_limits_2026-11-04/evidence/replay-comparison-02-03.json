@@ -1,0 +1,114 @@
+{
+  "initial": {
+    "physics": {
+      "qpos": 0.0,
+      "qvel": 0.0,
+      "act": 0.0,
+      "ctrl": 0.0,
+      "qacc_warmstart": 0.0,
+      "qfrc_applied": 0.0,
+      "xfrc_applied": 0.0,
+      "mocap_pos": 0.0,
+      "mocap_quat": 0.0,
+      "userdata": 0.0,
+      "time": 0.0
+    },
+    "observation": {
+      "robot0_agentview_left_image": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      },
+      "robot0_agentview_right_image": {
+        "max_abs": 1.0,
+        "changed_values": 18
+      },
+      "robot0_eye_in_hand_image": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      },
+      "robot0_gripper_qpos": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      },
+      "robot0_eef_pos": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      },
+      "robot0_eef_quat": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      }
+    },
+    "exact_private_fields": {
+      "timestep": true,
+      "cur_time": true,
+      "done": true,
+      "controllers": true,
+      "grippers": true,
+      "fixture_latches": true,
+      "env_rng": true,
+      "python_rng": true,
+      "numpy_rng": true,
+      "observables": false,
+      "obs_cache": false,
+      "legal_shapes": true,
+      "legal_hashes": false
+    }
+  },
+  "prefix32": {
+    "physics": {
+      "qpos": 0.0,
+      "qvel": 0.0,
+      "act": 0.0,
+      "ctrl": 0.0,
+      "qacc_warmstart": 0.0,
+      "qfrc_applied": 0.0,
+      "xfrc_applied": 0.0,
+      "mocap_pos": 0.0,
+      "mocap_quat": 0.0,
+      "userdata": 0.0,
+      "time": 0.0
+    },
+    "observation": {
+      "robot0_agentview_left_image": {
+        "max_abs": 253.0,
+        "changed_values": 136760
+      },
+      "robot0_agentview_right_image": {
+        "max_abs": 253.0,
+        "changed_values": 136759
+      },
+      "robot0_eye_in_hand_image": {
+        "max_abs": 253.0,
+        "changed_values": 136748
+      },
+      "robot0_gripper_qpos": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      },
+      "robot0_eef_pos": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      },
+      "robot0_eef_quat": {
+        "max_abs": 0.0,
+        "changed_values": 0
+      }
+    },
+    "exact_private_fields": {
+      "timestep": true,
+      "cur_time": true,
+      "done": true,
+      "controllers": true,
+      "grippers": true,
+      "fixture_latches": true,
+      "env_rng": true,
+      "python_rng": true,
+      "numpy_rng": true,
+      "observables": false,
+      "obs_cache": false,
+      "legal_shapes": true,
+      "legal_hashes": false
+    }
+  }
+}

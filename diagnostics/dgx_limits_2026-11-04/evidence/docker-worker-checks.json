@@ -1,0 +1,54 @@
+{
+  "sealed-reference-import-01": {
+    "job_id": "sealed-reference-import-01",
+    "image": "wmd-model:dgx-reference",
+    "profile": "torch-reference",
+    "gpu_before": null,
+    "source_commit": "a9e84cff83732ff1ca6e898add14fff212ed6d43",
+    "timeout": 120,
+    "state": "failed",
+    "error": "CalledProcessError(125, ['docker', 'create', '--name', 'wmd-sealed-reference-import-01', '--label', 'wmd.owner=world-model-decisions', '--network', 'none', '--read-only', '--tmpfs', '/tmp:rw,size=2g', '--cpus', '2', '--memory', '4g', '--shm-size', '2g', '--user', '1000:1000', '--security-opt', 'no-new-privileges', '--workdir', '/workspace', '--mount', 'type=bind,src=/home/nir-sassy/SAIL/World-Model-Decisions/src,dst=/workspace/src,readonly', '--mount', 'type=bind,src=/home/nir-sassy/SAIL/World-Model-Decisions/configs,dst=/workspace/configs,readonly', '--mount', 'type=bind,src=/home/nir-sassy/SAIL/World-Model-Decisions/diagnostics,dst=/workspace/diagnostics,readonly', '--mount', 'type=bind,src=/home/nir-sassy/SAIL/World-Model-Decisions/outputs/docker-workers/sealed-reference-import-01,dst=/outputs,rw', '--env', 'OMP_NUM_THREADS=2', '--env', 'OPENBLAS_NUM_THREADS=2', '--env', 'HF_HUB_OFFLINE=1', '--env', 'TRANSFORMERS_OFFLINE=1', '--env', 'WANDB_MODE=disabled', '--env', 'MPLCONFIGDIR=/tmp/mpl', '--env', 'WMD_REFERENCE_DTYPE=bfloat16', '--env', 'WMD_EXECUTION_PROFILE=torch-reference', '--env', 'WMD_COSMOS_SOURCE=/opt/cosmos-policy', '--env', 'PYTHONPATH=/workspace/src:/opt/cosmos-policy:/opt/robocasa:/opt/robosuite', 'wmd-model:dgx-reference', 'python', '-B', '/workspace/diagnostics/dgx_limits_2026-11-04/import_reference.py'])",
+    "seconds": 0.013057305000984343
+  },
+  "sealed-reference-import-02": {
+    "job_id": "sealed-reference-import-02",
+    "image": "wmd-model:dgx-reference",
+    "profile": "torch-reference",
+    "gpu_before": null,
+    "source_commit": "a9e84cff83732ff1ca6e898add14fff212ed6d43",
+    "timeout": 120,
+    "exit_code": 1,
+    "state": "failed",
+    "container_image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+    "owned_container_removed": true,
+    "seconds": 3.334383704999709,
+    "stderr_tail": "\n    from torch._inductor.compiler_bisector import CompilerBisector\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py\", line 628, in <module>\n    CompilerBisector.bisection_enabled = get_is_bisection_enabled()\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py\", line 623, in get_is_bisection_enabled\n    CompilerBisector.get_subsystem() is not None\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py\", line 207, in get_subsystem\n    file_path = os.path.join(cls.get_dir(), \"bisect_status.txt\")\n                             ^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py\", line 125, in get_dir\n    return f\"{cache_dir() if not cls.in_process_cache else cls.in_process_cache}/{SUBDIR_NAME}\"\n              ^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_inductor/runtime/cache_dir_utils.py\", line 13, in cache_dir\n    os.environ[\"TORCHINDUCTOR_CACHE_DIR\"] = cache_dir = default_cache_dir()\n                                                        ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_inductor/runtime/cache_dir_utils.py\", line 19, in default_cache_dir\n    sanitized_username = re.sub(r'[\\\\/:*?\"<>|]', \"_\", getpass.getuser())\n                                                      ^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/getpass.py\", line 169, in getuser\n    return pwd.getpwuid(os.getuid())[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'getpwuid(): uid not found: 1000'\n"
+  },
+  "sealed-reference-import-03": {
+    "job_id": "sealed-reference-import-03",
+    "image": "wmd-model:dgx-reference",
+    "profile": "torch-reference",
+    "gpu_before": null,
+    "source_commit": "a9e84cff83732ff1ca6e898add14fff212ed6d43",
+    "timeout": 120,
+    "exit_code": 1,
+    "state": "failed",
+    "container_image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+    "owned_container_removed": true,
+    "seconds": 5.256373465001161,
+    "stderr_tail": "policy/cosmos_policy/config/config_v2.py\", line 30, in <module>\n    from cosmos_policy._src.predict2.configs.video2world.defaults.model import register_model\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/configs/video2world/defaults/model.py\", line 20, in <module>\n    from cosmos_policy._src.predict2.models.video2world_model import Video2WorldConfig, Video2WorldModel\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/models/video2world_model.py\", line 28, in <module>\n    from cosmos_policy._src.predict2.configs.video2world.defaults.conditioner import Video2WorldCondition\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/configs/video2world/defaults/conditioner.py\", line 37, in <module>\n    from cosmos_policy._src.predict2.networks.clip import Wan2pt1CLIPEmb\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/networks/clip.py\", line 30, in <module>\n    from cosmos_policy._src.predict2.inference.get_umt5_emb import HuggingfaceTokenizer\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/inference/get_umt5_emb.py\", line 542, in <module>\n    class UMT5EncoderModel:\n  File \"/opt/cosmos-policy/cosmos_policy/_src/predict2/inference/get_umt5_emb.py\", line 547, in UMT5EncoderModel\n    device=torch.cuda.current_device(),\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/site-packages/torch/cuda/__init__.py\", line 1026, in current_device\n    _lazy_init()\n  File \"/opt/conda/lib/python3.11/site-packages/torch/cuda/__init__.py\", line 372, in _lazy_init\n    torch._C._cuda_init()\nRuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx\n"
+  },
+  "docker-timeout-tree-01": {
+    "job_id": "docker-timeout-tree-01",
+    "image": "wmd-core:dev",
+    "profile": "native",
+    "gpu_before": null,
+    "source_commit": "a9e84cff83732ff1ca6e898add14fff212ed6d43",
+    "timeout": 5,
+    "state": "timed_out",
+    "container_image_id": "sha256:ec9ae1312cd7f17ea248baa06c26c4e3e438d4f9edb30a9539881e96d0a241a3",
+    "owned_container_removed": true,
+    "seconds": 7.156720741999379,
+    "stderr_tail": ""
+  }
+}
