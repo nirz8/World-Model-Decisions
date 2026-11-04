@@ -17,7 +17,7 @@ imageio==2.37.2
 iopath==0.1.10
 loguru==0.7.3
 mediapy==1.2.4
-megatron-core==0.14.0
+# megatron-core==0.14.0 installed separately, matching upstream NumPy override.
 ml-dtypes==0.5.4
 multi-storage-client==0.38.1
 nltk==3.9.2

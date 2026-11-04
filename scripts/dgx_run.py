@@ -20,6 +20,7 @@ def main():
  p.add_argument('--gpu',type=int)
  p.add_argument('--timeout',type=int,default=120)
  p.add_argument('--kitchen',action='store_true')
+ p.add_argument('--readonly-xml',action='store_true')
  p.add_argument('--models',action='store_true')
  p.add_argument('--reference',choices=['float32','float16','bfloat16'])
  p.add_argument('program')
@@ -67,12 +68,17 @@ def main():
  if a.kitchen:
   assets=ROOT/'data/robocasa/prepared/assets';assert assets.is_dir()
   cmd+=['--bind',f'{assets}:/opt/robocasa/robocasa/models/assets:ro']
+ if a.readonly_xml:
+  patched=ROOT/'containers/source/robocasa-readonly/robocasa/models/objects/objects.py'
+  assert patched.is_file()
+  cmd+=['--bind',f'{patched}:/opt/robocasa/robocasa/models/objects/objects.py:ro',
+        '--bind',f'{ROOT / "external/robocasa-cosmos-policy/robocasa/models/objects/objects.py"}:/workspace/original_objects.py:ro']
  if a.models:
   models=ROOT/'models';assert models.is_dir();cmd+=['--bind',f'{models}:/models:ro']
  python='python'
  if a.reference:
   assert a.image=='torch'
-  env=ROOT/'containers/python/cosmos-torch270';source=ROOT/'containers/source/cosmos-policy-reference'
+  env=ROOT/'containers/python/cosmos-torch270-v2';source=ROOT/'containers/source/cosmos-policy-reference'
   assert (env/'provenance.json').is_file() and (source/'wmd-patches.json').is_file()
   for origin,destination in [(env,'/opt/wmd-python'),(source,'/opt/cosmos-policy'),(ROOT/'external/robocasa-cosmos-policy','/opt/robocasa'),(ROOT/'external/robosuite','/opt/robosuite')]:
    cmd+=['--bind',f'{origin}:{destination}:ro']
