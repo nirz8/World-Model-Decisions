@@ -1,10 +1,11 @@
 """One fixed native kitchen and a declared action prefix; engineering only."""
-import hashlib,json,random,time
+import argparse,gc,hashlib,json,random,time
 from pathlib import Path
 import mujoco
 import numpy as np
 from wmd.adapters.robocasa import RoboCasaSimulator
 
+parser=argparse.ArgumentParser();parser.add_argument('--force-gc',action='store_true');parser.add_argument('--skip-stationary',action='store_true');args=parser.parse_args()
 OUT=Path('/outputs');CAMERAS=['robot0_agentview_left','robot0_agentview_right','robot0_eye_in_hand']
 LEGAL=[c+'_image' for c in CAMERAS]+['robot0_gripper_qpos','robot0_eef_pos','robot0_eef_quat']
 def pack(x):
@@ -56,11 +57,16 @@ try:
   {'task':summary['task'],'layout':1,'style':1,'seed':195,'boundary':'initial','settling_steps':10})
  # Characterize native shadows without changing environment/camera processing.
  stationary={};render_started=time.monotonic()
- for camera in CAMERAS:
+ for camera in ([] if args.skip_stationary else CAMERAS):
   frames=[e.sim.render(width=224,height=224,camera_name=camera).copy() for _ in range(10)]
   stationary[camera]=[diff(frames[0],f) for f in frames[1:]]
   np.savez_compressed(OUT/(camera+'-stationary.npz'),frames=frames)
  summary['stationary']=stationary;summary['render_seconds']=time.monotonic()-render_started
+ from OpenGL import EGL
+ summary['context_before_gc']=bool(EGL.eglGetCurrentContext())
+ if args.force_gc:gc.collect()
+ summary['forced_gc']=args.force_gc
+ summary['context_after_gc']=bool(EGL.eglGetCurrentContext())
  prefix=np.zeros((32,7));prefix[:8,0]=0.05;prefix[8:16,0]=-0.05
  steps=[];step_started=time.monotonic()
  for action in prefix:
@@ -68,6 +74,7 @@ try:
   steps.append({k:result[k] for k in ['actual_action','step','sim_time','reward','done','success']})
  summary['step_seconds']=time.monotonic()-step_started
  np.save(OUT/'prefix.npy',prefix);snapshot(sim,'prefix32')
+ summary['context_after_prefix']=bool(EGL.eglGetCurrentContext())
  summary['steps']=steps;summary['completed']=True
 finally:
  sim.close();summary['total_seconds']=time.monotonic()-started

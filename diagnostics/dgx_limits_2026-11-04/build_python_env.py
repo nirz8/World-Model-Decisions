@@ -8,8 +8,8 @@ from wmd.assets import sha256_file
 os.sched_setaffinity(0,sorted(os.sched_getaffinity(0))[:2])
 image=ROOT/'containers/sif/pytorch-2.7.0-cu126.sif'
 identity=json.loads(image.with_suffix('.json').read_text());assert sha256_file(image)==identity['sif_sha256']
-target=ROOT/'containers/python/cosmos-torch270-v2';target.mkdir(parents=True,exist_ok=False)
-work=ROOT/'tmp/dgx-python-env-02';work.mkdir()
+target=ROOT/'containers/python/cosmos-torch270-v3';target.mkdir(parents=True,exist_ok=False)
+work=ROOT/'tmp/dgx-python-env-03';work.mkdir()
 cache=ROOT/'cache/pip';cache.mkdir(exist_ok=True)
 os.environ['SINGULARITY_CACHEDIR']=str(ROOT/'cache/singularity');os.environ['SINGULARITY_TMPDIR']=str(ROOT/'tmp')
 cmd=['singularity','exec','--cleanenv','--containall','--no-home','--no-mount','hostfs,bind-paths,cwd',

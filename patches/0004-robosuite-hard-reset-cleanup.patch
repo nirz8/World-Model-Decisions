@@ -1,0 +1,13 @@
+--- a/robosuite/environments/base.py
++++ b/robosuite/environments/base.py
+@@ -270,7 +270,9 @@
+         if self.hard_reset and not self.deterministic_reset:
+             if self.renderer == "mujoco":
+                 self._destroy_viewer()
+-                self._destroy_sim()
++            # Offscreen contexts also own GL resources. Destroy the old sim while
++            # its context is still current, before creating the replacement.
++            self._destroy_sim()
+             self._load_model()
+             self._initialize_sim()
+         # Else, we only reset the sim internally

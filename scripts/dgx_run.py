@@ -21,6 +21,7 @@ def main():
  p.add_argument('--timeout',type=int,default=120)
  p.add_argument('--kitchen',action='store_true')
  p.add_argument('--readonly-xml',action='store_true')
+ p.add_argument('--context-cleanup',action='store_true')
  p.add_argument('--models',action='store_true')
  p.add_argument('--reference',choices=['float32','float16','bfloat16'])
  p.add_argument('--input-bundle',type=Path)
@@ -74,12 +75,16 @@ def main():
   assert patched.is_file()
   cmd+=['--bind',f'{patched}:/opt/robocasa/robocasa/models/objects/objects.py:ro',
         '--bind',f'{ROOT / "external/robocasa-cosmos-policy/robocasa/models/objects/objects.py"}:/workspace/original_objects.py:ro']
+ if a.context_cleanup:
+  patched=ROOT/'containers/source/robosuite-lifecycle/robosuite/environments/base.py'
+  assert patched.is_file()
+  cmd+=['--bind',f'{patched}:/opt/robosuite/robosuite/environments/base.py:ro']
  if a.models:
   models=ROOT/'models';assert models.is_dir();cmd+=['--bind',f'{models}:/models:ro']
  python='python'
  if a.reference:
   assert a.image=='torch'
-  env=ROOT/'containers/python/cosmos-torch270-v2';source=ROOT/'containers/source/cosmos-policy-reference'
+  env=ROOT/'containers/python/cosmos-torch270-v3';source=ROOT/'containers/source/cosmos-policy-reference'
   assert (env/'provenance.json').is_file() and (source/'wmd-patches.json').is_file()
   for origin,destination in [(env,'/opt/wmd-python'),(source,'/opt/cosmos-policy'),(ROOT/'external/robocasa-cosmos-policy','/opt/robocasa'),(ROOT/'external/robosuite','/opt/robosuite')]:
    cmd+=['--bind',f'{origin}:{destination}:ro']
@@ -91,7 +96,8 @@ def main():
   assert {p.name for p in incoming.iterdir()}=={'manifest.json','observation.npz'}
   cmd+=['--bind',f'{incoming}:/inputs:ro']
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
- write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,
+ overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
+ write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
    'scope':'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
