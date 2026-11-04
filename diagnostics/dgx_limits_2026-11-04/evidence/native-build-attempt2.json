@@ -1,0 +1,29 @@
+{
+  "outputs/jobs/native-model-build-20261104-02/result.json": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "failed",
+    "exit_code": 1,
+    "error": null,
+    "finished_at": "2026-11-04T13:39:02.845408+00:00",
+    "elapsed_seconds": 1801.448664240772
+  },
+  "outputs/builds/wmd-native-parity-20261104-retry01/result.json": {
+    "source_commit": "ddc6bd404d1db743bfe4849992a8e5ebfcc702dc",
+    "gpu_used": false,
+    "limits": "2 CPU equivalents, 8GiB, max-parallelism1",
+    "tag": "wmd-model:native-cu128",
+    "state": "failed",
+    "error": "TimeoutExpired(['docker', 'buildx', 'build', '--builder', 'wmd-native-parity-20261104', '--load', '--progress=plain', '--file', '/home/nirsassy/SAIL/World-Model-Decisions/docker/model.Dockerfile', '--tag', 'wmd-model:native-cu128', '.'], 1799.9999742549844)",
+    "builder_stopped": true,
+    "seconds": 1801.3651913111098
+  },
+  "outputs/jobs/parity-idle-window-20261104-01/result.json": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "failed",
+    "exit_code": 1,
+    "error": null,
+    "finished_at": "2026-11-04T13:39:23.741704+00:00",
+    "elapsed_seconds": 1650.1163802091032
+  },
+  "build_log_tail": "#14 1795.8  + typeguard==4.4.4\n#14 1795.8  + typing-extensions==4.15.0\n#14 1795.8  + typing-inspect==0.9.0\n#14 1795.8  + typing-inspection==0.4.2\n#14 1795.8  + tyro==1.0.1\n#14 1795.8  + tzdata==2025.3\n#14 1795.8  + urllib3==2.6.2\n#14 1795.8  + wandb==0.23.1\n#14 1795.8  + wcmatch==10.1\n#14 1795.8  + wcwidth==0.2.14\n#14 1795.8  + webdataset==1.0.2\n#14 1795.8  + xattr==1.3.0\n#14 1795.8  + xformers==0.0.30\n#14 1795.8  + yacs==0.1.8\n#14 1795.8  + zipp==3.23.0\n#14 DONE 1796.3s\n\n#15 [stage-0  9/13] RUN uv pip freeze > /opt/python-freeze.txt\n#15 DONE 0.4s\n\n#16 [stage-0 10/13] COPY external/robocasa-cosmos-policy/ /opt/robocasa/\n#16 DONE 0.1s\n\n#17 [stage-0 11/13] COPY external/robosuite/ /opt/robosuite/\n#17 CANCELED\nERROR: failed to build: failed to solve: Canceled: context canceled"
+}

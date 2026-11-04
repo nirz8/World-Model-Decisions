@@ -1,0 +1,14 @@
+{
+  "job_id": "docker-timeout-tree-03",
+  "image": "wmd-model:dgx-reference",
+  "resolved_image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+  "profile": "native",
+  "gpu_before": null,
+  "source_commit": "9719079e090fc6a50ded4b3198eb20eba200687a",
+  "timeout": 3,
+  "state": "timed_out",
+  "container_image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+  "owned_container_removed": true,
+  "seconds": 5.153408936999767,
+  "test_suite": "21 core tests passed; timeout fixture terminated and owned container removed"
+}

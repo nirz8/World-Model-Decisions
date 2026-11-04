@@ -1,5 +1,9 @@
 # Project decisions
 
+## 4 November: finish native preparation from cache; preserve idle-only execution
+
+The second CPU-only build reached its1800s limit just after dependency installation. Its owned builder stopped and the dependent watcher exited before any GPU stage. Continue from the completed cache under a fresh bounded job; do not treat a download timeout as a hardware/model failure. Inventory queries now have10s limits and normal container-exit races are checked explicitly. All21 core tests and an owned-container timeout fixture pass. Another user's work is never a cleanup target.
+
 ## 4 November: measured DGX reference execution supersedes support-table allocation
 
 The active goal now prioritizes DGX because5090 access is occasional. Full BF16 reference inference works onone V100 with unchanged weights and explicit kernel/import patches. Retain a conditional DGX-only recurring pipeline; reserve the smallest5090 window for native/reference validation before claiming baseline equivalence. The user authorizes onlyidle 5090 use and explicitly forbids stopping other users' processes. See MINIMUM_5090_PLAN.md and the dated evidence.

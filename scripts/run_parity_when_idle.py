@@ -12,7 +12,7 @@ while not build_path.exists():
  if time.monotonic()>=build_deadline:raise TimeoutError('Native image did not finish within the preparation window')
  time.sleep(30)
 build=json.loads(build_path.read_text());assert build['state']=='succeeded' and build['builder_stopped']
-image='wmd-model:native-cu128';actual=json.loads(subprocess.check_output(['docker','image','inspect',image],text=True))[0]['Id'];assert actual==build['image']
+image='wmd-model:native-cu128';actual=json.loads(subprocess.check_output(['docker','image','inspect',image],text=True,timeout=10))[0]['Id'];assert actual==build['image']
 incoming=ROOT/'outputs/transfers/dgx-minimal-20261104-01/observation';ref=ROOT/'containers/source/cosmos-policy-reference-v3';assert incoming.is_dir() and (ref/'wmd-patches.json').is_file()
 steps=[('parity-operators-01','native','native_operator_parity.py',False),('parity-native-bank-01','native','model_bank_probe.py',True),('parity-reference-bank-01','torch-reference','model_bank_probe.py',True)]
 for name,*_ in steps:assert not (ROOT/'outputs/docker-workers'/name).exists(),'Do not repeat completed/failed comparisons automatically'
@@ -20,8 +20,8 @@ report={'scope':'one predeclared comparison; no training, rollout or process int
 output=ROOT/'outputs/parity-window-20261104.json';assert not output.exists();deadline=time.monotonic()+a.wait_seconds
 
 def idle():
- line=subprocess.check_output(['nvidia-smi','-i','0','--query-gpu=uuid,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True).strip();uuid,mem,util=[x.strip() for x in line.split(',')]
- apps=subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid','--format=csv,noheader'],text=True)
+ line=subprocess.check_output(['nvidia-smi','-i','0','--query-gpu=uuid,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True,timeout=10).strip();uuid,mem,util=[x.strip() for x in line.split(',')]
+ apps=subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid','--format=csv,noheader'],text=True,timeout=10)
  return int(mem)<=512 and int(util)==0 and uuid not in apps,line
 try:
  for name,profile,program,needs_input in steps:
