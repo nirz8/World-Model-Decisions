@@ -36,3 +36,7 @@ The repaired kitchen constructs and executes32 steps, but two native reconstruct
 Python environment attempt2 failed while compiling the unused pynput/evdev keyboard dependency in a runtime-only image. Attempt3 omits keyboard input and pins headless OpenCV4.12.0.88 to the upstream lock (preventing a transitive OpenCV5 upgrade); no host compiler/package installation. Preserve failed directories.
 
 Environment3 built and recorded only the expected NumPy metadata override, but the first model import exposed the GUI OpenCV wheel requiring unavailable libgthread. Both GUI/headless distributions write cv2; environment4 retains only pinned headless4.12.0.88. This removes the unused GUI dependency rather than binding arbitrary host libraries. The native simulator image is unchanged.
+
+Fresh-process repaired kitchens (`dgx-kitchen-cleanup-01/02`) preserve the EGL context before/after forced garbage collection and after32 steps. Physics/proprio match exactly; all three post-prefix camera arrays match exactly and remain distinct. The second run's27 stationary comparisons are exact. Initial right-camera RGB still differs by one level in18 channels; strict initial RGB equality remains failed. This supports the context-lifecycle diagnosis without changing shadows. Arbitrary snapshot restoration and broader tasks remain unqualified.
+
+Model environment4 builds. Its first import reaches an irrelevant simulator EGL import and fails before the model; explicit patch0005 moves simulator-only imports into their functions. No fake simulator or kernel package is substituted.
