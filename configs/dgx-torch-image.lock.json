@@ -1,0 +1,12 @@
+{
+  "checked_date": "2026-11-04",
+  "repository": "pytorch/pytorch",
+  "tag": "2.7.0-cuda12.6-cudnn9-runtime",
+  "tag_digest": "sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+  "platform": "linux/amd64",
+  "digest": "sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+  "uri": "docker://pytorch/pytorch@sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+  "compressed_layer_bytes": 3404194739,
+  "config_digest": "sha256:499d2335f311a92af8d4ca8606291461db8d74d955b25d2d82b7fdab845db756",
+  "scope": "Volta diagnostic base; CUDA12.6 differs from native Cosmos CUDA12.8; actual runtime not yet measured"
+}

@@ -22,3 +22,7 @@ For each pipeline stage, record executable implementation, measured correctness,
 The strongest objection is that porting a model can consume time while changing the scientific baseline. Kernel/dtype changes must be visible and independently checked. The reason to investigate now is the user's changed access constraint; the earlier support-table assessment remains evidence, not a measured impossibility.
 
 Status: started; no new stage is qualified yet. See CURRENT_STATE.md and the dated diagnostics for updates.
+
+## First measured update
+
+`dgx-shadow-01`: three default contexts still have one-level variations (up to35 pixels in the longer20-frame test), while three shadow-disabled contexts have exact stationary/restored RGB and exact physics. This localizes the observed primitive variability to shadow rendering in this configuration. It does not qualify changing the model observation domain. Proceed to kitchen construction and default-profile characterization; preserve both profiles and compare before adopting any change.
