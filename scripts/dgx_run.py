@@ -84,7 +84,7 @@ def main():
  python='python'
  if a.reference:
   assert a.image=='torch'
-  env=ROOT/'containers/python/cosmos-torch270-v3';source=ROOT/'containers/source/cosmos-policy-reference'
+  env=ROOT/'containers/python/cosmos-torch270-v4';source=ROOT/'containers/source/cosmos-policy-reference'
   assert (env/'provenance.json').is_file() and (source/'wmd-patches.json').is_file()
   for origin,destination in [(env,'/opt/wmd-python'),(source,'/opt/cosmos-policy'),(ROOT/'external/robocasa-cosmos-policy','/opt/robocasa'),(ROOT/'external/robosuite','/opt/robosuite')]:
    cmd+=['--bind',f'{origin}:{destination}:ro']
