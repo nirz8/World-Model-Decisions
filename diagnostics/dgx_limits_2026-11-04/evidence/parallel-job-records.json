@@ -1,0 +1,550 @@
+{
+  "dgx-parallel-gpu1-01": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-04T13:24:49.161135+00:00",
+      "elapsed_seconds": 67.0736499754712
+    },
+    "job": {
+      "schema_version": "wmd.job.v1",
+      "job_id": "dgx-parallel-gpu1-01",
+      "argv": [
+        "singularity",
+        "exec",
+        "--cleanenv",
+        "--containall",
+        "--no-home",
+        "--no-mount",
+        "hostfs,bind-paths,cwd",
+        "--net",
+        "--network",
+        "none",
+        "--pwd",
+        "/workspace",
+        "--workdir",
+        "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-parallel-gpu1-01",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/configs:/workspace/configs:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/diagnostics:/workspace/diagnostics:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_limits_2026-11-04/dgx-parallel-gpu1-01:/outputs:rw",
+        "--env",
+        "PYTHONPATH=/workspace/src:/opt/robocasa:/opt/robosuite:/opt/cosmos-policy,OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1,HF_HUB_OFFLINE=1,TRANSFORMERS_OFFLINE=1,WANDB_MODE=disabled,MPLCONFIGDIR=/tmp/mpl,PYTORCH_KERNEL_CACHE_PATH=/tmp/torch-kernels",
+        "--nv",
+        "--env",
+        "CUDA_VISIBLE_DEVICES=1,MUJOCO_EGL_DEVICE_ID=1,MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/models:/models:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v4:/opt/wmd-python:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/containers/source/cosmos-policy-reference-v3:/opt/cosmos-policy:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/external/robocasa-cosmos-policy:/opt/robocasa:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/external/robosuite:/opt/robosuite:ro",
+        "--env",
+        "WMD_REFERENCE_DTYPE=bfloat16",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_limits_2026-11-04/dgx-kitchen-cleanup-01/legal-model-input:/inputs:ro",
+        "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif",
+        "/opt/wmd-python/bin/python",
+        "-B",
+        "/workspace/diagnostics/dgx_limits_2026-11-04/model_bank_probe.py"
+      ],
+      "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+      "timeout_seconds": 180,
+      "created_at": "2026-11-04T13:23:42.082275+00:00",
+      "git_commit": "7fe98d2f018ed85f297c42d2dd7c9a9886862efb",
+      "git_status": "",
+      "scope": "host foreground process group; Docker daemon cleanup not qualified"
+    },
+    "provenance": {
+      "cpu_affinity": [
+        2,
+        3
+      ],
+      "sif": {
+        "checked_date": "2026-11-04",
+        "repository": "pytorch/pytorch",
+        "tag": "2.7.0-cuda12.6-cudnn9-runtime",
+        "tag_digest": "sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+        "platform": "linux/amd64",
+        "digest": "sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+        "uri": "docker://pytorch/pytorch@sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+        "compressed_layer_bytes": 3404194739,
+        "config_digest": "sha256:499d2335f311a92af8d4ca8606291461db8d74d955b25d2d82b7fdab845db756",
+        "scope": "Volta diagnostic base; CUDA12.6 differs from native Cosmos CUDA12.8; actual runtime not yet measured",
+        "sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+        "sif_bytes": 3386925056
+      },
+      "gpu_before": "GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0",
+      "extra_driver_library": null,
+      "source_overlay_sha256": {},
+      "source_commit": "7fe98d2f018ed85f297c42d2dd7c9a9886862efb",
+      "scope": "DGX pipeline engineering; no scientific collection",
+      "selection_is_not_hardware_partition": true
+    },
+    "model_bank": {
+      "scope": "resident-model engineering repeatability; not a research selection result",
+      "load_seconds": 32.566596522927284,
+      "samples": [
+        {
+          "seed": 195,
+          "generation_started_monotonic": 4405516.160651102,
+          "generation_ended_monotonic": 4405525.963694411,
+          "seconds": 9.803043601103127,
+          "peak_allocated_bytes": 9672426496,
+          "peak_reserved_bytes": 10005512192,
+          "manifest": {
+            "schema_version": "wmd.candidate.v1",
+            "interface": {
+              "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+              "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+              "forecast_steps": 32
+            },
+            "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+            "seed": 195,
+            "value": 0.1781521737575531,
+            "runtime_profile": {
+              "execution_profile": "torch-reference",
+              "precision": "bfloat16",
+              "patch_record": {
+                "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                "patches": [
+                  {
+                    "name": "0001-defer-unused-training-checkpoints.patch",
+                    "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                  },
+                  {
+                    "name": "0002-dgx-torch-reference.patch",
+                    "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                  },
+                  {
+                    "name": "0005-defer-simulator-imports.patch",
+                    "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                  },
+                  {
+                    "name": "0006-defer-unused-reason-model.patch",
+                    "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                  }
+                ],
+                "scope": "explicit reference source; numerical/native parity unqualified"
+              },
+              "native_parity_qualified": false,
+              "initialization_seed": 195,
+              "deterministic": true,
+              "cudnn_deterministic": true,
+              "cudnn_benchmark": false
+            },
+            "file": "candidate.npz",
+            "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+            "bytes": 212182,
+            "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+            "digest": "80b7130ecd1a4991733f82fcb826728d7c9a0d5794d772599b570612bdf99224"
+          }
+        },
+        {
+          "seed": 195,
+          "generation_started_monotonic": 4405525.963997975,
+          "generation_ended_monotonic": 4405535.191336479,
+          "seconds": 9.227338761091232,
+          "peak_allocated_bytes": 9673700352,
+          "peak_reserved_bytes": 10005512192,
+          "manifest": {
+            "schema_version": "wmd.candidate.v1",
+            "interface": {
+              "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+              "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+              "forecast_steps": 32
+            },
+            "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+            "seed": 195,
+            "value": 0.1781521737575531,
+            "runtime_profile": {
+              "execution_profile": "torch-reference",
+              "precision": "bfloat16",
+              "patch_record": {
+                "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                "patches": [
+                  {
+                    "name": "0001-defer-unused-training-checkpoints.patch",
+                    "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                  },
+                  {
+                    "name": "0002-dgx-torch-reference.patch",
+                    "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                  },
+                  {
+                    "name": "0005-defer-simulator-imports.patch",
+                    "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                  },
+                  {
+                    "name": "0006-defer-unused-reason-model.patch",
+                    "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                  }
+                ],
+                "scope": "explicit reference source; numerical/native parity unqualified"
+              },
+              "native_parity_qualified": false,
+              "initialization_seed": 195,
+              "deterministic": true,
+              "cudnn_deterministic": true,
+              "cudnn_benchmark": false
+            },
+            "file": "candidate.npz",
+            "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+            "bytes": 212182,
+            "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+            "digest": "80b7130ecd1a4991733f82fcb826728d7c9a0d5794d772599b570612bdf99224"
+          }
+        },
+        {
+          "seed": 196,
+          "generation_started_monotonic": 4405535.191624131,
+          "generation_ended_monotonic": 4405544.461422588,
+          "seconds": 9.269798767752945,
+          "peak_allocated_bytes": 9673700352,
+          "peak_reserved_bytes": 10005512192,
+          "manifest": {
+            "schema_version": "wmd.candidate.v1",
+            "interface": {
+              "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+              "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+              "forecast_steps": 32
+            },
+            "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+            "seed": 196,
+            "value": 0.17437228560447693,
+            "runtime_profile": {
+              "execution_profile": "torch-reference",
+              "precision": "bfloat16",
+              "patch_record": {
+                "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                "patches": [
+                  {
+                    "name": "0001-defer-unused-training-checkpoints.patch",
+                    "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                  },
+                  {
+                    "name": "0002-dgx-torch-reference.patch",
+                    "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                  },
+                  {
+                    "name": "0005-defer-simulator-imports.patch",
+                    "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                  },
+                  {
+                    "name": "0006-defer-unused-reason-model.patch",
+                    "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                  }
+                ],
+                "scope": "explicit reference source; numerical/native parity unqualified"
+              },
+              "native_parity_qualified": false,
+              "initialization_seed": 195,
+              "deterministic": true,
+              "cudnn_deterministic": true,
+              "cudnn_benchmark": false
+            },
+            "file": "candidate.npz",
+            "sha256": "dfd4d9849e94fa15239bed69b527e49903ef894356e536077b49ad31d4a33c7b",
+            "bytes": 212775,
+            "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+            "digest": "54cfe584abc9c5fd56d950401b3be68ece5046ff191ed7525aa901b378925def"
+          }
+        }
+      ],
+      "same_seed_exact": {
+        "actions": true,
+        "future_wrist_image": true,
+        "future_image": true,
+        "future_image2": true
+      },
+      "same_seed_value_exact": true,
+      "total_seconds_excluding_imports": 60.86802696250379,
+      "different_seed_action_max_abs": 2.041063904762268
+    }
+  },
+  "dgx-parallel-gpu2-01": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-04T13:24:49.908791+00:00",
+      "elapsed_seconds": 66.56267152074724
+    },
+    "job": {
+      "schema_version": "wmd.job.v1",
+      "job_id": "dgx-parallel-gpu2-01",
+      "argv": [
+        "singularity",
+        "exec",
+        "--cleanenv",
+        "--containall",
+        "--no-home",
+        "--no-mount",
+        "hostfs,bind-paths,cwd",
+        "--net",
+        "--network",
+        "none",
+        "--pwd",
+        "/workspace",
+        "--workdir",
+        "/raid/users_data/nsassy/World-Model-Decisions/tmp/dgx-parallel-gpu2-01",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/src:/workspace/src:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/configs:/workspace/configs:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/diagnostics:/workspace/diagnostics:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_limits_2026-11-04/dgx-parallel-gpu2-01:/outputs:rw",
+        "--env",
+        "PYTHONPATH=/workspace/src:/opt/robocasa:/opt/robosuite:/opt/cosmos-policy,OMP_NUM_THREADS=2,OPENBLAS_NUM_THREADS=2,MKL_NUM_THREADS=2,PYTHONDONTWRITEBYTECODE=1,HF_HUB_OFFLINE=1,TRANSFORMERS_OFFLINE=1,WANDB_MODE=disabled,MPLCONFIGDIR=/tmp/mpl,PYTORCH_KERNEL_CACHE_PATH=/tmp/torch-kernels",
+        "--nv",
+        "--env",
+        "CUDA_VISIBLE_DEVICES=2,MUJOCO_EGL_DEVICE_ID=2,MUJOCO_GL=egl,PYOPENGL_PLATFORM=egl",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/models:/models:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v4:/opt/wmd-python:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/containers/source/cosmos-policy-reference-v3:/opt/cosmos-policy:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/external/robocasa-cosmos-policy:/opt/robocasa:ro",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/external/robosuite:/opt/robosuite:ro",
+        "--env",
+        "WMD_REFERENCE_DTYPE=bfloat16",
+        "--bind",
+        "/raid/users_data/nsassy/World-Model-Decisions/outputs/dgx_limits_2026-11-04/dgx-kitchen-cleanup-01/legal-model-input:/inputs:ro",
+        "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif",
+        "/opt/wmd-python/bin/python",
+        "-B",
+        "/workspace/diagnostics/dgx_limits_2026-11-04/model_bank_probe.py"
+      ],
+      "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+      "timeout_seconds": 180,
+      "created_at": "2026-11-04T13:23:43.342035+00:00",
+      "git_commit": "7fe98d2f018ed85f297c42d2dd7c9a9886862efb",
+      "git_status": "",
+      "scope": "host foreground process group; Docker daemon cleanup not qualified"
+    },
+    "provenance": {
+      "cpu_affinity": [
+        4,
+        5
+      ],
+      "sif": {
+        "checked_date": "2026-11-04",
+        "repository": "pytorch/pytorch",
+        "tag": "2.7.0-cuda12.6-cudnn9-runtime",
+        "tag_digest": "sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+        "platform": "linux/amd64",
+        "digest": "sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+        "uri": "docker://pytorch/pytorch@sha256:27c3135420bc184e86977170b6158c6133be3c7cc5c35e9e4fa87bdda629dc2b",
+        "compressed_layer_bytes": 3404194739,
+        "config_digest": "sha256:499d2335f311a92af8d4ca8606291461db8d74d955b25d2d82b7fdab845db756",
+        "scope": "Volta diagnostic base; CUDA12.6 differs from native Cosmos CUDA12.8; actual runtime not yet measured",
+        "sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+        "sif_bytes": 3386925056
+      },
+      "gpu_before": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+      "extra_driver_library": null,
+      "source_overlay_sha256": {},
+      "source_commit": "7fe98d2f018ed85f297c42d2dd7c9a9886862efb",
+      "scope": "DGX pipeline engineering; no scientific collection",
+      "selection_is_not_hardware_partition": true
+    },
+    "model_bank": {
+      "scope": "resident-model engineering repeatability; not a research selection result",
+      "load_seconds": 32.67447638232261,
+      "samples": [
+        {
+          "seed": 195,
+          "generation_started_monotonic": 4405517.51218721,
+          "generation_ended_monotonic": 4405527.089973686,
+          "seconds": 9.577786792069674,
+          "peak_allocated_bytes": 9672426496,
+          "peak_reserved_bytes": 10005512192,
+          "manifest": {
+            "schema_version": "wmd.candidate.v1",
+            "interface": {
+              "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+              "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+              "forecast_steps": 32
+            },
+            "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+            "seed": 195,
+            "value": 0.1781521737575531,
+            "runtime_profile": {
+              "execution_profile": "torch-reference",
+              "precision": "bfloat16",
+              "patch_record": {
+                "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                "patches": [
+                  {
+                    "name": "0001-defer-unused-training-checkpoints.patch",
+                    "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                  },
+                  {
+                    "name": "0002-dgx-torch-reference.patch",
+                    "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                  },
+                  {
+                    "name": "0005-defer-simulator-imports.patch",
+                    "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                  },
+                  {
+                    "name": "0006-defer-unused-reason-model.patch",
+                    "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                  }
+                ],
+                "scope": "explicit reference source; numerical/native parity unqualified"
+              },
+              "native_parity_qualified": false,
+              "initialization_seed": 195,
+              "deterministic": true,
+              "cudnn_deterministic": true,
+              "cudnn_benchmark": false
+            },
+            "file": "candidate.npz",
+            "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+            "bytes": 212182,
+            "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+            "digest": "80b7130ecd1a4991733f82fcb826728d7c9a0d5794d772599b570612bdf99224"
+          }
+        },
+        {
+          "seed": 195,
+          "generation_started_monotonic": 4405527.090288811,
+          "generation_ended_monotonic": 4405536.07377718,
+          "seconds": 8.983488701283932,
+          "peak_allocated_bytes": 9673700352,
+          "peak_reserved_bytes": 10005512192,
+          "manifest": {
+            "schema_version": "wmd.candidate.v1",
+            "interface": {
+              "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+              "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+              "forecast_steps": 32
+            },
+            "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+            "seed": 195,
+            "value": 0.1781521737575531,
+            "runtime_profile": {
+              "execution_profile": "torch-reference",
+              "precision": "bfloat16",
+              "patch_record": {
+                "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                "patches": [
+                  {
+                    "name": "0001-defer-unused-training-checkpoints.patch",
+                    "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                  },
+                  {
+                    "name": "0002-dgx-torch-reference.patch",
+                    "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                  },
+                  {
+                    "name": "0005-defer-simulator-imports.patch",
+                    "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                  },
+                  {
+                    "name": "0006-defer-unused-reason-model.patch",
+                    "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                  }
+                ],
+                "scope": "explicit reference source; numerical/native parity unqualified"
+              },
+              "native_parity_qualified": false,
+              "initialization_seed": 195,
+              "deterministic": true,
+              "cudnn_deterministic": true,
+              "cudnn_benchmark": false
+            },
+            "file": "candidate.npz",
+            "sha256": "de69a5aed778c01bfeccbcf6212e2511655b336b0261d8bff1c797c2f56acf35",
+            "bytes": 212182,
+            "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+            "digest": "80b7130ecd1a4991733f82fcb826728d7c9a0d5794d772599b570612bdf99224"
+          }
+        },
+        {
+          "seed": 196,
+          "generation_started_monotonic": 4405536.074067922,
+          "generation_ended_monotonic": 4405545.081682912,
+          "seconds": 9.007615331560373,
+          "peak_allocated_bytes": 9673700352,
+          "peak_reserved_bytes": 10005512192,
+          "manifest": {
+            "schema_version": "wmd.candidate.v1",
+            "interface": {
+              "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1",
+              "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+              "forecast_steps": 32
+            },
+            "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+            "seed": 196,
+            "value": 0.17437228560447693,
+            "runtime_profile": {
+              "execution_profile": "torch-reference",
+              "precision": "bfloat16",
+              "patch_record": {
+                "source_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+                "patches": [
+                  {
+                    "name": "0001-defer-unused-training-checkpoints.patch",
+                    "sha256": "41f642e070e4376be196c1a33625dedcaf8fd0e46c265ed7343d42fedaf26e9d"
+                  },
+                  {
+                    "name": "0002-dgx-torch-reference.patch",
+                    "sha256": "5d2aadb1641d91ad109406c05bcb793609e2f44e4a1923fae137c367a93789fa"
+                  },
+                  {
+                    "name": "0005-defer-simulator-imports.patch",
+                    "sha256": "3804e1a1bed1ed3b157720d3ab39ba0cf87f2aca304f88b0314158c9fc9cac84"
+                  },
+                  {
+                    "name": "0006-defer-unused-reason-model.patch",
+                    "sha256": "4b63c27f662814f65b215d26dd8aa5ed69670fdf43ca97ce7ba83a44f22edbc5"
+                  }
+                ],
+                "scope": "explicit reference source; numerical/native parity unqualified"
+              },
+              "native_parity_qualified": false,
+              "initialization_seed": 195,
+              "deterministic": true,
+              "cudnn_deterministic": true,
+              "cudnn_benchmark": false
+            },
+            "file": "candidate.npz",
+            "sha256": "dfd4d9849e94fa15239bed69b527e49903ef894356e536077b49ad31d4a33c7b",
+            "bytes": 212775,
+            "camera_contract": "cosmos.decoded_rgb224.upright.wrist_left_right.v1",
+            "digest": "54cfe584abc9c5fd56d950401b3be68ece5046ff191ed7525aa901b378925def"
+          }
+        }
+      ],
+      "same_seed_exact": {
+        "actions": true,
+        "future_wrist_image": true,
+        "future_image": true,
+        "future_image2": true
+      },
+      "same_seed_value_exact": true,
+      "total_seconds_excluding_imports": 60.24465050082654,
+      "different_seed_action_max_abs": 2.041063904762268
+    }
+  },
+  "gpu_after": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 0, 100\n1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0\n4, GPU-963aa64d-2ccc-9e78-2c86-d2cd42466654, 0, 0\n5, GPU-603950d2-e2fe-f148-9d18-55374dba8c72, 0, 0\n6, GPU-97784c86-b087-20ec-f118-27df4403ec1e, 0, 0\n7, GPU-7f488246-abf8-f541-cf72-77319ccfe8a4, 0, 0\n",
+  "compute_processes_after": ""
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "one bounded concurrent pair; two independent replicas, not pooled memory or all-eight scaling",
+  "workers": [
+    {
+      "worker": "gpu1",
+      "load_seconds": 32.566596522927284,
+      "generation_seconds": [
+        9.803043601103127,
+        9.227338761091232,
+        9.269798767752945
+      ],
+      "peak_allocated_bytes": 9673700352,
+      "same_seed_exact": {
+        "actions": true,
+        "future_wrist_image": true,
+        "future_image": true,
+        "future_image2": true
+      },
+      "same_seed_value_exact": true,
+      "all_candidate_bytes_match_serial": true
+    },
+    {
+      "worker": "gpu2",
+      "load_seconds": 32.67447638232261,
+      "generation_seconds": [
+        9.577786792069674,
+        8.983488701283932,
+        9.007615331560373
+      ],
+      "peak_allocated_bytes": 9673700352,
+      "same_seed_exact": {
+        "actions": true,
+        "future_wrist_image": true,
+        "future_image": true,
+        "future_image2": true
+      },
+      "same_seed_value_exact": true,
+      "all_candidate_bytes_match_serial": true
+    }
+  ],
+  "all_six_generation_span_seconds": 28.921031810343266,
+  "aggregate_generation_calls_per_minute": 12.447688670334724,
+  "four_warm_generation_span_seconds": 19.11768493708223,
+  "aggregate_warm_calls_per_minute": 12.553821280654976,
+  "serial_warm_calls_per_minute": 6.547361427014375,
+  "concurrency_overlap_verified": true
+}

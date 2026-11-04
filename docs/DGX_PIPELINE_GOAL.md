@@ -58,3 +58,5 @@ The first native5090 Docker build timed out after1200s while downloading depende
 ## Bounded capacity check, continuation
 
 Predeclare two concurrent independent BF16 workers on idle GPU1 and GPU2, excludingGPU0. Each uses the already-tested three-call seed sequence195/195/196, unchanged input/checkpoint/profile, separate two-core CPU affinities and180s timeout. Compare candidate content hashes/values to the serial bank, same-seed repeats, overlapping generation intervals and per-worker latency. This measures two-worker concurrency only; no pooled VRAM, all-eight allocation, training or linear-scaling claim. Stop at this check rather than an unconstrained capacity sweep.
+
+Two-worker capacity result: both bounded jobs succeed in66.6–67.1s including worker startup, with overlapping generation intervals. Candidate bytes and values exactly match the serial bank for all seeds. Four warmed calls span19.12s, aggregate12.55/minute versus6.55/minute serial in the earlier run. Peak Torch allocation9.67GB per process; healthy GPUs1/2 return idle. This is one observed pair, not an all-eight or batch-size qualification.

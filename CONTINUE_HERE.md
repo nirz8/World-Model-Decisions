@@ -14,6 +14,8 @@ Read AGENTS.md, README.md, CURRENT_STATE.md, [DGX goal](docs/DGX_PIPELINE_GOAL.m
 
 ## Already completed; do not redo
 
+The two-worker capacity check (`dgx-parallel-gpu1-01` / `dgx-parallel-gpu2-01`) passed. Candidate bytes/values match the serial bank exactly; measured aggregate warmed rate12.55/minute versus6.55/minute serial. Both healthy devices returned idle. See `evidence/parallel-capacity.json` and `parallel-job-records.json`; no need to rerun or allocate all eight GPUs.
+
 Pinned source/assets and model files are present on all required hosts. DGX asset revalidation passed. BF16 full joint inference, cold/resident same-seed repeatability, second seed, actual action replay, legal artifact/scorer path, minimal 302KB transfer and Singularity process-tree cleanup have run. See the ledger for exact IDs/results. No credentials need retransmission.
 
 The corrected simulator uses patches 0003/0004, retaining native shadows. Reference model uses 0001/0002/0005/0006 with Torch 2.7+CUDA 12.6, pinned BF16 and explicit initialization. Native numerical/behavioral parity is unqualified. Small initial image variations persist; repaired stationary and post-prefix images are exact in the tested fixture. Arbitrary restore remains unsupported.
