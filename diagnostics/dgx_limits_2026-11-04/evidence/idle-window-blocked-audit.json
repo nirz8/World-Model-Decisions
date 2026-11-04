@@ -1,0 +1,27 @@
+{
+  "condition": "No idle RTX5090 window for required native/reference comparison; all currently independent required work completed",
+  "consecutive_wait_goal_turns": 3,
+  "previous_turn": "progress: native image and CPU checks completed",
+  "watcher": "parity-idle-window-20261104-03",
+  "verified_worker_pid": 1414500,
+  "first_verified_at": "2026-11-04T14:00:21Z",
+  "goal_status": "blocked",
+  "last_verified_at": "2026-11-04T14:04:47.173359+00:00",
+  "verified_child_pid": 1414501,
+  "latest_gpu": "15367 MiB, 96% utilization",
+  "latest_snapshot": {
+    "checked_at": "2026-11-04T14:04:47.173359+00:00",
+    "live_processes": "    PID    PPID     ELAPSED STAT COMMAND\n1414500 1413917       08:57 Ss+  /usr/bin/python3 /home/nirsassy/SAIL/World-Model-Decisions/scripts/run_job.py --worker /home/nirsassy/SAIL/World-Model-Decisions/outputs/jobs/parity-idle-window-20261104-03\n1414501 1414500       08:57 Ss   python3 scripts/run_parity_when_idle.py --attempt 3 --wait-seconds 21600 --build-id wmd-native-parity-20261104-retry04\n",
+    "watcher_tail": "{\"waiting_for\": \"parity-operators-03\", \"gpu\": \"GPU-39cd4385-942c-ba81-5b23-8b2367e6aa7a, 15367, 92\", \"idle\": false}\n{\"waiting_for\": \"parity-operators-03\", \"gpu\": \"GPU-39cd4385-942c-ba81-5b23-8b2367e6aa7a, 15367, 91\", \"idle\": false}",
+    "gpu_snapshot": "GPU-39cd4385-942c-ba81-5b23-8b2367e6aa7a, 15367 MiB, 96 %\n",
+    "comparison_summary_present": false
+  },
+  "wait_turn_checks": [
+    "2026-11-04T14:00:21Z",
+    "2026-11-04T14:02:51Z",
+    "2026-11-04T14:04:47.173359+00:00"
+  ],
+  "reason": "Required native/reference comparison needs an idle RTX5090. Independent required implementation and CPU checks are complete. Three consecutive goal turns verified the same occupied-device condition.",
+  "remote_watcher_action": "Leave the already-authorized bounded watcher running; no new job, termination, reservation or timeout extension.",
+  "resume": "Inspect existing watcher/result IDs first. If outputs exist, compare native/reference/DGX banks and update the allocation audit. If no window occurred, preserve the timeout and wait for actual availability; do not claim completion."
+}

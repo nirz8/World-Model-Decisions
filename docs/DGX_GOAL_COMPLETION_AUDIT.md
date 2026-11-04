@@ -1,6 +1,6 @@
 # DGX allocation goal — completion audit
 
-4 November 2026. The goal is **not complete**. This audit distinguishes the requested hardware/pipeline allocation work from later scientific qualification. A working reference model is evidence of execution feasibility, not proof it preserves the native baseline.
+4 November 2026. The goal is **not complete; blocked on external5090 availability after three verified waits**. This audit distinguishes the requested hardware/pipeline allocation work from later scientific qualification. A working reference model is evidence of execution feasibility, not proof it preserves the native baseline.
 
 | Required outcome | Authoritative evidence inspected | Status / remaining work |
 |---|---|---|

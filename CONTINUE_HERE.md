@@ -4,6 +4,8 @@ Read AGENTS.md, README.md, CURRENT_STATE.md, [DGX goal](docs/DGX_PIPELINE_GOAL.m
 
 ## Immediate next steps
 
+Goal pursuit is blocked on external5090 availability after three verified waits (latest14:04 UTC). The bounded remote watcher remains live independently. This is not a completion claim or cancellation of its authorized sequence. On resume, read current process/results before treating the historical occupancy as current.
+
 1. Inspect the single live watcher `parity-idle-window-20261104-03` before doing anything else on5090. Its authoritative records are under `outputs/jobs/`; eventual summary is `outputs/parity-window-20261104-03.json`. Native build05 / `wmd-native-parity-20261104-retry04` succeeded and its owned builder stopped. `native-cpu-import-03` passed. No further build/import retry is needed. Prior failed attempts are preserved; do not confuse them with the live watcher.
 2. Keep DGX GPU0 excluded by UUID. Its anomalous utilization after the failed FP32 check needs administrator/health review. No reset is authorized. Do not repeat FP32 on another device. GPU1 has successfully run the corrected BF16 path; immediately check idleness before any further bounded test.
 3. Input sensitivity has been compared in `evidence/input-sensitivity.json`: max command change0.02838 (gripper), arm coordinates≤0.002747, future-image MAE0.306–0.334 levels. This is a measured effect, not an accepted tolerance. Preserve strict failures.

@@ -1,5 +1,9 @@
 # Project decisions
 
+## 4 November,14:04 UTC: block goal pursuit on external GPU availability
+
+Three consecutive goal turns verified watcher03 and its child alive, with the5090 occupied and noGPU stage completed. All currently independent required implementation/CPU work is complete; the remaining native/reference comparison requires an external idle window. Mark the goal blocked rather than generate unrelated work or claim completion. Preserve the already-authorized six-hour watcher and its existing timeout; it may run without user attendance. On resume inspect its results first. Other users retain their running jobs.
+
 ## 4 November: native image prepared; wait for the authorized idle window
 
 CPU qualification found two packaging faults before any GPU execution: uv installed Python under inaccessible `/root`, then eager simulator imports required an absent lxml package. Install the observed Python3.10.18 under `/opt/python` and apply existing import-only patch0005; retain native kernels, frozen dependencies, checkpoint and sampling. The repaired image builds and its unprivileged CPU imports pass. No host packages or permission changes.

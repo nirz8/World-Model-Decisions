@@ -1,6 +1,6 @@
 # Current state
 
-Updated 4 November 2026. **Active goal: establish DGX pipeline limits and minimize occasional RTX5090 use.** The user permits direct use of idle DGX GPUs and, most recently, idle 5090 use. Never stop another user's process. Recheck immediately before each GPU job. No training, physical actuation or broad research collection is allocated.
+Updated 4 November 2026. **Goal blocked on an idle RTX5090 window; objective remains to establish DGX pipeline limits and minimize occasional RTX5090 use.** The user permits direct use of idle DGX GPUs and, most recently, idle 5090 use. Never stop another user's process. Recheck immediately before each GPU job. No training, physical actuation or broad research collection is allocated.
 
 The earlier support-table-only conclusion is superseded by execution: **Cosmos joint inference works on a single V100 through an explicit BF16 Torch reference profile.** Keep native-baseline equivalence unqualified. See [DGX goal and progress](docs/DGX_PIPELINE_GOAL.md), [measured evidence](diagnostics/dgx_limits_2026-11-04/README.md) and [minimum 5090 plan](docs/MINIMUM_5090_PLAN.md).
 
@@ -17,6 +17,8 @@ The earlier support-table-only conclusion is superseded by execution: **Cosmos j
 - Singularity timeout cleanup stopped an owned SIGTERM-ignoring child. A dedicated CPU-limited Docker build sealed the reference image; CPU imports and Docker owned-container timeout cleanup passed. Full configuration import eagerly calls CUDA upstream and is separately GPU-dependent.
 
 ## Actual failures and unresolved gates
+
+At14:04 UTC, three consecutive goal turns verified the same external blocker: the5090 is occupied and the required native/reference comparison cannot run. Goal pursuit is marked blocked, not complete. The already-authorized bounded watcher remains live and may run automatically within its existing six-hour limit. No process was stopped and no duplicate job was launched. See evidence/idle-window-blocked-audit.json under the dated diagnostics. On resume, inspect its existing results before starting anything.
 
 **DGX GPU0 excluded:** after the FP32 sensitivity control failed with CUDA misaligned-address during VAE encoding, GPU0 repeatedly reported 99–100% utilization with no listed compute process and zero allocated memory. Reported ECC counts were zero. Cause is unresolved. No reset or administrator action was attempted. The UUID exclusion is enforced in `configs/dgx-exclusions.json`. Do not repeat FP32 on other GPUs. GPU1 completed the known BF16 path and returned to idle.
 
