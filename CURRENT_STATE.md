@@ -1,6 +1,6 @@
 # Current state
 
-Updated 4 November 2026. **Current allocation: non-GPU preparation while Docker access and a GPU window are pending.** The user asked what else could be prepared with 15–16 GB free. Assets, CPU checks and job tooling are in scope; container builds/runs, policy training, research sweeps and physical robot work remain deferred. No autonomous goal is active.
+Updated 4 November 2026. **Current allocation: non-GPU preparation; the user has now verified Docker access on the 5090, while a GPU window remains unresolved.** The user asked what else could be prepared with 15–16 GB free. Assets, CPU checks and job tooling are in scope; container builds/runs, policy training, research sweeps and physical robot work remain deferred. No autonomous goal is active.
 
 ## Foundation and measured checks
 
@@ -14,13 +14,13 @@ The native source audit identifies controller state, RNG, observable caches and 
 
 ## Access and next action
 
-New resource checked on 4 November: [lab-dgx](docs/DGX_WORKSTATION_STATUS.md), account nsassy, has eight 32 GB V100s, all idle at inspection. Docker access is denied and Compose unavailable. The user-opened SSH master works; fresh key-only authentication fails, including with the research identity explicitly selected. No DGX installation/workload or model-compatibility test has run.
+New resource checked on 4 November: [lab-dgx](docs/DGX_WORKSTATION_STATUS.md), account nsassy, has eight 32 GB V100s, all idle at inspection. Docker access is denied and Compose unavailable, but a subsequent read-only check found SingularityCE 3.11.4-jammy installed. Consider an administrator-supported Singularity path for Docker-derived images; actual image/GPU compatibility is untested. The user-opened SSH master works; fresh key-only authentication fails, including with the research identity explicitly selected. No DGX installation/workload or model-compatibility test has run.
 
 Fresh batch-mode SSH works as nirsassy on lab-5090 and lab-amd, including after the user's reported inactivity logout. No old master socket is needed in this local session. Access after reboot/key-agent destruction remains unqualified; authentication does not allocate compute. See [access guide](docs/UNATTENDED_ACCESS.md).
 
-The 5090 checkout is `/home/nirsassy/SAIL/World-Model-Decisions`, with local Git and UID/GID 1006 configured. A fresh read-only snapshot showed 16,743 MiB free / 32,607 MiB total and 92% GPU utilization. Docker socket access remains denied. No running jobs or permissions were changed, and no remote GPU or container workload has run. Recheck current allocation rather than relying on this snapshot.
+The 5090 checkout is `/home/nirsassy/SAIL/World-Model-Decisions`, with local Git and UID/GID 1006 configured. A fresh read-only snapshot showed 16,743 MiB free / 32,607 MiB total and 92% GPU utilization. On 4 November the user supplied successful output from fresh-SSH `docker ps` without sudo; Docker access is now verified by the user. The agent did not change permissions or jobs, and no remote GPU or container workload has run. Recheck current allocation rather than relying on this snapshot.
 
-The AMD R9700 remains a prospective simulator/scorer worker, not a qualified Cosmos replacement; its previous inspection found a busy GPU and Docker denial. No AMD project or runtime was installed. See [assessment](docs/AMD_WORKSTATION_ASSESSMENT.md).
+The AMD R9700 remains a prospective simulator/scorer worker, not a qualified Cosmos replacement; its previous inspection found a busy GPU and Docker denial, and the user deferred its Docker setup on 4 November. No AMD project or runtime was installed. See [assessment](docs/AMD_WORKSTATION_ASSESSMENT.md).
 
 After the prerequisites are satisfied, follow [NEXT_RUNTIME_STAGE.md](docs/NEXT_RUNTIME_STAGE.md): build and qualify the frozen model runtime, verify the actual kernel path, run one joint prediction with peak memory recorded, then qualify kitchen construction/reconstruction/rendering. Container timeout cleanup needs a separate implementation and check; the new host runner only owns foreground process groups.
 

@@ -1,0 +1,37 @@
+{
+  "checked_date": "2026-11-04",
+  "lab_5090": {
+    "evidence_type": "user-provided terminal output",
+    "command": "ssh -o ControlPath=none -o ControlMaster=no lab-5090 'docker ps'",
+    "observed_stdout": "CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES",
+    "conclusion": "Docker daemon access works without sudo; GPU execution and allocation not established"
+  },
+  "lab_amd": {
+    "user_instruction": "Docker setup deferred; only 5090 configured"
+  },
+  "lab_dgx": {
+    "evidence_type": "agent read-only command lookup and version check",
+    "singularity_path": "/usr/bin/singularity",
+    "singularity_version": "singularity-ce version 3.11.4-jammy",
+    "other_commands_found": [
+      "docker",
+      "nvidia-container-cli",
+      "newuidmap",
+      "newgidmap"
+    ],
+    "commands_not_on_path": [
+      "apptainer",
+      "podman",
+      "srun",
+      "sbatch",
+      "dockerd-rootless-setuptool.sh"
+    ],
+    "container_execution_tested": false,
+    "user_constraint": "Docker restriction may be intentional; preserve system permissions"
+  },
+  "primary_docs": [
+    "https://docs.sylabs.io/guides/3.11/user-guide/singularity_and_docker.html",
+    "https://docs.sylabs.io/guides/3.11/user-guide/gpu.html",
+    "https://docs.docker.com/engine/security/rootless/"
+  ]
+}

@@ -1,5 +1,9 @@
 # Project decisions
 
+## 4 November 2026 Accept user-verified 5090 Docker access; prefer assessing existing Singularity on DGX
+
+The user supplied a successful fresh-SSH Docker process listing on lab-5090; its Docker access blocker is cleared. AMD setup remains deferred. Respect the user's concern that DGX Docker restrictions are intentional. A read-only check found SingularityCE 3.11.4-jammy already installed. Its version-matched official docs support Docker-image conversion and NVIDIA GPU access, making it the first container route to assess with the lab administrator. Preserve modular worker interfaces and image provenance; a separate launcher needs qualification. No container, GPU workload, permission change or runtime migration was performed. See DGX_WORKSTATION_STATUS.md.
+
 ## 4 November 2026 Record the newly reachable DGX
 
 The user supplied lab-dgx and established a shared SSH connection. Read-only checks confirm eight 32 GB V100s idle at inspection, account nsassy/1005, Docker socket denial and missing Compose plugin. Fresh public-key-only authentication fails with both default and explicit research identity. Keep the master connection as the current access route. No installation, GPU workload, credential change or resource reservation was performed. Record the resource without declaring it a compatible Cosmos replacement or changing the selected foundation; see [DGX status](DGX_WORKSTATION_STATUS.md).

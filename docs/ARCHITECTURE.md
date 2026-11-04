@@ -57,3 +57,7 @@ The simulator adapter mirrors the source constructor and action conversion. It d
 ## Preparation utilities
 
 The stdlib kitchen provisioner separates immutable archive/tree identities from source pins, leaves external checkouts clean, and exposes a read-only Compose override. The host job runner records bounded commands and optionally survives SSH disconnection through a dedicated tmux server. It is not a scheduler or a Docker-container lifecycle manager. These utilities do not add model/simulator imports to the CPU core. See [operation and limits](PRE_GPU_PREPARATION.md).
+
+## Conditional DGX execution backend
+
+SingularityCE 3.11.4 is installed on DGX. We can investigate running images built from the existing Dockerfiles through a separate Singularity batch launcher, preserving Python ports and versioned artifacts. This has not been implemented or executed. Compose launch settings, mounts, private-data separation, GPU exposure and cleanup require explicit translation and qualification. See [DGX evidence and conditions](DGX_WORKSTATION_STATUS.md).

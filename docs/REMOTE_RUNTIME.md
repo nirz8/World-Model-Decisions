@@ -1,5 +1,7 @@
 # RTX5090 remote preparation
 
+**4 November update:** the user configured group access and supplied successful output from `ssh -o ControlPath=none -o ControlMaster=no lab-5090 'docker ps'`. The empty table verifies Docker daemon access without sudo; it says nothing about non-container GPU jobs or GPU kernel compatibility. The earlier denial below is historical. AMD setup remains deferred by the user. No agent permission changes or container/GPU runs followed this report.
+
 Checked 3 November 2026 after the user opened the SSH master. The reusable connection works; no password was supplied to or handled by the agent.
 
 | Item | Observed state |

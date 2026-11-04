@@ -4,7 +4,7 @@ Read AGENTS.md, README.md and CURRENT_STATE.md, then [pre-GPU preparation](docs/
 
 ## Current authorization
 
-Continue file/asset preparation and bounded CPU tooling while Docker is pending. Container builds/runs and GPU workloads still wait for Docker access and an agreed window. The latest 5090 snapshot has about 16.4 GiB free but 92% utilization; do not start concurrent inference based on free VRAM alone. Do not change permissions or other users' jobs, restart password questions, or create a monitoring daemon.
+Continue file/asset preparation and bounded CPU tooling. On 4 November the user verified Docker access on lab-5090; AMD setup is deferred. This access confirmation alone does not resume container/GPU experiments; the agreed GPU window remains unresolved. The latest 5090 snapshot has about 16.4 GiB free but 92% utilization; do not start concurrent inference based on free VRAM alone. Do not change permissions or other users' jobs, restart password questions, or create a monitoring daemon.
 
 ## Do not redo completed work
 
@@ -14,7 +14,7 @@ Sources, metadata, target/timestamp audit and controller inventory are saved. Th
 
 ## Next bounded steps
 
-The newly inspected [lab-dgx](docs/DGX_WORKSTATION_STATUS.md) has eight idle 32 GB V100s at the 4 November snapshot, but Docker/Compose and fresh key authentication remain unresolved. Use the existing shared socket for read-only follow-up. No DGX project exists or runtime allocation is implied; compatibility needs assessment before choosing it over the 5090.
+The newly inspected [lab-dgx](docs/DGX_WORKSTATION_STATUS.md) has eight idle 32 GB V100s at the 4 November snapshot, but Docker/Compose and fresh key authentication remain unresolved. SingularityCE 3.11.4-jammy is installed and is the candidate container route, subject to lab policy and qualification. Preserve the user-noted Docker restriction. Use the existing shared socket for read-only follow-up. No DGX project exists or runtime allocation is implied; compatibility needs assessment before choosing it over the 5090.
 
 1. Asset staging is complete on both machines. Keep ignored assets outside clean upstream checkouts and mount them through `compose.assets.yaml`; verify again before later environment qualification if the assets may have changed.
 2. Once Docker access and GPU allocation are confirmed, follow NEXT_RUNTIME_STAGE.md. Build the frozen model profile, qualify kernels, then run one serial native joint sample and measure peak VRAM. The model image is unbuilt and actual model/kitchen/replay behavior remains unqualified.
