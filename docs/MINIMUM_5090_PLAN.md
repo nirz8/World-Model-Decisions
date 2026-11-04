@@ -41,7 +41,7 @@ Best-of-N with serial candidates adds roughly N model calls per frozen state. Th
 
 ## Packaging status
 
-The reference profile has a pinned Docker base, constrained successful dependency freeze and explicit source patches. Its dedicated CPU-limited build succeeded locally and stopped its own builder. Existing DGX execution uses the corresponding base SIF plus read-only environment/source mounts. Full sealed-image runtime parity still needs checking. The official native image is being prepared on5090 without GPU exposure. Build success and import success are separate from GPU/model qualification.
+The reference profile has a pinned Docker base, constrained successful dependency freeze and explicit source patches. Its dedicated CPU-limited build succeeded locally and stopped its own builder. Existing DGX execution uses the corresponding base SIF plus read-only environment/source mounts. Full sealed-image runtime parity still needs checking. The native image now builds and passes its unprivileged CPU import check, without GPU exposure. It uses import-only patches0001/0005, a Python installation accessible to the runtime UID, and unchanged active native kernels. Attempt03 is waiting for an idle GPU window. Build/import success remain separate from GPU/model qualification.
 
 ## Bounded idle-window runner
 

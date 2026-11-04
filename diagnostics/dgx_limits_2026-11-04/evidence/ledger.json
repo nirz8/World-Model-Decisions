@@ -2958,5 +2958,16 @@
     "constraints_sha256": "aa46b8b1a080c65b97b1074b00c12ac68555a24a7f8b4f9108ede80177846ab5",
     "freeze_sha256": "955336e98495ce03bb6353961f5beb7fd242e3ca379f897fd2c218044c6bd383",
     "scope": "isolated diagnostic environment; not an upstream-frozen reproduction; no TE/FlashAttention/NATTEN installed"
-  }
+  },
+  "supplemental_evidence_files": [
+    "native-build-attempt2.json",
+    "native-build-packaging.json",
+    "native-simulator-import-boundary.json",
+    "native-ready-and-watcher.json",
+    "docker-guard-timeouts.json",
+    "comparator-known-match.json",
+    "parallel-capacity.json",
+    "parallel-job-records.json"
+  ],
+  "supplement_note": "Later reports have their own timestamps; original collected_at and historical GPU snapshots are unchanged."
 }

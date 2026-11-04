@@ -1,5 +1,11 @@
 # Project decisions
 
+## 4 November: native image prepared; wait for the authorized idle window
+
+CPU qualification found two packaging faults before any GPU execution: uv installed Python under inaccessible `/root`, then eager simulator imports required an absent lxml package. Install the observed Python3.10.18 under `/opt/python` and apply existing import-only patch0005; retain native kernels, frozen dependencies, checkpoint and sampling. The repaired image builds and its unprivileged CPU imports pass. No host packages or permission changes.
+
+Attempt03 is the sole live watcher, after the two earlier attempts exited. It pins the successful image, passed the CPU gate, and waits at most6h for idle5090. Inventory calls are bounded; each300s GPU worker yields only its own immutable container if another job appears. Native/reference numerical and behavioral equivalence remain open. The new descriptive bank comparator reproduces known exact serial/concurrent results; it chooses no post-hoc tolerance. A host-Python analysis attempt onDGX lacked NumPy; run this small CPU analysis in the existing container or locally, not by installing host packages.
+
 ## 4 November: finish native preparation from cache; preserve idle-only execution
 
 The second CPU-only build reached its1800s limit just after dependency installation. Its owned builder stopped and the dependent watcher exited before any GPU stage. Continue from the completed cache under a fresh bounded job; do not treat a download timeout as a hardware/model failure. Inventory queries now have10s limits and normal container-exit races are checked explicitly. All21 core tests and an owned-container timeout fixture pass. Another user's work is never a cleanup target.
