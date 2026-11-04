@@ -2,9 +2,11 @@
 import argparse,json,os,subprocess,sys,time
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('--wait-seconds',type=int,default=3600);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--wait-seconds',type=int,default=3600);p.add_argument('--build-id',default='wmd-native-parity-20261104-retry01');a=p.parse_args()
 assert ROOT==Path('/home/nirsassy/SAIL/World-Model-Decisions') and os.getuid()==1006 and 30<=a.wait_seconds<=21600
-build=json.loads((ROOT/'outputs/builds/wmd-native-parity-20261104/result.json').read_text());assert build['state']=='succeeded' and build['builder_stopped']
+import re
+assert re.fullmatch(r'wmd-[a-z0-9-]{1,55}',a.build_id)
+build=json.loads((ROOT/'outputs/builds'/a.build_id/'result.json').read_text());assert build['state']=='succeeded' and build['builder_stopped']
 image='wmd-model:native-cu128';actual=json.loads(subprocess.check_output(['docker','image','inspect',image],text=True))[0]['Id'];assert actual==build['image']
 incoming=ROOT/'outputs/transfers/dgx-minimal-20261104-01/observation';ref=ROOT/'containers/source/cosmos-policy-reference-v3';assert incoming.is_dir() and (ref/'wmd-patches.json').is_file()
 steps=[('parity-operators-01','native','native_operator_parity.py',False),('parity-native-bank-01','native','model_bank_probe.py',True),('parity-reference-bank-01','torch-reference','model_bank_probe.py',True)]

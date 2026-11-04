@@ -6,7 +6,7 @@ WORKDIR /opt/cosmos-policy
 COPY external/cosmos-policy/ /opt/cosmos-policy/
 COPY patches/ /opt/wmd-patches/
 RUN git apply --check /opt/wmd-patches/0001-defer-unused-training-checkpoints.patch && git apply /opt/wmd-patches/0001-defer-unused-training-checkpoints.patch
-RUN uv sync --frozen --extra cu128 --group robocasa --no-dev --python 3.10
+RUN --mount=type=cache,target=/root/.cache/uv uv sync --frozen --extra cu128 --group robocasa --no-dev --python 3.10
 RUN uv pip freeze > /opt/python-freeze.txt
 COPY external/robocasa-cosmos-policy/ /opt/robocasa/
 COPY external/robosuite/ /opt/robosuite/
