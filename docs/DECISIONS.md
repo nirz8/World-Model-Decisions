@@ -1,5 +1,11 @@
 # Project decisions
 
+## 4 November: continue DGX deployment qualification independently of native parity
+
+The user asks whether DGX integration can continue while the5090 comparison waits. Yes: the idle-window dependency gates native-baseline validation, not all engineering. Convert the already-built sealed reference image to SIF and compare its CPU imports and bounded BF16 bank against the existing mounted-environment DGX bank, using the same frozen input and195/195/196 seeds. Preserve GPU0's exclusion, failed attempts and strict rendering failures. Do not duplicate the5090 watcher.
+
+The strongest objection is spending effort on packaging before knowing native parity. This bounded check addresses an explicit remaining deployment gate using an existing image, without another port or throughput sweep. Even exact outputs would qualify only this packaging change on the fixture; native equivalence, scientific collection and policy competence remain separate.
+
 ## 4 November,14:04 UTC: block goal pursuit on external GPU availability
 
 Three consecutive goal turns verified watcher03 and its child alive, with the5090 occupied and noGPU stage completed. All currently independent required implementation/CPU work is complete; the remaining native/reference comparison requires an external idle window. Mark the goal blocked rather than generate unrelated work or claim completion. Preserve the already-authorized six-hour watcher and its existing timeout; it may run without user attendance. On resume inspect its results first. Other users retain their running jobs.

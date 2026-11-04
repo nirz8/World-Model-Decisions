@@ -16,7 +16,7 @@ from wmd.jobs import launch,write_once
 def main():
  p=argparse.ArgumentParser(description=__doc__)
  p.add_argument('--job-id',required=True)
- p.add_argument('--image',choices=['core','sim','torch'],required=True)
+ p.add_argument('--image',choices=['core','sim','torch','reference'],required=True)
  p.add_argument('--gpu',type=int)
  p.add_argument('--cpu-offset',type=int,default=0)
  p.add_argument('--timeout',type=int,default=120)
@@ -31,6 +31,8 @@ def main():
  p.add_argument('program')
  p.add_argument('arguments',nargs=argparse.REMAINDER)
  a=p.parse_args()
+ if a.image=='reference' and a.reference:
+  p.error('The sealed reference image must run without a mounted reference environment/source')
  assert ROOT==Path('/raid/users_data/nsassy/World-Model-Decisions') and os.getuid()==1005
  assert 0<a.timeout<=1800 and re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,63}',a.job_id)
  program=Path(a.program)
@@ -42,7 +44,7 @@ def main():
  selected_cpus=available_cpus[a.cpu_offset:a.cpu_offset+2]
  os.sched_setaffinity(0,selected_cpus)
  for k,v in [('SINGULARITY_CACHEDIR','cache/singularity'),('SINGULARITY_TMPDIR','tmp')]:os.environ[k]=str(ROOT/v)
- names={'core':'wmd-core-ec9ae1312cd7','sim':'wmd-sim-f32f0febcb93','torch':'pytorch-2.7.0-cu126'}
+ names={'core':'wmd-core-ec9ae1312cd7','sim':'wmd-sim-f32f0febcb93','torch':'pytorch-2.7.0-cu126','reference':'wmd-reference-ab7ca14321c8'}
  image=ROOT/'containers/sif'/(names[a.image]+'.sif')
  identity=json.loads(image.with_suffix('.json').read_text())
  assert sha256_file(image)==identity['sif_sha256'],'Image integrity failure'
@@ -89,6 +91,11 @@ def main():
  if a.models:
   models=ROOT/'models';assert models.is_dir();cmd+=['--bind',f'{models}:/models:ro']
  python='python'
+ if a.image=='reference':
+  expected=json.loads((ROOT/'diagnostics/dgx_limits_2026-11-04/evidence/reference-docker-build.json').read_text())
+  assert identity['docker_image_id']==expected['image'],'Sealed reference Docker identity differs'
+  python='/opt/wmd-python/bin/python'
+  cmd+=['--env','WMD_REFERENCE_DTYPE=bfloat16,WMD_EXECUTION_PROFILE=torch-reference,WMD_COSMOS_SOURCE=/opt/cosmos-policy,MUJOCO_GL=disable']
  if a.reference:
   assert a.image=='torch'
   env=ROOT/'containers/python/cosmos-torch270-v4';source=ROOT/'containers/source/cosmos-policy-reference-v3'
@@ -115,6 +122,7 @@ def main():
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
  write_once(out/'provenance.json',{'cpu_affinity':selected_cpus,'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
+   'model_deployment':'sealed-reference' if a.image=='reference' else ('mounted-reference' if a.reference else None),
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
    'scope':'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')

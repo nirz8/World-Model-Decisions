@@ -11,12 +11,13 @@ sys.path.insert(0, str(ROOT / "src"))
 from wmd.assets import sha256_file
 from wmd.jobs import launch, write_once
 
-STEMS = {"core": "wmd-core-ec9ae1312cd7", "sim": "wmd-sim-f32f0febcb93"}
+STEMS = {"core": "wmd-core-ec9ae1312cd7", "sim": "wmd-sim-f32f0febcb93",
+         "reference": "wmd-reference-ab7ca14321c8"}
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("stage", choices=["build-core", "build-sim", "cpu", "imports", "render"])
+    p.add_argument("stage", choices=["build-core", "build-sim", "build-reference", "cpu", "imports", "render"])
     p.add_argument("--run-id", required=True)
     p.add_argument("--gpu", type=int, default=0)
     args = p.parse_args()
@@ -36,10 +37,14 @@ def main():
     out.mkdir()  # Never reuse an artifact directory.
     work = ROOT / "tmp" / args.run_id
     work.mkdir()
-    kind = "core" if args.stage in ["build-core", "cpu"] else "sim"
+    kind = "reference" if args.stage == "build-reference" else ("core" if args.stage in ["build-core", "cpu"] else "sim")
     stem = STEMS[kind]
     archive = ROOT / "containers/archives" / (stem + ".tar")
     metadata = json.loads(archive.with_suffix(".json").read_text())
+    if kind == "reference":
+        expected = json.loads((ROOT / "diagnostics/dgx_limits_2026-11-04/evidence/reference-docker-build.json").read_text())
+        if metadata["image_id"] != expected["image"]:
+            raise SystemExit("Reference archive must identify the already-built pinned image")
     image = ROOT / "containers/sif" / (stem + ".sif")
     provenance = {"stage": args.stage, "cpu_affinity": cpus,
                   "source_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
@@ -50,7 +55,7 @@ def main():
         if archive.stat().st_size != metadata["archive_size"] or sha256_file(archive) != metadata["archive_sha256"]:
             raise SystemExit("Transferred Docker archive failed integrity check")
         command = ["nice", "-n", "10", "singularity", "build", "--notest", str(image), "docker-archive:" + str(archive)]
-        timeout = 300
+        timeout = 600 if kind == "reference" else 300
     else:
         identity = json.loads(image.with_suffix(".json").read_text())
         if sha256_file(image) != identity["sif_sha256"]:
