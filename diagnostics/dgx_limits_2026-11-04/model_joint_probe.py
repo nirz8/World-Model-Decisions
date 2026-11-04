@@ -3,6 +3,8 @@ import json,os,time,traceback
 from pathlib import Path
 import numpy as np
 import torch
+import threading
+import pynvml
 from wmd.assets import sha256_file
 from wmd.adapters.cosmos import CosmosCandidateModel
 from wmd.observation_bundle import read_bundle
@@ -11,6 +13,14 @@ out=Path('/outputs');began=time.monotonic();stage='read_input'
 report={'scope':'single engineering joint prediction; native numerical/behavioral parity unqualified','seed':195,
  'torch':torch.__version__,'cuda':torch.version.cuda,'device':torch.cuda.get_device_name(),'precision':os.environ['WMD_REFERENCE_DTYPE']}
 torch.cuda.reset_peak_memory_stats()
+pynvml.nvmlInit()
+handle=pynvml.nvmlDeviceGetHandleByIndex(int(os.environ['CUDA_VISIBLE_DEVICES']))
+stop=threading.Event();samples=[]
+def monitor():
+ while not stop.is_set():
+  samples.append(pynvml.nvmlDeviceGetMemoryInfo(handle).used)
+  stop.wait(.2)
+thread=threading.Thread(target=monitor,daemon=True);thread.start()
 try:
  observation,manifest=read_bundle('/inputs');report['input_digest']=manifest['digest'];report['instruction']=manifest['instruction']
  stage='load_model';start=time.monotonic()
@@ -39,6 +49,7 @@ try:
 except Exception as exc:
  report.update(completed=False,failed_stage=stage,error=type(exc).__name__+': '+str(exc));raise
 finally:
+ stop.set();thread.join();report['whole_device_sampled_peak_bytes']=max(samples,default=0);report['whole_device_sample_interval_seconds']=.2
  report.update(total_seconds=time.monotonic()-began,peak_torch_allocated_bytes=torch.cuda.max_memory_allocated(),
   peak_torch_reserved_bytes=torch.cuda.max_memory_reserved(),memory_scope='Torch allocator peaks, not sampled whole-device peak')
  (out/'model-joint.json').write_text(json.dumps(report,indent=2)+'\n')
