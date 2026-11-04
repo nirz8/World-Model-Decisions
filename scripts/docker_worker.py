@@ -1,6 +1,10 @@
 """Bounded isolated Docker worker; cleanup targets only the container created here."""
 import argparse,fcntl,json,os,re,subprocess,sys,time
 from pathlib import Path
+import signal
+def interrupted(signum, _frame):
+    raise KeyboardInterrupt(f'Signal {signum}; stop only this worker/builder')
+signal.signal(signal.SIGTERM, interrupted)
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--job-id',required=True);p.add_argument('--image',required=True);p.add_argument('--timeout',type=int,default=120);p.add_argument('--gpu',type=int);p.add_argument('--profile',choices=['native','torch-reference'],default='native');p.add_argument('--input',type=Path);p.add_argument('--reference-source',type=Path);p.add_argument('--program',default='diagnostics/dgx_limits_2026-11-04/import_reference.py');a=p.parse_args()
 assert re.fullmatch(r'[a-z0-9][a-z0-9-]{1,60}',a.job_id) and a.image.startswith('wmd-') and 1<=a.timeout<=900

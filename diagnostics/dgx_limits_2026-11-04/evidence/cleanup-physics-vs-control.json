@@ -1,0 +1,28 @@
+{
+  "initial": {
+    "qpos": true,
+    "qvel": true,
+    "act": true,
+    "ctrl": true,
+    "qacc_warmstart": true,
+    "qfrc_applied": true,
+    "xfrc_applied": true,
+    "mocap_pos": true,
+    "mocap_quat": true,
+    "userdata": true,
+    "time": true
+  },
+  "prefix32": {
+    "qpos": true,
+    "qvel": true,
+    "act": true,
+    "ctrl": true,
+    "qacc_warmstart": true,
+    "qfrc_applied": true,
+    "xfrc_applied": true,
+    "mocap_pos": true,
+    "mocap_quat": true,
+    "userdata": true,
+    "time": true
+  }
+}

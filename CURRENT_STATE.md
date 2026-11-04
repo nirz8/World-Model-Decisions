@@ -13,7 +13,7 @@ The earlier support-table-only conclusion is superseded by execution: **Cosmos j
 - Same-seed outputs repeat byte-for-byte across cold runs, resident repetitions and GPU0/GPU1, including the corrected official deterministic initialization. A second seed yields distinct actions.
 - One generated32-action chunk replays in1.25s after24.40s reset. It has not completed the task by that boundary; this is not a full-policy evaluation.
 - Legal observation/candidate artifacts, CPU diagnostic scorer and native-value arm work. The image-change diagnostic is not a task-utility method. CPU-only transfer to 5090 verified302,031bytes for one observation plus one paired candidate. No outcome labels/private simulator state are transferred.
-- Singularity timeout cleanup stopped an owned SIGTERM-ignoring child. A dedicated CPU-limited Docker build sealed the reference image; CPU import/worker cleanup qualification is ongoing.
+- Singularity timeout cleanup stopped an owned SIGTERM-ignoring child. A dedicated CPU-limited Docker build sealed the reference image; CPU imports and Docker owned-container timeout cleanup passed. Full configuration import eagerly calls CUDA upstream and is separately GPU-dependent.
 
 ## Actual failures and unresolved gates
 

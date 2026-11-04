@@ -1,0 +1,8 @@
+{
+  "cpu_imports_passed": true,
+  "gpu_visible": false,
+  "torch": "2.7.0+cu126",
+  "opencv": "4.12.0",
+  "seconds": 2.620099071000368,
+  "full_config_resolution": "not tested here; upstream unused UMT5 class default calls current_device at import"
+}

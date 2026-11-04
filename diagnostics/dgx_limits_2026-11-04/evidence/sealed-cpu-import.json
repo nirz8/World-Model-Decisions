@@ -1,0 +1,13 @@
+{
+  "job_id": "sealed-reference-cpu-01",
+  "image": "wmd-model:dgx-reference",
+  "profile": "torch-reference",
+  "gpu_before": null,
+  "source_commit": "a9e84cff83732ff1ca6e898add14fff212ed6d43",
+  "timeout": 120,
+  "exit_code": 0,
+  "state": "succeeded",
+  "container_image_id": "sha256:ab7ca14321c8d063a8ecd16811d7088cb4ed69aea5f25a74beba9329375df223",
+  "owned_container_removed": true,
+  "seconds": 5.102724802998637
+}

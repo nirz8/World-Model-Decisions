@@ -33,6 +33,16 @@ A bank ofM frozen states andN candidates needsM observation bundles andMN candid
 
 One V100 takes about 31 s to load,9.6–9.7s first joint call and9.16s warmed calls. These are measured serial timings on one fixture and a resident process. Eight GPUs are separate32GB devices; no pooled-memory or linear-scaling claim. The FP32 control failed at14.46GB allocation, not due to OOM, and was associated with unresolved GPU0 telemetry. Do not retry it across the machine or imply FP32 is needed for routine inference.
 
+## Measured latency boundary
+
+At the native20Hz control rate,32 actions cover1.6s and the ordinary16-action execution prefix covers0.8s. A warmed9.16s serial DGX call is about5.7 times the full-chunk duration or11.5 times the native replanning interval, before simulator/transport overhead. Thus the tested profile supports paused simulation/offline candidate banks; it has not demonstrated real-time20Hz physical deployment. This is a measured profile limit, not proof that optimization or another model cannot improve it. No online Panda test is authorized or implied.
+
+Best-of-N with serial candidates adds roughlyN model calls per frozen state. The test has not established maximum batch size, cross-GPU scaling, FP16 quality/performance or a latency benefit from5090. Those are conditional optimization questions, not prerequisites to retaining the now-working offline DGX path.
+
 ## Packaging status
 
 The reference profile has a pinned Docker base, constrained successful dependency freeze and explicit source patches. Its dedicated CPU-limited build succeeded locally and stopped its own builder. Existing DGX execution uses the corresponding base SIF plus read-only environment/source mounts. Full sealed-image runtime parity still needs checking. The official native image is being prepared on5090 without GPU exposure. Build success and import success are separate from GPU/model qualification.
+
+## Bounded idle-window runner
+
+`scripts/run_parity_when_idle.py` is prepared to run exactly the operator check, native two-seed/repeat bank and same-image reference bank, failing closed on the first error. It requires a successfully built native image, waits for two idle snapshots30s apart, and each worker independently rechecks immediately before creation. It waits at most its explicit budget and each GPU stage has a300s timeout. It never enumerates processes/containers for termination; cleanup uses only its own newly created immutable container ID. Preparation is not evidence it has been armed or executed; consult CURRENT_STATE.md/job records.

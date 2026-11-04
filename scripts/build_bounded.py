@@ -1,6 +1,10 @@
 """CPU-only build in a dedicated BuildKit container with explicit stop in finally."""
 import argparse,json,subprocess,time
 from pathlib import Path
+import signal
+def interrupted(signum, _frame):
+    raise KeyboardInterrupt(f'Signal {signum}; stop only this worker/builder')
+signal.signal(signal.SIGTERM, interrupted)
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--name',required=True);p.add_argument('--file',required=True);p.add_argument('--tag',required=True);p.add_argument('--timeout',type=int,default=1200);a=p.parse_args()
 import re
@@ -9,7 +13,7 @@ f=(ROOT/a.file).resolve(strict=True);assert f.is_relative_to(ROOT/'docker')
 assert a.tag.startswith('wmd-') and re.fullmatch(r'[a-z0-9:._-]+',a.tag)
 out=ROOT/'outputs/builds'/a.name;out.mkdir(parents=True,exist_ok=False)
 def run(args,**kw):return subprocess.run(['docker','buildx',*args],cwd=ROOT,check=True,**kw)
-created=False;start=time.monotonic();report={'gpu_used':False,'limits':'2 CPU equivalents, 8GiB, max-parallelism1','tag':a.tag}
+created=False;start=time.monotonic();report={'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'gpu_used':False,'limits':'2 CPU equivalents, 8GiB, max-parallelism1','tag':a.tag}
 try:
  run(['create','--name',a.name,'--driver','docker-container','--driver-opt','memory=8g,memory-swap=8g,cpu-quota=200000,cpu-period=100000,restart-policy=no','--buildkitd-config',str(ROOT/'docker/buildkit.toml')],timeout=30);created=True
  run(['inspect','--bootstrap',a.name],timeout=180)
