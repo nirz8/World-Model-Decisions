@@ -26,6 +26,7 @@ def main():
  p.add_argument('--reference',choices=['float32','float16','bfloat16'])
  p.add_argument('--input-bundle',type=Path)
  p.add_argument('--candidate-bundle',type=Path)
+ p.add_argument('--observation-peer',type=Path)
  p.add_argument('program')
  p.add_argument('arguments',nargs=argparse.REMAINDER)
  a=p.parse_args()
@@ -96,6 +97,11 @@ def main():
   assert incoming.is_relative_to(ROOT/'outputs') and incoming.name=='legal-model-input'
   assert {p.name for p in incoming.iterdir()}=={'manifest.json','observation.npz'}
   cmd+=['--bind',f'{incoming}:/inputs:ro']
+ if a.observation_peer:
+  peer=a.observation_peer.resolve(strict=True)
+  assert peer.is_relative_to(ROOT/'outputs') and peer.name in {'legal-model-input','realized-model-input'}
+  assert {p.name for p in peer.iterdir()}=={'manifest.json','observation.npz'}
+  cmd+=['--bind',f'{peer}:/observation-peer:ro']
  if a.candidate_bundle:
   candidate=a.candidate_bundle.resolve(strict=True)
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
