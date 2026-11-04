@@ -23,6 +23,7 @@ def main():
  p.add_argument('--readonly-xml',action='store_true')
  p.add_argument('--models',action='store_true')
  p.add_argument('--reference',choices=['float32','float16','bfloat16'])
+ p.add_argument('--input-bundle',type=Path)
  p.add_argument('program')
  p.add_argument('arguments',nargs=argparse.REMAINDER)
  a=p.parse_args()
@@ -84,6 +85,11 @@ def main():
    cmd+=['--bind',f'{origin}:{destination}:ro']
   cmd+=['--env',f'WMD_REFERENCE_DTYPE={a.reference}']
   python='/opt/wmd-python/bin/python'
+ if a.input_bundle:
+  incoming=a.input_bundle.resolve(strict=True)
+  assert incoming.is_relative_to(ROOT/'outputs') and incoming.name=='legal-model-input'
+  assert {p.name for p in incoming.iterdir()}=={'manifest.json','observation.npz'}
+  cmd+=['--bind',f'{incoming}:/inputs:ro']
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  write_once(out/'provenance.json',{'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
