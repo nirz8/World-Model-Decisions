@@ -1,5 +1,9 @@
 # Project decisions
 
+## 4 November 2026 Configure requested persistent DGX key authentication
+
+The user explicitly requested adding lab-dgx to the research-key setup. Reuse the existing key; append only its public half to nsassy's authorized_keys through the authenticated master and extend the existing local identity block while preserving host mappings. Save a local config backup outside Git. Fresh, non-multiplexed, public-key-only login succeeds on DGX; regression checks also pass on lab-5090 and lab-amd. No private key transfer, new key generation, Docker permission change or workload occurred. Key availability after local reboot remains unqualified. See diagnostics/ssh_2026-11-04/key_auth_dgx.json and UNATTENDED_ACCESS.md.
+
 ## 4 November 2026 Accept user-verified 5090 Docker access; prefer assessing existing Singularity on DGX
 
 The user supplied a successful fresh-SSH Docker process listing on lab-5090; its Docker access blocker is cleared. AMD setup remains deferred. Respect the user's concern that DGX Docker restrictions are intentional. A read-only check found SingularityCE 3.11.4-jammy already installed. Its version-matched official docs support Docker-image conversion and NVIDIA GPU access, making it the first container route to assess with the lab administrator. Preserve modular worker interfaces and image provenance; a separate launcher needs qualification. No container, GPU workload, permission change or runtime migration was performed. See DGX_WORKSTATION_STATUS.md.

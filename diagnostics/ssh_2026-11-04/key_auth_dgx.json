@@ -1,0 +1,51 @@
+{
+  "checked_date": "2026-11-04",
+  "authorization": "User explicitly requested adding lab-dgx to the existing persistent research-key setup",
+  "public_key_fingerprint": "SHA256:ClOjnPBaJhsJm3DwmfZHQgVB+thJpyhs2SxvyEA4nXg",
+  "key_reused": true,
+  "private_key_copied": false,
+  "remote_installation": {
+    "user": "nsassy",
+    "key_added": true,
+    "existing_keys_preserved": true,
+    "ssh_directory_mode": "0o700",
+    "authorized_keys_mode": "0o600"
+  },
+  "local_config_update": {
+    "backup_path": "/home/nir-sassy/.ssh/config.before-lab-dgx-95392c4135",
+    "change": "Added lab-dgx to existing research identity Host block; preserved HostName and User mappings",
+    "config_mode": "0o600"
+  },
+  "verification_options": [
+    "ControlPath=none",
+    "ControlMaster=no",
+    "BatchMode=yes",
+    "PreferredAuthentications=publickey",
+    "ConnectTimeout=8"
+  ],
+  "fresh_logins": [
+    {
+      "alias": "lab-dgx",
+      "hostname": "csms-dgx1",
+      "user": "nsassy",
+      "exit_code": 0
+    },
+    {
+      "alias": "lab-5090",
+      "hostname": "csms-286712-sail",
+      "user": "nirsassy",
+      "exit_code": 0
+    },
+    {
+      "alias": "lab-amd",
+      "hostname": "amd-workstation",
+      "user": "nirsassy",
+      "exit_code": 0
+    }
+  ],
+  "limitations": [
+    "Proves fresh key-only authentication in the current local key/agent session",
+    "Reboot/key-unlock lifetime not tested",
+    "No Docker permission, scheduler, container or GPU changes"
+  ]
+}

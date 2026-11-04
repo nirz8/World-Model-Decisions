@@ -1,10 +1,14 @@
 # Reconnecting and running work while the user is away
 
+Latest, 4 November 2026: at the user's explicit request, the existing research key was added to lab-dgx and the local identity-selection block extended. Fresh key-only logins pass for all three hosts, independently of old shared connections. No GPU allocation or Docker permission change follows from this authentication setup.
+
 3 November 2026 update: the user completed the SSH-key setup. Fresh public-key-only connections from the agent execution environment now succeed to both lab hosts as nirsassy, with connection sharing disabled. This verifies reconnection without the previous password-opened masters in the current local session. No GPU work, scheduling or Docker permission change is implied. The agent performed verification and documentation only; the user made the authentication changes.
 
 ## Additional DGX host — 4 November 2026
 
-`lab-dgx` is reachable as `nsassy` through `/tmp/wmd-lab-dgx-%C`. Fresh key-only login failed both with alias defaults and the existing dedicated research identity explicitly selected. The earlier successful key setup for lab-5090 and lab-amd does not establish unattended DGX access. No key/config changes were made; use the temporary master until permanent access is configured. See [DGX status](DGX_WORKSTATION_STATUS.md).
+`lab-dgx` now accepts fresh key-only logins as `nsassy`. Earlier failures were resolved after the user explicitly requested setup: the existing research public key was appended to the remote authorized_keys, and lab-dgx joined the local Host block selecting that identity. Existing keys and host/account mappings were preserved; remote .ssh/authorized_keys modes are 700/600 and local config is 600. The config backup remains outside this repository at `/home/nir-sassy/.ssh/config.before-lab-dgx-95392c4135`.
+
+Reverified lab-dgx, lab-5090 and lab-amd with ControlPath=none, ControlMaster=no, BatchMode=yes and PreferredAuthentications=publickey; all exited 0. No temporary master or password entry was used in those tests. The private key was not copied or regenerated. See [verification](../diagnostics/ssh_2026-11-04/key_auth_dgx.json) and [DGX status](DGX_WORKSTATION_STATUS.md). Reboot/key-unlock lifetime remains untested.
 
 ## Successful verification after user setup
 
@@ -42,7 +46,7 @@ Enter the key passphrase and any server passwords only in the user's terminal. T
 Add the following matching block before broader matching defaults in `~/.ssh/config`, preserving the existing HostName/User mappings. Inspect existing identity settings before merging:
 
 ```sshconfig
-Host lab-5090 lab-amd
+Host lab-5090 lab-amd lab-dgx
     IdentityFile ~/.ssh/id_ed25519_lab_research
     IdentitiesOnly yes
     ForwardAgent no

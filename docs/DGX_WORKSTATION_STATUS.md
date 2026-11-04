@@ -17,13 +17,13 @@ The user supplied `lab-dgx` and opened the shared SSH connection. Connection suc
 
 This is a promising additional resource, but Cosmos compatibility with these V100s remains untested. Preserve the selected 5090 foundation until an explicit compatibility assessment supports changing it. Eight separate GPU memory pools are not one process's available memory. The idle snapshot is not a reservation or authorization to start a workload.
 
-The working connection uses:
+After the requested key setup, the working connection can use:
 
 ```bash
-ssh -S /tmp/wmd-lab-dgx-%C -o BatchMode=yes lab-dgx hostname
+ssh -o ControlPath=none -o ControlMaster=no -o BatchMode=yes lab-dgx hostname
 ```
 
-Fresh public-key-only login failed with both the alias defaults and the existing dedicated research identity explicitly selected. The current temporary master is therefore still required; its configured two-hour ControlPersist limit is an idle timeout. No authorized key or SSH configuration was changed. Permanent access can reuse the existing public research key after installation/configuration is requested; no new private key needs to be generated just because this is a new host.
+Earlier fresh key-only checks failed. The user then explicitly requested the same persistent-key setup as the other workstations. The agent appended the existing research public key to nsassy's authorized_keys through the authenticated master, preserved existing entries, and added lab-dgx to the local identity-selection block. A private local backup of SSH config was retained. No new private key was generated or copied. Fresh public-key-only tests now pass for all three hosts with password prompts and connection sharing disabled. The old master is optional. Key availability after a reboot remains untested. See [verification](../diagnostics/ssh_2026-11-04/key_auth_dgx.json).
 
 No project, assets, containers or GPU workload were installed or started. Next confirm the lab-supported use of the installed Singularity runtime, assess the pinned model's V100 compatibility, and agree on allocation before runtime work. Docker-group access is not required merely to retain a containerized project. See the [measured preflight](../diagnostics/dgx_2026-11-04/preflight.json). Raw command observations were transcribed into that small structured record; no model-performance measurement is claimed.
 
