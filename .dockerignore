@@ -12,3 +12,5 @@
 **/__pycache__
 **/.venv
 **/*.pyc
+
+!diagnostics/dgx_limits_2026-11-04/import_reference.py
