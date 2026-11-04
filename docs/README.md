@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [DGX-first active goal](DGX_PIPELINE_GOAL.md), [measured pipeline limits](../diagnostics/dgx_limits_2026-11-04/README.md), and [minimum5090 validation/allocation plan](MINIMUM_5090_PLAN.md) supersede the initial support-table-only allocation below.
+
 - [DGX suitability decision](DGX_WORKSTATION_ASSESSMENT.md), [current status](DGX_WORKSTATION_STATUS.md), [qualification plan](DGX_QUALIFICATION_PLAN.md) and [executed evidence](../diagnostics/dgx_2026-11-04/README.md)
 
 - [Pre-GPU preparation, verified assets and bounded host jobs](PRE_GPU_PREPARATION.md) and [measured evidence](../diagnostics/preparation_2026-11-03/README.md)

@@ -1,5 +1,5 @@
 {
-  "scope": "prepared but unexecuted reference compatibility profile; no native parity claimed",
+  "scope": "Executed BF16 reference profile on V100; native operator/full-model parity remains unqualified",
   "upstream_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
   "changes": [
     {
@@ -46,9 +46,10 @@
   ],
   "unqualified": [
     "operator parity against native TE kernels",
-    "full imports",
-    "model execution",
-    "numerical/behavioral equivalence",
-    "throughput"
-  ]
+    "native full-model numerical/behavioral equivalence",
+    "policy competence",
+    "multi-GPU scaling",
+    "FP16/full-FP32 use"
+  ],
+  "executed_evidence": "evidence/ledger.json and evidence/deterministic-model-joint.json"
 }

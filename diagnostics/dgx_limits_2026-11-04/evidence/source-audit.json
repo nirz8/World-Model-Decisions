@@ -1,0 +1,90 @@
+{
+  "checked_date": "2026-11-04",
+  "scope": "bounded primary-source audit; statements separate from execution evidence",
+  "sources": [
+    {
+      "repository": "cosmos-policy",
+      "path": "cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py",
+      "sha256": "32aa3b78ff33c9d159a91bba880953f467740f611d756a2b48223de80d8e59d7",
+      "reading_depth": "PolicyEvalConfig, prepare_observation and evaluator initialization; lines151-240,268-310,986-1020"
+    },
+    {
+      "repository": "cosmos-policy",
+      "path": "cosmos_policy/experiments/robot/cosmos_utils.py",
+      "sha256": "a95c74f33f519f4c0ce048c3ba2694989d3a7c431bf0f324a274413cde4c0b47",
+      "reading_depth": "Joint inference, future-image slot decoding and batch return; lines706-777,854-1246"
+    },
+    {
+      "repository": "cosmos-policy",
+      "path": "cosmos_policy/_src/predict2/networks/minimal_v4_dit.py",
+      "sha256": "8d517d7e8ff1ed5cd4777cf6551ad0db89358a72f62bc52b6603d4d05cae8be6",
+      "reading_depth": "Active TE RMSNorm/RoPE sites and attention backend; source audit and explicit patch0002"
+    },
+    {
+      "repository": "cosmos-policy",
+      "path": "cosmos_policy/tokenizers/wan2pt1.py",
+      "sha256": "85dd47ac18a393ceac7fa041b5cf02041aff120a60820e5c6dc9dca55328ad55",
+      "reading_depth": "Deterministic wrapper and configured dtype; lines46-96,199-330,466-520"
+    },
+    {
+      "repository": "cosmos-policy",
+      "path": "cosmos_policy/_src/predict2/inference/get_umt5_emb.py",
+      "sha256": "f45fb3b62110c6f51c3d0a212660e2dd0d2ce1ba057dbf1e200fae9352f4558b",
+      "reading_depth": "Eager CUDA default in unused UMT5 constructor; aroundlines542-547"
+    },
+    {
+      "repository": "cosmos-policy",
+      "path": "pyproject.toml",
+      "sha256": "30232e4bbac1e9a71019e14c677fcdc7acd13f12c8b280f7ff60248be6ddaa6f",
+      "reading_depth": "cu128 dependencies and NumPy override; lines151-175,229-270"
+    },
+    {
+      "repository": "robosuite",
+      "path": "robosuite/environments/base.py",
+      "sha256": "d28f5c6cd07d23a650f585c3aa2b17122b2abc234c4f327619eca6de0d5fcecc",
+      "reading_depth": "hard-reset and simulation destruction branches; aroundlines245-310,729-740"
+    },
+    {
+      "repository": "robosuite",
+      "path": "robosuite/utils/binding_utils.py",
+      "sha256": "418a67d8cb4af0ffe612a10511f6c15fe8c1f781d29941092bf964c81177e5de",
+      "reading_depth": "Offscreen context render/destruction and MjSim lifetime; aroundlines127-200,1104,1181"
+    },
+    {
+      "repository": "robosuite",
+      "path": "robosuite/renderers/context/egl_context.py",
+      "sha256": "04841a9a980ab22484bc532c07068660efc8fbff8bb2a4c8af7c7c3a4a759845",
+      "reading_depth": "Context current/free/release-thread behavior; lines110-165"
+    },
+    {
+      "repository": "robosuite",
+      "path": "robosuite/models/grippers/panda_gripper.py",
+      "sha256": "df0449a9b003e9a019fad4ef59b435ae2b9accd2705026da041165dd99faab8d",
+      "reading_depth": "Native PandaGripper sign-based update; lines38-68"
+    },
+    {
+      "repository": "robocasa-cosmos-policy",
+      "path": "robocasa/models/objects/objects.py",
+      "sha256": "809843596bc46f53632478bf3fb7fa78b823ca4e12723e528e3a8b9c582f7050",
+      "reading_depth": "Temporary MJCF XML generation and file-path rewriting; inspected constructor and path processing"
+    }
+  ],
+  "external_references": [
+    {
+      "url": "https://raw.githubusercontent.com/NVIDIA/TransformerEngine/v2.2/transformer_engine/pytorch/dot_product_attention/rope.py",
+      "depth": "RoPE shape contract, fused dispatch and unfused formula, lines87-210; not all kernels"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.7.0/torch/cuda/__init__.py",
+      "depth": "BF16 native versus including-emulation capability; lines163-185"
+    },
+    {
+      "url": "https://pytorch.org/get-started/previous-versions/",
+      "depth": "Pinned2.7.0 CUDA11.8/12.6/12.8 installation section"
+    },
+    {
+      "url": "https://docs.docker.com/build/builders/drivers/docker-container/",
+      "depth": "Dedicated BuildKit container, CPU/memory driver options and stopped-builder cache retention; lines26-99"
+    }
+  ]
+}

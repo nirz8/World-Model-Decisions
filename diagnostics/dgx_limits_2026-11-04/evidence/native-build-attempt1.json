@@ -1,0 +1,9 @@
+{
+  "gpu_used": false,
+  "limits": "2 CPU equivalents, 8GiB, max-parallelism1",
+  "tag": "wmd-model:native-cu128",
+  "state": "failed",
+  "error": "TimeoutExpired(['docker', 'buildx', 'build', '--builder', 'wmd-native-parity-20261104', '--load', '--progress=plain', '--file', '/home/nirsassy/SAIL/World-Model-Decisions/docker/model.Dockerfile', '--tag', 'wmd-model:native-cu128', '.'], 1199.9999863980338)",
+  "builder_stopped": true,
+  "seconds": 1213.652269726852
+}

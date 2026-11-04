@@ -17,9 +17,9 @@ User authorizes using5090 while free and forbids stopping any other user's proce
 
 Use the same pinned checkpoint/tokenizer/statistics/embedding files, frozen observation, candidate seeds, 32-step horizon, original camera preprocessing, five action denoising steps and official deterministic settings:
 
-1. **DGX reference:** existing BF16/Torch2.7+CUDA12.6 evidence.
-2. **5090 native:** upstream pinned Torch2.7+CUDA12.8/TE2.2 path, active patches limited to import/checkpoint-placement necessities. First test actual compiled kernels; Blackwell compatibility is not assumed.
-3. **5090 reference:** same5090 image and precision as2, binding the explicit reference source. This separates replacement-kernel effects from the combined GPU/CUDA difference between1 and2.
+1. **DGX reference:** existing BF16/Torch 2.7+CUDA 12.6 evidence.
+2. **5090 native:** upstream pinned Torch 2.7+CUDA12.8/TE2.2 path, active patches limited to import/checkpoint-placement necessities. First test actual compiled kernels; Blackwell compatibility is not assumed.
+3. **5090 reference:** same 5090 image and precision as2, binding the explicit reference source. This separates replacement-kernel effects from the combined GPU/CUDA difference between1 and2.
 
 Start with independent RMSNorm/RoPE checks, then identical-seed joint outputs and two distinct proposal seeds. Record per-action-coordinate differences, decoded image differences, native-value differences, ordering agreement, peak memory and latency. Do not interpret floating-point differences as acceptable by a threshold selected after seeing them. Exact equality, operator tolerances declared by the existing mathematical probe, and discrete two-candidate ordering are separately reported. A small check can reveal a defect; it cannot establish broad behavioral equivalence. Escalate to a bounded matched rollout/competence comparison only if these checks support proceeding.
 
@@ -31,13 +31,13 @@ The tested observation is88,205bytes including manifest; one full candidate is21
 
 A bank ofM frozen states andN candidates needsM observation bundles andMN candidate bundles. Use measured sizes only as a rough estimate; compression depends on image content. A fixed offline bank can be generated during occasional windows. Online continuation instead needs a new inference request at each executed chunk boundary; it cannot all be precomputed from the initial image. Keep full 32 forecasts distinct from native16-step execution plus continuation.
 
-One V100 takes about 31 s to load,9.6–9.7s first joint call and9.16s warmed calls. These are measured serial timings on one fixture and a resident process. Eight GPUs are separate32GB devices; no pooled-memory or linear-scaling claim. The FP32 control failed at14.46GB allocation, not due to OOM, and was associated with unresolved GPU0 telemetry. Do not retry it across the machine or imply FP32 is needed for routine inference.
+One V100 takes about 31 s to load,9.6–9.7s first joint call and9.16s warmed calls. These are measured serial timings on one fixture and a resident process. Eight GPUs are separate32GB devices; no pooled-memory or linear-scaling claim. The FP32 control failed at 14.46GB allocation, not due to OOM, and was associated with unresolved GPU0 telemetry. Do not retry it across the machine or imply FP32 is needed for routine inference.
 
 ## Measured latency boundary
 
-At the native20Hz control rate,32 actions cover1.6s and the ordinary16-action execution prefix covers0.8s. A warmed9.16s serial DGX call is about5.7 times the full-chunk duration or11.5 times the native replanning interval, before simulator/transport overhead. Thus the tested profile supports paused simulation/offline candidate banks; it has not demonstrated real-time20Hz physical deployment. This is a measured profile limit, not proof that optimization or another model cannot improve it. No online Panda test is authorized or implied.
+At the native 20Hz control rate,32 actions cover 1.6s and the ordinary16-action execution prefix covers 0.8s. A warmed 9.16s serial DGX call is about 5.7 times the full-chunk duration or 11.5 times the native replanning interval, before simulator/transport overhead. Thus the tested profile supports paused simulation/offline candidate banks; it has not demonstrated real-time 20Hz physical deployment. This is a measured profile limit, not proof that optimization or another model cannot improve it. No online Panda test is authorized or implied.
 
-Best-of-N with serial candidates adds roughlyN model calls per frozen state. The test has not established maximum batch size, cross-GPU scaling, FP16 quality/performance or a latency benefit from5090. Those are conditional optimization questions, not prerequisites to retaining the now-working offline DGX path.
+Best-of-N with serial candidates adds roughly N model calls per frozen state. The test has not established maximum batch size, cross-GPU scaling, FP16 quality/performance or a latency benefit from 5090. Those are conditional optimization questions, not prerequisites to retaining the now-working offline DGX path.
 
 ## Packaging status
 
@@ -45,6 +45,6 @@ The reference profile has a pinned Docker base, constrained successful dependenc
 
 ## Bounded idle-window runner
 
-`scripts/run_parity_when_idle.py` is prepared to run exactly the operator check, native two-seed/repeat bank and same-image reference bank, failing closed on the first error. It requires a successfully built native image, waits for two idle snapshots30s apart, and each worker independently rechecks immediately before creation. It waits at most its explicit budget and each GPU stage has a300s timeout. It never enumerates processes/containers for termination; cleanup uses only its own newly created immutable container ID. Preparation is not evidence it has been armed or executed; consult CURRENT_STATE.md/job records.
+`scripts/run_parity_when_idle.py` is prepared to run exactly the operator check, native two-seed/repeat bank and same-image reference bank, failing closed on the first error. It requires a successfully built native image, waits for two idle snapshots 30s apart, and each worker independently rechecks immediately before creation. It waits at most its explicit budget and each GPU stage has a 300s timeout. It never enumerates processes/containers for termination; cleanup uses only its own newly created immutable container ID. Preparation is not evidence it has been armed or executed; consult CURRENT_STATE.md/job records.
 
-The worker also monitors compute PID ownership during its own run. If another process appears on the selectedGPU, it yields by stopping only its own immutable containerID; it never signals the discoveredPID. A failed inventory check also fails closed. Comparison stages pin the exact built imageID rather than trusting a mutable tag. The watcher is bounded, is not a reservation, and cannot prevent another user from starting a job.
+The worker also monitors compute PID ownership during its own run. If another process appears on the selected GPU, it yields by stopping only its own immutable container ID; it never signals the discovered PID. A failed inventory check also fails closed. Comparison stages pin the exact built image ID rather than trusting a mutable tag. The watcher is bounded, is not a reservation, and cannot prevent another user from starting a job.

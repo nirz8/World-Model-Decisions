@@ -1,0 +1,29 @@
+{
+  "scope": "engineering transport/scoring/selection/outcome join only; not a scientific comparison",
+  "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+  "rows": [
+    {
+      "id": "195",
+      "value": 0.1781521737575531,
+      "terminal_success": false,
+      "strict_initial_rgb_equal": false,
+      "replay_job": "dgx-candidate-replay-01"
+    },
+    {
+      "id": "196",
+      "value": 0.17437228560447693,
+      "terminal_success": false,
+      "strict_initial_rgb_equal": true,
+      "replay_job": "dgx-candidate-replay-seed196-01"
+    }
+  ],
+  "selected_id": "195",
+  "all_replay_steps": 32,
+  "research_collection_qualified": false,
+  "reasons": [
+    "native-baseline equivalence open",
+    "initial image equality fails for one replay",
+    "only one state and two candidates",
+    "no full-policy competence or selection headroom established"
+  ]
+}

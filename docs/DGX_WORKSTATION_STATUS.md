@@ -1,5 +1,7 @@
 # DGX workstation status — 4 November 2026
 
+**Historical checkpoint:** later4 November DGX-first execution supersedes the allocation/next-step statements here. Full BF16 reference inference now runs on V100; native parity and scientific qualification remain open. Read [current state](../CURRENT_STATE.md), [minimum5090 plan](MINIMUM_5090_PLAN.md) and [new measurements](../diagnostics/dgx_limits_2026-11-04/README.md).
+
 **Initial assessment completed:** [fit, decisions and next bounded step](DGX_WORKSTATION_ASSESSMENT.md), [executed diagnostics](../diagnostics/dgx_2026-11-04/README.md). Latest user authorization allows direct use of an idle GPU for short compatibility checks. This supersedes the earlier read-only-only DGX state; the 5090 still needs its separate GPU window.
 
 | Item | Observed state |

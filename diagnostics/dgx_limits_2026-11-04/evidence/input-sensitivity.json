@@ -31,5 +31,7 @@
     0.00094731125917491,
     0.028384685516357422
   ],
-  "value_abs_difference": 2.5451183319091797e-05
+  "value_abs_difference": 2.5451183319091797e-05,
+  "gripper_sign_changes": 0,
+  "source_interpretation": "Measured gripper class is PandaGripper, which integrates only sign(action); the32 gripper signs are unchanged. Arm command perturbations remain nonzero. Physical trajectory sensitivity not measured; no equivalence criterion changed."
 }

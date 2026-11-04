@@ -28,7 +28,7 @@ source='/opt/cosmos-policy'
 if a.reference_source:
  ref=a.reference_source.resolve(strict=True);assert ref.is_relative_to(ROOT/'containers/source') and (ref/'wmd-patches.json').is_file() and a.profile=='torch-reference'
  cmd+=['--mount',f'type=bind,src={ref},dst=/opt/cosmos-policy-reference,readonly'];source='/opt/cosmos-policy-reference'
-for e in ['HOME=/tmp','USER=wmd','LOGNAME=wmd','TORCHINDUCTOR_CACHE_DIR=/tmp/torchinductor','OMP_NUM_THREADS=2','OPENBLAS_NUM_THREADS=2','HF_HUB_OFFLINE=1','TRANSFORMERS_OFFLINE=1','WANDB_MODE=disabled','MPLCONFIGDIR=/tmp/mpl','WMD_REFERENCE_DTYPE=bfloat16','WMD_EXECUTION_PROFILE='+a.profile,'WMD_COSMOS_SOURCE='+source,'PYTHONPATH=/workspace/src:'+source+':/opt/robocasa:/opt/robosuite']:
+for e in ['MUJOCO_GL=disable','HOME=/tmp','USER=wmd','LOGNAME=wmd','TORCHINDUCTOR_CACHE_DIR=/tmp/torchinductor','OMP_NUM_THREADS=2','OPENBLAS_NUM_THREADS=2','HF_HUB_OFFLINE=1','TRANSFORMERS_OFFLINE=1','WANDB_MODE=disabled','MPLCONFIGDIR=/tmp/mpl','WMD_REFERENCE_DTYPE=bfloat16','WMD_EXECUTION_PROFILE='+a.profile,'WMD_COSMOS_SOURCE='+source,'PYTHONPATH=/workspace/src:'+source+':/opt/robocasa:/opt/robosuite']:
  cmd+=['--env',e]
 if a.gpu is not None:cmd+=['--gpus','device=0','--env','CUDA_VISIBLE_DEVICES=0','--env','NVIDIA_DRIVER_CAPABILITIES=compute,utility']
 resolved_image=json.loads(subprocess.check_output(['docker','image','inspect',a.image],text=True))[0]['Id']

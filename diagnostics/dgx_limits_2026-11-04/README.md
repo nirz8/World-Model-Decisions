@@ -13,14 +13,14 @@ Full Cosmos joint inference runs on one V100 with the declared BF16 Torch refere
 | Full BF16 joint inference, two cold runs | Identical candidate NPZ SHA;31.5–31.6s load,9.64–9.65s generation |
 | Resident model, seeds195/195/196 | Same-seed actions/images/value exact; warmed calls9.16s; second seed changes actions |
 | Official initialization corrected, GPU1 | Identical candidate bytes,9.72s generation,9.67GB Torch allocated peak,10.714GB sampled device peak |
-| Actual candidate replay |32 steps in1.25s after24.40s reset, no earlydone; task successfalse at this short boundary |
+| Actual candidate replay |32 steps in1.25s after24.40s reset, no earlydone; task success false at this short boundary |
 | Read-only kitchen XML patch | Constructed XML exactly matches the original in the declared scaled-object test |
 | Offscreen-context lifecycle patch | Forced-GC context stays current; three views remain distinct; tested physics and post-prefix images exact across processes |
 | Initial rendering/preprocessing | Raw right view differs by1 in18 channels; official JPEG path differs by up to2 in90 channels; strict equality fails |
 | Legal artifacts and scorer | Exact roundtrip/hash checks, private-field/corruption rejection; CPU image-change diagnostic and separately declared native-value score run |
-| Minimal5090 exchange |302,031bytes,0.97s including SSH; CPU-only receiver rehashes all four files |
+| Minimal 5090 exchange |302,031bytes,0.97s including SSH; CPU-only receiver rehashes all four files |
 | Singularity timeout |5.06s timeout;24 child heartbeats then stopped, no residual owned child found |
-| Asset integrity | All four model files plus full pinned kitchen tree reverified onDGX |
+| Asset integrity | All four model files plus full pinned kitchen tree reverified on DGX |
 
 Timings are serial, fixture-specific engineering measurements. GB means decimal bytes here. The Torch allocator excludes some device overhead; the0.2s sampled device peak can miss short spikes. No eight-device linear scaling or batch-size claim. Same-shape kernels passing did not predict all full-model paths: see FP32 below.
 
@@ -30,7 +30,7 @@ Environment attempts1–4 expose, in order, the upstream Megatron/NumPy metadata
 
 The unpatched kitchen created stale camera views after garbage collection: all three observations could become copies of one view while physics/proprio remained exact. Patch0004 destroys the old simulation before replacing its offscreen context. The repaired control keeps native shadows and does not alter physics. It fixes the observed large corruption, while small initial-image differences remain. The separate primitive shadow-off diagnostic localized its one-level variation but was **not** adopted for model observations.
 
-**FP32 is an unresolved failure, not an OOM:** `dgx-model-joint-fp32-01` fails with CUDA misaligned-address during VAE encoding at14.46GB allocated peak. The initial asynchronous traceback cannot establish the first faulty kernel. Afterward GPU0 repeatedly reports99–100% utilization, zero memory and no listed compute process; ECC counts arezero. Cause is unresolved. An attempted follow-up was refused before launch by the idle guard. No reset was attempted. `configs/dgx-exclusions.json` excludes that UUID; do not repeat FP32 on another device. GPU1 independently succeeds on the known BF16 path and returns to idle.
+**FP32 is an unresolved failure, not an OOM:** `dgx-model-joint-fp32-01` fails with CUDA misaligned-address during VAE encoding at 14.46GB allocated peak. The initial asynchronous traceback cannot establish the first faulty kernel. Afterward GPU0 repeatedly reports99–100% utilization, zero memory and no listed compute process; ECC counts are zero. Cause is unresolved. An attempted follow-up was refused before launch by the idle guard. No reset was attempted. `configs/dgx-exclusions.json` excludes that UUID; do not repeat FP32 on another device. GPU1 independently succeeds on the known BF16 path and returns to idle.
 
 Strict initial-image equality, native baseline equivalence, arbitrary snapshots, direct-policy competence and useful candidate opportunity remain open research-collection gates. Tiny rendering differences also change the model output slightly; compare the sensitivity artifacts before choosing a repeatability criterion. No criterion has been relaxed to obtain a pass.
 
@@ -42,6 +42,10 @@ Strict initial-image equality, native baseline equivalence, arbitrary snapshots,
 - `evidence/transfer-receipt.json`: actual sizes and destination hashes.
 - `evidence/python-freeze.txt`: successful SIF/environment freeze; no secrets.
 
-Raw jobs, arrays and previews remain ignored under `outputs/` locally and onDGX. Code in this directory reproduces each declared fixture; it is not a general research collector. `scripts/dgx_run.py` enforces selected-GPU idleness/exclusions, bounded jobs, explicit read-only source/model/artifact binds and no runtime network. The sealed reference Docker recipe is `docker/dgx-reference.Dockerfile`; GPU execution so far uses the base SIF plus read-only environment/source mounts. A successful Docker build alone does not qualify a different deployment.
+Raw jobs, arrays and previews remain ignored under `outputs/` locally and on DGX. Code in this directory reproduces each declared fixture; it is not a general research collector. `scripts/dgx_run.py` enforces selected-GPU idleness/exclusions, bounded jobs, explicit read-only source/model/artifact binds and no runtime network. The sealed reference Docker recipe is `docker/dgx-reference.Dockerfile`; GPU execution so far uses the base SIF plus read-only environment/source mounts. A successful Docker build alone does not qualify a different deployment.
 
-Read [minimum5090 plan](../../docs/MINIMUM_5090_PLAN.md) and [active goal](../../docs/DGX_PIPELINE_GOAL.md) before running further checks. The user permits idle5090 use and explicitly forbids stopping another user's process. No 5090 GPU comparison has run yet.
+Read [minimum5090 plan](../../docs/MINIMUM_5090_PLAN.md) and [active goal](../../docs/DGX_PIPELINE_GOAL.md) before running further checks. The user permits idle 5090 use and explicitly forbids stopping another user's process. No 5090 GPU comparison has run yet.
+
+Later checkpoint: both seed195 and196 candidates were replayed for32 steps without earlydone. Native-value scoring selects195; both short-boundary success labels arefalse. This completes the engineering join, not a policy or selection-performance result (`evidence/engineering-bank.json`). All21 core/worker/bundle tests and13 candidate-record tests pass locally. The sealed CPU import boundary and two owned-container Docker timeout checks pass; full configuration import is separately GPU-dependent.
+
+The reference Docker image SHA is recorded in `reference-docker-build.json`. The first native5090 build timed out during downloads with its builder stopped; a cached1800s retry and exactly one idle-only comparison watcher are active at this checkpoint. Consult rootCURRENT_STATE/CONTINUE before running anything.

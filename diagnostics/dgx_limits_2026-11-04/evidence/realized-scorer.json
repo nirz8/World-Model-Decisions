@@ -1,0 +1,16 @@
+{
+  "scope": "diagnostic image change; not task utility or scientific evidence",
+  "peer_boundary": "after32",
+  "image_change_predicted": 0.08916157608876885,
+  "image_change_peer": 0.061020250113934464,
+  "native_value": 0.1781521737575531,
+  "private_field_rejected": true,
+  "preprocessed_equal": false,
+  "preprocessed_max_abs": 255,
+  "preprocessed_changed_channels": 209786,
+  "current_vs_peer_proprio_equal": false,
+  "input_digest": "642a851e57ef53fb0c83775ec9e45b4d6fe64d2dccb7d4b012ad380e354e8bab",
+  "candidate_digest": "77f1644f477648884ce18c02082b0ff99381bd139c31ec919d36df1ca866ca89",
+  "peer_digest": "6e51f10912f776cf3d841c284a6e535c53d0ab844ab686f45b6b8f2a428593b8",
+  "seconds_excluding_imports": 0.02932071965187788
+}

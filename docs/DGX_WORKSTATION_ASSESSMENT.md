@@ -1,5 +1,7 @@
 # DGX fit and execution decision — 4 November 2026
 
+**Historical checkpoint:** later4 November DGX-first execution supersedes the allocation/next-step statements here. Full BF16 reference inference now runs on V100; native parity and scientific qualification remain open. Read [current state](../CURRENT_STATE.md), [minimum5090 plan](MINIMUM_5090_PLAN.md) and [new measurements](../diagnostics/dgx_limits_2026-11-04/README.md).
+
 **Use DGX as an auxiliary CPU and prospective simulator/scorer worker. Keep the RTX5090 as the first native Cosmos target.** Docker-group access is not required for the tested container route: the existing SingularityCE 3.11.4 installation successfully ran images converted from our Docker builds. The simulator can render on V100, but exact-image repeatability remains unqualified. The current Cosmos stack is outside the pinned optimized libraries' documented V100 support, not a verified model deployment here.
 
 ## Capability and evidence

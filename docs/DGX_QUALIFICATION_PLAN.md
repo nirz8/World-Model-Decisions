@@ -1,5 +1,7 @@
 # DGX qualification plan — 4 November 2026
 
+**Historical checkpoint:** later4 November DGX-first execution supersedes the allocation/next-step statements here. Full BF16 reference inference now runs on V100; native parity and scientific qualification remain open. Read [current state](../CURRENT_STATE.md), [minimum5090 plan](MINIMUM_5090_PLAN.md) and [new measurements](../diagnostics/dgx_limits_2026-11-04/README.md).
+
 The user requested investigation of DGX suitability and supplied `/home/nsassy` and `/raid/users_data/nsassy`. They subsequently confirmed that direct use of an idle GPU for short checks is allowed. Preserve system Docker restrictions and use the existing SingularityCE 3.11.4 installation. No training, policy inference, research collection or multi-GPU campaign is allocated by this investigation.
 
 ## Decision before runtime checks
