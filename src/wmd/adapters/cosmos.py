@@ -46,6 +46,15 @@ class CosmosCandidateModel:
             ckpt_path=str(paths["checkpoint"]), dataset_stats_path=str(paths["stats"]),
             t5_text_embeddings_path=str(paths["embeddings"]), randomize_seed=False,
         )
+        # Match the official evaluator's deterministic-mode and initialization setup.
+        from cosmos_policy.utils.utils import set_seed_everywhere
+        if self.cfg.deterministic:
+            os.environ["DETERMINISTIC"] = "True"
+        set_seed_everywhere(self.cfg.seed)
+        self.runtime_profile.update(initialization_seed=self.cfg.seed,
+                                    deterministic=self.cfg.deterministic,
+                                    cudnn_deterministic=torch.backends.cudnn.deterministic,
+                                    cudnn_benchmark=torch.backends.cudnn.benchmark)
         # Explicit override prevents tokenizer selection from a moving HF default revision.
         self.model, self.config = load_model_from_checkpoint(
             experiment_name=self.cfg.config, s3_checkpoint_dir=self.cfg.ckpt_path,
