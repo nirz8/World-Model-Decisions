@@ -14,6 +14,8 @@ Sources, metadata, target/timestamp audit and controller inventory are saved. Th
 
 ## Next bounded steps
 
+The newly inspected [lab-dgx](docs/DGX_WORKSTATION_STATUS.md) has eight idle 32 GB V100s at the 4 November snapshot, but Docker/Compose and fresh key authentication remain unresolved. Use the existing shared socket for read-only follow-up. No DGX project exists or runtime allocation is implied; compatibility needs assessment before choosing it over the 5090.
+
 1. Asset staging is complete on both machines. Keep ignored assets outside clean upstream checkouts and mount them through `compose.assets.yaml`; verify again before later environment qualification if the assets may have changed.
 2. Once Docker access and GPU allocation are confirmed, follow NEXT_RUNTIME_STAGE.md. Build the frozen model profile, qualify kernels, then run one serial native joint sample and measure peak VRAM. The model image is unbuilt and actual model/kitchen/replay behavior remains unqualified.
 3. Qualify named-container timeout cleanup before unattended Docker jobs. Qualify prefix reconstruction, camera processing and teardown/recreation before research collection.

@@ -1,5 +1,9 @@
 # Project decisions
 
+## 4 November 2026 Record the newly reachable DGX
+
+The user supplied lab-dgx and established a shared SSH connection. Read-only checks confirm eight 32 GB V100s idle at inspection, account nsassy/1005, Docker socket denial and missing Compose plugin. Fresh public-key-only authentication fails with both default and explicit research identity. Keep the master connection as the current access route. No installation, GPU workload, credential change or resource reservation was performed. Record the resource without declaring it a compatible Cosmos replacement or changing the selected foundation; see [DGX status](DGX_WORKSTATION_STATUS.md).
+
 ## 3 November 2026 Prepare assets and bounded CPU jobs while Docker is pending
 
 The user reported 15–16 GB free on the 5090 and asked what could be set up. Continue downloads, file staging, CPU checks and host-job tooling. A fresh snapshot showed 16,743 MiB free but 92% utilization; preserve the wait-for-window restriction for GPU work and do not change Docker permissions.

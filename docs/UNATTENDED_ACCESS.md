@@ -2,6 +2,10 @@
 
 3 November 2026 update: the user completed the SSH-key setup. Fresh public-key-only connections from the agent execution environment now succeed to both lab hosts as nirsassy, with connection sharing disabled. This verifies reconnection without the previous password-opened masters in the current local session. No GPU work, scheduling or Docker permission change is implied. The agent performed verification and documentation only; the user made the authentication changes.
 
+## Additional DGX host — 4 November 2026
+
+`lab-dgx` is reachable as `nsassy` through `/tmp/wmd-lab-dgx-%C`. Fresh key-only login failed both with alias defaults and the existing dedicated research identity explicitly selected. The earlier successful key setup for lab-5090 and lab-amd does not establish unattended DGX access. No key/config changes were made; use the temporary master until permanent access is configured. See [DGX status](DGX_WORKSTATION_STATUS.md).
+
 ## Successful verification after user setup
 
 - lab-5090 returned hostname `csms-286712-sail` and user `nirsassy`.

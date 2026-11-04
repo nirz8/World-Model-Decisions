@@ -1,0 +1,113 @@
+{
+  "checked_date": "2026-11-04",
+  "scope": "read-only SSH, host metadata and Docker access; no GPU computation or remote installation",
+  "host_alias": "lab-dgx",
+  "hostname": "csms-dgx1",
+  "user": "nsassy",
+  "uid": 1005,
+  "gid": 1005,
+  "groups": [
+    "nsassy"
+  ],
+  "os": "Ubuntu 22.04.5 LTS",
+  "kernel": "5.15.0-1110-nvidia",
+  "gpu_driver": "580.178.04",
+  "gpus": [
+    {
+      "index": 0,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 1,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 2,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 3,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 4,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 5,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 6,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    },
+    {
+      "index": 7,
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_free_mib": 32495,
+      "utilization_percent": 0
+    }
+  ],
+  "compute_processes_reported": [],
+  "docker": {
+    "client_version": "27.5.1",
+    "daemon_access": "permission denied at /var/run/docker.sock",
+    "compose_plugin": "not installed or not discovered by docker compose"
+  },
+  "host_memory": {
+    "total_gib_rounded": 503,
+    "available_gib_rounded": 497
+  },
+  "home_filesystem": {
+    "device": "/dev/sda2",
+    "total_gib_rounded": 439,
+    "available_gib_rounded": 189
+  },
+  "tools_present": [
+    "python3",
+    "git",
+    "rsync",
+    "tmux"
+  ],
+  "ssh": {
+    "shared_connection": "working through /tmp/wmd-lab-dgx-%C",
+    "fresh_publickey_default": {
+      "exit_code": 255,
+      "result": "permission denied"
+    },
+    "fresh_publickey_explicit_research_identity": {
+      "exit_code": 255,
+      "result": "permission denied"
+    },
+    "authentication_changed": false
+  },
+  "limitations": [
+    "Snapshot does not reserve GPUs or guarantee continuing idleness",
+    "Docker containers, model kernels and inference were not run",
+    "No Cosmos compatibility qualification for these V100s",
+    "No project directory, source checkout or assets staged on DGX",
+    "Fresh-key authentication requires further setup; temporary master remains required"
+  ]
+}

@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [DGX connection, availability snapshot and remaining prerequisites](DGX_WORKSTATION_STATUS.md)
+
 - [Pre-GPU preparation, verified assets and bounded host jobs](PRE_GPU_PREPARATION.md) and [measured evidence](../diagnostics/preparation_2026-11-03/README.md)
 
 - [Unattended SSH access and persistent-job setup proposal](UNATTENDED_ACCESS.md)

@@ -1,6 +1,6 @@
 # Current state
 
-Updated 3 November 2026. **Current allocation: non-GPU preparation while Docker access and a GPU window are pending.** The user asked what else could be prepared with 15–16 GB free. Assets, CPU checks and job tooling are in scope; container builds/runs, policy training, research sweeps and physical robot work remain deferred. No autonomous goal is active.
+Updated 4 November 2026. **Current allocation: non-GPU preparation while Docker access and a GPU window are pending.** The user asked what else could be prepared with 15–16 GB free. Assets, CPU checks and job tooling are in scope; container builds/runs, policy training, research sweeps and physical robot work remain deferred. No autonomous goal is active.
 
 ## Foundation and measured checks
 
@@ -13,6 +13,8 @@ Latest preparation adds bounded host jobs, safe archive provisioning and a read-
 The native source audit identifies controller state, RNG, observable caches and a task latch outside flat physics state. Fresh-process episode/prefix reconstruction is the first procedure to qualify; arbitrary snapshot restoration remains unsupported. Preserve paired full 32-action futures, distinguishing them from 16-step execution plus continuation and end-clamped targets.
 
 ## Access and next action
+
+New resource checked on 4 November: [lab-dgx](docs/DGX_WORKSTATION_STATUS.md), account nsassy, has eight 32 GB V100s, all idle at inspection. Docker access is denied and Compose unavailable. The user-opened SSH master works; fresh key-only authentication fails, including with the research identity explicitly selected. No DGX installation/workload or model-compatibility test has run.
 
 Fresh batch-mode SSH works as nirsassy on lab-5090 and lab-amd, including after the user's reported inactivity logout. No old master socket is needed in this local session. Access after reboot/key-agent destruction remains unqualified; authentication does not allocate compute. See [access guide](docs/UNATTENDED_ACCESS.md).
 
