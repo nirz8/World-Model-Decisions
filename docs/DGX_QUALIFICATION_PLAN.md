@@ -32,3 +32,7 @@ Keep image/archive/SIF identities, exact commands, versions, output logs and sta
 ## Diagnosed first rendering failure
 
 The first rendering run failed during EGL display initialization. A host/container library diagnostic found that `libnvidia-eglcore.so.580.178.04` loads on the host but fails in the container because `libnvidia-gpucomp.so.580.178.04` is absent. The installed Singularity nvliblist predates that dependency. The bounded retry adds only that host library as a read-only bind under `/opt/wmd-nvidia`, records its hash, and adds that location to the container library search path. No system driver or Singularity configuration is changed. Preserve the failed run and diagnostic; a successful retry will establish only the primitive-render boundary.
+
+## Second boundary: exact image restoration
+
+The gpucomp binding allowed the second probe to reach rendering, but the strict probe rejected a restored-image mismatch. The next bounded diagnostic compares first/second/third stationary frames, moved frames and restored/repeated frames across three fresh contexts. It records exact hashes, changed pixels, maximum/mean differences and physics-state error, with first-context PNGs. No tolerance is changed and this diagnostic cannot certify the original strict test. This separates first-frame initialization from stationary instability and restoration-specific error before deciding on any further repair.
