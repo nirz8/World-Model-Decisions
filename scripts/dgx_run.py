@@ -28,6 +28,10 @@ def main():
  p.add_argument('--input-bundle',type=Path)
  p.add_argument('--candidate-bundle',type=Path)
  p.add_argument('--observation-peer',type=Path)
+ p.add_argument('--pilot-root',type=Path)
+ p.add_argument('--pilot-role',choices=['model','simulator'])
+ p.add_argument('--pilot-phase',choices=['competence','branches'])
+ p.add_argument('--pilot-session')
  p.add_argument('program')
  p.add_argument('arguments',nargs=argparse.REMAINDER)
  a=p.parse_args()
@@ -119,12 +123,31 @@ def main():
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
   assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
   cmd+=['--bind',f'{candidate}:/candidate:ro']
+ if a.pilot_root:
+  from wmd.pilot_exchange import label
+  pilot=a.pilot_root.resolve(strict=True)
+  assert pilot.is_relative_to(ROOT/'outputs/dgx_pilot_2026-11-05') and a.pilot_role and a.pilot_phase
+  assert str(program)=='diagnostics/dgx_pilot_2026-11-05/worker.py'
+  if a.pilot_role=='model':
+   assert a.image=='torch' and a.reference=='bfloat16' and a.models
+   control=pilot/a.pilot_phase/'model-control';replies=pilot/a.pilot_phase/'model-replies'
+  else:
+   assert a.image=='sim' and a.kitchen and a.readonly_xml and a.context_cleanup
+   session=label(a.pilot_session)
+   control=pilot/a.pilot_phase/'sim-control'/session;replies=pilot/a.pilot_phase/'sim-replies'/session
+  for origin,destination,mode in [(pilot/'observations','observations','ro' if a.pilot_role=='model' else 'rw'),
+                                 (pilot/'candidates','candidates','rw' if a.pilot_role=='model' else 'ro'),
+                                 (control,'control','ro'),(replies,'replies','rw')]:
+   assert origin.is_dir()
+   cmd+=['--bind',f'{origin}:/pilot/{destination}:{mode}']
+ elif a.pilot_role or a.pilot_phase or a.pilot_session:
+  p.error('Pilot options require an explicit pilot root')
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
  write_once(out/'provenance.json',{'cpu_affinity':selected_cpus,'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
    'model_deployment':'sealed-reference' if a.image=='reference' else ('mounted-reference' if a.reference else None),
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-   'scope':'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})
+   'scope':'DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection','selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
  print(json.dumps({'job_id':a.job_id,'result':result}))
  return 0 if result['state']=='succeeded' else 1
