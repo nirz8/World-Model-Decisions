@@ -1,5 +1,11 @@
 # Project decisions
 
+## 5 November: execute the remaining frozen comparison plan after audited block completion
+
+The user now explicitly says "Run the plan." Continue the existing block0 without duplication, audit its terminal job/branch/state/action records, then allocate only the already-declared blocks1–3 sequentially. Preserve the78-episode cap, two-GPU limit, per-block10800s limits and fixed protocol. A bounded≤45000s continuation process may wait for the existing block and run the three declared successors, stopping on execution/audit/availability errors without an automatic repair or replacement case. Small image variation remains governed by the frozen exploratory allowance; all-success, all-failure and correctly recorded invalid/unknown cases do not trigger outcome-based case selection. Export only the frozen legal inputs, candidate/future evidence and small analyst summaries; raw bulk stays on RAID. A local bounded export/analysis worker may prepare review packs and baseline reports as each block completes.
+
+Strongest objection: unattended continuation could become an uncontrolled campaign or hide corrupt evidence. The exact remaining block IDs, protocol/code hashes, terminal audits, shared-machine idle guards, exclusive files, wall-clock caps and no-retry behavior make this a finite execution of the user's existing plan. The visual-review provider is being clarified separately; collection and automated analysis continue while no human/model scores are invented. No method endorsement, new model, training,5090 work or extra GPU allocation follows.
+
 ## 5 November: proceed to a bounded comparison bank under explicit working assumptions
 
 Executed startup: code00f2efd synchronized to the clean DGX checkout;32 local CPU tests and30 DGX-host tests pass (two array-dependent host skips). Job `comparison-b0-20261105-01` starts the first24-episode block with10800s cap. The first state matches exactly, full32 private state is saved, and first branch succeeds at372 actions with command/time checks passing. Review tools pass a synthetic12-item functional check without confusing it with model evidence. The block, review judgments and whole milestone remain incomplete at this checkpoint; preserve [dated evidence](../diagnostics/comparison_bank_2026-11-05/README.md). No executable code changes during the live block.
