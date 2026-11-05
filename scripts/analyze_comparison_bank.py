@@ -78,12 +78,20 @@ def analyze(runs, artifacts=None, reviews=()):
     protocol_hash = None
     all_scores = {}
     reviewed_protocols = set()
+    completed_review_items = set()
+    judge_ids = set()
     completed_blocks = set()
     required_review_items = set()
     for key_path, response_path in reviews:
         key = json.loads(Path(key_path).read_text())
         reviewed_protocols.add(key['protocol_sha256'])
-        scores = review_scores(key, json.loads(Path(response_path).read_text()))
+        response = json.loads(Path(response_path).read_text())
+        scores = review_scores(key, response)
+        judge_ids.add(response['judge_id'])
+        for identity, item in key['items'].items():
+            entry = response['answers'][identity]
+            if entry['score'] is not None or entry['abstain']:
+                completed_review_items.add((item['origin'], item['candidate_seed'], item['source'], item['continuation_seed']))
         if all_scores.keys() & scores.keys():
             raise ValueError('Duplicate judge evidence; specify separate analyses for separate judges')
         all_scores.update(scores)
@@ -151,7 +159,9 @@ def analyze(runs, artifacts=None, reviews=()):
             protocol['bootstrap_seed'])
     report['required_visual_items'] = len(required_review_items)
     report['returned_visual_items'] = len(all_scores)
-    report['visual_review_complete'] = bool(required_review_items) and required_review_items == all_scores.keys()
+    report['answered_or_explicitly_abstained_visual_items'] = len(completed_review_items)
+    report['judge_ids'] = sorted(judge_ids)
+    report['visual_review_complete'] = bool(required_review_items) and required_review_items == completed_review_items
     report['milestone_complete'] = (not report['missing_origins'] and completed_blocks == set(range(4)) and report['visual_review_complete'])
     return report
 

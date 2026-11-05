@@ -1,0 +1,95 @@
+{
+  "scope": "live bounded continuation startup; no completed-block or visual-judging claim",
+  "checked_at_utc": "2026-11-05T15:50:04.747598+00:00",
+  "coordinator_job": {
+    "schema_version": "wmd.job.v1",
+    "job_id": "comparison-finish-20261105-01",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/finish_comparison_plan.py",
+      "--execution-id",
+      "execution-01"
+    ],
+    "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+    "timeout_seconds": 45000.0,
+    "created_at": "2026-11-05T15:37:45.390073+00:00",
+    "git_commit": "7ddea382348865637c8164960a164a582fb6b61e",
+    "git_status": "",
+    "scope": "host foreground process group; Docker daemon cleanup not qualified"
+  },
+  "coordinator_worker_matches_job": true,
+  "coordinator_terminal_result": null,
+  "finite_execution": {
+    "blocks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "first_existing_job": "comparison-b0-20261105-01",
+    "frozen_experiment_code": {
+      "diagnostics/comparison_bank_2026-11-05/worker.py": "d63895602a5795c647bdacb9a6d3f5b4c1623a05e6984359f31e1ec0d7dfef7a",
+      "scripts/dgx_run.py": "7c1f3ed9d42e0d10c776543205648b6906e24876aab2f48481fb8ba854e60f05",
+      "scripts/run_comparison_bank.py": "beeda9b1d4ab22726054313cf8b85aa29d3d492727957d5198a74c733d86f92e",
+      "scripts/run_dgx_pilot.py": "1819c91e929bb008213f7d8f807ad3461443c6f9d2895cd663775d049385bbd4",
+      "src/wmd/adapters/cosmos.py": "03734815dd75086ab1b23d78cf28984f64693da469b4a1a8a885bcbb35cfaa79",
+      "src/wmd/adapters/robocasa.py": "b6db9d52fea0100e38b609ae3f5969a3faac0d0d9bb2f7260ac779ee2b464475",
+      "src/wmd/comparison.py": "7dc4d8f13424a418d847d9b2f9a7215616c8e18c794b26281de052b2dc3fc0e4",
+      "src/wmd/pilot_exchange.py": "01605e07dcfcec4b9065737455ac6da3eb05b5d994640a6fa5c61de1e9318114",
+      "src/wmd/pilot_rules.py": "b90b175ef1667242b26ca137295cf819e0c2741b7ed5b460b50ee6a078180e12",
+      "src/wmd/pilot_snapshot.py": "9b7c49d218267987450ff04f58b0c3430795283c2a33861cf78c37bb232cdd15"
+    },
+    "protocol_sha256": "01585ec4e322b979652cb06b296f1ef180e70d9f38a7a91996d658fbabee3b2b",
+    "remaining_gpu_blocks": [
+      1,
+      2,
+      3
+    ],
+    "retry_or_replacement_allocated": false,
+    "scope": "execute only the remaining declared comparison blocks",
+    "timeout_seconds": 45000
+  },
+  "execution_terminal_result": null,
+  "first_block_branch_records_present": 10,
+  "latest_execution_events": [
+    {
+      "event": "waiting_for_existing_block0",
+      "at_utc": "2026-11-05T15:37:45.499889+00:00"
+    }
+  ],
+  "gpu_snapshot_during_owned_block": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 1 MiB, 100 %\n1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 1210 MiB, 0 %\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 9944 MiB, 100 %\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 1 MiB, 0 %\n4, GPU-963aa64d-2ccc-9e78-2c86-d2cd42466654, 1 MiB, 0 %\n5, GPU-603950d2-e2fe-f148-9d18-55374dba8c72, 1 MiB, 0 %\n6, GPU-97784c86-b087-20ec-f118-27df4403ec1e, 1 MiB, 0 %\n7, GPU-7f488246-abf8-f541-cf72-77319ccfe8a4, 1 MiB, 0 %\n",
+  "no_5090_job_allocated": true,
+  "local_export_follower": {
+    "job": {
+      "schema_version": "wmd.job.v1",
+      "job_id": "comparison-export-20261105-01",
+      "argv": [
+        "python3",
+        "-B",
+        "scripts/watch_comparison_outputs.py",
+        "--execution-id",
+        "execution-01",
+        "--local-id",
+        "collection-01"
+      ],
+      "cwd": "/home/nir-sassy/SAIL/World-Model-Decisions",
+      "timeout_seconds": 45000.0,
+      "created_at": "2026-11-05T15:40:25.488719+00:00",
+      "git_commit": "7ddea382348865637c8164960a164a582fb6b61e",
+      "git_status": "",
+      "scope": "host foreground process group; Docker daemon cleanup not qualified"
+    },
+    "worker_matches_job": true,
+    "has_terminal_result": false,
+    "review_index_exists": true
+  },
+  "local_cpu_tests": {
+    "run": 40,
+    "passed": 40
+  },
+  "new_execution_tests_on_dgx": {
+    "run": 5,
+    "passed": 5
+  }
+}

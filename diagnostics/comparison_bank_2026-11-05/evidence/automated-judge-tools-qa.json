@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic software QA only; no visual-model inference",
+  "prepared_requests": 12,
+  "adapter_responses_checked": 12,
+  "unanswered_not_counted_as_complete": true,
+  "explicit_abstention_preserved": true,
+  "human_and_auto_scores_cannot_mix": true
+}

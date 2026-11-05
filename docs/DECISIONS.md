@@ -1,5 +1,9 @@
 # Project decisions
 
+## 5 November: support independent human and automated visual judgments
+
+The user will review pictures and also requests automated-judge support. Implement one public-payload/response contract and a bounded trusted-adapter wrapper with the same rubric and legal images for both evidence sources. Keep human/automated results separate. No model endpoint/API key is configured, so no real automated scores are claimed; a synthetic adapter checks software behavior only. Whole-block collection and local baseline/review preparation continue. Correct review-completion accounting so unanswered exports do not count as completed annotation; preserve explicit abstention separately. Development origin198 has prior chat/engineering-image exposure, which limits human blinding there; keep held-out outcomes out of progress commentary before grading. See [visual review](VISUAL_REVIEW.md).
+
 ## 5 November: execute the remaining frozen comparison plan after audited block completion
 
 The user now explicitly says "Run the plan." Continue the existing block0 without duplication, audit its terminal job/branch/state/action records, then allocate only the already-declared blocks1–3 sequentially. Preserve the78-episode cap, two-GPU limit, per-block10800s limits and fixed protocol. A bounded≤45000s continuation process may wait for the existing block and run the three declared successors, stopping on execution/audit/availability errors without an automatic repair or replacement case. Small image variation remains governed by the frozen exploratory allowance; all-success, all-failure and correctly recorded invalid/unknown cases do not trigger outcome-based case selection. Export only the frozen legal inputs, candidate/future evidence and small analyst summaries; raw bulk stays on RAID. A local bounded export/analysis worker may prepare review packs and baseline reports as each block completes.
