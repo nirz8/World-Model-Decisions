@@ -43,6 +43,8 @@ def main():
         'competence': competence, 'branches': branches,
         'branch_status': result.get('branch_status', 'not reached'),
         'held_out_repeat': result.get('held_out_repeat', {'resolved': False}),
+        'resumed_competence_from': result.get('resumed_competence_from'),
+        'metadata_repair_prediction_controls': result.get('metadata_repair_prediction_controls'),
         'timings': timings, 'coordinator_seconds': result['seconds'],
         'native_equivalence_qualified': False, 'research_collection_qualified': False,
         'strict_image_criterion_relaxed': False,

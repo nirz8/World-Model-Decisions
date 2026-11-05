@@ -1,5 +1,9 @@
 # Project decisions
 
+## 5 November: retain the measured pilot and its strict failures
+
+The bounded DGX pilot is complete: three full-task cases yield success381/no success500/success296. Both frozen candidates at the preselected origin197 succeed twice, without measured binary-success headroom. Four starts match exactly, but their actual32-step RGB observations differ across repeats at one level; recorded proprioception is exact and unrecorded full boundary physics stays unknown. Preserve this strict failure and the one-action continuation difference344/343; do not invent a practical-equivalence criterion or change utility to speed. The metadata-only repair passed exact prediction controls, and all27 CPU plus command/time/isolation checks pass. Both used GPUs returned idle. Main E1/native equivalence remain unqualified; no task sweep, scorer fitting, policy training or further automatic repair is allocated. Full report: [DGX pilot](../diagnostics/dgx_pilot_2026-11-05/README.md).
+
 ## 5 November: preserve competence; repair the candidate-input metadata only
 
 Attempt01 completed reference-policy episodes with outcomes195: success381 actions,196: no success500,197: success296. Candidate replay stopped before action execution because the audit exporter mislabeled every legal bundle's provenance seed as195. Both raw NPZ hashes and the full declared starting state match197. Preserve all files; derive a new manifest, reuse completed competence, and resume only the frozen candidate panel under fresh02 IDs/1800s. The strongest objection is silently changing scientific inputs after outcomes; the control requires identical input payload bytes and exact regenerated prediction payload/value equality, with the same originally frozen origin197 and no changed acceptance criteria. This is the one allowed diagnosed infrastructure repair.

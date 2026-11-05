@@ -18,7 +18,7 @@ flowchart LR
   P --> A
 ```
 
-The bounded DGX engineering path now exchanges legal observation and full paired candidate bundles, replays an actual candidate, and runs CPU diagnostic scoring. It remains short of a qualified research collector: native model parity, strict initial rendering/reconstruction, task competence and learned evaluator design are open. See MINIMUM_5090_PLAN.md and the dated DGX-limit evidence.
+The bounded DGX engineering path now exchanges legal observation and full paired candidate bundles, replays an actual candidate, and runs CPU diagnostic scoring. It remains short of a qualified research collector: native model parity, strict rendered replay, task coverage and learned evaluator design remain open. The5 November reference-profile pilot completes tasks in two of three fixed starts and exercises four paired candidate replays; it does not qualify the main experiment. See MINIMUM_5090_PLAN.md and the dated DGX-limit evidence.
 
 | Layer | Owned interface | First implementation | Replacement rule |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Docker-derived Singularity images execute without changing DGX Docker restrictio
 
 Full BF16 reference inference works on V100, including the official initialization flags. Independent mathematical operator checks and exact repeated outputs do not establish equivalence to native TE. The minimum5090 stage is currently a native/reference validation comparison, with routine generation onDGX conditional on that result. CPU diagnostic scoring does not establish an implemented learned/task evaluator.
 
-Native parity does not block independent DGX integration. Sealed deployment qualification, strict initial-observation reproducibility and the bounded observe/infer/execute16/reobserve coordinator can proceed separately. The current engineering join executes complete32-action candidates; it does not implement the ordinary repeated16-action policy loop. Keep that loop distinct from full-chunk forecast realization and keep research collection unqualified.
+The bounded observe/infer/execute16/reobserve coordinator now runs on DGX in `scripts/run_dgx_pilot.py`. Separate fresh-process simulators and resident-model workers use atomic immutable messages, disjoint legal/private mounts and independent time/query caps. Four candidate branches separately execute the full32 forecast before fixed16-step continuation. Initial states match exactly at the selected origin, but endpoint RGB is not exact across repeats. Keep research collection unqualified. See the [pilot evidence](../diagnostics/dgx_pilot_2026-11-05/README.md).
 
 The simulator needs explicit driver-library binding plus read-only XML and offscreen-context cleanup patches. Physics and repaired post-prefix rendering repeat in the fixed kitchen; initial images differ slightly. Keep scientific collection unqualified. GPU0 is excluded after unresolved anomalous telemetry following the FP32 control; GPU1 ran the successful BF16 path normally. Selection conventions are not hardware partitions.
 

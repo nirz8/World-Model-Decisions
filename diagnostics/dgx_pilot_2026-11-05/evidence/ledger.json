@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-11-05T12:26:04.230864+00:00",
+  "scope": "bounded DGX development qualification, no E1/native-equivalence claim",
+  "execution_source_commits": [
+    "906a9a0b2d9799f2717874b5e950156dda506171",
+    "4466299bc5b0bbe854617592df618b6128286c15",
+    "fa75f5a89db57a07de0294143cf5072bff59bde3"
+  ],
+  "files": {
+    "attempt1-summary.json": "39f77c948c23f11e342bed17b7819f62e8b9d3ea7ca80c726efbdeed9c10bd9b",
+    "audit-summary.json": "2f12226589305a6ed2b280d5fc6af9baed89a1bf225fcaaa70e965ed46daf6a8",
+    "expired-5090-window.json": "091c9bb0ce02971269ab74089c018762f476d7b71e7026f4fe840cbe81e1a22d",
+    "metadata-repair.json": "268908c2a14676ce4382565863bfa653c0b56cfa0896fe76e19f59b061713424",
+    "pilot-summary.json": "757616d0f4a3ce1f1474b4e4baf561ccfaace1a80035577c8b6aa015dc861cc1",
+    "prediction-repair-control.json": "cd9dc870f4a72f3fb1de3c337ed552d2011575871a0b23e908bac70d7ba72f3d",
+    "proposal-summary.json": "2f18f3efe869428cfe515006bc55bd6ffe2e0501862f8b816c8e0b37dc616cd3",
+    "replay-comparison.json": "291c448886c6ac6fb92de0cbd99a7fb2f07a3b5d363bd00807a27fa042a74c21",
+    "runtime-evidence.json": "ef358baecddd84ddacd5345f7df3a3e1d4b774e2e079230bfd2379a08a34d45f"
+  },
+  "policy_candidate_actions": 2456,
+  "cpu_tests_passed": 27,
+  "raw_data_versioned": false,
+  "no_more_pilot_jobs_running": true
+}

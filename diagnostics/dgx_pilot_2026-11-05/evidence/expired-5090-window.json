@@ -1,0 +1,13 @@
+{
+  "scope": "one predeclared comparison; no training, rollout or process interference",
+  "image_id": "sha256:20e0478ee2b79d4cd23b5d9b2db9c4bc7505fdf8f542f414a58e15621fa97909",
+  "stages": [
+    {
+      "job_id": "native-cpu-import-03",
+      "gpu_used": false,
+      "exit_code": 0
+    }
+  ],
+  "state": "incomplete",
+  "error": "TimeoutError('No adequate idle window before deadline')"
+}

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'src'))
 from wmd.assets import sha256_file
 from wmd.pilot_exchange import publish
-from wmd.pilot_rules import without_images
+from wmd.pilot_rules import without_images, require_observation_origin
 from wmd.observation_bundle import IMAGES, KEYS
 
 
@@ -37,6 +37,9 @@ def main():
         jobs = [f'pilot-audit-{seed}-r{r}-20261105-01' for r in (0, 1)]
         paths = [args.audits / job for job in jobs]
         data = [json.loads((path / 'kitchen.json').read_text()) for path in paths]
+        for path, executed in zip(paths, data):
+            assert executed['seed'] == seed
+            require_observation_origin(json.loads((path / 'legal-model-input/manifest.json').read_text()), seed)
         private = [json.loads((path / 'initial-private-state.json').read_text()) for path in paths]
         after = [json.loads((path / 'prefix32-private-state.json').read_text()) for path in paths]
         initial_arrays = [arrays(path / 'initial-model-input.npz') for path in paths]

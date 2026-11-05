@@ -1,15 +1,15 @@
 # Minimum 5090 use — measured status, 4 November2026
 
-**Current evidence supports a DGX-only routine pipeline as a candidate allocation. It does not yet prove the reference implementation preserves the official baseline.** The smallest remaining5090 job is therefore a comparison/validation job, not necessarily routine proposal generation. No unconditional zero-5090 claim yet.
+**The5 November pilot executes full policy episodes and four candidate branches on DGX without5090; routine DGX allocation now has measured task behavior. Current evidence supports a DGX-only routine pipeline as a candidate allocation. It does not yet prove the reference implementation preserves the official baseline.** The smallest remaining5090 job is therefore a comparison/validation job, not necessarily routine proposal generation. No unconditional zero-5090 claim yet.
 
 | Stage | Executed on DGX | Remaining limit / reason for 5090 |
 |---|---|---|
-| CPU coordinator, assets, bookkeeping | Core checks and full asset verification | No observed5090 dependency |
+| CPU coordinator, assets, bookkeeping | Full closed-loop file coordinator,27 CPU checks and asset verification | No observed5090 dependency |
 | RoboCasa construction and full 32 replay | Native settings, explicit lifecycle/XML repairs, exact tested physics | Initial image reproducibility still fails; moving GPUs is not established as its solution |
 | Cosmos actions + visual futures + value | BF16 Torch reference works at9.16s warmed,10.714GB sampled device peak | Compare active replacement kernels to official TE path; support-table objection is no longer an execution impossibility |
 | Scoring and selection | Legal-input diagnostic scorer, native value and argmax paths | Learned/task-grounded evaluator not implemented; no hardware limit inferred from missing implementation |
 | Paired analysis / outcome bookkeeping | CPU diagnostics and isolated simulator outcomes | Research collection gates still open |
-| Full policy competence / large banks | Not tested | Workload size and adaptation needs unknown; do not promise throughput or paper feasibility |
+| Full policy behavior / candidate pilot | Three starts: success381/no success500/success296; one-origin pair succeeds twice each | Native equivalence and broad competence remain open; strict candidate32 RGB repeatability fails; no observed binary-success headroom in this pair |
 
 ## Prepared modern-GPU comparison
 
@@ -41,7 +41,7 @@ Best-of-N with serial candidates adds roughly N model calls per frozen state. Th
 
 ## Packaging status
 
-The reference profile has a pinned Docker base, constrained successful dependency freeze and explicit source patches. Its dedicated CPU-limited build succeeded locally and stopped its own builder. Existing DGX execution uses the corresponding base SIF plus read-only environment/source mounts. The first DGX Docker-to-SIF conversion passed archive integrity but timed out at600s during compression; its owned processes stopped, and no SIF/CPU import/GPU model comparison resulted. See [preserved attempt](../diagnostics/dgx_limits_2026-11-04/evidence/sealed-deployment-attempt1.json). Sealed-image runtime parity still needs checking; this packaging delay introduces no observed5090 dependency. The native image now builds and passes its unprivileged CPU import check, without GPU exposure. It uses import-only patches0001/0005, a Python installation accessible to the runtime UID, and unchanged active native kernels. Attempt03 is waiting for an idle GPU window. Build/import success remain separate from GPU/model qualification.
+The reference profile has a pinned Docker base, constrained successful dependency freeze and explicit source patches. Its dedicated CPU-limited build succeeded locally and stopped its own builder. Existing DGX execution uses the corresponding base SIF plus read-only environment/source mounts. The first DGX Docker-to-SIF conversion passed archive integrity but timed out at600s during compression; its owned processes stopped, and no SIF/CPU import/GPU model comparison resulted. See [preserved attempt](../diagnostics/dgx_limits_2026-11-04/evidence/sealed-deployment-attempt1.json). Sealed-image runtime parity still needs checking; this packaging delay introduces no observed5090 dependency. The native image now builds and passes its unprivileged CPU import check, without GPU exposure. It uses import-only patches0001/0005, a Python installation accessible to the runtime UID, and unchanged active native kernels. Attempt03 expired on4 November without an idle GPU window; it is not live. The5 November DGX pilot did not restart it. Build/import success remain separate from GPU/model qualification.
 
 ## Bounded idle-window runner
 
@@ -52,3 +52,7 @@ The worker also monitors compute PID ownership during its own run. If another pr
 Two-worker measured follow-up: separate replicas on GPU1 andGPU2, with two CPU cores each, complete three calls each concurrently. Warm per-call times8.98–9.27s; the four warm calls span19.12s in the shared monotonic clock. Aggregate12.55/minute versus6.55/minute for the earlier serial bank, roughly1.92× for this single pair. All candidate NPZ hashes and values match the serial bank; each process peaks at9.67GB Torch allocation. GPUs1/2 return idle. This improves offline bank throughput without reducing the latency of one candidate or proving eight-device scaling.
 
 The simulator's fresh kitchen setup is also a measured bottleneck: approximately24–26s before1.25–1.30s for32 executed actions. Faster model hardware alone would not remove that cost. A qualified persistent simulation/restoration path could change throughput, but this goal has not implemented or assumed arbitrary snapshots. Preserve fresh-process replay until a later restoration audit establishes equivalent state/controller/RNG semantics.
+
+## 5 November research-facing pilot
+
+[The bounded pilot](../diagnostics/dgx_pilot_2026-11-05/README.md) uses75 competence queries and76 resumed candidate queries at mean9.037/9.016s, peak Torch allocation9.674GB per process. Both frozen candidates succeed in both repeats, so this pair demonstrates no binary-success selection benefit. Four starts match exactly, but candidate32 RGB differs by one level across repetitions with exact recorded proprioception; no tolerance was relaxed. This is a measurement-reliability gate that can be investigated on DGX, not a measured requirement to move routine calls to5090. Native validation remains separate. Future models/training still need their own resource assessment.

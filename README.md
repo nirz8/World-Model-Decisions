@@ -23,7 +23,9 @@ Do not build a simulator or world model from scratch. Do not migrate PandaSim ru
 
 ## Integration and qualification
 
-Latest: [DGX-first execution evidence](diagnostics/dgx_limits_2026-11-04/README.md) establishes full BF16 reference inference, repeatability and actual action replay on V100. [Minimum 5090 allocation](docs/MINIMUM_5090_PLAN.md) now centers on native-baseline validation; routine model calls need not automatically move there. GPU0 is excluded after an unresolved FP32-error/telemetry incident; GPU1 runs the successful BF16 profile. Research collection remains unqualified.
+Latest: [5 November DGX pilot](diagnostics/dgx_pilot_2026-11-05/README.md) executes full closed-loop tasks (two successes in three fixed cases) and four candidate replays without5090. Both candidates succeed twice; strict endpoint image repeatability still fails, so main research collection remains unqualified.
+
+Earlier: [DGX-first execution evidence](diagnostics/dgx_limits_2026-11-04/README.md) establishes full BF16 reference inference, repeatability and actual action replay on V100. [Minimum 5090 allocation](docs/MINIMUM_5090_PLAN.md) now centers on native-baseline validation; routine model calls need not automatically move there. GPU0 is excluded after an unresolved FP32-error/telemetry incident; GPU1 runs the successful BF16 profile. Research collection remains unqualified.
 
 The first code integration is available: separate Docker images for the CPU core, pinned RoboCasa simulator and Cosmos model, with explicit Python ports and versioned semantic contracts. Read the [architecture](docs/ARCHITECTURE.md), [source/asset audit](docs/RUNTIME_SOURCE_AUDIT_2026-11-03.md), and [next runtime stage](docs/NEXT_RUNTIME_STAGE.md). `configs/qualification.json` remains unqualified until model, replay and rendering evidence is recorded.
 

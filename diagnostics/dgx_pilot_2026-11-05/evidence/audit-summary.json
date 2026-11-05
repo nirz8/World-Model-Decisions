@@ -1,0 +1,742 @@
+{
+  "candidate_origin": 197,
+  "rows": [
+    {
+      "checks": {
+        "all_context_checks_pass": true,
+        "initial_legal_exact": true,
+        "initial_private_nonimage_exact": true,
+        "motion_visible_in_every_view": true,
+        "physics_within_declared_tolerance": true,
+        "postprefix_legal_exact": true,
+        "postprefix_private_nonimage_exact": true,
+        "stationary_render_exact": false,
+        "views_distinct": true
+      },
+      "eligible": false,
+      "environment_seed": 195,
+      "initial_legal_differences": {
+        "robot0_agentview_left_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_agentview_right_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_gripper_qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "initial_physics_differences": {
+        "act": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "ctrl": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qacc_warmstart": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qvel": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "time": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "userdata": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "xfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "jobs": [
+        "pilot-audit-195-r0-20261105-01",
+        "pilot-audit-195-r1-20261105-01"
+      ],
+      "postprefix_legal_differences": {
+        "robot0_agentview_left_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_agentview_right_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_gripper_qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "postprefix_physics_differences": {
+        "act": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "ctrl": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qacc_warmstart": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qvel": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "time": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "userdata": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "xfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "stationary_max_abs": {
+        "pilot-audit-195-r0-20261105-01": {
+          "robot0_agentview_left": 1,
+          "robot0_agentview_right": 0,
+          "robot0_eye_in_hand": 0
+        },
+        "pilot-audit-195-r1-20261105-01": {
+          "robot0_agentview_left": 1,
+          "robot0_agentview_right": 1,
+          "robot0_eye_in_hand": 0
+        }
+      }
+    },
+    {
+      "checks": {
+        "all_context_checks_pass": true,
+        "initial_legal_exact": false,
+        "initial_private_nonimage_exact": true,
+        "motion_visible_in_every_view": true,
+        "physics_within_declared_tolerance": true,
+        "postprefix_legal_exact": true,
+        "postprefix_private_nonimage_exact": true,
+        "stationary_render_exact": false,
+        "views_distinct": true
+      },
+      "eligible": false,
+      "environment_seed": 196,
+      "initial_legal_differences": {
+        "robot0_agentview_left_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_agentview_right_image": {
+          "changed_elements": 12,
+          "exact": false,
+          "max_abs": 1.0
+        },
+        "robot0_eef_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_gripper_qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "initial_physics_differences": {
+        "act": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "ctrl": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qacc_warmstart": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qvel": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "time": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "userdata": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "xfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "jobs": [
+        "pilot-audit-196-r0-20261105-01",
+        "pilot-audit-196-r1-20261105-01"
+      ],
+      "postprefix_legal_differences": {
+        "robot0_agentview_left_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_agentview_right_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_gripper_qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "postprefix_physics_differences": {
+        "act": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "ctrl": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qacc_warmstart": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qvel": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "time": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "userdata": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "xfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "stationary_max_abs": {
+        "pilot-audit-196-r0-20261105-01": {
+          "robot0_agentview_left": 1,
+          "robot0_agentview_right": 0,
+          "robot0_eye_in_hand": 0
+        },
+        "pilot-audit-196-r1-20261105-01": {
+          "robot0_agentview_left": 0,
+          "robot0_agentview_right": 0,
+          "robot0_eye_in_hand": 0
+        }
+      }
+    },
+    {
+      "checks": {
+        "all_context_checks_pass": true,
+        "initial_legal_exact": true,
+        "initial_private_nonimage_exact": true,
+        "motion_visible_in_every_view": true,
+        "physics_within_declared_tolerance": true,
+        "postprefix_legal_exact": true,
+        "postprefix_private_nonimage_exact": true,
+        "stationary_render_exact": true,
+        "views_distinct": true
+      },
+      "eligible": true,
+      "environment_seed": 197,
+      "initial_legal_differences": {
+        "robot0_agentview_left_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_agentview_right_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_gripper_qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "initial_physics_differences": {
+        "act": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "ctrl": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qacc_warmstart": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qvel": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "time": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "userdata": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "xfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "jobs": [
+        "pilot-audit-197-r0-20261105-01",
+        "pilot-audit-197-r1-20261105-01"
+      ],
+      "postprefix_legal_differences": {
+        "robot0_agentview_left_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_agentview_right_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eef_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "robot0_gripper_qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "postprefix_physics_differences": {
+        "act": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "ctrl": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_pos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "mocap_quat": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qacc_warmstart": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qpos": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "qvel": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "time": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "userdata": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        },
+        "xfrc_applied": {
+          "changed_elements": 0,
+          "exact": true,
+          "max_abs": 0.0
+        }
+      },
+      "stationary_max_abs": {
+        "pilot-audit-197-r0-20261105-01": {
+          "robot0_agentview_left": 0,
+          "robot0_agentview_right": 0,
+          "robot0_eye_in_hand": 0
+        },
+        "pilot-audit-197-r1-20261105-01": {
+          "robot0_agentview_left": 0,
+          "robot0_agentview_right": 0,
+          "robot0_eye_in_hand": 0
+        }
+      }
+    }
+  ],
+  "scope": "six fresh-process starts, no outcome-conditioned eligibility",
+  "source_files": {
+    "pilot-audit-195-r0-20261105-01": {
+      "initial-model-input.npz": "cc36fa4bc1fb21b5b9b889daea94e30b205bf7062ee7fe4e53e433575fbee8a7",
+      "initial-physics.npz": "df80632f561257081412e21b2ceca9a5196dd3d2f4ba457de6f9ac7cc30573d8",
+      "initial-private-state.json": "9d0be91f0c1fa9b6fecc90be85147039a76322eece04cb8d8a1a98ab91530f37",
+      "kitchen.json": "8db43c8a8e2c7a3dca7e0baf2931f9d19985bc8e4290f56c3d9779a953295700",
+      "legal-model-input/manifest.json": "f430f3954a3cbda0a8e79ec0a4dc264745e6adc5da4daed4b7a6b8a243473f62",
+      "legal-model-input/observation.npz": "cc36fa4bc1fb21b5b9b889daea94e30b205bf7062ee7fe4e53e433575fbee8a7",
+      "prefix.npy": "daa32b3a486f49ee749ad5c98314152b3b893a6a0902fed2fd9a94df5e7b6800",
+      "prefix32-model-input.npz": "109af6ac7df88b4b9d796d7326ebc2915938486f9e3a80b935f839f407ecbc72",
+      "prefix32-physics.npz": "6b7b5f4b13119994b4f7b786fe0fbfaefc626d2eb346065f32351905bc48d785",
+      "prefix32-private-state.json": "e9c2b844b3537b2d5332e9f1d7297e916f7cd05dbdbaa35f97f88a716e046a68",
+      "provenance.json": "d48ab3e1e3021ae4a9d2f7f59273fc87ffc089f64f85c47b641275bd0900d957",
+      "robot0_agentview_left-stationary.npz": "36b41cf5426f93e77b45e1ddda4ee3041037ff39705655151db6c5335b366dbf",
+      "robot0_agentview_right-stationary.npz": "2775000b598997ca2c05e548e206dc70d3111bb96dd13d87be775300c5e1bf65",
+      "robot0_eye_in_hand-stationary.npz": "ae72058f71fe72fd3b35b921cc3879109e818fb2bc505f17dc9dac0dd77f2608"
+    },
+    "pilot-audit-195-r1-20261105-01": {
+      "initial-model-input.npz": "cc36fa4bc1fb21b5b9b889daea94e30b205bf7062ee7fe4e53e433575fbee8a7",
+      "initial-physics.npz": "df80632f561257081412e21b2ceca9a5196dd3d2f4ba457de6f9ac7cc30573d8",
+      "initial-private-state.json": "9d0be91f0c1fa9b6fecc90be85147039a76322eece04cb8d8a1a98ab91530f37",
+      "kitchen.json": "ac06a383f082afabbf5a40921eaa1c2a3e41775df0db9f7d974f3d3349dc5d35",
+      "legal-model-input/manifest.json": "f430f3954a3cbda0a8e79ec0a4dc264745e6adc5da4daed4b7a6b8a243473f62",
+      "legal-model-input/observation.npz": "cc36fa4bc1fb21b5b9b889daea94e30b205bf7062ee7fe4e53e433575fbee8a7",
+      "prefix.npy": "daa32b3a486f49ee749ad5c98314152b3b893a6a0902fed2fd9a94df5e7b6800",
+      "prefix32-model-input.npz": "109af6ac7df88b4b9d796d7326ebc2915938486f9e3a80b935f839f407ecbc72",
+      "prefix32-physics.npz": "6b7b5f4b13119994b4f7b786fe0fbfaefc626d2eb346065f32351905bc48d785",
+      "prefix32-private-state.json": "e9c2b844b3537b2d5332e9f1d7297e916f7cd05dbdbaa35f97f88a716e046a68",
+      "provenance.json": "d48ab3e1e3021ae4a9d2f7f59273fc87ffc089f64f85c47b641275bd0900d957",
+      "robot0_agentview_left-stationary.npz": "42e9897864028d4cd4dbe57d5ab7f9b26fd34b60955a117d2c32a326f15a1a7c",
+      "robot0_agentview_right-stationary.npz": "333b824ba31948218c4c02cb23e616bf36fb6ddec1cc0cea0eb2f493a3017dc3",
+      "robot0_eye_in_hand-stationary.npz": "ae72058f71fe72fd3b35b921cc3879109e818fb2bc505f17dc9dac0dd77f2608"
+    },
+    "pilot-audit-196-r0-20261105-01": {
+      "initial-model-input.npz": "b89a1ebf4dda148743241e88fd2c5e7f77a91a19089854a7283a8af1be08d9ba",
+      "initial-physics.npz": "f6604a8f0f07eab5d7654ed9e5f7d5790a23b02875a7703036576b1dd3b058aa",
+      "initial-private-state.json": "95514ff92b000be5bb3fe53d9b38c7d84c9113aea6281b686aabb4299251d5fc",
+      "kitchen.json": "f5c04e6421ef2603ad94103b593ecac3dc90ff996ff477b2fd1c133c916c2cc4",
+      "legal-model-input/manifest.json": "e469fc926ec6adca50b2ee8bf67f42bea885b5834509638ce8b2b1e37b5499e5",
+      "legal-model-input/observation.npz": "b89a1ebf4dda148743241e88fd2c5e7f77a91a19089854a7283a8af1be08d9ba",
+      "prefix.npy": "daa32b3a486f49ee749ad5c98314152b3b893a6a0902fed2fd9a94df5e7b6800",
+      "prefix32-model-input.npz": "d7a6c76b569c18898530363575cca52e20304a8391f543662925049a7f57c9e5",
+      "prefix32-physics.npz": "350796552eb9cc58c1752f00d5c5f62772712892ebc0124da4b6f771ccda1d22",
+      "prefix32-private-state.json": "d24c62a3990567a0924cf1d58d9bc9bbefef044b7927b7c454355bcc06e09e5e",
+      "provenance.json": "d48ab3e1e3021ae4a9d2f7f59273fc87ffc089f64f85c47b641275bd0900d957",
+      "robot0_agentview_left-stationary.npz": "2742a91e14d0421d20f6ec59d412a5697c5f761d23dd8be9071c535cf3fc59d5",
+      "robot0_agentview_right-stationary.npz": "cdf195d40e04033d094e5cc3ab2d7a3b6ec7a37c6f35847c1d6e4a05d4f982b9",
+      "robot0_eye_in_hand-stationary.npz": "8b1bb205ea0d2c42c3b4b9f0a017ba94e0c675bc2c33fd4ef4e5278373c244d8"
+    },
+    "pilot-audit-196-r1-20261105-01": {
+      "initial-model-input.npz": "41ff363ce81a2f7722cb5437d39c4a7ba24577e889fa520cf2c4f1a73d68b330",
+      "initial-physics.npz": "f6604a8f0f07eab5d7654ed9e5f7d5790a23b02875a7703036576b1dd3b058aa",
+      "initial-private-state.json": "e13fbec9c9c37f029d8ab91606e175bd818b232b58e33325bbde1903277bba24",
+      "kitchen.json": "45d46e4012d015fb4f9c8cde3f70a66d15d24a262cbcfe4f13826dfb75c28940",
+      "legal-model-input/manifest.json": "06548a32fe7e5ca7b1afda2b7dc8ebdedfafe0f66c9b0667e079d7d7e7a4dce0",
+      "legal-model-input/observation.npz": "41ff363ce81a2f7722cb5437d39c4a7ba24577e889fa520cf2c4f1a73d68b330",
+      "prefix.npy": "daa32b3a486f49ee749ad5c98314152b3b893a6a0902fed2fd9a94df5e7b6800",
+      "prefix32-model-input.npz": "d7a6c76b569c18898530363575cca52e20304a8391f543662925049a7f57c9e5",
+      "prefix32-physics.npz": "350796552eb9cc58c1752f00d5c5f62772712892ebc0124da4b6f771ccda1d22",
+      "prefix32-private-state.json": "d24c62a3990567a0924cf1d58d9bc9bbefef044b7927b7c454355bcc06e09e5e",
+      "provenance.json": "d48ab3e1e3021ae4a9d2f7f59273fc87ffc089f64f85c47b641275bd0900d957",
+      "robot0_agentview_left-stationary.npz": "41e44341b1204b575bc1e205f81ac54460782514bc424918e40f223221568cc5",
+      "robot0_agentview_right-stationary.npz": "cdf195d40e04033d094e5cc3ab2d7a3b6ec7a37c6f35847c1d6e4a05d4f982b9",
+      "robot0_eye_in_hand-stationary.npz": "8b1bb205ea0d2c42c3b4b9f0a017ba94e0c675bc2c33fd4ef4e5278373c244d8"
+    },
+    "pilot-audit-197-r0-20261105-01": {
+      "initial-model-input.npz": "90caf796bf236b2b05ee36d4531e81682707891ca4e49d7c92ad5e3ac13c1ab6",
+      "initial-physics.npz": "3f9872f5e14505403f6d5f351fa8904789915f8b6aa403743c3b0c5d9a07f0ac",
+      "initial-private-state.json": "2bc063c82df1fca1e01960fd935c7e5f373b5515db3b462cfd1ed933cd480df1",
+      "kitchen.json": "e1b1041eb2d82feb0e904b8fd3e6ad7523b96afca528cecf36698b516b12155e",
+      "legal-model-input/manifest.json": "3eaad9631aecbac762c89a47e88ab6ee68043feba6055c2786fa8576dbc71866",
+      "legal-model-input/observation.npz": "90caf796bf236b2b05ee36d4531e81682707891ca4e49d7c92ad5e3ac13c1ab6",
+      "prefix.npy": "daa32b3a486f49ee749ad5c98314152b3b893a6a0902fed2fd9a94df5e7b6800",
+      "prefix32-model-input.npz": "f162ef4d8133a528884446a4f217f2b35056eab1ce6c484428bddcf586184063",
+      "prefix32-physics.npz": "9fb0f8b2f7eae8ae51e17ee97f25c5b5de13eae8f927a05338af73ec9f37af04",
+      "prefix32-private-state.json": "a8547023a33ec300c136ecd0d32ec4757c85b05b4c83dfe635944e342a1e2e38",
+      "provenance.json": "d48ab3e1e3021ae4a9d2f7f59273fc87ffc089f64f85c47b641275bd0900d957",
+      "robot0_agentview_left-stationary.npz": "c1d03174a9898c0e8da1c15055297947c3d2e25097795c8596d3272360794470",
+      "robot0_agentview_right-stationary.npz": "0d8ac4816ebb376c259ff7d7617b840f47089cb87d2c9ab94194bfa20d1c4d38",
+      "robot0_eye_in_hand-stationary.npz": "111c5f29b2d1b3fb5ddfe40ec410faeebf2ffa807d33351f10b30b0911041b41"
+    },
+    "pilot-audit-197-r1-20261105-01": {
+      "initial-model-input.npz": "90caf796bf236b2b05ee36d4531e81682707891ca4e49d7c92ad5e3ac13c1ab6",
+      "initial-physics.npz": "3f9872f5e14505403f6d5f351fa8904789915f8b6aa403743c3b0c5d9a07f0ac",
+      "initial-private-state.json": "2bc063c82df1fca1e01960fd935c7e5f373b5515db3b462cfd1ed933cd480df1",
+      "kitchen.json": "0fbfdb3062441a994e17f459e5e7147dbdc64c51f5b65943833d45ba5cac1066",
+      "legal-model-input/manifest.json": "3eaad9631aecbac762c89a47e88ab6ee68043feba6055c2786fa8576dbc71866",
+      "legal-model-input/observation.npz": "90caf796bf236b2b05ee36d4531e81682707891ca4e49d7c92ad5e3ac13c1ab6",
+      "prefix.npy": "daa32b3a486f49ee749ad5c98314152b3b893a6a0902fed2fd9a94df5e7b6800",
+      "prefix32-model-input.npz": "f162ef4d8133a528884446a4f217f2b35056eab1ce6c484428bddcf586184063",
+      "prefix32-physics.npz": "9fb0f8b2f7eae8ae51e17ee97f25c5b5de13eae8f927a05338af73ec9f37af04",
+      "prefix32-private-state.json": "a8547023a33ec300c136ecd0d32ec4757c85b05b4c83dfe635944e342a1e2e38",
+      "provenance.json": "d48ab3e1e3021ae4a9d2f7f59273fc87ffc089f64f85c47b641275bd0900d957",
+      "robot0_agentview_left-stationary.npz": "c1d03174a9898c0e8da1c15055297947c3d2e25097795c8596d3272360794470",
+      "robot0_agentview_right-stationary.npz": "0d8ac4816ebb376c259ff7d7617b840f47089cb87d2c9ab94194bfa20d1c4d38",
+      "robot0_eye_in_hand-stationary.npz": "111c5f29b2d1b3fb5ddfe40ec410faeebf2ffa807d33351f10b30b0911041b41"
+    }
+  },
+  "historical_bundle_metadata_fault": {
+    "executed_seeds_correct_in_job_commands_and_kitchen_json": true,
+    "observation_provenance_seed_hardcoded_as": 195,
+    "affected_audit_environment_seeds": [
+      196,
+      197
+    ],
+    "origin197_correction": "metadata-repair.json",
+    "raw_audit_files_unchanged": true,
+    "raw_repeatability_decisions_unchanged": true
+  }
+}

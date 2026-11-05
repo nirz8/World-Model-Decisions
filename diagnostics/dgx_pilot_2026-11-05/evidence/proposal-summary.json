@@ -1,0 +1,28 @@
+{
+  "scope": "Descriptive proposal diversity and native-value control; no fitted utility",
+  "candidates": [
+    {
+      "seed": 195,
+      "value": 0.21901774406433105,
+      "payload_sha256": "b688baf841c1a1ee54010bef7c3518ab3fe1a1eaa1e27400ea65cf030ec99ce0",
+      "input_digest": "f9b32133e69dab264536b2202c7d086ce02c33888ff90e873c0de844985f3e2e"
+    },
+    {
+      "seed": 196,
+      "value": 0.21761950850486755,
+      "payload_sha256": "f6c7ec7f6167759177d3b25a79052233bb80d71c9998d87e592d3e25adb8dde4",
+      "input_digest": "f9b32133e69dab264536b2202c7d086ce02c33888ff90e873c0de844985f3e2e"
+    }
+  ],
+  "actions_distinct": true,
+  "per_coordinate_action_max_abs": [
+    0.08030354976654053,
+    0.02106010913848877,
+    0.05824089050292969,
+    0.009506165981292725,
+    0.010808648264449161,
+    0.011192899361162745,
+    0.9512097835540771
+  ],
+  "native_value_selected_seed": 195
+}
