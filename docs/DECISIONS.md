@@ -1,5 +1,9 @@
 # Project decisions
 
+## 5 November: run a bounded DGX research-qualification pilot
+
+The user explicitly authorizes the proposed small pilot. Freeze [its protocol](DGX_RESEARCH_PILOT_2026-11-05.md) before execution: three declared starts, fresh-process integrity audit,500-action/16-step closed-loop reference-policy tests, and at most two candidates/two repeats at one eligible start with fixed continuation. Native parity stays open; sealing is optional. The strongest objection and validity/query/time caps are in the protocol. Missing telemetry/invalid reconstruction never becomes a task failure. Initial DGX and5090 connections both time out before SSH authentication; prepare locally while access is restored, without host network changes or an unbounded watcher.
+
 ## 4 November: continue DGX deployment qualification independently of native parity
 
 The user asks whether DGX integration can continue while the5090 comparison waits. Yes: the idle-window dependency gates native-baseline validation, not all engineering. Convert the already-built sealed reference image to SIF and compare its CPU imports and bounded BF16 bank against the existing mounted-environment DGX bank, using the same frozen input and195/195/196 seeds. Preserve GPU0's exclusion, failed attempts and strict rendering failures. Do not duplicate the5090 watcher.

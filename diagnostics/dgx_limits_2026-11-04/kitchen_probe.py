@@ -5,7 +5,7 @@ import mujoco
 import numpy as np
 from wmd.adapters.robocasa import RoboCasaSimulator
 
-parser=argparse.ArgumentParser();parser.add_argument('--force-gc',action='store_true');parser.add_argument('--skip-stationary',action='store_true');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--force-gc',action='store_true');parser.add_argument('--skip-stationary',action='store_true');parser.add_argument('--seed',type=int,default=195);args=parser.parse_args()
 OUT=Path('/outputs');CAMERAS=['robot0_agentview_left','robot0_agentview_right','robot0_eye_in_hand']
 LEGAL=[c+'_image' for c in CAMERAS]+['robot0_gripper_qpos','robot0_eef_pos','robot0_eef_quat']
 def pack(x):
@@ -45,9 +45,9 @@ def snapshot(sim,label):
  (OUT/(label+'-private-state.json')).write_text(json.dumps(report,indent=2)+'\n')
  return report
 
-started=time.monotonic();sim=RoboCasaSimulator();summary={'task':'TurnOffMicrowave','layout':1,'style':1,'seed':195,'scope':'engineering fixture; no policy, no selection-opportunity claim'}
+started=time.monotonic();sim=RoboCasaSimulator();summary={'task':'TurnOffMicrowave','layout':1,'style':1,'seed':args.seed,'scope':'engineering fixture; no policy, no selection-opportunity claim'}
 try:
- sim.reset(195);summary['reset_seconds']=time.monotonic()-started
+ sim.reset(args.seed);summary['reset_seconds']=time.monotonic()-started
  e=sim.env;summary.update(action_dim=e.action_dim,model_nq=e.sim.model.nq,model_nv=e.sim.model.nv,
   control_freq=e.control_freq,robot_class=type(e.robots[0]).__name__,composite_controller=type(e.robots[0].composite_controller).__name__,instruction=e.get_ep_meta()['lang'])
  snapshot(sim,'initial')
