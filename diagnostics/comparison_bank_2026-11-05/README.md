@@ -1,0 +1,23 @@
+# DGX comparison bank — 5 November 2026
+
+Protocol and interpretation: [next milestone](../../docs/NEXT_COMPARISON_MILESTONE.md), [frozen configuration](../../configs/comparison-bank-2026-11-05.json). This directory contains the worker; generated arrays/episodes stay ignored on DGX RAID. The old pilot and strict-image/native-equivalence failures remain unchanged.
+
+Prepared: bounded block coordinator, initial-state admission with separately declared tiny RGB allowance, full state capture at32, crossed continuation seeds and separate technical duplicates, fixed selection controls, paired analysis, and an offline outcome-blinded visual review pack with a validated response importer. CPU tests verify unknowns, state/RGB separation, held-out-repeat choice, tie behavior and review identity. Preparation is not execution or a completed research milestone. Inspect CURRENT_STATE.md and actual job records for live status.
+
+Run one block from the clean synchronized DGX checkout:
+
+```bash
+python3 -B scripts/run_job.py --job-id comparison-b0-20261105-01 --timeout-seconds 10800 --detach -- python3 -B scripts/run_comparison_bank.py --block 0 --run-id b0-01
+```
+
+Do not repeat an existing ID or automatically allocate all blocks. The coordinator itself also enforces an elapsed-time cap; each worker independently checks idle/excluded GPUs and has a smaller query/time limit. Simulator state and outcomes are outside model mounts. Both the model deployment and old strict qualification flags remain explicit.
+
+After a block finishes, mirror only its small legal observation/candidate files and JSON result for local CPU analysis. Optional private boundary physics JSON is an analyst-only mirror. Build a visual review pack without giving the reviewer its private mapping:
+
+```bash
+python3 -B scripts/build_comparison_review.py --run outputs/comparison_bank_2026-11-05/b0-01 --output outputs/comparison-review-b0
+python3 -B scripts/analyze_comparison_bank.py --runs outputs/comparison_bank_2026-11-05/b0-01 --output outputs/comparison-b0-analysis.json
+python3 -B scripts/analyze_comparison_bank.py --runs outputs/comparison_bank_2026-11-05/b0-01 --review outputs/comparison-review-b0/private-key.json /path/to/future-judgments.json --output outputs/comparison-b0-reviewed.json
+```
+
+The review HTML contains instruction/current/future pictures, shuffled identifiers and the same rubric only. It excludes native values, candidate identities, continuation/outcome records and private state. Actual native images are flipped upright once; predicted images retain their decoded upright convention. No camera settings, task images, horizons or score thresholds are altered based on outcomes. A judge can still recognize synthetic appearance; interpret any predicted/actual gap accordingly. Abstention is missing judgment, not task failure. Review completion and score coverage are separate fields.

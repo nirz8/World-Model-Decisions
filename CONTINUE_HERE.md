@@ -1,5 +1,7 @@
 # Continue this investigation
 
+Latest priority: [NEXT_COMPARISON_MILESTONE.md](docs/NEXT_COMPARISON_MILESTONE.md) and configs/comparison-bank-2026-11-05.json. The user accepts software equivalence as a working assumption and explicitly defers the occupied5090. The new bounded exploratory protocol supersedes the old blanket strict-image gate for this allocation only; preserve all old failures. Inspect outputs/comparison_bank_2026-11-05 and outputs/jobs before launching anything. Block0 is the initial two-origin allocation; do not duplicate IDs or automatically launch all four blocks. Existing pilot results below remain unchanged. Review tooling and response scores are required before calling M1 complete; learned scorer/direct-predictor work has its own later label-budget protocol.
+
 Read AGENTS.md, README.md, CURRENT_STATE.md, [pilot report](diagnostics/dgx_pilot_2026-11-05/README.md), [frozen pilot protocol](docs/DGX_RESEARCH_PILOT_2026-11-05.md), [minimum5090 plan](docs/MINIMUM_5090_PLAN.md), docs/DECISIONS.md and the experiment program.
 
 ## Latest completed work

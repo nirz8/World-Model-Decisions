@@ -1,5 +1,7 @@
 # Modular experiment architecture
 
+Latest5 November allocation: [the comparison-bank milestone](NEXT_COMPARISON_MILESTONE.md) proceeds under a declared software-equivalence assumption while native5090 validation waits. `run_comparison_bank.py` adds bounded two-origin blocks, separate technical repeats, prospective development admission for tiny initial RGB variation, and private full-state capture at32. Offline outcome-blinded review exports and paired analysis keep outcomes outside judge/model inputs. Strict qualification flags remain false; this new exploratory allocation does not rewrite earlier evidence.
+
 Decision, 3 November 2026: use independently built batch workers and versioned artifacts. Keep robotics and model dependencies outside the CPU experiment core. Run workers serially initially; do not add a message broker, web API, ROS, or a distributed scheduler before the experiment needs one. Containers are the execution boundary (Docker builds, plus qualified SIF conversion on DGX), Python protocols are the implementation boundary, and recorded semantics are the scientific compatibility boundary.
 
 ```mermaid

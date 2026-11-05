@@ -23,6 +23,8 @@ Do not build a simulator or world model from scratch. Do not migrate PandaSim ru
 
 ## Integration and qualification
 
+Next: [comparison-bank milestone](docs/NEXT_COMPARISON_MILESTONE.md), authorized5 November, proceeds on DGX under explicit software-equivalence assumptions while5090 validation waits. Eight new starts, three plans and three continuation seeds, plus separate technical repeats, are frozen across four bounded blocks; begin with block0. This introduces a prospective development allowance for tiny initial image variation and measures sensitivity, without changing the earlier failed strict checks. Collection/review execution status belongs in CURRENT_STATE.md.
+
 Latest: [5 November DGX pilot](diagnostics/dgx_pilot_2026-11-05/README.md) executes full closed-loop tasks (two successes in three fixed cases) and four candidate replays without5090. Both candidates succeed twice; strict endpoint image repeatability still fails, so main research collection remains unqualified.
 
 Earlier: [DGX-first execution evidence](diagnostics/dgx_limits_2026-11-04/README.md) establishes full BF16 reference inference, repeatability and actual action replay on V100. [Minimum 5090 allocation](docs/MINIMUM_5090_PLAN.md) now centers on native-baseline validation; routine model calls need not automatically move there. GPU0 is excluded after an unresolved FP32-error/telemetry incident; GPU1 runs the successful BF16 profile. Research collection remains unqualified.

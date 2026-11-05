@@ -1,5 +1,7 @@
 # Instructions for World Model Decisions
 
+**Latest user instruction, 5 November 2026: next research milestone on DGX.** Plan and work toward more comparison cases and judgments using predicted/actual futures. The user accepts intended software equivalence as a working assumption for this exploratory stage and defers5090 because another user's work has priority. Do not wait for native parity or exact camera equality to do the bounded comparison work. Preserve those unqualified properties and measure image/model/selection sensitivity. Follow [next comparison milestone](docs/NEXT_COMPARISON_MILESTONE.md); start with its first two-origin block and inspect before further allocation. This supersedes earlier strict-image/native-parity prerequisites to exploratory collection, not shared-machine restrictions or authorization boundaries on training/actuation.
+
 **Latest user instruction, 4 November 2026: active DGX-first pipeline goal.** The 5090 will be available only partially and occasionally. Implement and test DGX limits, including a bounded Cosmos compatibility/port attempt, and establish the minimum necessary 5090 stage and why. This supersedes earlier “no port allocated”, “no autonomous goal”, and “keep 5090 as the default” statements below. Follow [DGX pipeline goal](docs/DGX_PIPELINE_GOAL.md). Use idle GPUs and bounded jobs; preserve shared-machine restrictions and all failed evidence. Model execution/engineering is now in scope; policy training and physical actuation remain outside it.
 
 

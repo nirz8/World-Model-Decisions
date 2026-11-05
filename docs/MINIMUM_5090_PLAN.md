@@ -1,5 +1,7 @@
 # Minimum 5090 use — measured status, 4 November2026
 
+Latest5 November instruction:5090 validation waits for higher-priority work. The user accepts intended implementation equivalence as a working assumption for [the bounded comparison milestone](NEXT_COMPARISON_MILESTONE.md). Proceed on the named DGX reference variant; no5090 watcher is restarted and no native-equivalence result is inferred. Earlier conditional qualification statements below remain historical evidence, not a prerequisite to this new exploratory allocation.
+
 **The5 November pilot executes full policy episodes and four candidate branches on DGX without5090; routine DGX allocation now has measured task behavior. Current evidence supports a DGX-only routine pipeline as a candidate allocation. It does not yet prove the reference implementation preserves the official baseline.** The smallest remaining5090 job is therefore a comparison/validation job, not necessarily routine proposal generation. No unconditional zero-5090 claim yet.
 
 | Stage | Executed on DGX | Remaining limit / reason for 5090 |
