@@ -1,0 +1,167 @@
+{
+  "scope": "live startup evidence only, not completed block or research result",
+  "checked_at_utc": "2026-11-05T15:11:51.559928+00:00",
+  "coordinator_job": {
+    "schema_version": "wmd.job.v1",
+    "job_id": "comparison-b0-20261105-01",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/run_comparison_bank.py",
+      "--block",
+      "0",
+      "--run-id",
+      "b0-01"
+    ],
+    "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+    "timeout_seconds": 10800.0,
+    "created_at": "2026-11-05T15:07:22.779095+00:00",
+    "git_commit": "00f2efdbb9baa97b810d50a965d97fb7659171ad",
+    "git_status": "",
+    "scope": "host foreground process group; Docker daemon cleanup not qualified"
+  },
+  "coordinator_has_terminal_result": false,
+  "run": {
+    "block": 0,
+    "native_equivalence_assumed_for_exploration_not_measured": true,
+    "origins": [
+      198,
+      199
+    ],
+    "protocol": {
+      "action_chunk": 32,
+      "bootstrap_seed": 5105,
+      "candidate_seeds": [
+        195,
+        196,
+        197
+      ],
+      "continuation_prefix": 16,
+      "continuation_seeds": [
+        195,
+        196,
+        197
+      ],
+      "coordinator_timeout_seconds": 10800,
+      "development_seeds": [
+        198,
+        199,
+        200,
+        201
+      ],
+      "development_start_rgb_max_abs": 1,
+      "development_start_rgb_max_changed_channels": 300,
+      "environment_seeds": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "held_out_seeds": [
+        202,
+        203,
+        204,
+        205
+      ],
+      "layout": 1,
+      "max_episode_actions": 500,
+      "model_phase_timeout_seconds": 1500,
+      "model_profile": "torch-reference",
+      "model_queries_per_phase": 100,
+      "native_equivalence_qualified": false,
+      "origins_per_block": 2,
+      "physics_max_abs_tolerance": 1e-10,
+      "precision": "bfloat16",
+      "review_shuffle_seed": 4105,
+      "schema_version": "wmd.comparison-bank.v1",
+      "scope": "bounded exploratory paired-future bank for this explicit DGX reference variant; no policy/scorer training, native-equivalence, task-generalization or confirmatory efficacy claim",
+      "simulator_timeout_seconds": 700,
+      "strict_rgb_equality_qualified": false,
+      "style": 1,
+      "task": "TurnOffMicrowave",
+      "technical_duplicate_origins": [
+        198,
+        199
+      ],
+      "technical_duplicate_seed": 195
+    },
+    "protocol_sha256": "01585ec4e322b979652cb06b296f1ef180e70d9f38a7a91996d658fbabee3b2b",
+    "source_commit": "00f2efdbb9baa97b810d50a965d97fb7659171ad",
+    "source_status": ""
+  },
+  "first_start_admission": {
+    "development_admitted": true,
+    "nonimage_private_exact": true,
+    "physics_max_abs": 0.0,
+    "strict_legal_equality": true,
+    "image_comparison": {
+      "changed_channels": 0,
+      "max_abs": 0,
+      "per_camera": {
+        "robot0_agentview_left_image": {
+          "changed_channels": 0,
+          "max_abs": 0
+        },
+        "robot0_agentview_right_image": {
+          "changed_channels": 0,
+          "max_abs": 0
+        },
+        "robot0_eye_in_hand_image": {
+          "changed_channels": 0,
+          "max_abs": 0
+        }
+      },
+      "proprio_exact": true,
+      "views_distinct": true
+    }
+  },
+  "first_boundary32_full_state_captured": true,
+  "model_exchange_mounts": [
+    "/raid/users_data/nsassy/World-Model-Decisions/outputs/comparison_bank_2026-11-05/b0-01/observations:/pilot/observations:ro",
+    "/raid/users_data/nsassy/World-Model-Decisions/outputs/comparison_bank_2026-11-05/b0-01/candidates:/pilot/candidates:rw",
+    "/raid/users_data/nsassy/World-Model-Decisions/outputs/comparison_bank_2026-11-05/b0-01/e198-r0/model-control:/pilot/control:ro",
+    "/raid/users_data/nsassy/World-Model-Decisions/outputs/comparison_bank_2026-11-05/b0-01/e198-r0/model-replies:/pilot/replies:rw"
+  ],
+  "latest_events": [
+    {
+      "session": "e198-c195-r0",
+      "actions": 144,
+      "success": false
+    },
+    {
+      "session": "e198-c195-r0",
+      "actions": 160,
+      "success": false
+    },
+    {
+      "session": "e198-c195-r0",
+      "actions": 176,
+      "success": false
+    },
+    {
+      "session": "e198-c195-r0",
+      "actions": 192,
+      "success": false
+    },
+    {
+      "session": "e198-c195-r0",
+      "actions": 208,
+      "success": false
+    }
+  ],
+  "gpu_snapshot_during_owned_run": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 1 MiB, 100 %\n1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 1210 MiB, 0 %\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 9944 MiB, 100 %\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 1 MiB, 0 %\n4, GPU-963aa64d-2ccc-9e78-2c86-d2cd42466654, 1 MiB, 0 %\n5, GPU-603950d2-e2fe-f148-9d18-55374dba8c72, 1 MiB, 0 %\n6, GPU-97784c86-b087-20ec-f118-27df4403ec1e, 1 MiB, 0 %\n7, GPU-7f488246-abf8-f541-cf72-77319ccfe8a4, 1 MiB, 0 %\n",
+  "no_5090_job_allocated": true,
+  "local_cpu_tests": {
+    "run": 32,
+    "passed": 32
+  },
+  "dgx_host_cpu_tests": {
+    "run": 32,
+    "passed": 30,
+    "skipped_numpy_dependency": 2
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "scope": "synthetic software QA only; no robot/model execution",
+  "review_items": 12,
+  "input_and_response_identity_passed": true,
+  "outcome_analysis_passed": true,
+  "heldout_missing_cases_preserved": true
+}

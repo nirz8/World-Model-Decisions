@@ -1,0 +1,18 @@
+{
+  "scope": "first completed episode only; block and comparison milestone still running",
+  "origin": 198,
+  "candidate_seed": 195,
+  "continuation_seed": 195,
+  "observed_success": true,
+  "executed_actions": 372,
+  "full32_pairing_and_commands_exact": true,
+  "all_appended_mobile_commands_exact": true,
+  "all_actual_actions_finite": true,
+  "indices_valid": true,
+  "maximum_time_arithmetic_error_seconds": 2.0090595853616833e-12,
+  "stopped_at_first_success": true,
+  "trace_sha256": "54666011919194d95e4fb0d774cca35d13a62e3067730126ddeee8acb92ed612",
+  "frozen_candidate_sha256": "404c6cc8fdaed60c1c9ca4eb9bd31fe2068e107c58c2fc9b8d2fa653ba31c907",
+  "conditioning_observation_sha256": "94bd1eeb12c1c610b79b29666a0f7ec688fc2db7ec41e2292e2ac614be006b0c",
+  "distinct_and_upright_views_visually_checked": true
+}
