@@ -13,16 +13,16 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from wmd.assets import sha256_file
 from wmd.pilot_exchange import label, publish, receive
-from wmd.pilot_rules import held_out_repeat, next_prefix, valid_start
+from wmd.pilot_rules import held_out_repeat, next_prefix, valid_start, require_observation_origin
 
 AUDITS = ROOT / 'outputs/dgx_limits_2026-11-04'
 
 
 class Worker:
-    def __init__(self, pilot, phase, role, session=None, seed=None):
+    def __init__(self, pilot, phase, role, session=None, seed=None, attempt=1):
         self.pilot, self.phase, self.role, self.session = pilot, phase, role, session
         suffix = 'model' if role == 'model' else session
-        self.job = f'pilot-{phase}-{suffix}-20261105-01'
+        self.job = f'pilot-{phase}-{suffix}-20261105-{attempt:02d}'
         base = pilot / phase
         self.control = base / 'model-control' if role == 'model' else base / 'sim-control' / session
         self.replies = base / 'model-replies' if role == 'model' else base / 'sim-replies' / session
@@ -84,6 +84,8 @@ def main():
     signal.signal(signal.SIGTERM, interrupted)
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--run', type=Path, required=True)
+    p.add_argument('--attempt', type=int, choices=[1, 2], default=1)
+    p.add_argument('--only-branches-from', type=Path)
     args = p.parse_args()
     assert ROOT == Path('/raid/users_data/nsassy/World-Model-Decisions') and os.getuid() == 1005
     run = args.run.resolve(strict=True)
@@ -93,6 +95,17 @@ def main():
     assert protocol['max_episode_actions'] == 500 and protocol['candidate_repeats'] == 2
     audit = json.loads((run / 'audit.json').read_text())
     references = json.loads((run / 'audit-reference.json').read_text())
+    previous = previous_path = None
+    if args.only_branches_from:
+        assert args.attempt == 2
+        previous_path = args.only_branches_from.resolve(strict=True)
+        assert previous_path.is_relative_to(ROOT / 'outputs/dgx_pilot_2026-11-05') and previous_path != run
+        previous = json.loads((previous_path / 'result.json').read_text())
+        previous_start = json.loads((previous_path / 'run.json').read_text())
+        assert previous['candidate_origin'] == audit['candidate_origin'] == previous_start['candidate_origin_before_competence_outcomes']
+        assert previous_start['protocol_sha256'] == sha256_file(ROOT / 'configs/dgx-pilot-2026-11-05.json')
+        assert [r['environment_seed'] for r in previous['competence']] == [195, 196, 197]
+        assert all(r['completed'] and type(r['success']) is bool for r in previous['competence'])
     for job, files in audit['source_files'].items():
         label(job)
         for name, digest in files.items():
@@ -104,11 +117,16 @@ def main():
     publish(run / 'run.json', {'protocol_sha256': sha256_file(ROOT / 'configs/dgx-pilot-2026-11-05.json'),
                                'source_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
                                'candidate_origin_before_competence_outcomes': audit['candidate_origin'],
-                               'native_equivalence_qualified': False})
+                               'native_equivalence_qualified': False,
+                               'resumes_completed_competence_from': str(previous_path) if previous_path else None,
+                               'previous_result_sha256': sha256_file(previous_path / 'result.json') if previous_path else None})
     report = {'status': 'running', 'competence': [], 'branches': [], 'candidate_origin': audit['candidate_origin'],
               'model_calls': {}, 'native_equivalence_qualified': False, 'main_E1_ready': False}
     model = sim = None
     generation_index = 0
+
+    def worker(phase, role, session=None, seed=None):
+        return Worker(run, phase, role, session, seed, args.attempt)
 
     def generate(phase, obs, seed):
         nonlocal generation_index
@@ -141,43 +159,66 @@ def main():
         return obs
 
     try:
-        model = Worker(run, 'competence', 'model')
-        report['competence_model_ready'] = model.ready()
-        for seed in (195, 196, 197):
-            session = f'seed{seed}'
-            sim = Worker(run, 'competence', 'simulator', session, seed)
-            obs = sim.ready()
-            row = {'environment_seed': seed, 'sim_job': sim.job, 'initial_check': current_start(seed), 'success': None}
-            report['competence'].append(row)
-            if obs['initial_success']:
-                raise RuntimeError('Task already successful before any policy action')
-            obs = continue_episode('competence', obs)
-            sim.close()
-            episode = json.loads((AUDITS / sim.job / 'episode.json').read_text())
-            row.update(success=episode['success'], completed=episode['completed'], actions=episode['actions_executed'])
-            sim = None
-            publish(run / f'competence-{seed}.json', row)
-        model.close()
-        model = None
+        if previous:
+            report['competence'] = previous['competence']
+            report['competence_model_ready'] = previous['competence_model_ready']
+            report['model_calls']['competence'] = previous['model_calls']['competence']
+            report['resumed_competence_from'] = str(previous_path)
+        else:
+            model = worker('competence', 'model')
+            report['competence_model_ready'] = model.ready()
+            for seed in (195, 196, 197):
+                session = f'seed{seed}'
+                sim = worker('competence', 'simulator', session, seed)
+                obs = sim.ready()
+                require_observation_origin(obs['observation_manifest'], seed)
+                row = {'environment_seed': seed, 'sim_job': sim.job, 'initial_check': current_start(seed), 'success': None}
+                report['competence'].append(row)
+                if obs['initial_success']:
+                    raise RuntimeError('Task already successful before any policy action')
+                obs = continue_episode('competence', obs)
+                sim.close()
+                episode = json.loads((AUDITS / sim.job / 'episode.json').read_text())
+                row.update(success=episode['success'], completed=episode['completed'], actions=episode['actions_executed'])
+                sim = None
+                publish(run / f'competence-{seed}.json', row)
+            model.close()
+            model = None
         origin = audit['candidate_origin']
         if origin is None:
             report['branch_status'] = 'skipped: no audit-eligible start'
         elif not any(row.get('success') is True for row in report['competence']):
             report['branch_status'] = 'skipped: no demonstrated competence on the frozen panel'
         else:
-            model = Worker(run, 'branches', 'model')
+            model = worker('branches', 'model')
             report['branches_model_ready'] = model.ready()
             ref = references[str(origin)]
             initial_name = 'frozen-origin'
-            shutil.copytree(AUDITS / ref['observation_directory'], run / 'observations' / initial_name)
+            source = run / 'origin-corrected' if previous else AUDITS / ref['observation_directory']
+            shutil.copytree(source, run / 'observations' / initial_name)
             manifest = json.loads((run / 'observations' / initial_name / 'manifest.json').read_text())
+            require_observation_origin(manifest, origin)
             initial = {'observation': initial_name, 'observation_manifest': manifest}
             proposals = {seed: generate('branches', initial, seed) for seed in (195, 196)}
+            if previous:
+                old = previous['model_calls']['branches']
+                assert len(old) == 2
+                controls = []
+                for seed, row in zip((195, 196), old):
+                    old_manifest = json.loads((previous_path / 'candidates' / row['candidate'] / 'manifest.json').read_text())
+                    new_manifest = proposals[seed]['manifest']
+                    exact = old_manifest['sha256'] == new_manifest['sha256'] and old_manifest['value'] == new_manifest['value']
+                    controls.append({'seed': seed, 'candidate_payload_and_value_exact': exact,
+                                     'old_digest': old_manifest['input_digest'], 'corrected_digest': new_manifest['input_digest']})
+                    assert exact, 'Metadata-only repair changed predictions; stop before candidate execution'
+                report['metadata_repair_prediction_controls'] = controls
+                publish(run / 'prediction-repair-control.json', controls)
             for repeat in (0, 1):
                 for seed in (195, 196):
                     session = f'cand{seed}-r{repeat}'
-                    sim = Worker(run, 'branches', 'simulator', session, origin)
+                    sim = worker('branches', 'simulator', session, origin)
                     obs = sim.ready()
+                    require_observation_origin(obs['observation_manifest'], origin)
                     check = current_start(origin)
                     row = {'candidate_seed': seed, 'repeat': repeat, 'sim_job': sim.job,
                            'initial_check': check, 'valid_start': check['valid'], 'success': None}

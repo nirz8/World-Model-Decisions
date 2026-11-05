@@ -54,7 +54,7 @@ try:
  from wmd.observation_bundle import write_bundle,KEYS
  observation=sim.observe()
  summary['legal_bundle']=write_bundle(OUT/'legal-model-input',{k:observation[k] for k in KEYS},summary['instruction'],
-  {'task':summary['task'],'layout':1,'style':1,'seed':195,'boundary':'initial','settling_steps':10})
+  {'task':summary['task'],'layout':1,'style':1,'seed':args.seed,'boundary':'initial','settling_steps':10})
  # Characterize native shadows without changing environment/camera processing.
  stationary={};render_started=time.monotonic()
  for camera in ([] if args.skip_stationary else CAMERAS):

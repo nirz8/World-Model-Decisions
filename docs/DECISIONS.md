@@ -1,5 +1,9 @@
 # Project decisions
 
+## 5 November: preserve competence; repair the candidate-input metadata only
+
+Attempt01 completed reference-policy episodes with outcomes195: success381 actions,196: no success500,197: success296. Candidate replay stopped before action execution because the audit exporter mislabeled every legal bundle's provenance seed as195. Both raw NPZ hashes and the full declared starting state match197. Preserve all files; derive a new manifest, reuse completed competence, and resume only the frozen candidate panel under fresh02 IDs/1800s. The strongest objection is silently changing scientific inputs after outcomes; the control requires identical input payload bytes and exact regenerated prediction payload/value equality, with the same originally frozen origin197 and no changed acceptance criteria. This is the one allowed diagnosed infrastructure repair.
+
 ## 5 November: run a bounded DGX research-qualification pilot
 
 The user explicitly authorizes the proposed small pilot. Freeze [its protocol](DGX_RESEARCH_PILOT_2026-11-05.md) before execution: three declared starts, fresh-process integrity audit,500-action/16-step closed-loop reference-policy tests, and at most two candidates/two repeats at one eligible start with fixed continuation. Native parity stays open; sealing is optional. The strongest objection and validity/query/time caps are in the protocol. Missing telemetry/invalid reconstruction never becomes a task failure. Initial DGX and5090 connections both time out before SSH authentication; prepare locally while access is restored, without host network changes or an unbounded watcher.

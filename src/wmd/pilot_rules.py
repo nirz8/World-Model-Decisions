@@ -2,6 +2,13 @@
 import math
 
 
+def require_observation_origin(manifest, seed):
+    expected = {'task': 'TurnOffMicrowave', 'layout': 1, 'style': 1, 'seed': seed,
+                'boundary': 'initial', 'settling_steps': 10}
+    if manifest['provenance'] != expected:
+        raise ValueError('Initial observation metadata differs from the executed environment seed')
+
+
 def without_images(obj):
     if isinstance(obj, dict):
         return {k: without_images(v) for k, v in obj.items() if 'image' not in k}

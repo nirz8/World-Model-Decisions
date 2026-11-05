@@ -4,10 +4,19 @@ import tempfile
 import unittest
 
 from wmd.pilot_exchange import label, publish, receive
-from wmd.pilot_rules import held_out_repeat, next_prefix, valid_start
+from wmd.pilot_rules import held_out_repeat, next_prefix, valid_start, require_observation_origin
 
 
 class PilotContracts(unittest.TestCase):
+    def test_image_identity_does_not_excuse_a_mislabeled_environment_seed(self):
+        manifest = {'provenance': {'task': 'TurnOffMicrowave', 'layout': 1, 'style': 1,
+                                  'seed': 195, 'boundary': 'initial', 'settling_steps': 10}}
+        require_observation_origin(manifest, 195)
+        with self.assertRaises(ValueError):
+            require_observation_origin(manifest, 197)
+        manifest['provenance']['seed'] = 197
+        require_observation_origin(manifest, 197)
+
     def test_atomic_publication_never_replaces_a_completed_message(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'reply.json'
