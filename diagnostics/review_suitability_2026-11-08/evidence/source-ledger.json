@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-08",
+  "illustration_sources": [
+    {
+      "bundle": "outputs/review_suitability_2026-11-08/task-sequence/observations/e198-c195-r0-obs0000",
+      "files": {
+        "manifest.json": "715e7273aba82302d9a378ffa31320b950fa56e60e298e9062648636be793399",
+        "observation.npz": "94bd1eeb12c1c610b79b29666a0f7ec688fc2db7ec41e2292e2ac614be006b0c"
+      }
+    },
+    {
+      "bundle": "outputs/review_suitability_2026-11-08/task-sequence/observations/e198-c195-r0-obs0032",
+      "files": {
+        "manifest.json": "a80d270f45444862551dbb7421b34238090663e55ad337316f048f8f99aae6ae",
+        "observation.npz": "42d6ce5eaae61b24a3c3e17885440a938557f38f8c67fb5d2c8eac595dff1dc3"
+      }
+    },
+    {
+      "bundle": "outputs/review_suitability_2026-11-08/task-sequence/observations/e198-c195-r0-obs0128",
+      "files": {
+        "manifest.json": "558aead844ffb217270305ec991be168d5f26c01f8c6e6fe65fad330bc3abaeb",
+        "observation.npz": "370e7ae1b77d31e71b8ed662dc87dc6993136a022414eb9ea35ebf163e8246e6"
+      }
+    },
+    {
+      "bundle": "outputs/review_suitability_2026-11-08/task-sequence/observations/e198-c195-r0-obs0256",
+      "files": {
+        "manifest.json": "b1acf25099ecbdc0a1fcd3f6f3603972855aa61a7b947638898f55ab9863b2f5",
+        "observation.npz": "edd823b2172f25df9157d77102b6c20d0efa3f1157950a414a496502e5e01b33"
+      }
+    },
+    {
+      "bundle": "outputs/review_suitability_2026-11-08/task-sequence/observations/e198-c195-r0-obs0372",
+      "files": {
+        "manifest.json": "dfe294b90d81eeab18008ac05a4d1a32a4100b3e5ecdea05ee6bfbe106fc5f23",
+        "observation.npz": "11032505c84547c08a312d6e69a6834c377dbf6b967aadd570581203661b391b"
+      }
+    }
+  ],
+  "illustrations": [
+    {
+      "manually_inspected": true,
+      "new_render_or_generated_details": false,
+      "path": "outputs/review_suitability_2026-11-08/task-sequence/stop-button-reference.png",
+      "sha256": "848b7591b5a7d003061e2b35369627d73bf76622912a5ec381ed13a4458933c5"
+    },
+    {
+      "manually_inspected": true,
+      "new_render_or_generated_details": false,
+      "path": "outputs/review_suitability_2026-11-08/task-sequence/recorded-task-progression.png",
+      "sha256": "834419fd3df5a0d232f92b4f9e2d6da132769a41ac1497daa202e4c33c8b3c8b"
+    }
+  ],
+  "review_pack_integrity": [
+    {
+      "actual_frozen_prefixes_checked_on_import": 24,
+      "block": 0,
+      "html_sha256": "ec4fdab937513a0e97021ba46e8411b548d068a55172ec8e41d32cb5032b39d9",
+      "items": 24,
+      "pack_sha256": "40ec3d138c040ef0f8faf63ae60a561b3fcabbb6d1e1f9ccb7457f239f4f135a",
+      "private_key_sha256": "7c095c3d80250d02eb80bf0b0d6b81cc6126d11fdb3113636170a9f6cdc1844f"
+    },
+    {
+      "actual_frozen_prefixes_checked_on_import": 18,
+      "block": 1,
+      "html_sha256": "fb344e3b2b02cbc9cf50b4c0826b98c6ba1bf83046f04e7ab7bea9cf9e4a060c",
+      "items": 24,
+      "pack_sha256": "af077ce7ac3d36ae68bfc964367081fe1bcbb8590feae943050f60ef5c1fe5d3",
+      "private_key_sha256": "99a839acdbd041da99b18662aa630c68e5e4192d3e016b978234f510074bc3c5"
+    },
+    {
+      "actual_frozen_prefixes_checked_on_import": 18,
+      "block": 2,
+      "html_sha256": "05abd552abdfada89223b4a185fc0164426b7c24a9417fd2204b24a4041c7a8a",
+      "items": 24,
+      "pack_sha256": "1c2311b760f32f3432d7c5bdbeda91f7b38921914404553d901b13e8f63b2550",
+      "private_key_sha256": "942836dcc1431fd9f4dca17d66f4d606174385e92b539a929156ad0e9634e82a"
+    },
+    {
+      "actual_frozen_prefixes_checked_on_import": 18,
+      "block": 3,
+      "html_sha256": "595b1ff07c78d9e5fa68be483965d484316f22108d79b3d0fa7b0987402b090d",
+      "items": 24,
+      "pack_sha256": "41bf6346804278c52ee38bcef63d8313437f46a5f562787a10e77895a603d10c",
+      "private_key_sha256": "5a54a8d6e4dd763bc84ece06d020c7c0e3fbc677e6fb2c79e193ae8f4a52c74e"
+    }
+  ],
+  "robocasa_checkout_clean": true,
+  "robocasa_revision": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+  "source_reading": [
+    {
+      "lines": 90,
+      "path": "external/robocasa-cosmos-policy/robocasa/environments/kitchen/single_stage/kitchen_microwave.py",
+      "reading_depth": "full file",
+      "sha256": "8b8082f1bd48bfe3733337a940e66e0a5420455b8fd821e184a5fb091ef88990"
+    },
+    {
+      "lines": 151,
+      "path": "external/robocasa-cosmos-policy/robocasa/models/fixtures/microwave.py",
+      "reading_depth": "full file",
+      "sha256": "a657413b30034365faf63c4a177c1014b6fb19fcc341aa7381828efbe1bab992"
+    }
+  ]
+}

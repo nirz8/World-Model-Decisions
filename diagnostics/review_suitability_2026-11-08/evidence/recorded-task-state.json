@@ -1,0 +1,56 @@
+{
+  "scope": "read-only audit of completed records; privileged state is analyst-only, not scorer input",
+  "checked_at_utc": "2026-11-08T13:15:26.925160+00:00",
+  "trials": 78,
+  "all_success": true,
+  "actions_range": [
+    263,
+    383
+  ],
+  "exactly_one_microwave_latch_per_trial": true,
+  "microwave_on_at32": 78,
+  "microwave_off_at32": 0,
+  "block_coordinator_results": {
+    "0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-05T16:43:46.718874+00:00",
+      "elapsed_seconds": 5783.893173418939
+    },
+    "1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-05T17:52:15.460977+00:00",
+      "elapsed_seconds": 4098.223412228748
+    },
+    "2": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-05T18:57:01.063062+00:00",
+      "elapsed_seconds": 3881.02642073296
+    },
+    "3": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-05T20:04:08.920055+00:00",
+      "elapsed_seconds": 4023.032353490591
+    }
+  },
+  "continuation_result": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "succeeded",
+    "exit_code": 0,
+    "error": null,
+    "finished_at": "2026-11-05T20:04:13.628342+00:00",
+    "elapsed_seconds": 15988.19745580107
+  },
+  "no_new_model_simulator_or_gpu_job": true
+}
