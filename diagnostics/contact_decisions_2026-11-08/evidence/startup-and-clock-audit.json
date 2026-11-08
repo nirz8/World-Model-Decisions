@@ -1,0 +1,97 @@
+{
+  "checked_at_utc": "2026-11-08T19:04:33.907590+00:00",
+  "scope": "measured startup and first reconstructed branch, not full pilot result",
+  "original_prefix": {
+    "actions": 240,
+    "initial_simulator_time": 1.0000000000000007,
+    "first_command_time": 1.0500000000000007,
+    "last_command_time": 13.00000000000101,
+    "maximum_timing_error_vs_captured_clock": 1.0107470416187425e-12,
+    "trace_sha256": "00ab95356f47166252e6fc7875b0c4336de3cef1e67de523a90ff173bc7da1f1"
+  },
+  "first_branch_reset_check": {
+    "development_admitted": true,
+    "image_comparison": {
+      "changed_channels": 0,
+      "max_abs": 0,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    "nonimage_private_exact": true,
+    "physics_max_abs": 0.0,
+    "strict_legal_equality": true
+  },
+  "first_branch_decision_check": {
+    "development_admitted": true,
+    "image_comparison": {
+      "changed_channels": 3,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    "nonimage_private_exact": true,
+    "physics_max_abs": 0.0,
+    "strict_legal_equality": false
+  },
+  "first_branch": {
+    "origin": 206,
+    "candidate_seed": 195,
+    "continuation_seed": 195,
+    "valid_start": true,
+    "success": false,
+    "actions": 500,
+    "nominal32_image_available": true,
+    "trace_audit": {
+      "commands_checked": 500,
+      "control_hz": 20,
+      "first_success_stopping_verified": true,
+      "initial_simulator_time": 1.0000000000000007,
+      "prefix_commands_checked": 240
+    }
+  },
+  "preserved_job_results": {
+    "contact-pilot-20261108-01": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-08T18:50:43.322574+00:00",
+      "elapsed_seconds": 225.23031967692077
+    },
+    "cd-contact-01-e206-r0-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-08T18:50:43.175418+00:00",
+      "elapsed_seconds": 217.0086915018037
+    },
+    "cd-contact-01-e206-anchor-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-08T18:50:40.398257+00:00",
+      "elapsed_seconds": 177.53721748292446
+    }
+  },
+  "continuation_spec": {
+    "schema_version": "wmd.job.v1",
+    "job_id": "contact-pilot-20261108-02",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/run_contact_decisions.py",
+      "--run-id",
+      "contact-02",
+      "--resume-prefix-from",
+      "contact-01"
+    ],
+    "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+    "timeout_seconds": 13901.0,
+    "created_at": "2026-11-08T18:55:16.310874+00:00",
+    "git_commit": "236d2b05bf1b5d705f9297308a1ec05b541be0bc",
+    "git_status": "",
+    "scope": "host foreground process group; Docker daemon cleanup not qualified"
+  }
+}

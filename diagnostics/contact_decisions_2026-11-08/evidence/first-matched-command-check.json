@@ -1,0 +1,14 @@
+{
+  "scope": "first valid branch only; no visual success score",
+  "origin": 206,
+  "candidate_seed": 195,
+  "continuation_seed": 195,
+  "actual_frozen_candidate_commands_checked": 32,
+  "candidate_digest": "a640149b1bd882ce3f14918e9c388eb66ec8e0a9b9933745c31442728c51f897",
+  "candidate_input_digest": "26f36331c89311fc34453c7c473b24d8bbc22a30c54fd14cd099aa9d9ab96985",
+  "actual_snapshot_actions": 272,
+  "actual_snapshot_digest": "403ba437730a841a748de9d1a3614f64f9b538ffa746dce527b4b271ebca4a76",
+  "image": "outputs/contact_early_inspection_2026-11-08/first-matched-future.png",
+  "image_sha256": "11c6adad528cbc8d9df9646363a151ef29e19605fc4e30bf51bead1fb1bc9819",
+  "visual_inspection_scope": "current/predicted/actual three-camera views for one development branch; no general observability claim"
+}
