@@ -1,5 +1,7 @@
 # Current state
 
+8 November execution update: the user authorized the [later-decision pilot](docs/CONTACT_DECISION_PILOT_2026-11-08.md), at most36 branches from fresh seeds206–209 after a fixed240-action prefix. Protocol and state-replay safeguards are being implemented before launch. DGX GPUs1/2 were idle in the initial read-only check; every GPU job must check again. No new GPU job has started at this checkpoint. The old bank/review findings below remain unchanged.
+
 Updated 8 November 2026: **all four frozen comparison blocks finished on 5 November; the human success-rating exercise is now retired as unsuitable.** The user cannot identify the control or judge eventual success from these similar early stills. This is qualitative feedback, not 96 individual abstentions or evidence of a failed predictor/scorer. See the [suitability audit](diagnostics/review_suitability_2026-11-08/README.md).
 
 All 78 trials are admitted and complete: 72 principal episodes and six technical duplicates, all successful. Each of the 24 candidates succeeded under all three declared continuation seeds. First/native/uniform/leave-one-seed-out selection therefore has observed success 1.0, with **no observed binary-success selection headroom in this bank**. This preserves a positive baseline; it does not establish population equivalence. M1's paired visual attribution is unresolved, not completed by assigning guessed scores or changing utility to speed.

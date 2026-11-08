@@ -1,5 +1,11 @@
 # Project decisions
 
+## 8 November: execute a fixed later-decision pilot on DGX
+
+The user says "Run it" after the36-branch proposal. Freeze [the new protocol](CONTACT_DECISION_PILOT_2026-11-08.md) before implementation/execution: fresh206–209, reference-policy seed195 to action240, exact frozen-prefix replay for each branch, full state/input admission, three naturally generated32-action plans crossed with three continuation streams, unchanged500-total-action success utility. The decision time comes from old development198 visual context, not new labels. Preserve early success, unavailable pairs and invalid/unknown starts without replacements. At most624 model calls/two permitted idle GPUs/14400s; no retry, training,5090 work or outcome-selected task search. Keep all old positive results and strict failures.
+
+Strongest objections and review gates are in the protocol: a fixed time can miss contact, the continuation can still repair alternatives, and late early-termination can bias paired-image coverage. This is a bounded diagnosis, not a new method or guaranteed mixed-outcome bank. Check outcome opportunity before soliciting visual ratings; inspect actual evidence usefulness without declaring information absent from a failed finite judge.
+
 ## 8 November: retire the unsuitable visual success-rating task and preserve the completed positive bank
 
 The user cannot locate the microwave control or judge eventual success from similar early future stills. Record that qualitative feedback without inventing 96 per-item abstentions. The review design supplied no clear task reference, and the actual images are only 32 actions / 1.6 seconds into episodes that finish after 263–383 actions / 13.15–19.15 seconds. Analyst-only boundary state confirms the microwave is still on in every case. The three actual cards per candidate repeat the same frozen prefix before continuation randomness starts. Inspecting a later development wrist view identifies STOP/CANCEL; a crop/rotation is task orientation, not new deployable predictor evidence. Neither this feedback nor the short horizon proves that all predictive information is absent from the images.
