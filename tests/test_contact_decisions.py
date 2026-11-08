@@ -62,6 +62,13 @@ class ContactDecisionsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             require_boundary(manifest, 206, 0)
 
+    def test_clock_uses_captured_initial_time_instead_of_zero(self):
+        step={'actual_action':[0.]*11+[-1.],'episode_action_index':1,'step':11,
+              'sim_time':1.05,'success':False,'done':False}
+        validate_trace([step],[[0.]*7],False,None,1.)
+        with self.assertRaises(ValueError):
+            validate_trace([step],[[0.]*7],False,None,.5)
+
 
 if __name__ == '__main__':
     unittest.main()
