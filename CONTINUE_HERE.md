@@ -1,5 +1,9 @@
 # Continue this investigation
 
+**Comparison preparation:** task-aware replay, immutable source guards, current-input/forecast pairing,48-slot outcome accounting, anonymous observable-event review and bounded CPU export are implemented.62 CPU checks pass. Collection has not been launched at this note.
+
+**Active authorization:** the user said "Conduct the plan as you mention" for the [Coffee grasp plan comparison](docs/COFFEE_PLAN_COMPARISON_2026-11-09.md). Execute only four saved starts210–213 at96, three plans195/196/197 and three continuations:36 full32 branches plus12 original-plan16-feedback controls, at most1460 new queries/25200s. Reuse frozen prefixes/candidate195; only8 new alternatives. Prepare matched pictures, exploratory visual judgments, native/simple outcome analysis and explicit unknowns. This supersedes the prior unallocated status for these48 slots only. Preserve all completed banks; no extra states, retries, candidate search or training.
+
 **Latest result,9 November2026: the eight CoffeeSetupMug qualification episodes are complete and independently audited. Five successes, three failures, no unknown/invalid episodes.** [Completed report](diagnostics/coffee_qualification_2026-11-09/README.md), [frozen protocol](configs/coffee-qualification-2026-11-09.json), [execution design](docs/COFFEE_QUALIFICATION_2026-11-09.md).
 
 Seeds210/211/213 fail at600 without recorded both-finger contact or meaningful lift (peak0.16–0.76cm);212/214–217 succeed at242/250/260/292/261 with9.43–12.95cm lifts, placement and hand withdrawal. Scene1/1 succeeds1/4 and scene2/2 succeeds4/4. These are eight development episodes with confounded scene/object/start differences, not a population success rate or evidence of a repaired predictor/scorer. The task can succeed and exposes visible missed-grasp cases; no lifted-then-dropped terminal failure was observed.
