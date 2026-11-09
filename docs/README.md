@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Harder task selection: mug grasp and placement](HARDER_TASK_SELECTION_2026-11-09.md), [source audit](../diagnostics/task_design_2026-11-09/source-audit.json) and [proposed eight-episode qualification](../configs/proposals/coffee-qualification-2026-11-09.json). Research/design only; not launched.
+
 - [Current state](../CURRENT_STATE.md), [continuation handoff](../CONTINUE_HERE.md) and [decisions](DECISIONS.md) take precedence over earlier allocations/status wording below.
 - [Completed cached-tail versus fresh-plan control,9 November](REPLANNING_CONTROL_2026-11-09.md) and [execution evidence](../diagnostics/replanning_control_2026-11-09/README.md).
 - [Completed36-branch contact pilot](../diagnostics/contact_decisions_2026-11-08/README.md) and [frozen protocol](CONTACT_DECISION_PILOT_2026-11-08.md).

@@ -1,0 +1,160 @@
+{
+  "schema_version": "wmd.task-design-source-audit.v1",
+  "checked_date": "2026-11-09",
+  "scope": "literature, firsthand report and pinned-source inspection; task design only",
+  "new_model_or_simulator_executions": 0,
+  "recommended_task": "CoffeeSetupMug",
+  "proposal": "docs/HARDER_TASK_SELECTION_2026-11-09.md",
+  "sources": [
+    {
+      "id": "cosmos-policy-paper",
+      "url": "https://arxiv.org/html/2601.16163v1",
+      "version": "arXiv2601.16163v1,22 January2026; current arXiv history checked",
+      "classification": "authors' primary paper, distinct ALOHA and RoboCasa settings",
+      "reading_depth": "selected main sections4.1-4.3,5.1,5.3,6; Figure6 caption; appendixA.2.3,A.3.1,A.4.2; no full-paper or figure-image inspection claimed",
+      "used_for": [
+        "ALOHA lost-slider-grasp forecast example",
+        "rollout distribution coverage",
+        "temporal input/output contract",
+        "direct versus planning execution",
+        "training-data distinction"
+      ],
+      "not_established": [
+        "same failure in our RoboCasa checkpoint",
+        "task-specific official CoffeeSetupMug success rate",
+        "usefulness of a new scorer"
+      ]
+    },
+    {
+      "id": "official-model-card",
+      "url": "https://huggingface.co/nvidia/Cosmos-Policy-RoboCasa-Predict2-2B",
+      "version": "current page fetched9 November2026; execution weights remain separately revision-locked",
+      "classification": "NVIDIA primary release documentation",
+      "reading_depth": "model identity, inputs/outputs, training/evaluation descriptions; not a new weight inspection",
+      "used_for": [
+        "checkpoint/platform identity",
+        "32 output and16 execution recommendation",
+        "three views and proprio",
+        "24-task scope"
+      ]
+    },
+    {
+      "id": "task-specific-scout-report",
+      "url": "https://github.com/NVlabs/cosmos-policy/issues/24#issuecomment-4396301240",
+      "comment_id": 4396301240,
+      "author": "Qu3tzal",
+      "classification": "firsthand independent user report, not maintainer-confirmed official benchmark or our reproduction",
+      "reading_depth": "issue24 body and one complete comment/table via GitHub connector",
+      "reported_trials_per_task": 20,
+      "reported_direct_success_rates": {
+        "CoffeeSetupMug": 0.35,
+        "CoffeeServeMug": 0.2,
+        "PnPCounterToCab": 0.5,
+        "PnPCounterToMicrowave": 0.25,
+        "TurnOffMicrowave": 1.0
+      },
+      "unresolved": [
+        "raw logs",
+        "exact revision/seeds/settings and scene coverage",
+        "uncertainty and paired comparison",
+        "independent audit of reported planning mode",
+        "comment timestamp not supplied by connector"
+      ],
+      "use": "scouting lead only; no weakest-task or planning-gain claim"
+    },
+    {
+      "id": "masking-maintainer-clarification",
+      "url": "https://github.com/NVlabs/cosmos-policy/issues/9#issuecomment-4153222802",
+      "author": "moojink",
+      "classification": "maintainer primary explanation",
+      "reading_depth": "issue9 and complete comment thread",
+      "use": "do not infer a training bug from the auxiliary-loss masking flag; conditioning roles are separately apportioned"
+    },
+    {
+      "id": "close-prior-audit",
+      "url": "https://arxiv.org/html/2610.41970v1",
+      "version": "v1,30 October2026",
+      "classification": "primary research; configuration-specific existing prior",
+      "reading_depth": "abstract, selected main sections3-4,6, supplement13 including limitations; no code reproduction",
+      "use": "hard task or diverse actions do not establish repeatable choice opportunity; retain normal-feedback and integrity controls",
+      "not_claimed": "novelty from another generic selector/opportunity audit"
+    }
+  ],
+  "access_records": [
+    {
+      "method": "hf papers read2601.16163 --format json",
+      "exit_code": 0,
+      "stdout_bytes": 0,
+      "result": "no usable paper text; no claim of reading through CLI",
+      "artifact": "outputs/task_design_2026-11-09/cosmos-policy-paper.json"
+    },
+    {
+      "method": "OpenReview pdf and attachment URLs",
+      "result": "browser verification challenge; conference PDF not inspected; arXivv1 used instead"
+    },
+    {
+      "method": "NVIDIA project URL",
+      "result": "search snippet available but open/find returned redirect only; use paper and official card for substantive claims"
+    },
+    {
+      "method": "GitHub issue17 thread",
+      "result": "no explanatory maintainer answer establishing a new failure mode"
+    }
+  ],
+  "source_revisions": {
+    "cosmos_policy": "18a2accadf4e7a3531e56754102af5a24d2316da",
+    "robocasa": "edd9a328b3ec98050f42d194c1419307a79c4d87",
+    "model_repo": "nvidia/Cosmos-Policy-RoboCasa-Predict2-2B",
+    "model_revision": "4b2a04c80d97202f86127ebec80461e8016ec1dc"
+  },
+  "local_source_reading": {
+    "coffee_task": "PnPCoffee/CoffeeSetupMug constructor, object sampler, task language and success predicate",
+    "coffee_fixture": "CoffeeMachine.check_receptacle_placement_for_pouring and native placement bounds",
+    "object_utils": "gripper_obj_far default0.25m",
+    "pnp_task": "PnPCounterToCab and PnPCounterToMicrowave setup, language, object configuration and success",
+    "evaluation": "TASK_MAX_STEPS, object split, scene list, constructor and direct/planning settings",
+    "training_config": "RoboCasa dataset declaration and success/failure source paths",
+    "existing_adapter": "task constructor, legal observations, native action adapter; microwave-specific worker instrumentation remains to be replaced for this proposal"
+  },
+  "source_file_sha256": {
+    "external/cosmos-policy/cosmos_policy/config/experiment/cosmos_policy_experiment_configs.py": "16b8c0d1e2112ebf09cc5393f3f38f07cbc82b9ee2844ad79f35fd6532a566fb",
+    "external/cosmos-policy/cosmos_policy/experiments/robot/robocasa/run_robocasa_eval.py": "32aa3b78ff33c9d159a91bba880953f467740f611d756a2b48223de80d8e59d7",
+    "external/robocasa-cosmos-policy/robocasa/environments/kitchen/single_stage/kitchen_coffee.py": "d9c8510e59505662281d288c504b5064e57bc39d05cb292c9089d16f3bc1d2b5",
+    "external/robocasa-cosmos-policy/robocasa/environments/kitchen/single_stage/kitchen_pnp.py": "93bc570061133bea1cdf901708507f0e963228b8febbede4d96a74d145323b45",
+    "external/robocasa-cosmos-policy/robocasa/models/fixtures/accessories.py": "44afaa7f156bcd6014b9ea72df11a954ce2bd4cc713329e2c20fccde6274e36a",
+    "external/robocasa-cosmos-policy/robocasa/utils/object_utils.py": "744f8429d88cee5f47b21ed6c89a103141c475ac4f887b6ee27439a1648a28f1",
+    "external/robocasa-cosmos-policy/robocasa/utils/dataset_registry.py": "9bcca3be8bf0380050f5a1e768a11d53099b4254c95e54af3007ebf3b8514bb7",
+    "configs/assets.lock.json": "785c73b09ae0e4e2331d8c82ecf8bc2c6aabfe77da30c595b11c0c79d5a05e37"
+  },
+  "source_qualified_task_facts": {
+    "task": "CoffeeSetupMug",
+    "native_horizon": 600,
+    "mug_xy_distance_strictly_below_metres": 0.04,
+    "mug_abs_z_distance_strictly_below_metres": 0.1,
+    "gripper_object_distance_strictly_above_metres": 0.25,
+    "explicit_upright_stable_or_sustained_hold_requirement": false,
+    "native_initial_rotation_radians": [
+      0.7853981633974483,
+      1.5707963267948966
+    ],
+    "native_initial_placement_region_metres": [
+      0.3,
+      0.4
+    ]
+  },
+  "our_hypotheses_not_measurements": [
+    "RoboCasa mug forecasts may omit missed/lost grasp or misplaced-release events",
+    "a geometric object-to-target relation may make the task more judgeable than the retired microwave stills",
+    "native mug sampling may expose meaningful within-start candidate differences"
+  ],
+  "proposal_episode_slots": 8,
+  "proposal_query_cap": 304,
+  "proposal_run_status": "not_launched",
+  "executed_cpu_metadata_inspection": {
+    "scope": "hash-verified pickle opcode inspection only; no unpickling, tensor loading or model execution",
+    "asset_sha256": "d7f067f0c2c8480e6a400fc1ad3cef87c6c8d42f252169dc537fb6d03f5a68fc",
+    "opcodes_checked": 10966,
+    "required_setup_mug_instruction_present": true,
+    "does_not_qualify": "per-episode runtime instruction generation or simulator competence"
+  }
+}
