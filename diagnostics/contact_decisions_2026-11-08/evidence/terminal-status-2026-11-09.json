@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-11-09T12:53:36.625567+00:00",
+  "scope": "read-only terminal and used-device snapshot; no new workload",
+  "coordinator_result": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "succeeded",
+    "exit_code": 0,
+    "error": null,
+    "finished_at": "2026-11-08T20:36:08.642681+00:00",
+    "elapsed_seconds": 6052.28600063175
+  },
+  "used_devices": [
+    {
+      "index": 1,
+      "uuid": "GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0",
+      "memory_used_mib": 0,
+      "utilization_percent": 0,
+      "listed_compute_process": false
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09",
+      "memory_used_mib": 0,
+      "utilization_percent": 0,
+      "listed_compute_process": false
+    }
+  ],
+  "checkout_commit": "2015e10db4f5745c83445d5fec041263b968219b",
+  "checkout_clean": true
+}
