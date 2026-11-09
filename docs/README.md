@@ -57,3 +57,5 @@ These dated records preserve qualification history; the current research allocat
 IMPORT_MANIFEST.json records every imported source path, original SHA256, destination SHA256 and adjusted relative Markdown link. Core investigation files are included locally. Optional broader historical references remain explicit links to the original discovery project rather than duplicating every rejected direction's code and artifacts.
 
 Keep new source claims in dated notes and add source revisions/reading depth. Keep current decisions and next actions in the root entrypoints. Preserve original imported evidence; append a qualified correction when new reading changes an interpretation.
+
+- [Authorized CoffeeSetupMug qualification](COFFEE_QUALIFICATION_2026-11-09.md): eight fixed native-distribution episodes,600-command limit and16-command feedback.
