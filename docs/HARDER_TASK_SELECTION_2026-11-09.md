@@ -1,5 +1,7 @@
 # A harder task for prediction-to-decision research
 
+Execution update9 November: the user subsequently authorized the proposed eight episodes. [Qualification completed](../diagnostics/coffee_qualification_2026-11-09/README.md):5 successes,3 missed-grasp failures,0 unknown/invalids. Preserve the following task-selection rationale as history; it is not a pending collection request. Further same-state comparison remains unallocated.
+
 9 November 2026. **Research and task-design proposal, not an executed experiment.** The user asks to investigate this Cosmos model's documented failures and construct a useful harder task. All earlier allocations are complete. No new inference, simulator episode, training or visual judgment was run for this investigation.
 
 Recommend **CoffeeSetupMug**: pick a mug from the counter, place it below the coffee dispenser, and move the hand away. Study missed grasps, lost grasps and misplaced releases within this existing skill. Begin with the benchmark's normal object/pose distribution, two existing evaluation scenes and native task limits. Difficulty and useful action-choice differences remain unmeasured on our DGX profile.
