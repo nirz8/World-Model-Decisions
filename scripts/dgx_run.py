@@ -36,6 +36,10 @@ def main():
  p.add_argument('--comparison-role',choices=['model','simulator'])
  p.add_argument('--comparison-phase')
  p.add_argument('--comparison-session')
+ p.add_argument('--replanning-root',type=Path)
+ p.add_argument('--replanning-role',choices=['model','simulator'])
+ p.add_argument('--replanning-phase')
+ p.add_argument('--replanning-session')
  p.add_argument('--contact-root',type=Path)
  p.add_argument('--contact-role',choices=['model','simulator'])
  p.add_argument('--contact-phase')
@@ -131,10 +135,14 @@ def main():
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
   assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
   cmd+=['--bind',f'{candidate}:/candidate:ro']
- if a.pilot_root or a.comparison_root or a.contact_root:
+ if a.pilot_root or a.comparison_root or a.contact_root or a.replanning_root:
   from wmd.pilot_exchange import label
-  assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root])==1
-  if a.contact_root:
+  assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root])==1
+  if a.replanning_root:
+   pilot=a.replanning_root.resolve(strict=True);role=a.replanning_role;phase=label(a.replanning_phase)
+   assert pilot.is_relative_to(ROOT/'outputs/replanning_control_2026-11-09') and role
+   assert str(program)=='diagnostics/replanning_control_2026-11-09/worker.py'
+  elif a.contact_root:
    pilot=a.contact_root.resolve(strict=True);role=a.contact_role;phase=label(a.contact_phase)
    assert pilot.is_relative_to(ROOT/'outputs/contact_decisions_2026-11-08') and role
    assert str(program)=='diagnostics/contact_decisions_2026-11-08/worker.py'
@@ -151,9 +159,12 @@ def main():
    control=pilot/phase/'model-control';replies=pilot/phase/'model-replies'
   else:
    assert a.image=='sim' and a.kitchen and a.readonly_xml and a.context_cleanup
-   session=label(a.contact_session if a.contact_root else (a.comparison_session if a.comparison_root else a.pilot_session))
+   session=label(a.replanning_session if a.replanning_root else (a.contact_session if a.contact_root else (a.comparison_session if a.comparison_root else a.pilot_session)))
    control=pilot/phase/'sim-control'/session;replies=pilot/phase/'sim-replies'/session
-   if a.contact_root:
+   if a.replanning_root:
+    assert (pilot/'fragments').is_dir()
+    cmd+=['--bind',f'{pilot / "fragments"}:/pilot/fragments:ro']
+   if a.contact_root or a.replanning_root:
     assert (pilot/'prefixes').is_dir()
     cmd+=['--bind',f'{pilot / "prefixes"}:/pilot/prefixes:ro']
   for origin,destination,mode in [(pilot/'observations','observations','ro' if role=='model' else 'rw'),
@@ -161,14 +172,14 @@ def main():
                                  (control,'control','ro'),(replies,'replies','rw')]:
    assert origin.is_dir()
    cmd+=['--bind',f'{origin}:/pilot/{destination}:{mode}']
- elif a.pilot_role or a.pilot_phase or a.pilot_session or a.comparison_role or a.comparison_phase or a.comparison_session or a.contact_role or a.contact_phase or a.contact_session:
+ elif a.replanning_role or a.replanning_phase or a.replanning_session or a.pilot_role or a.pilot_phase or a.pilot_session or a.comparison_role or a.comparison_phase or a.comparison_session or a.contact_role or a.contact_phase or a.contact_session:
   p.error('Pilot options require an explicit pilot root')
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
  write_once(out/'provenance.json',{'cpu_affinity':selected_cpus,'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
    'model_deployment':'sealed-reference' if a.image=='reference' else ('mounted-reference' if a.reference else None),
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-   'scope':'DGX fixed later-decision pilot' if a.contact_root else ('DGX exploratory paired-future comparison bank' if a.comparison_root else ('DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection')),'selection_is_not_hardware_partition':True})
+   'scope':'DGX cached-fragment replanning control' if a.replanning_root else 'DGX fixed later-decision pilot' if a.contact_root else ('DGX exploratory paired-future comparison bank' if a.comparison_root else ('DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection')),'selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
  print(json.dumps({'job_id':a.job_id,'result':result}))
  return 0 if result['state']=='succeeded' else 1

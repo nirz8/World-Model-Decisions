@@ -1,5 +1,7 @@
 # Continue this investigation
 
+**New authorization,9 November:** the user accepted the24-branch [old-tail versus fresh-plan control](docs/REPLANNING_CONTROL_2026-11-09.md). Implementation and checks are in progress; it has not launched yet. Four existing development starts, two16-command arms, three continuation streams, at most384 new calls/10800s. This supersedes the proposal-only/no-allocation wording in the completed-pilot handoff below for this exact control. Preserve all completed results and use new exclusive job/run IDs.
+
 Updated9 November2026. **Both the36-branch pilot and its read-only follower have finished successfully. Do not relaunch them.** Read the[completed report](diagnostics/contact_decisions_2026-11-08/README.md), CURRENT_STATE.md and the[frozen protocol](docs/CONTACT_DECISION_PILOT_2026-11-08.md).
 
 ## Result and next decision
@@ -9,7 +11,7 @@ Updated9 November2026. **Both the36-branch pilot and its read-only follower have
 - Full contact traces explain the physical outcomes: failed runs never contact STOP or turn off, and their32-action candidate moves withdraw; successful runs contact STOP at263/270, switch off and then withdraw. Raw native values do not separate these successful and failed starts as success probabilities; they are not established calibrated probabilities. Do not claim a scorer repair from this observation.
 - The next scientific decision concerns how to produce useful different plans at a suitable approach/press boundary. Current candidate sets offer no recorded successful alternative in failed starts. Future action proposals must retain matching action-conditioned predictions and the original utility; state selection, splits, budgets and review contract need a prospective protocol. No additional GPU/case allocation follows automatically. Offline source inspection/protocol preparation can continue; do not generate more cases just to obtain failures.
 
-Concrete next proposal is in the protocol appendix: old224 plan's unused16 commands versus fresh240 plan's first16, followed by identical continuation. Cached evidence shows the main command reverses sign only at failing starts; old-tail execution success is unmeasured. The proposed24 branches keep all four development starts and both16-step arms, use at most384 new calls/10800s, and are not allocated. This is a controller/replanning diagnostic, not a matched-future scoring test; preserve differing prediction timestamps. Do not run it from the completed pilot's existing authorization.
+Concrete next proposal is in the protocol appendix: old224 plan's unused16 commands versus fresh240 plan's first16, followed by identical continuation. Cached evidence shows the main command reverses sign only at failing starts; old-tail execution success is unmeasured. The proposed24 branches keep all four development starts and both16-step arms, use at most384 new calls/10800s, and are now separately allocated. This is a controller/replanning diagnostic, not a matched-future scoring test; preserve differing prediction timestamps. Its authority is the user's separate9 November approval, not the completed pilot's allocation.
 
 ## Authoritative terminal records
 
