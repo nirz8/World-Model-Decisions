@@ -2,6 +2,18 @@
 
 ## Active project documents
 
+- [Current state](../CURRENT_STATE.md), [continuation handoff](../CONTINUE_HERE.md) and [decisions](DECISIONS.md) take precedence over earlier allocations/status wording below.
+- [Completed cached-tail versus fresh-plan control,9 November](REPLANNING_CONTROL_2026-11-09.md) and [execution evidence](../diagnostics/replanning_control_2026-11-09/README.md).
+- [Completed36-branch contact pilot](../diagnostics/contact_decisions_2026-11-08/README.md) and [frozen protocol](CONTACT_DECISION_PILOT_2026-11-08.md).
+- [Completed78-trial comparison bank](NEXT_COMPARISON_MILESTONE.md) and [retired review audit](../diagnostics/review_suitability_2026-11-08/README.md).
+- [Forecast and branch contract](COSMOS_FORECAST_CONTRACT.md), [source reading ledger](COSMOS_SOURCE_AUDIT_2026-11-02.json) and [upstream pins](UPSTREAM_SOURCES.json).
+- [Experiment program](../literature/PREDICTION_DECISION_EXPERIMENTS_2026-11-02.md), [claim audit](../literature/CONSENSUS_CLAIM_AUDIT_2026-11-02.md) and [scientific critique](../literature/PREDICTION_DECISION_EXPERIMENT_CRITIC_2026-11-02.md).
+- [Stack decision](STACK_DECISION.md), [architecture](ARCHITECTURE.md), [research context](RESEARCH_CONTEXT.md) and [conditional PandaSim migration](PANDASIM_MIGRATION_PLAN.md).
+
+## Earlier engineering and setup records
+
+These dated records preserve qualification history; the current research allocation and compute preferences are in the root handoff above.
+
 - [DGX goal completion audit](DGX_GOAL_COMPLETION_AUDIT.md): evidence by requirement; goal still incomplete.
 
 - [DGX-first active goal](DGX_PIPELINE_GOAL.md), [measured pipeline limits](../diagnostics/dgx_limits_2026-11-04/README.md), and [minimum5090 validation/allocation plan](MINIMUM_5090_PLAN.md) supersede the initial support-table-only allocation below.

@@ -3,7 +3,10 @@ from pathlib import Path
 import tempfile
 import unittest
 
-import numpy as np
+try:
+    import numpy as np
+except ImportError:
+    np = None
 
 from wmd.candidate_bundle import CAMERAS, write_candidate
 from wmd.contact_decisions import actions_digest
@@ -13,6 +16,7 @@ from wmd.replanning import summarize
 from wmd.replanning_evidence import audit_arrays
 
 
+@unittest.skipIf(np is None, 'array verification runs in the array worker environment')
 class ReplanningEvidenceTests(unittest.TestCase):
     def test_independent_audit_checks_the_unused_tail_not_the_first_sixteen_rows(self):
         with tempfile.TemporaryDirectory() as tmp:
