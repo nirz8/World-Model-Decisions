@@ -1,0 +1,9 @@
+{
+  "status": "failed_read_only_finalizer",
+  "error": "TypeError: unsupported operand type(s) for /: list and str",
+  "cause": "placement Path shadowed by placement trace list after independent array audit and image generation",
+  "source_sha256": "788cde99a27d5cd9866ca91ce8b72bd4b6b6fd0649ce239866a60529d7b175b8",
+  "preserved_partial_output": "outputs/coffee_plan_final_2026-11-09/grasp-01-finalizer-attempt01",
+  "new_model_queries_or_rollouts": 0,
+  "judgments_changed": false
+}

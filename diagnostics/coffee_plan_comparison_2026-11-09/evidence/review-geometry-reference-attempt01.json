@@ -1,0 +1,7 @@
+{
+  "status": "archival_failed_cpu_only_check",
+  "job_id": "coffee-review-geometry-20261109-01",
+  "source_sha256": "d984dda19a5c3b1e241c2b372fe59483e2843bed3e3db7336160c3fdcb5ebe8c",
+  "failure": "AST helper omitted check_images_format; no GPU initialized and no experiment query repeated",
+  "corrected_helper": "../review_geometry_reference.py"
+}

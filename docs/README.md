@@ -2,7 +2,7 @@
 
 ## Active project documents
 
-- [Harder task selection: mug grasp and placement](HARDER_TASK_SELECTION_2026-11-09.md), [source audit](../diagnostics/task_design_2026-11-09/source-audit.json) and [proposed eight-episode qualification](../configs/proposals/coffee-qualification-2026-11-09.json). Research/design only; not launched.
+- [Harder task selection: mug grasp and placement](HARDER_TASK_SELECTION_2026-11-09.md), [source audit](../diagnostics/task_design_2026-11-09/source-audit.json) and [proposed eight-episode qualification](../configs/proposals/coffee-qualification-2026-11-09.json). Historical design, superseded by the completed eight-episode qualification and48-branch comparison below.
 
 - [Current state](../CURRENT_STATE.md), [continuation handoff](../CONTINUE_HERE.md) and [decisions](DECISIONS.md) take precedence over earlier allocations/status wording below.
 - [Completed cached-tail versus fresh-plan control,9 November](REPLANNING_CONTROL_2026-11-09.md) and [execution evidence](../diagnostics/replanning_control_2026-11-09/README.md).
@@ -60,4 +60,4 @@ Keep new source claims in dated notes and add source revisions/reading depth. Ke
 
 - [Completed CoffeeSetupMug qualification](COFFEE_QUALIFICATION_2026-11-09.md): eight fixed native-distribution episodes,5 successes/3 failures,600-command limit and16-command feedback; [completed audit](../diagnostics/coffee_qualification_2026-11-09/README.md).
 
-- [Authorized Coffee grasp plan comparison](COFFEE_PLAN_COMPARISON_2026-11-09.md):36 matched32 branches and12 original-plan16-feedback controls, four saved starts.
+- [Completed Coffee grasp plan comparison](COFFEE_PLAN_COMPARISON_2026-11-09.md):36 matched32 branches and12 original-plan16-feedback controls, four saved starts;13 successes/35 failures, limited visual-judge coverage. [Completed report](../diagnostics/coffee_plan_comparison_2026-11-09/README.md).

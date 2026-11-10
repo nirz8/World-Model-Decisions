@@ -1,0 +1,8 @@
+{
+  "first_mean": 0.3333333333333333,
+  "native_mean": 0.25,
+  "uniform_mean": 0.2777777777777778,
+  "leave_one_seed_out_mean": 0.3333333333333333,
+  "same_bank_best_mean": 0.3333333333333333,
+  "scope": "Descriptive four inspected starts, three fixed continuation streams; no held-out or population claim"
+}

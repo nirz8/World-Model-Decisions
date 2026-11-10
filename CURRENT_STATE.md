@@ -1,10 +1,29 @@
 # Current state
 
-**Comparison preparation:** task-aware replay, immutable source guards, current-input/forecast pairing,48-slot outcome accounting, anonymous observable-event review and bounded CPU export are implemented.62 CPU checks pass. Collection has not been launched at this note.
+**Latest result, 10 November 2026: the 48-branch coffee plan comparison is complete and independently audited.** 13 successes, 35 failures, zero unknown/invalid slots: 10/36 main comparisons and 3/12 feedback controls. [Completed report](diagnostics/coffee_plan_comparison_2026-11-09/README.md), [small evidence](diagnostics/coffee_plan_comparison_2026-11-09/evidence/completed-comparison.json), [frozen protocol](docs/COFFEE_PLAN_COMPARISON_2026-11-09.md). Do not relaunch the coordinator, follower, completed allocation or earlier banks.
 
-**Active authorization:** the user said "Conduct the plan as you mention" for the [Coffee grasp plan comparison](docs/COFFEE_PLAN_COMPARISON_2026-11-09.md). Execute only four saved starts210–213 at96, three plans195/196/197 and three continuations:36 full32 branches plus12 original-plan16-feedback controls, at most1460 new queries/25200s. Reuse frozen prefixes/candidate195; only8 new alternatives. Prepare matched pictures, exploratory visual judgments, native/simple outcome analysis and explicit unknowns. This supersedes the prior unallocated status for these48 slots only. Preserve all completed banks; no extra states, retries, candidate search or training.
+| Start | Plan 195 full32 | Plan 196 full32 | Plan 197 full32 | Plan 195 feedback16 |
+|---|---:|---:|---:|---:|
+|210|1/3|0/3|0/3|0/3|
+|211|0/3|0/3|0/3|0/3|
+|212|3/3|3/3|3/3|3/3|
+|213|0/3|0/3|0/3|0/3|
 
-**Latest result,9 November2026: the eight CoffeeSetupMug qualification episodes are complete and independently audited. Five successes, three failures, no unknown/invalid episodes.** [Completed report](diagnostics/coffee_qualification_2026-11-09/README.md), [frozen protocol](configs/coffee-qualification-2026-11-09.json), [execution design](docs/COFFEE_QUALIFICATION_2026-11-09.md).
+Only 210 has differing candidate success means; its original plan grasps in every fixed32 replay, then finishes under one of three continuations. Two later failures reach the placement area and tip onto the counter before hand withdrawal. No alternative improves over retaining the original plan. First/same-bank-best/leave-one-stream-out give4/12, hypothetical native-value ranking3/12, uniform mean10/36. Four outcome-selected development states and one mixed-case success are not a validated general repair.
+
+All24 picture labels were fixed before new outcomes/private maps were opened and remain unchanged. Predicted:3left/9unclear; actual:6left/6unclear. Resolved sets are tied; visual choices use ties/fallback and do not establish scoring skill. Actual positive lifts were also judged unclear, so finite assistant vision cannot establish absent model information. No human ratings or independent visual-service result was invented. Corrected public review and post-outcome figures are ready locally; the old raw-domain preliminary review is excluded.
+
+Executione64060a, coordinator`coffee-plans-20261109-01`, run`grasp-01`, completed00:59:25 UTC using1,178/1,460 queries and14,433.53/25,200s. All64 workers, coordinator/exporter/follower are terminal; selected GPUs1/2 idle at closing check. Audits verify24,271 commands, all36 matched endpoints, compression and246,452,132 bytes of references. Reset/decision physics and nonimage states are exact; all48 decision images are exact, while one reset has two channel values differing by one level within the unchanged allowance. All36 fixed-plan endpoint physics/nonimage states repeat exactly; three endpoint images differ by only two one-level channel values.
+
+Earlier ordinary-feedback outcomes reproduce4/4 under original stream195. Full command sequences repeat exactly in211/212; small late image differences precede command divergence at481/545 in210/213, without changing outcomes. Cause and full-trajectory equivalence remain unresolved. The earlier78/36/24/8 result hashes are unchanged.62 CPU checks passed before launch; no frozen execution code changed. Failed CPU/report helpers are archived separately; no experiment was retried.
+
+Full evidence:`outputs/coffee_plan_followup_2026-11-09/grasp-01`; final figures/public pack:`outputs/coffee_plan_final_2026-11-09/grasp-01`; post-outcome case sequences:`outputs/coffee_plan_interim_2026-11-09/placement-analysis`. Only small summaries/code are versioned; no public push.
+
+**Next research decision:** validate an evaluator on actual positive/negative controls and establish choice gains beyond the first-plan baseline before fitting a scoring repair. Preserve completed-task utility and the continuation contract; a short grasp event is only a progress signal. No new states, candidates, retries, training or campaign are automatically allocated. Native software equivalence remains the accepted working assumption, not a newly established property.
+
+## Earlier completed eight-episode qualification
+
+**Earlier result,9 November2026: the eight CoffeeSetupMug qualification episodes are complete and independently audited. Five successes, three failures, no unknown/invalid episodes.** [Completed report](diagnostics/coffee_qualification_2026-11-09/README.md), [frozen protocol](configs/coffee-qualification-2026-11-09.json), [execution design](docs/COFFEE_QUALIFICATION_2026-11-09.md).
 
 Seeds210/211/213 fail at600 without recorded both-finger contact or meaningful lift (peak0.16–0.76cm);212/214–217 succeed at242/250/260/292/261 with9.43–12.95cm lifts, placement and hand withdrawal. Scene1/1 succeeds1/4 and scene2/2 succeeds4/4. These are eight development episodes with confounded scene/object/start differences, not a population success rate or evidence of a repaired predictor/scorer. The task can succeed and exposes visible missed-grasp cases; no lifted-then-dropped terminal failure was observed.
 

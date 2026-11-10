@@ -1,0 +1,37 @@
+{
+  "source_commit": "e64060aaeead984ad4e4061c77533a55d2219ceb",
+  "protocol_sha256": "1f737bca7352993824e691d401f872352fad50f7ba09618f0f3932255f2ea4f3",
+  "reset_admission": {
+    "development_admitted": true,
+    "image_comparison": {
+      "changed_channels": 0,
+      "max_abs": 0,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    "nonimage_private_exact": true,
+    "physics_max_abs": 0.0,
+    "strict_legal_equality": true
+  },
+  "decision_admission": {
+    "development_admitted": true,
+    "image_comparison": {
+      "changed_channels": 0,
+      "max_abs": 0,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    "nonimage_private_exact": true,
+    "physics_max_abs": 0.0,
+    "strict_legal_equality": true
+  },
+  "first_requested_steps": 32,
+  "first_steps_executed": 32,
+  "after_action_index": 128,
+  "first_candidate_digest": "5667938a63bf60a313b95f27c459b64ca1743cfd6050438765fb044f07dafa07",
+  "gpu_snapshot": [
+    "1, 1210, 0",
+    "2, 9944, 95"
+  ],
+  "independently_checked_original32_candidate_commands": 32
+}

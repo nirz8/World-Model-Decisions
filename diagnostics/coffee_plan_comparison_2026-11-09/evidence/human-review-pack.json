@@ -1,0 +1,9 @@
+{
+  "pack_sha256": "6f9326bb815ec114e5e53f0fb1a48ffcad0d005ade35ae680742a809914a118b",
+  "public_items": 24,
+  "files": 26,
+  "archive": "outputs/coffee_plan_final_2026-11-09/grasp-01/human-review.zip",
+  "archive_sha256": "e231c960f0d48fda52f215b98ed6f82b736450a1e84addcdfbf7a8ee1d6c5f43",
+  "private_keys_outcomes_model_values_or_assistant_ratings_included": false,
+  "human_ratings_produced": 0
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "source inspection only during the unchanged48-branch run",
+  "cosmos_source_revision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+  "source_file": "external/cosmos-policy/cosmos_policy/experiments/robot/cosmos_utils.py",
+  "sha256": "a95c74f33f519f4c0ce048c3ba2694989d3a7c431bf0f324a274413cde4c0b47",
+  "reading_depth": {
+    "full_ranges_1_based": [
+      [
+        1130,
+        1242
+      ],
+      [
+        620,
+        710
+      ],
+      [
+        1280,
+        1375
+      ]
+    ],
+    "other_searches": "future_proprio/get_action/return_dict identifier matches; no full-model reread"
+  },
+  "source_findings": [
+    "RoboCasa joint layout includes a future-proprio latent slot as well as three future camera slots and value.",
+    "The parallel get_action return includes generated_latent and latent_indices; it exposes decoded future images/value but no decoded future proprio vector in this inspected return.",
+    "The project CosmosCandidateModel.generate returns actions, images and value; candidate bundles do not retain raw latent samples."
+  ],
+  "unmeasured_hypothesis": "A future gripper/proprio readout might help distinguish contact states that are ambiguous in camera stills. Neither its fidelity nor benefit is measured.",
+  "allocation_impact": "none; no code/model/candidate changes or extra queries; finish the frozen48 slots",
+  "interpretation_limit": "An inconclusive picture judgment cannot establish that all model representations lack useful information."
+}

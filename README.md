@@ -23,7 +23,7 @@ Do not build a simulator or world model from scratch. Do not migrate PandaSim ru
 
 ## Integration and qualification
 
-Latest: the [Coffee grasp plan comparison](docs/COFFEE_PLAN_COMPARISON_2026-11-09.md) is authorized:36 matched full-plan branches plus12 feedback controls on four saved development starts. The completed [mug-task qualification](diagnostics/coffee_qualification_2026-11-09/README.md) produced5 successes and3 missed-grasp failures. Same-state choice opportunity and forecast/scorer attribution remain to be measured.
+Latest,10 November: the [coffee grasp comparison is complete](diagnostics/coffee_plan_comparison_2026-11-09/README.md):48 audited runs,13 successes/35 failures. Only one of four starts has differing candidate success means, and no alternative beats keeping the original plan. A successful grasp can still end in a later placement/withdrawal failure. All24 exploratory picture labels are fixed; limited judge coverage prevents predictor-versus-scorer attribution. The [frozen protocol](docs/COFFEE_PLAN_COMPARISON_2026-11-09.md), preserved controls and sensitivity audits define the limits; no learned repair or further campaign is established.
 
 Earlier,9 November: the [24-branch replanning control](diagnostics/replanning_control_2026-11-09/README.md) and independent analysis are complete. Finishing the old plan and using a fresh plan for16 commands both succeed12/12 on four development starts. The earlier fresh32 version succeeded6/12 on the same candidate/starts/streams. Earlier feedback recovers the two previously failing starts here; no binary-success advantage between the new choices is measured. Forecast/execution alignment and useful choice opportunity remain the next research-design questions.
 
