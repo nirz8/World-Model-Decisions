@@ -1,0 +1,6 @@
+{
+  "development_never_launched": true,
+  "locked_never_launched": true,
+  "gate": false,
+  "gpu": "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n"
+}

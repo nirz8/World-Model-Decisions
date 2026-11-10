@@ -1,0 +1,67 @@
+{
+  "schema": "wmd.judge-qualification.v1",
+  "frozen_date": "2026-11-10",
+  "model": {
+    "id": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "dtype": "float16",
+    "attention": "eager",
+    "trust_remote_code": false,
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "image_size": 224
+  },
+  "development_origins": [
+    210,
+    212,
+    214,
+    216
+  ],
+  "locked_origins": [
+    211,
+    213,
+    215,
+    217
+  ],
+  "source_result_sha256": "fae31be9b028c1c62fb88c96a30bf7287ad8b8d18d2da8d2da30bd882be25588",
+  "stages": [
+    "cpu_preflight",
+    "download",
+    "sanity8",
+    "development_remaining20",
+    "locked28"
+  ],
+  "max_model_calls": 56,
+  "max_gpu_seconds_per_stage": 1800,
+  "max_total_gpu_seconds": 5400,
+  "max_download_seconds": 1800,
+  "max_download_bytes": 22000000000,
+  "sanity_cases": [
+    "210-initial",
+    "212-lift",
+    "212-placement",
+    "212-terminal",
+    "214-lift",
+    "214-terminal",
+    "development-blank0",
+    "development-repeat0"
+  ],
+  "selection": "four saved boundaries per episode,12 main repeat0 endpoints; per split two black cards and four concealed repeats of first four primary cases sorted by source key",
+  "features": [
+    "clear_lift_near_hand",
+    "task_complete_now"
+  ],
+  "sanity_gate": "six base cases: every known feature correct; black both unclear; repeat identical; no malformed output; stop on failure",
+  "development_and_locked_gate": {
+    "minimum_coverage": 0.8,
+    "minimum_balanced_recall_abstention_is_miss": 0.8,
+    "maximum_false_positive_completion": 0,
+    "required_blank_abstention": 1.0,
+    "required_duplicate_agreement": 1.0,
+    "invalid_outputs_allowed": 0
+  },
+  "qualification_scope": "provisional real-image state recognition only",
+  "new_simulator_episodes": 0,
+  "new_cosmos_calls": 0,
+  "training": false
+}

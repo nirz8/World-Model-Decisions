@@ -1,0 +1,68 @@
+{
+  "cpu": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 255,
+      "error": null,
+      "finished_at": "2026-11-10T10:12:06.011843+00:00",
+      "elapsed_seconds": 0.0320310965180397
+    }
+  },
+  "cpu-02": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-10T10:13:02.389783+00:00",
+      "elapsed_seconds": 7.631716309115291
+    }
+  },
+  "download": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-10T10:17:41.092175+00:00",
+      "elapsed_seconds": 184.2010530345142
+    }
+  },
+  "preprocess": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-10T10:16:38.672672+00:00",
+      "elapsed_seconds": 10.63708225544542
+    }
+  },
+  "sanity": {
+    "result": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-10T10:20:26.042250+00:00",
+      "elapsed_seconds": 95.46665057446808
+    }
+  },
+  "storage": {
+    "bytes": 17545908741,
+    "cap": 22000000000
+  },
+  "runtime": {
+    "versions": {
+      "torch": "2.7.0+cu126",
+      "torchvision": "0.22.0+cu126",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2",
+      "accelerate": "1.15.0",
+      "huggingface_hub": "0.36.0"
+    },
+    "class": "Qwen3VLForConditionalGeneration",
+    "cuda_initialized": false
+  }
+}

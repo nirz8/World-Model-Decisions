@@ -1,0 +1,44 @@
+{
+  "access_date": "2026-11-10",
+  "sources": [
+    {
+      "source": "FailBench",
+      "url": "https://arxiv.org/abs/2609.03611",
+      "revision": "Unversioned abstract viewed; exact latest revision not independently frozen",
+      "reading_depth": "Abstract only",
+      "used_for": "Motivates contact-state controls and bias checks; no numeric claim transferred to this model",
+      "unresolved": "Full paper/code audit. HF full-text command exited0 but returned an empty file."
+    },
+    {
+      "source": "RoboReward",
+      "url": "https://arxiv.org/html/2601.00675v1",
+      "revision": "arXiv2601.00675v1",
+      "reading_depth": "Selected human-verification/dataset sections and appendix B.3 failure analysis; not full paper",
+      "used_for": "Separate held-near-target from placed/withdrawn and retain ambiguous examples",
+      "unresolved": "No reproduced benchmark, training/code audit or weight evaluation"
+    },
+    {
+      "source": "Vision-Language Models as Success Detectors",
+      "url": "https://proceedings.mlr.press/v232/du23b.html",
+      "revision": "PMLR232,2023 abstract page",
+      "reading_depth": "Abstract only",
+      "used_for": "Human references and generalization as separate validation needs",
+      "unresolved": "Full PDF and experimental-code audit"
+    },
+    {
+      "source": "Qwen3-VL-8B-Instruct",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "reading_depth": "Official model card architecture/quickstart plus HF model metadata; pinned weights/config downloaded and executed",
+      "used_for": "One feasible official local model and supported Transformers entry point",
+      "unresolved": "No native numerical parity or independent generic benchmark replication; task screen failed"
+    }
+  ],
+  "distinctions": {
+    "source_claims": "Reading provides hypotheses/protocol motivation only",
+    "executed_measurement": "Only the saved eight-request DGX screen supplies model-performance measurements",
+    "inference": "Identical-frame wrong lift is a clear instrument failure; completion errors may also reflect hidden thresholds",
+    "hypothesis": "Object grounding or question framing may help; not tested",
+    "construction": "Prospective engineering gates and grouped split, not statistical population certification"
+  }
+}

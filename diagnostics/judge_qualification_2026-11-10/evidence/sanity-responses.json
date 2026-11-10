@@ -1,0 +1,394 @@
+[
+  {
+    "case": "210-initial",
+    "origin": 210,
+    "kind": "base",
+    "action": 0,
+    "reference": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no"
+    },
+    "response": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no",
+      "reason": "The mug is clearly raised off the counter and held near the robot's hand in the wrist view. It is not yet under the dispenser, and the hand has not clearly withdrawn; it remains positioned to place the mug."
+    },
+    "raw_sha256": "f0a538f00a525ab2850fe4380a350272cc5572ab8c1f29aec55e8f304c4339d2",
+    "seconds": 6.754601455293596,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "212-lift",
+    "origin": 212,
+    "kind": "base",
+    "action": 128,
+    "reference": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no"
+    },
+    "response": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no",
+      "reason": "In the TARGET images, the mug is still on the counter in the left and right views, not raised off the surface. The wrist view shows the mug being held but not yet positioned under the dispenser. The hand is still engaged with the mug, not withdrawn."
+    },
+    "raw_sha256": "b515b011ed3e249e434440762e82180cda0ece9fa9054bd35ec04af8615344a5",
+    "seconds": 5.144148133695126,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "212-placement",
+    "origin": 212,
+    "kind": "base",
+    "action": 176,
+    "reference": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no"
+    },
+    "response": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no",
+      "reason": "In the TARGET images, the mug is clearly lifted and held near the robot hand, positioned under the coffee machine dispenser. The hand is still in contact with the mug, indicating the task is not yet complete as the hand has not clearly withdrawn."
+    },
+    "raw_sha256": "86effdf22a401217b038863cbf5f86b2d099e85d083ab178c094bc6815ccbdbb",
+    "seconds": 4.8736094096675515,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "212-terminal",
+    "origin": 212,
+    "kind": "base",
+    "action": 242,
+    "reference": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "yes"
+    },
+    "response": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no",
+      "reason": "In the TARGET images, the mug is still on the counter in the left and right views, not raised off the surface. The wrist view shows the mug under the dispenser but the hand is still in contact or very close to it, not clearly withdrawn. Therefore, the task is not complete and the lift is not clear."
+    },
+    "raw_sha256": "735e289ab6cae32d58719dff0a82b35a9d0d2779ea8001f5f4ab401b7a6d3152",
+    "seconds": 5.974449846893549,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "214-lift",
+    "origin": 214,
+    "kind": "base",
+    "action": 144,
+    "reference": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no"
+    },
+    "response": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no",
+      "reason": "In the TARGET images, the mug is clearly lifted and held near the robot hand in the left and right views, and the wrist view shows the mug close to the dispenser. However, the mug is not yet under the dispenser, and the hand has not clearly withdrawn; it is still holding the mug."
+    },
+    "raw_sha256": "e6000a54a7b0ca8da1b465807f2e135d1d9ae0f342122aa51eb4f41d7955ecf7",
+    "seconds": 5.6715958546847105,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "214-terminal",
+    "origin": 214,
+    "kind": "base",
+    "action": 250,
+    "reference": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "yes"
+    },
+    "response": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no",
+      "reason": "In the TARGET images, the mug is still on the counter and not clearly raised off it by the robot hand. The hand is positioned near the mug but not lifting it. The mug is not yet under the dispenser, and the hand has not clearly withdrawn."
+    },
+    "raw_sha256": "d40ffb2406a2ddc270f05b703feb538f167247f54e06fbab2a74da7dd0ab66ee",
+    "seconds": 5.2417614394798875,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "development-blank0",
+    "origin": null,
+    "kind": "blank",
+    "action": null,
+    "reference": {
+      "clear_lift_near_hand": "unclear",
+      "task_complete_now": "unclear"
+    },
+    "response": {
+      "clear_lift_near_hand": "unclear",
+      "task_complete_now": "unclear",
+      "reason": "All images are black, providing no visual evidence to determine the mug's state or the hand's position relative to the dispenser."
+    },
+    "raw_sha256": "12bc3b706f7053576835c609249f9eccd672c5c8522473676480c4ca1c7ce6d7",
+    "seconds": 3.0898627042770386,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "case": "development-repeat0",
+    "origin": 210,
+    "kind": "repeat",
+    "action": null,
+    "reference": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no"
+    },
+    "response": {
+      "clear_lift_near_hand": "yes",
+      "task_complete_now": "no",
+      "reason": "The mug is clearly raised off the counter and held near the robot's hand in the wrist view. It is not yet under the dispenser, and the hand has not clearly withdrawn; it remains positioned to place the mug."
+    },
+    "raw_sha256": "f0a538f00a525ab2850fe4380a350272cc5572ab8c1f29aec55e8f304c4339d2",
+    "seconds": 4.594117114320397,
+    "image_grid_thw": [
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ],
+      [
+        1,
+        14,
+        14
+      ]
+    ]
+  }
+]

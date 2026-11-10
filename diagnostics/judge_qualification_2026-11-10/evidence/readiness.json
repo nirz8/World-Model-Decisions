@@ -1,0 +1,19 @@
+{
+  "schema": "wmd.judge-readiness.v1",
+  "scope": "real-image state recognition",
+  "qualified": false,
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "model_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "prompt_sha256": "2143f326cb80ec5143dce37f5225164ee6b39b5676114aaffc9b4c30728f47af",
+  "input_domain": "official-evaluation-canonical-geometry.v1",
+  "protocol_sha256": "b3368cb18c252b5a597b3a605bd33d780cc62025313900a96f70974a9c3c759b",
+  "evaluation_sha256": "ad276572ad7a543503be087534a0973457c8ea75dfbcd96f1fcd1122eb10e2f9",
+  "reason": "Failed frozen eight-request sanity screen: wrong lift answers and missed both native completions. Larger stages stopped.",
+  "pending": [
+    "human visibility/reference adjudication",
+    "new prospectively allocated development repair if supported",
+    "locked prompt test",
+    "generated-domain validation",
+    "completed-utility selection baselines"
+  ]
+}

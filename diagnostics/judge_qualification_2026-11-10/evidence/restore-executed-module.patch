@@ -1,0 +1,14 @@
+--- a/src/wmd/judge_qualification.py
++++ b/src/wmd/judge_qualification.py
+@@ -4 +3,0 @@
+-import re
+@@ -60,3 +59 @@
+-        if (set(case) != {'id', 'anchor', 'target'} or
+-                not isinstance(case['id'], str) or not re.fullmatch('[0-9a-f]{24}',case['id']) or
+-                case['id'] in ids):
++        if set(case) != {'id', 'anchor', 'target'} or case['id'] in ids:
+@@ -69,3 +66 @@
+-                if (set(item) != {'file', 'sha256'} or not isinstance(item['sha256'],str) or
+-                        not re.fullmatch('[0-9a-f]{64}',item['sha256']) or
+-                        item['file'] != item['sha256'] + '.png'):
++                if set(item) != {'file', 'sha256'} or item['file'] != item['sha256'] + '.png' or len(item['sha256']) != 64:

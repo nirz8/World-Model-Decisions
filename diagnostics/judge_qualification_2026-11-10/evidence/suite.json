@@ -1,0 +1,45 @@
+{
+  "schema": "wmd.judge-suite.v1",
+  "protocol_sha256": "b3368cb18c252b5a597b3a605bd33d780cc62025313900a96f70974a9c3c759b",
+  "prompt_sha256": "2143f326cb80ec5143dce37f5225164ee6b39b5676114aaffc9b4c30728f47af",
+  "private_selection_sha256": "c5055e6edf98933e1873a04a7f72c92a7146ea65df57b50e12b856618b407e71",
+  "preprocess_report_sha256": "bfa5da23ad525ad97bb35688051705d445488742f36346b0f5fc6cb8395d2e89",
+  "packs": {
+    "sanity": {
+      "requests": 8,
+      "sha256": "f845d951063b90d96037189b59b924fe36698e1240cabfe1ab4ec5ce24921788"
+    },
+    "development": {
+      "requests": 20,
+      "sha256": "bd3b5377820d79fd9d6befaa35597d58b2ae62c1fdba93e0f03c11f65ec4c54e"
+    },
+    "locked": {
+      "requests": 28,
+      "sha256": "8ac889fcc75f5cd383d76e6e484858f0bdff259ae108a3ef2af5908b39347147"
+    }
+  },
+  "reference_counts": {
+    "development": {
+      "clear_lift_near_hand": {
+        "no": 12,
+        "yes": 9,
+        "None": 1
+      },
+      "task_complete_now": {
+        "no": 19,
+        "yes": 3
+      }
+    },
+    "locked": {
+      "clear_lift_near_hand": {
+        "no": 18,
+        "yes": 4
+      },
+      "task_complete_now": {
+        "no": 20,
+        "yes": 2
+      }
+    }
+  },
+  "independent_origin_count": 8
+}

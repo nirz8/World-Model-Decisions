@@ -1,0 +1,127 @@
+{
+  "schema": "wmd.state-judge-grade.v1",
+  "stage_passed": false,
+  "sanity": true,
+  "requests": 8,
+  "invalid_outputs": [],
+  "metrics": {
+    "clear_lift_near_hand": {
+      "known": 6,
+      "reference_no": 3,
+      "answered": 6,
+      "false_positive": 1,
+      "reference_yes": 3,
+      "correct": 4,
+      "correct_yes": 2,
+      "correct_no": 2,
+      "coverage": 1.0,
+      "answered_accuracy": 0.6666666666666666,
+      "recall": {
+        "yes": 0.6666666666666666,
+        "no": 0.6666666666666666
+      },
+      "balanced_recall": 0.6666666666666666,
+      "constant_baseline_balanced_recall": 0.5
+    },
+    "task_complete_now": {
+      "known": 6,
+      "reference_no": 4,
+      "answered": 6,
+      "correct": 4,
+      "correct_no": 4,
+      "reference_yes": 2,
+      "coverage": 1.0,
+      "answered_accuracy": 0.6666666666666666,
+      "recall": {
+        "yes": 0.0,
+        "no": 1.0
+      },
+      "balanced_recall": 0.5,
+      "constant_baseline_balanced_recall": 0.5
+    }
+  },
+  "case_errors": [
+    {
+      "id": "ef26715fa6211af06a3ccde0",
+      "feature": "clear_lift_near_hand",
+      "reference": "no",
+      "answer": "yes"
+    },
+    {
+      "id": "e46ee47a5f6a1c0a2a66e0c0",
+      "feature": "clear_lift_near_hand",
+      "reference": "yes",
+      "answer": "no"
+    },
+    {
+      "id": "743002aa9c23a5baca6ade88",
+      "feature": "task_complete_now",
+      "reference": "yes",
+      "answer": "no"
+    },
+    {
+      "id": "31888a343096e5826e022502",
+      "feature": "task_complete_now",
+      "reference": "yes",
+      "answer": "no"
+    }
+  ],
+  "black_controls_passed": true,
+  "duplicate_answers_match": true,
+  "per_origin": {
+    "210": {
+      "clear_lift_near_hand": {
+        "known": 1,
+        "correct": 0,
+        "answered": 1
+      },
+      "task_complete_now": {
+        "known": 1,
+        "correct": 1,
+        "answered": 1
+      }
+    },
+    "212": {
+      "clear_lift_near_hand": {
+        "known": 3,
+        "correct": 2,
+        "answered": 3
+      },
+      "task_complete_now": {
+        "known": 3,
+        "correct": 2,
+        "answered": 3
+      }
+    },
+    "214": {
+      "clear_lift_near_hand": {
+        "known": 2,
+        "correct": 2,
+        "answered": 2
+      },
+      "task_complete_now": {
+        "known": 2,
+        "correct": 1,
+        "answered": 2
+      }
+    }
+  },
+  "origin_count": 3,
+  "ready_for_research_attribution": false,
+  "unqualified_scopes": [
+    "generated-image interpretation",
+    "eventual-utility ranking",
+    "selection improvement"
+  ],
+  "protocol_sha256": "b3368cb18c252b5a597b3a605bd33d780cc62025313900a96f70974a9c3c759b",
+  "prompt_sha256": "2143f326cb80ec5143dce37f5225164ee6b39b5676114aaffc9b4c30728f47af",
+  "suite_sha256": "7e2e55ccf2b1adc1ba6874a74aa47b01debcbacf86ba2c7f4c53c7e5b259e5fc",
+  "execution": {
+    "sanity": {
+      "runtime_sha256": "e57d084dec6ad8ad73fd9633e695c2f3599a0c11c9cff5f2abb8edef977fd62d",
+      "completed_sha256": "4e67966b68b1dd64efaeda952159100397e5336e45de7a29fb0acae402049347",
+      "requests": 8,
+      "seconds": 87.68927172012627
+    }
+  }
+}

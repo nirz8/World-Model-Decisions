@@ -1,0 +1,33 @@
+{
+  "source_functions_sha256": {
+    "apply_jpeg_compression_np": "07716bb4ab99dd52d4fcce6c6ca841ceb331289f882e7a71d1b66b24240c3e15",
+    "resize_images": "26c9f1f6347e1efc9ccd8a8e91ea1b33e281c635a522198127ce1a940d780fd3",
+    "check_images_format": "92b42f1ec5beabbdbf3c5237411bc44dafe61cdd8e1eb39fd9c2891b1e08f9b5",
+    "apply_image_transforms": "d3d1170dd4534d98d5d2081b70901f09867f64784bed470a144c6dd5fa0c44c3",
+    "prepare_images_for_model": "f4f3560f2300fcaa7def132207203eab1c8f212073ebb9ab6cf9167cdc9904d4"
+  },
+  "matches_previous_official_geometry_functions": true,
+  "raw_npz_files_hashed_before_preprocessing": 48,
+  "public_judge_input": "Only six RGB images, view labels and frozen prompt; no private grading key mounted",
+  "native_completion_hand_distances_cm": {
+    "212-terminal": 26.028,
+    "214-terminal": 25.163
+  },
+  "native_threshold_limitation": "Both terminal frames are close to the25cm hand-distance threshold; image-level visibility requires independent adjudication.",
+  "human_review": {
+    "file": "outputs/judge_qualification_2026-11-10/human-visibility-review.html",
+    "sha256": "540d2db67b0314d2358e0c4287833ab4653b0e57a54eb1639aaca1375b7c71c0",
+    "cases": 8,
+    "images": 48,
+    "broken_images_in_browser_preview": 0,
+    "answers_entered": 0,
+    "human_labels_collected": false
+  },
+  "cpu_setup_failure": "First launcher omitted SIF argument and never entered container; preserved, fixed once under cpu-02. No model/GPU retry.",
+  "download_warnings": "HF chmod temporary read-only-path warnings; all14 requested files completed. No host permission changed.",
+  "inference_warnings": "Greedy generation ignored sampling defaults; kernel cache unavailable. No retry or change to inference settings.",
+  "tests": {
+    "command": "PYTHONPATH=src python3 -m unittest discover -s tests",
+    "passed": 71
+  }
+}
