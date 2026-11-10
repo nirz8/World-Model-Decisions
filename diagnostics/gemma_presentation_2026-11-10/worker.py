@@ -12,7 +12,7 @@ from wmd.assets import sha256_file
 from wmd.gemma_judge import PROMPT,parse_answer
 from wmd.gemma_presentation import STILL_PROMPT,final_guard,payload
 
-started=time.monotonic();mode=os.environ['WMD_PRESENTATION_MODE'];assert mode in ('audit','infer')
+started=time.monotonic();mode=os.environ['WMD_PRESENTATION_MODE'];assert mode in ('audit','infer','infer-stills')
 config_path=Path('/workspace/configs/gemma-presentation-2026-11-10.json')
 cfg=json.loads(config_path.read_text());pack_path=Path('/inputs/pack.json');pack=json.loads(pack_path.read_text())
 assert set(pack)=={'schema','prompt_sha256','cases','guards'} and pack['schema']=='wmd.gemma-presentation-input.v1'
@@ -29,7 +29,9 @@ report={'pack_sha256':sha256_file(pack_path),'config_sha256':sha256_file(config_
         'versions':{n:md.version(n) for n in ('torch','transformers','huggingface_hub','numpy')},
         'guards':[dict(id=c['id'],**final_guard(c['views'],'/inputs/images')) for c in pack['guards']]}
 assert all(g['blocked'] and not g['model_invoked'] for g in report['guards'])
-gpu=mode=='infer';audits=[]
+gpu=mode!='audit';audits=[]
+selected=[c for c in pack['cases'] if c['condition']!='video280'] if mode=='infer-stills' else pack['cases']
+if mode=='infer-stills':assert len(selected)==10
 if gpu:
     expected=json.loads(Path('/audit/input-audit.json').read_text())
     assert expected['pack_sha256']==report['pack_sha256'] and expected['config_sha256']==report['config_sha256']
@@ -46,7 +48,7 @@ if gpu:
     assert set(info.get('missing_keys',[]))<=set(model._tied_weights_keys)
     report.update(device_map=model.hf_device_map,loading_info=info,load_seconds=time.monotonic()-started)
     Path('/out/runtime.json').write_text(json.dumps(report,indent=2,default=str)+'\n')
-for index,case in enumerate(pack['cases']):
+for index,case in enumerate(selected):
     tensors,trace=payload(processor,case,'/inputs/images');assert tensors is not None
     audits.append(trace)
     if not gpu:continue
@@ -75,12 +77,12 @@ for index,case in enumerate(pack['cases']):
                 scores_valid=bool(scores_valid),seconds=time.monotonic()-t,new_tokens=int(tail.shape[1]),
                 peak_cuda_bytes=[torch.cuda.max_memory_allocated(i) for i in range(3)])
     with Path('/out/'+case['id']+'.json').open('x') as f:json.dump(record,f,indent=2);f.write('\n')
-    print(json.dumps({'completed':index+1,'of':15,'id':case['id'],'seconds':record['seconds'],'parse_error':error}),flush=True)
+    print(json.dumps({'completed':index+1,'of':len(selected),'id':case['id'],'seconds':record['seconds'],'parse_error':error}),flush=True)
     del inputs,tensors,output
     torch.cuda.empty_cache()
 if not gpu:
     assert not torch.cuda.is_initialized()
     report.update(cases=audits,cuda_initialized=False)
     Path('/out/input-audit.json').write_text(json.dumps(report,indent=2,default=str)+'\n')
-Path('/out/completed.json').write_text(json.dumps({'requests':15 if gpu else 0,
+Path('/out/completed.json').write_text(json.dumps({'requests':len(selected) if gpu else 0,
     'audited_payloads':len(audits),'seconds':time.monotonic()-started,'pack_sha256':report['pack_sha256']},indent=2)+'\n')

@@ -88,3 +88,25 @@ label-order assertions. Copy source RGBs to writable arrays to remove the
 read-only-array warning. Same images, prompts, questions, cases and GPU budget;
 no model call occurred. CPU ceiling becomes two300s jobs (600s total). Freeze02
 references freeze01; no other repair or semantic retuning follows automatically.
+
+## Memory failure and completion of unaffected frozen still conditions
+
+The first video280 prefill exceeded memory in eager attention's FP32 softmax
+before generating an answer (attempt01,26.84s). All three GPUs returned idle.
+Preserve this as an unmeasured semantic condition, not a wrong factual answer;
+do not retry it, change attention/precision/sharding, or run the other four
+video280 cases. The original stop rule would also discard the two independently
+frozen still conditions. To finish the user's authorized presentation test,
+amend that self-imposed scheduling rule before seeing any new model answer:
+execute only those ten unchanged still payloads in one bounded successor job.
+No new condition, cases, prompt, thresholds, model or payload is introduced.
+
+The still70/still280 budgets are384/1536 actual visual tokens per request,
+versus6144 for video280. Freeze03 permits only these ten payloads, requires the
+preserved OOM and unchanged audit02 tensor hashes, and counts the failed first
+attempt:<=11 total calls,<=1800 GPU-job seconds across both jobs (successor
+<=1730s),<=5400 device-seconds. No further successor, repair or retry is allocated.
+This is an explicitly recorded deviation from the original all-condition stop
+rule, not a successful four-cell factorial experiment. Video70/still70/still280
+can still answer the authorized presentation question; the missing video280 cell
+prevents estimating a presentation-by-detail interaction.
