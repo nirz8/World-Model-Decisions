@@ -1,0 +1,16 @@
+{
+  "checked_date": "2026-11-10",
+  "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "model_card_url": "https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md",
+  "reading_depth": "Selected model card usage, video/thinking/processor sections; pinned configuration and model implementation interfaces. No full training-data or benchmark reproduction.",
+  "source_files_sha256": {
+    "processor_config.json": "32bdf45d2ad4cc29a0822ddd157a182de76644f0419a6228d151495256e9813c",
+    "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+    "config.json": "e967dd38bc5cfd38bd09a995a7bf4a754075df2b46aba68f7fbb5a791e6d8dd1",
+    "README.md": "e209f5c435b1e66055bd6d7c29185103ae8d2027a03a96b359335154f206b82b",
+    "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+  },
+  "runtime": "Official Transformers5.5.0 wheel; no upstream source patch. FP16/eager/V100 is our explicit runtime adaptation; native BF16 equivalence not established.",
+  "preflight_repair": "Original CPU count assertion omitted2364 persistent buffer elements. Exact checkpoint key inventory confirms the model; corrected count check only, no prompt/references/gates changed. Failed diagnostic helper launches are retained."
+}

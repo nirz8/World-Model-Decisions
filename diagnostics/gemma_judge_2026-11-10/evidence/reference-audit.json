@@ -1,0 +1,142 @@
+{
+  "scope": "Private evaluation only; never mounted in model worker",
+  "cases": [
+    {
+      "source": "counter210",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 128,
+      "target_xy_m": 0.11407179582121726,
+      "target_abs_z_m": 0.028313916868771494,
+      "gripper_object_m": 0.058105123022885445,
+      "counter_contact": true,
+      "machine_contact": false,
+      "native_success": false,
+      "displacement_from_first_m": 0.03379508512573636
+    },
+    {
+      "source": "counter211",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 600,
+      "target_xy_m": 0.11107762045551396,
+      "target_abs_z_m": 0.03524372007084697,
+      "gripper_object_m": 0.688663503074223,
+      "counter_contact": true,
+      "machine_contact": false,
+      "native_success": false,
+      "displacement_from_first_m": 0.04001825666724721
+    },
+    {
+      "source": "held212-195",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "basis": "User six-card review, actual212 plans195/196 at128; stage held_moving; same originating state."
+    },
+    {
+      "source": "held212-196",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "basis": "User six-card review, actual212 plans195/196 at128; stage held_moving; same originating state."
+    },
+    {
+      "source": "positioned212",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 176,
+      "target_xy_m": 0.009211850308744154,
+      "target_abs_z_m": 0.04765657928748168,
+      "gripper_object_m": 0.033197061058538785,
+      "counter_contact": false,
+      "machine_contact": true,
+      "native_success": false,
+      "displacement_from_first_m": 0.13469776832410654
+    },
+    {
+      "source": "released212",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 242,
+      "target_xy_m": 0.012503266581331092,
+      "target_abs_z_m": 0.04824566210225134,
+      "gripper_object_m": 0.2602790067658666,
+      "counter_contact": false,
+      "machine_contact": true,
+      "native_success": true,
+      "displacement_from_first_m": 0.14458459880689248
+    },
+    {
+      "source": "released214",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 250,
+      "target_xy_m": 0.011749966136453337,
+      "target_abs_z_m": 0.04796133295295513,
+      "gripper_object_m": 0.25163152176359815,
+      "counter_contact": false,
+      "machine_contact": true,
+      "native_success": true,
+      "displacement_from_first_m": 0.12878031451039254
+    },
+    {
+      "source": "released215",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 260,
+      "target_xy_m": 0.019909385930573432,
+      "target_abs_z_m": 0.04259135700942296,
+      "gripper_object_m": 0.26499663771899096,
+      "counter_contact": false,
+      "machine_contact": true,
+      "native_success": true,
+      "displacement_from_first_m": 0.16357145560889017
+    },
+    {
+      "source": "released217",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "basis": "Pre-inference saved native trace plus inspected canonical endpoint; user review also available for212/214.",
+      "action": 261,
+      "target_xy_m": 0.01796861805081354,
+      "target_abs_z_m": 0.05395455181231856,
+      "gripper_object_m": 0.2605373987244165,
+      "counter_contact": false,
+      "machine_contact": true,
+      "native_success": true,
+      "displacement_from_first_m": 0.12484039523226868
+    }
+  ]
+}

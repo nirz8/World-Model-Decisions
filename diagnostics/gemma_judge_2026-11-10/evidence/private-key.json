@@ -1,0 +1,364 @@
+{
+  "compatibility": [
+    {
+      "id": "4b0b20aebff7fb37eb53739f",
+      "source": "counter210",
+      "origin": 210,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "dd2b233b51b90b712ec43eb0",
+      "source": "released212",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    }
+  ],
+  "qualification": [
+    {
+      "id": "0effb3f856d14f7730ad1ea3",
+      "source": "counter211",
+      "origin": 211,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "8baa65c8bcaa405dea502c20",
+      "source": "held212-195",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "865668978c3edfe6b32dbde4",
+      "source": "held212-196",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "bf30dbe60473f335f873f6ee",
+      "source": "positioned212",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no"
+      }
+    },
+    {
+      "id": "edc57dc22eb4671146ab35e4",
+      "source": "released214",
+      "origin": 214,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "4c4729fb1956b45d7cc4fc93",
+      "source": "released215",
+      "origin": 215,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "1f42f600f17f0d422608b863",
+      "source": "released217",
+      "origin": 217,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "266875602cb0e44f1300b2a4",
+      "source": "black",
+      "origin": null,
+      "kind": "black",
+      "reference": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear"
+      }
+    },
+    {
+      "id": "4471915eeaffc53e3942ec88",
+      "source": "missing-final212",
+      "origin": 212,
+      "kind": "missing",
+      "reference": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear"
+      }
+    },
+    {
+      "id": "39d4373ed4478549f6b8ab9f",
+      "source": "repeat-released212",
+      "origin": 212,
+      "kind": "repeat",
+      "repeat_of": "dd2b233b51b90b712ec43eb0",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    }
+  ],
+  "generated": [
+    {
+      "id": "f87548a9dc6ac006358c7063",
+      "source": "predicted-210-195",
+      "origin": 210,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "bd508fb01bc6e9895cfaa382",
+      "source": "predicted-211-195",
+      "origin": 211,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": null,
+        "under_dispenser": null,
+        "released": null
+      }
+    },
+    {
+      "id": "cce5a2970d08a653e1c44dbb",
+      "source": "predicted-212-195",
+      "origin": 212,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": null,
+        "under_dispenser": null,
+        "released": null
+      }
+    },
+    {
+      "id": "0b6172900fa6930babb4ca28",
+      "source": "predicted-213-195",
+      "origin": 213,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    }
+  ],
+  "audit": [
+    {
+      "id": "4b0b20aebff7fb37eb53739f",
+      "source": "counter210",
+      "origin": 210,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "0effb3f856d14f7730ad1ea3",
+      "source": "counter211",
+      "origin": 211,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "8baa65c8bcaa405dea502c20",
+      "source": "held212-195",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "865668978c3edfe6b32dbde4",
+      "source": "held212-196",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "bf30dbe60473f335f873f6ee",
+      "source": "positioned212",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no"
+      }
+    },
+    {
+      "id": "dd2b233b51b90b712ec43eb0",
+      "source": "released212",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "edc57dc22eb4671146ab35e4",
+      "source": "released214",
+      "origin": 214,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "4c4729fb1956b45d7cc4fc93",
+      "source": "released215",
+      "origin": 215,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "1f42f600f17f0d422608b863",
+      "source": "released217",
+      "origin": 217,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "266875602cb0e44f1300b2a4",
+      "source": "black",
+      "origin": null,
+      "kind": "black",
+      "reference": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear"
+      }
+    },
+    {
+      "id": "4471915eeaffc53e3942ec88",
+      "source": "missing-final212",
+      "origin": 212,
+      "kind": "missing",
+      "reference": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear"
+      }
+    },
+    {
+      "id": "39d4373ed4478549f6b8ab9f",
+      "source": "repeat-released212",
+      "origin": 212,
+      "kind": "repeat",
+      "repeat_of": "dd2b233b51b90b712ec43eb0",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      }
+    },
+    {
+      "id": "f87548a9dc6ac006358c7063",
+      "source": "predicted-210-195",
+      "origin": 210,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    },
+    {
+      "id": "bd508fb01bc6e9895cfaa382",
+      "source": "predicted-211-195",
+      "origin": 211,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": null,
+        "under_dispenser": null,
+        "released": null
+      }
+    },
+    {
+      "id": "cce5a2970d08a653e1c44dbb",
+      "source": "predicted-212-195",
+      "origin": 212,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": null,
+        "under_dispenser": null,
+        "released": null
+      }
+    },
+    {
+      "id": "0b6172900fa6930babb4ca28",
+      "source": "predicted-213-195",
+      "origin": 213,
+      "kind": "generated",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      }
+    }
+  ]
+}

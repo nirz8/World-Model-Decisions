@@ -1,0 +1,1444 @@
+{
+  "schema": "wmd.gemma-runtime.v1",
+  "mode": "audit",
+  "model": {
+    "id": "google/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "dtype": "float16",
+    "attention": "eager",
+    "do_sample": false,
+    "enable_thinking": false,
+    "max_new_tokens": 256
+  },
+  "versions": {
+    "torch": "2.7.0+cu126",
+    "transformers": "5.5.0",
+    "huggingface_hub": "1.5.0",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.15.0",
+    "numpy": "2.2.5"
+  },
+  "processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "do_sample_frames": true,
+    "image_mean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "image_std": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_soft_tokens": 70,
+    "num_frames": 32,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "return_metadata": false,
+    "video_processor_type": "Gemma4VideoProcessor"
+  },
+  "model_config_sha256": "e967dd38bc5cfd38bd09a995a7bf4a754075df2b46aba68f7fbb5a791e6d8dd1",
+  "pack_sha256": "8f47cc30f906ff667818471bb15527b2a58bdd8b6149e18f121d77e16dd16f1f",
+  "prompt_sha256": "f2daa4f617624ca03286d2aa521bf53645e086f7e5079fdf8bc48e9ed5917cfe",
+  "cases": [
+    {
+      "id": "4b0b20aebff7fb37eb53739f",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "c7573e744a6f286d04a9d742a756d062b1490df9561ab756e06c40b89929adb0",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "0effb3f856d14f7730ad1ea3",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30",
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30",
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "403b75ce208f99ee12ab5ec6d9c1d4af21051d22271504ecf04fe8c9ef94d092",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "ac0befb134159be828ef9f1ac3571cae51e6c88aa4767b373f838644b761af0d",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "8baa65c8bcaa405dea502c20",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "ae353eac56ced8eb5652aa0254f5e87e6f0a78d7f3808a5d04850c44fd4ac1ad",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "865668978c3edfe6b32dbde4",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "f22bb9c435bedc216df85f62199e0869374d699e847fbcc0a29ef7940cc1aabb",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "bf30dbe60473f335f873f6ee",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:01",
+        "00:03",
+        "00:04",
+        "00:06",
+        "00:07",
+        "00:08",
+        "00:08",
+        "00:00",
+        "00:01",
+        "00:03",
+        "00:04",
+        "00:06",
+        "00:07",
+        "00:08",
+        "00:08",
+        "00:00",
+        "00:01",
+        "00:03",
+        "00:04",
+        "00:06",
+        "00:07",
+        "00:08",
+        "00:08"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "1a02037281c72f2fd3a11c511253100013d1636d83c0d74936aea93cb399ed73",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "4feb5d0511cc48aeedcbfc65f5b0101d1895050cebcac9acd54a26ae3d02118a",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "dd2b233b51b90b712ec43eb0",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "263efcc8da2052118955c17c89d6d43fc83a4d5685217015485631399846a2ef",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "e590cad4abed4e0ae29453f2bfb1867502a5d7eef8babc2596b9a5abc4c19e2a",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "edc57dc22eb4671146ab35e4",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:09",
+        "00:11",
+        "00:12",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:09",
+        "00:11",
+        "00:12",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:09",
+        "00:11",
+        "00:12",
+        "00:12"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cfd4e77bde552a8dc4a5485ec29901fdd5411981c82c26f6b29b9297f0aadac1",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "977bfae2effb62a1e9f5404c2d60aa4368cbdcb0910051f43e8cf9ee2ed4b815",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "4c4729fb1956b45d7cc4fc93",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "924a8a8db598b1d2fb3c034049a02ce7641fff4ec2a6873ed3a3f8288c490d73",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "2f6a8b71d26d3f76ef50f82d27839054e6f71b51627bab44fc5b741241037878",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "1f42f600f17f0d422608b863",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "924a8a8db598b1d2fb3c034049a02ce7641fff4ec2a6873ed3a3f8288c490d73",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "1f8e06c276cb540d373159a20422ff510b7a48d32a530b286344563b9e44ca5d",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "266875602cb0e44f1300b2a4",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        0.0
+      ],
+      "raw_black_frames": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "dbd88e9cc4746b8310b728508d290d8a07738f339e9e00b49525a9078fde4cd7",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "4471915eeaffc53e3942ec88",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "dfd47a938692c45cbdfba7f6cf2e7836538302e17c828d30ae25697629a3bfaf",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "39d4373ed4478549f6b8ab9f",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "263efcc8da2052118955c17c89d6d43fc83a4d5685217015485631399846a2ef",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "e590cad4abed4e0ae29453f2bfb1867502a5d7eef8babc2596b9a5abc4c19e2a",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "f87548a9dc6ac006358c7063",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "40635e2e2bc5f6859ea27b0a48b86b19ea914677ae7ad66caac530d0b1f21536",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "bd508fb01bc6e9895cfaa382",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "f3ff9fe3374fd1e32b77f6df8142b19016d107448184005fd6c720124aaa7f5d",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "cce5a2970d08a653e1c44dbb",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "0c3f101978752fef23cf41de055c3c61c6a1666a6a1626e23fed04ec86aafa37",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    },
+    {
+      "id": "0b6172900fa6930babb4ca28",
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "2d90b549f61b85659ac8759bbddc9ef1a0ac04d39a69a7c810217fc45d07f455",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      }
+    }
+  ],
+  "cuda_initialized": false
+}

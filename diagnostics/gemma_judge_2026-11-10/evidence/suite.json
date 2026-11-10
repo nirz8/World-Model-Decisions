@@ -1,0 +1,25 @@
+{
+  "schema": "wmd.gemma-suite.v1",
+  "stages": {
+    "compatibility": {
+      "pack_sha256": "4725b9117bc814fd0dca4fc48dd4572102c813f3c961c2359408d8f973731d27",
+      "requests": 2
+    },
+    "qualification": {
+      "pack_sha256": "2c7b8249bbcd0bf0cd21ae0898e2be2c386593b4afdfb97bafe9533402c8a22d",
+      "requests": 10
+    },
+    "generated": {
+      "pack_sha256": "f345c64c97ffa7919b40e5622d0f82f38c78b9278199194d8ba1b6bf9b29920c",
+      "requests": 4
+    },
+    "audit": {
+      "pack_sha256": "8f47cc30f906ff667818471bb15527b2a58bdd8b6149e18f121d77e16dd16f1f",
+      "requests": 16
+    }
+  },
+  "prompt_sha256": "f2daa4f617624ca03286d2aa521bf53645e086f7e5079fdf8bc48e9ed5917cfe",
+  "protocol_sha256": "5d527338cf960dcbf0e718c9b76a9645d8d011dea59e143138ec8387607380ce",
+  "preprocess_report_sha256": "65eb8858c81fcdd1c14380151f8cc2227bbddce13b5c857135ca60a55daaf5f0",
+  "history_contract": "Generated endpoints contain only saved0/16/32/48/64/80/96 prefix and predicted128;96 matches canonical comparison anchor."
+}
