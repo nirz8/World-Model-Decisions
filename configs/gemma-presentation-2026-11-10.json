@@ -1,0 +1,19 @@
+{
+  "schema": "wmd.gemma-presentation-protocol.v1",
+  "model": {"id": "google/gemma-4-31B-it", "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475", "dtype": "bfloat16", "attention": "eager", "max_new_tokens": 256},
+  "sources": ["counter210", "counter211", "held212-195", "released212", "released217"],
+  "conditions": ["video280", "stills70", "stills280"],
+  "reused_baseline": "video70 from completed Gemma BF16 check; never rerun",
+  "gpus": [1, 2, 3],
+  "max_memory_GiB": {"0": 23, "1": 25, "2": 25},
+  "max_model_requests": 15,
+  "cpu_timeout_seconds": 300,
+  "gpu_timeout_seconds": 1800,
+  "max_total_device_seconds": 5400,
+  "new_downloads": 0,
+  "new_simulator_episodes": 0,
+  "new_cosmos_calls": 0,
+  "training": false,
+  "qualification": false,
+  "no_automatic_retries": true
+}
