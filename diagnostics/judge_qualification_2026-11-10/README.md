@@ -3,6 +3,8 @@
 **The local judge runs successfully on DGX but failed its first capability
 screen. The larger evaluation was stopped.** This is a concrete reason to keep
 it out of research attribution until its questions and visual accuracy improve.
+The subsequent user review also shows that the lift-positive controls were not
+visually obvious; see the human-review findings below.
 
 One pinned Qwen3-VL-8B-Instruct model evaluated eight saved-image requests:
 six real states from three originating episodes, one black-image control and
@@ -82,7 +84,8 @@ First check **visual answerability**. The generated local
 same eight requests with plain yes/no/unclear questions, while hiding model
 answers and simulator labels. It saves human responses separately and does not
 send images online. Browser inspection found48 loaded images, no horizontal
-overflow and no entered answers. No human judgments have been collected.
+overflow and no entered answers during preview. The user subsequently completed
+all eight cards; those responses are preserved separately below.
 
 For each mismatch, distinguish wrong object identification, lift perception,
 hand withdrawal visibility and a native boundary that cannot be seen. If a
@@ -129,3 +132,47 @@ image packs did not change. [Execution provenance](evidence/execution-provenance
 records the source hashes, and [this reverse patch](evidence/restore-executed-module.patch)
 reconstructs the exact executed module from the committed version. No inference
 was repeated after that change.
+
+## User review received10 November
+
+[Exact answers and notes](evidence/human-review.json) match the frozen pack and
+all eight IDs. [Separate interpretation](evidence/human-review-analysis.json)
+retains each structured answer, note, model answer and simulator reference.
+The historical model grades above are unchanged; this review qualifies their
+interpretation rather than retrospectively changing the screen.
+
+* Cases2/5: the user cannot confidently tell whether the mug is lifted.
+  Case3: the user answers no to lift, noting it is under the dispenser but still
+  held. Thus none of our three simulator-proxy lift positives is confirmed as
+  an obvious positive by this reviewer. The question can mix elevation above
+  the original counter, free lifting and placement while still held. In case3,
+  machine contact is already true: absence of counter contact does not establish
+  absence of support elsewhere. We need to repair the visual reference/rubric
+  as well as investigate the model.
+* Cases4/6: the user marks placement with hand withdrawn yes, while the model
+  says no on both. The case6 note separately calls the tilted mug a failure.
+  Preserve both answers: native placement/withdrawal can succeed without an
+  upright usable mug. Do not flip prior success labels; a future quality measure
+  must be separately defined before its use.
+* Cases1/8: human no/no is consistent. The images are an intentional exact
+  repeat of the initial no-action state; the judge consistently invents a lift.
+  Case7's black images are also an intentional abstention control, not a sensor
+  failure. The review should have explained that it contains controls.
+* The cards are selected snapshots, not a continuous video. Cases1/2 use
+  different originating episodes; cases2/3 are212 at128/176. Missing intervening
+  motion in the presentation does not mean the robot skipped a lift. Future
+  review should distinguish independent cases and show short saved sequences
+  where temporal evidence is necessary.
+
+The six real cards have no human yes lift label, two unclear lift labels, and
+four no lift labels. All six human completion answers match native flags;
+this does not establish general visibility of the exact distance threshold.
+One reviewer is not consensus, and the user had seen aggregate model results
+before the form even though per-case model answers and native labels were hidden.
+The notes also use comparisons across cards. Do not call this a completely
+independent naive blind test.
+
+Readiness remains false. Next define separately visible holding/support,
+placement/withdrawal and functional-quality questions, and adjudicate their
+answerability using saved-image sequences before allocating a judge repair.
+No additional model, simulator or GPU work was run for this review.

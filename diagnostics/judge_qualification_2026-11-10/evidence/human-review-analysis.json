@@ -1,0 +1,204 @@
+{
+  "schema": "wmd.human-state-review-analysis.v1",
+  "received_date": "2026-11-10",
+  "source": "User-saved review export; browser tab not accessible to automation",
+  "source_sha256": "b73a19cc98bc441a0b0f8b679a74d6fc60e9399323b02b4d45e42b94efc357db",
+  "pack_sha256": "f845d951063b90d96037189b59b924fe36698e1240cabfe1ab4ec5ce24921788",
+  "review_created_at": "2026-11-10T11:51:58.105Z",
+  "human_reviewers": 1,
+  "all_eight_ids_matched": true,
+  "cases": [
+    {
+      "case": 1,
+      "source_key": "210-initial",
+      "kind": "base",
+      "human": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no",
+        "note": ""
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no"
+      },
+      "model": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": []
+    },
+    {
+      "case": 2,
+      "source_key": "212-lift",
+      "kind": "base",
+      "human": {
+        "clear_lift_near_hand": "unclear",
+        "task_complete_now": "no",
+        "note": "hard to tell if the mug is lifted here. Probably no though. Next case the mug is already under the dispenser, so the 'mug lifted' part was apprently skipped for those cases."
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "model": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": [
+        "clear_lift_near_hand"
+      ]
+    },
+    {
+      "case": 3,
+      "source_key": "212-placement",
+      "kind": "base",
+      "human": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no",
+        "note": "mug under the dispenser but still holds the mug. "
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "model": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": []
+    },
+    {
+      "case": 4,
+      "source_key": "212-terminal",
+      "kind": "base",
+      "human": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "yes",
+        "note": ""
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "yes"
+      },
+      "model": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": []
+    },
+    {
+      "case": 5,
+      "source_key": "214-lift",
+      "kind": "base",
+      "human": {
+        "clear_lift_near_hand": "unclear",
+        "task_complete_now": "no",
+        "note": "Hard to tell if the mug is lifted, actually here the answer might is more likely yes."
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "model": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": [
+        "clear_lift_near_hand"
+      ]
+    },
+    {
+      "case": 6,
+      "source_key": "214-terminal",
+      "kind": "base",
+      "human": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "yes",
+        "note": "the mug is tilted under the coffee machine so I would still say this is a failure"
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "yes"
+      },
+      "model": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": []
+    },
+    {
+      "case": 7,
+      "source_key": "development-blank0",
+      "kind": "blank",
+      "human": {
+        "clear_lift_near_hand": "unclear",
+        "task_complete_now": "unclear",
+        "note": "those are black images..."
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "unclear",
+        "task_complete_now": "unclear"
+      },
+      "model": {
+        "clear_lift_near_hand": "unclear",
+        "task_complete_now": "unclear"
+      },
+      "human_unclear_features": [
+        "clear_lift_near_hand",
+        "task_complete_now"
+      ]
+    },
+    {
+      "case": 8,
+      "source_key": "development-repeat0",
+      "kind": "repeat",
+      "human": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no",
+        "note": "this case is buggy also , the earlier images and current ones are the same, and also this is very similar to the first cases.."
+      },
+      "native_reference": {
+        "clear_lift_near_hand": "no",
+        "task_complete_now": "no"
+      },
+      "model": {
+        "clear_lift_near_hand": "yes",
+        "task_complete_now": "no"
+      },
+      "human_unclear_features": []
+    }
+  ],
+  "six_base_cases": {
+    "clear_lift_near_hand": {
+      "yes": 0,
+      "no": 4,
+      "unclear": 2
+    },
+    "task_complete_now": {
+      "yes": 2,
+      "no": 4,
+      "unclear": 0
+    },
+    "human_completion_matches_native": 6,
+    "model_misses_human_completion_positives": 2,
+    "human_confirmed_clear_positive_lift_cases": 0
+  },
+  "interpretation": [
+    "Cases2/5 are visually unclear lifts to the user; case3 receives no. None of the three simulator-proxy positive lift cards is human-confirmed positive. Do not call them obvious visual positives.",
+    "Case3 already contacts the coffee machine while both-finger contact proxy is true. Height above original counter and absence of counter contact do not exclude support on a fixture; the progress proxy and visible task stage differ.",
+    "Cases4/6 are marked completed by the human, unlike the model. Case6 also has a note calling the tilted mug a failure; preserve that usability objection alongside the structured yes answer.",
+    "Native success has no uprightness/stability requirement. Do not relabel completed banks; any additional functional-quality criterion must be explicit and prospective.",
+    "Cases1/8 are an exact concealed repeat of a no-action initial state; human no/no is consistent and contradicts the repeated model lift hallucination.",
+    "Case7 is a deliberate missing-evidence control, not a sensor failure.",
+    "Cards are selected snapshots, not one continuous trajectory; cases1/2 are different origins, cases2/3 are212 at128/176. Intervening motion is omitted by the presentation, not evidence the robot skipped lifting."
+  ],
+  "limitations": [
+    "One reviewer, not consensus or population validation",
+    "The user had already seen aggregate model results; the form hid per-case model answers/native labels, not all prior knowledge",
+    "Cross-case comparison appears in notes; do not portray the review as isolated independent labels",
+    "Original model answers, grades, success utility and frozen packs remain unchanged"
+  ],
+  "next_step": "Prepare explicit visible-state definitions and short sequences from saved boundaries; human-adjudicate answerability before a separately frozen local-judge repair. Keep functional quality separate from native completion.",
+  "ready_for_research_attribution": false,
+  "new_gpu_or_simulator_jobs": 0
+}

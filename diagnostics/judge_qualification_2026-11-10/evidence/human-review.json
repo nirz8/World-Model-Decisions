@@ -1,0 +1,50 @@
+{
+  "schema": "wmd.human-state-review.v1",
+  "pack_sha256": "f845d951063b90d96037189b59b924fe36698e1240cabfe1ab4ec5ce24921788",
+  "reviewer": "user",
+  "simulator_labels_shown": false,
+  "model_answers_shown": false,
+  "answers": {
+    "ef26715fa6211af06a3ccde0": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no",
+      "note": ""
+    },
+    "e46ee47a5f6a1c0a2a66e0c0": {
+      "clear_lift_near_hand": "unclear",
+      "task_complete_now": "no",
+      "note": "hard to tell if the mug is lifted here. Probably no though. Next case the mug is already under the dispenser, so the 'mug lifted' part was apprently skipped for those cases."
+    },
+    "a5bac1710955ae42b883a274": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no",
+      "note": "mug under the dispenser but still holds the mug. "
+    },
+    "743002aa9c23a5baca6ade88": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "yes",
+      "note": ""
+    },
+    "faddf042b2701124ca4e0534": {
+      "clear_lift_near_hand": "unclear",
+      "task_complete_now": "no",
+      "note": "Hard to tell if the mug is lifted, actually here the answer might is more likely yes."
+    },
+    "31888a343096e5826e022502": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "yes",
+      "note": "the mug is tilted under the coffee machine so I would still say this is a failure"
+    },
+    "05c3e2776d65ada6db3dd6c7": {
+      "clear_lift_near_hand": "unclear",
+      "task_complete_now": "unclear",
+      "note": "those are black images..."
+    },
+    "5e0c169b38a44346656a30f1": {
+      "clear_lift_near_hand": "no",
+      "task_complete_now": "no",
+      "note": "this case is buggy also , the earlier images and current ones are the same, and also this is very similar to the first cases.."
+    }
+  },
+  "created_at": "2026-11-10T11:51:58.105Z"
+}
