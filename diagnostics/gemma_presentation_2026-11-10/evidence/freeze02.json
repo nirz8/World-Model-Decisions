@@ -1,0 +1,18 @@
+{
+  "config_sha256": "56d9fab9a6bd9a5296fb3c3a2633076c1455095117103038a5f67b68c19f7590",
+  "pack_sha256": "3b1d1f5d73b29cb5dfb567df21c0ecce8c45bd05b77f27b9a32cac8babb456f1",
+  "private_key_sha256": "18badfac9ea31f9a87d1865ec9171faf77db59b2e2a1b707435fdc6e39605146",
+  "baseline_sha256": "42c6b1d36c64f79c050a8495150e2cbe2e77da547c3eb194557d1d9f10f278fd",
+  "original_suite_sha256": "8e462e3e446d09c284f747c42be615929ee19e1364253a1abdd0eb0cb8f5b943",
+  "original_reference_sha256": "683fbef753e72ba88b8c7a61bb7257e4f43d2e898791424f8e929f47f8b7b93f",
+  "source_sha256": {
+    "src/wmd/gemma_presentation.py": "74a9e842040e9a9ef18b3d0ebb09239464369447dc269d1e7225a13b96bc5c2d",
+    "src/wmd/gemma_judge.py": "c0a9fdbe5b4eda2122c35e34e2f7fe71d00f01d4ca2a9d035771f33298e24c43",
+    "diagnostics/gemma_presentation_2026-11-10/worker.py": "7353edc4db581efdf3ef9bf0413bd5e87ab052b6af09cc566a09af1c7c4c3acf",
+    "scripts/run_gemma_presentation_dgx.py": "372e1b73c8effd59523d04cd4e46ec7e39b5e781d824f2613e4ec63be79f9ddb",
+    "docs/GEMMA_PRESENTATION_DIAGNOSTIC_2026-11-10.md": "391fd76b5b1a239166ee7e28aa9ba8618f31190b180d06a2c238e7f7fa51959b"
+  },
+  "requests": 15,
+  "guards": 3,
+  "parent_freeze_sha256": "fb35138821c6fc98cd14d4837e45f5c50f8c92deb209ced0e87130edf12e97d0"
+}

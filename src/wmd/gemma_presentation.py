@@ -1,6 +1,7 @@
 """Saved-data presentation diagnostic; no private labels in model inputs."""
 import hashlib
 from pathlib import Path
+import re
 
 import numpy as np
 from PIL import Image
@@ -26,7 +27,7 @@ def read_rgb(root, descriptor):
     if hashlib.sha256(path.read_bytes()).hexdigest() != descriptor['sha256']:
         raise ValueError('Image checksum mismatch')
     with Image.open(path) as im:
-        rgb = np.asarray(im.convert('RGB'))
+        rgb = np.asarray(im.convert('RGB')).copy()
     if rgb.shape != (224, 224, 3):
         raise ValueError('Wrong RGB shape')
     return rgb
@@ -60,9 +61,10 @@ def payload(processor, case, root):
     if condition == 'video280':
         content = [{'type': 'video'} for _ in range(3)] + [{'type': 'text', 'text': PROMPT}]
         indices = case['frame_indices']; fps = 20.; total = indices[-1] + 1
-        media = {'videos': [np.stack(v) for v in frames], 'video_metadata': [
+        media = {'videos': [np.stack(v) for v in frames], 'videos_kwargs': {
+            'max_soft_tokens': budget, 'do_sample_frames': False, 'video_metadata': [
             {'fps': fps, 'total_num_frames': total, 'duration': total/fps, 'frames_indices': indices}
-            for _ in range(3)], 'videos_kwargs': {'max_soft_tokens': budget, 'do_sample_frames': False}}
+            for _ in range(3)]}}
         pixel_key, pos_key = 'pixel_values_videos', 'video_position_ids'
         order = [f'{view}:{i}' for view in ('LEFT','RIGHT','WRIST') for i in indices]
     else:
@@ -87,9 +89,16 @@ def payload(processor, case, root):
     token_id = processor.video_token_id if condition == 'video280' else processor.image_token_id
     assert int((tensors['input_ids'] == token_id).sum()) == tokens
     assert list(pixels.shape[:2]) == ([3,8] if condition == 'video280' else [6,budget*9])
+    decoded = processor.tokenizer.decode(tensors['input_ids'][0], skip_special_tokens=False)
+    timestamps = re.findall(r'\b\d\d:\d\d\b', decoded)
+    if condition == 'video280':
+        assert timestamps == [f'{int(i/fps//60):02d}:{int(i/fps%60):02d}' for i in indices]*3
+    else:
+        assert not timestamps
+        assert all(decoded.index(a) < decoded.index(b) for a,b in zip(order,order[1:]))
     trace = {'id': case['id'], 'condition': condition, 'guard': guard, 'media_order': order,
              'max_soft_tokens': budget, 'visual_tokens': tokens, 'input_tokens': int(tensors['input_ids'].shape[1]),
-             'pixel_shape': list(pixels.shape), 'valid_patches': patches.tolist(),
+             'pixel_shape': list(pixels.shape), 'valid_patches': patches.tolist(), 'timestamps': timestamps,
              'pixel_range': [float(pixels.min()),float(pixels.max())],
              'input_tensor_sha256': {k:hashlib.sha256(v.numpy().tobytes()).hexdigest() for k,v in tensors.items()}}
     return tensors, trace

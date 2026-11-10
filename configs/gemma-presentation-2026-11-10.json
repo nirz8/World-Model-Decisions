@@ -8,6 +8,7 @@
   "max_memory_GiB": {"0": 23, "1": 25, "2": 25},
   "max_model_requests": 15,
   "cpu_timeout_seconds": 300,
+  "max_total_cpu_job_seconds": 600,
   "gpu_timeout_seconds": 1800,
   "max_total_device_seconds": 5400,
   "new_downloads": 0,

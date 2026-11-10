@@ -74,3 +74,17 @@ presentation problem, but cannot estimate generalization or prove useful
 forecast/actual comparison. No method is being endorsed. Prior failure evidence,
 the nine-case original grade, native task utility and all completed banks remain
 unchanged. No simulator/Cosmos jobs, training or new candidate collection.
+
+## CPU routing correction before any model inference
+
+Audit01 completed without CUDA but emitted a missing-fps warning. Code inspection
+found that Transformers ignores flat modality arguments when an explicit nested
+modality kwargs dictionary is supplied. Our new high-detail wrapper passed
+video_metadata flat alongside nested videos_kwargs; the old completed video70
+baseline used flat arguments consistently and its timestamp audit passed.
+Invalidate audit01 for inference. Preserve it, and freeze one audit02 with
+video_metadata inside videos_kwargs plus explicit decoded timestamp and still
+label-order assertions. Copy source RGBs to writable arrays to remove the
+read-only-array warning. Same images, prompts, questions, cases and GPU budget;
+no model call occurred. CPU ceiling becomes two300s jobs (600s total). Freeze02
+references freeze01; no other repair or semantic retuning follows automatically.
