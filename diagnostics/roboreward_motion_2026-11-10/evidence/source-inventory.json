@@ -1,0 +1,78 @@
+{
+  "210:0": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e210-obs0000/observation.npz",
+    "sha256": "0b90b37020453a71ae4888cabd63c4e649c1dcc03e459cd6ad32eb269a055d5d"
+  },
+  "210:80": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e210-obs0080/observation.npz",
+    "sha256": "7e76aa31296a94a60d9abccc14ec0e219866d142598de4aa348d1ccd2d29b868"
+  },
+  "210:96": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e210-obs0096/observation.npz",
+    "sha256": "726b576bfd984633ee8d01ad1d2893182f6281e93116d57934f7cd6b29cc1590"
+  },
+  "211:80": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e211-obs0080/observation.npz",
+    "sha256": "cea864616f385a44d9a3950dc38971f1cfebbbcf88ec83e1415622b6011ac61a"
+  },
+  "211:96": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e211-obs0096/observation.npz",
+    "sha256": "3ce366022c02541c417d7719503ff8942f90b878651b13fd8e49a7d99e064bb9"
+  },
+  "212:0": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0000/observation.npz",
+    "sha256": "4761ba6aca427e634acdbdbb1398390ef7ec77ebb999e14b827c9f9cee0cc989"
+  },
+  "212:80": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0080/observation.npz",
+    "sha256": "8bb99e7129d84822ae855712a23e9395f735568ba2b28085b19a485084ee81ed"
+  },
+  "212:96": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0096/observation.npz",
+    "sha256": "d3d366ad5917b0951bb9bdb92d0b2af0c90b566ff5b9b76cd2eaacead5af7fee"
+  },
+  "212:128": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0128/observation.npz",
+    "sha256": "14f9e8d03d1a335c1cdec5416faf1becb14c3ae30f3fec169d3758902a694fb5"
+  },
+  "212:144": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0144/observation.npz",
+    "sha256": "0664e29df1e74b81731b1f1676bd37dc775967aece91ce95e3a55d9f5844404a"
+  },
+  "212:176": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0176/observation.npz",
+    "sha256": "4cbd8f6c78191bfe14e9c4d32adab46378eea3c723951240dd23f3f80fa2039c"
+  },
+  "212:208": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0208/observation.npz",
+    "sha256": "d144edd61279e93857ac252eacd302e1460760b22cfc47dc5d16aebb68c30b2c"
+  },
+  "212:224": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0224/observation.npz",
+    "sha256": "465908bf6c8949f2432930615fc6126a15713378cff0c56a6fb27519223ce1f6"
+  },
+  "212:242": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e212-obs0242/observation.npz",
+    "sha256": "eb0087a13bace65d7ea761ba4f9f58c4d26336258b62a2c4c96a194459e5618a"
+  },
+  "213:80": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e213-obs0080/observation.npz",
+    "sha256": "9d1c3e14ae8a7ba2452c9a340e24f0b36588f417de2740a7872aec0645dd714d"
+  },
+  "213:96": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e213-obs0096/observation.npz",
+    "sha256": "f002dc3c940fc31f5a970020d3d7e45aa58edc82e3a79b5a7f306587cf49c147"
+  },
+  "214:224": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e214-obs0224/observation.npz",
+    "sha256": "90296f74f9c4283ae2bd7543c283ea8c2a648c2c98a3341c3eb525cdf7ebe756"
+  },
+  "214:240": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e214-obs0240/observation.npz",
+    "sha256": "09e73a764d82a91dcf2af1f4d6a8a958c07d2940a3154c412343387779ae4ba3"
+  },
+  "214:250": {
+    "raw": "outputs/coffee_followup_2026-11-09/coffee-01/mirror/coffee-01/observations/e214-obs0250/observation.npz",
+    "sha256": "d92a12d8644a96c2f20f4c87532cfb34a5fd4c3ca7a5dd94b04296eb85c275e1"
+  }
+}

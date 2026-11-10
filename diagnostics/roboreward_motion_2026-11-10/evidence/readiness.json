@@ -1,0 +1,12 @@
+{
+  "schema": "wmd.judge-readiness.v1",
+  "scope": "coffee sparse-motion visible progress",
+  "qualified": false,
+  "model_revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+  "prompt_sha256": "96cde23446272d4edbc11b291754e780a1d3dff34948dff8c5c23f4537fce4ef",
+  "input_domain": "canonical224 left/right/wrist sparse clips; common80/96 history and actual/generated128 endpoint",
+  "protocol_sha256": "5ae7618d375278c93e2b52583babd5c863edbe46d804f0319ba3788b2ebcbe70",
+  "evaluation_sha256": "c76ca38d240cc0f2a50f257ba80261047f99d7577c6fe9b67cdcd7a8def0ca1a",
+  "ready_for_eventual_utility_ranking": false,
+  "reason": "Clear released endpoints misread; fails final-evidence control even after adjacent-stage tolerance."
+}

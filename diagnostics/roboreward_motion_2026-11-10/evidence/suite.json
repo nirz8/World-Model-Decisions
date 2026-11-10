@@ -1,0 +1,22 @@
+{
+  "schema": "wmd.roboreward-motion-suite.v1",
+  "prompt_sha256": "96cde23446272d4edbc11b291754e780a1d3dff34948dff8c5c23f4537fce4ef",
+  "stages": {
+    "controls": {
+      "pack_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+      "requests": 10
+    },
+    "plans": {
+      "pack_sha256": "af8f02f15aceb90208bd48e5c0cab6b3e6dba26c2723fbfb8df8170aa3e87824",
+      "requests": 24
+    }
+  },
+  "protocol_sha256": "5ae7618d375278c93e2b52583babd5c863edbe46d804f0319ba3788b2ebcbe70",
+  "source_inventory_sha256": "2b5ab77fe8a14664360e4ee11fe9bd3a7637c33629f5c01954296a74be3f02cc",
+  "preprocess_report_sha256": "b93046f47aaf147e13875cd01cf7afcf3d09c941d8f593237d1b8cc88ed1c08a",
+  "history_equality": "All six cases/origin share exact80/96 PNGs;96 equals canonical comparison anchor.",
+  "human_reviews": [
+    "b73a19cc98bc441a0b0f8b679a74d6fc60e9399323b02b4d45e42b94efc357db",
+    "2f37212be1b92d13c37b24b7fc52f43d0570bc7b4f8fe178f739a6623a70e4d8"
+  ]
+}

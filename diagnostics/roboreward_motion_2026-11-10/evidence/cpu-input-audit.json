@@ -1,0 +1,512 @@
+{
+  "mode": "audit",
+  "pack_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+  "prompt_sha256": "96cde23446272d4edbc11b291754e780a1d3dff34948dff8c5c23f4537fce4ef",
+  "model": {
+    "id": "teetone/RoboReward-8B",
+    "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+    "dtype": "float16",
+    "attention": "eager",
+    "max_new_tokens": 160
+  },
+  "versions": {
+    "torch": "2.7.0+cu126",
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.15.0"
+  },
+  "video_processor": {
+    "_processor_class": "Qwen3VLProcessor",
+    "size": {
+      "longest_edge": 802816,
+      "shortest_edge": 200704
+    },
+    "crop_size": null,
+    "pad_size": null,
+    "do_convert_rgb": true,
+    "do_resize": true,
+    "default_to_square": true,
+    "resample": 3,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_center_crop": null,
+    "data_format": "channels_first",
+    "input_data_format": null,
+    "device": null,
+    "do_sample_frames": true,
+    "video_metadata": null,
+    "fps": 2,
+    "num_frames": null,
+    "return_metadata": false,
+    "patch_size": 16,
+    "temporal_patch_size": 2,
+    "merge_size": 2,
+    "min_frames": 4,
+    "max_frames": 8,
+    "video_processor_type": "Qwen3VLVideoProcessor"
+  },
+  "cases": [
+    {
+      "id": "fb91eedeab669d71466109e7",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.407563716173172,
+      "frame_indices": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distinct_frames_per_view": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "cbc207f9c8d4b7c130d1ecae",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.409980833530426,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "5430881e4f5b5de7ac59e2f3",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.4099579453468323,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "29ea7aa6b5091863f663ff5e",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.45193514227867126,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "f494fad612691f9eb836dcc0",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.4811784625053406,
+      "frame_indices": [
+        0,
+        16,
+        34,
+        34
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        1.7,
+        1.7
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "679da3d36459e34d5b4a81df",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.6894460320472717,
+      "frame_indices": [
+        0,
+        16,
+        26,
+        26
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        1.3,
+        1.3
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "e1294f22d3739308932700bc",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.4266888201236725,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "a9be5acaf6ad1187f13a8131",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.4106534421443939,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "fa625fd6c39b3e397050f4bd",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.732752799987793,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "e6fba237a21f1b75476c5862",
+      "video_grid_thw": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "video_tokens": 294,
+      "expected_video_tokens": 294,
+      "input_tokens": 638,
+      "pixel_range": [
+        -1.0,
+        1.0
+      ],
+      "pixel_std": 0.409980833530426,
+      "frame_indices": [
+        0,
+        16,
+        48,
+        48
+      ],
+      "timestamps_seconds": [
+        0.0,
+        0.8,
+        2.4,
+        2.4
+      ],
+      "distinct_frames_per_view": [
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "cuda_initialized": false
+}

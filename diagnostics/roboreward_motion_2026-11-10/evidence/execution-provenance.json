@@ -1,0 +1,15 @@
+{
+  "stage": "controls",
+  "protocol_sha256": "5ae7618d375278c93e2b52583babd5c863edbe46d804f0319ba3788b2ebcbe70",
+  "sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+  "runtime_provenance_sha256": "8cadf5d4a0c68ce15ee71c348b76148a390c0c09dd8ec83c39771006d9b953ba",
+  "gpu_before": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+  "input_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+  "source_sha256": {
+    "src/wmd/roboreward.py": "07b7335cecf832e78411c16b25df7381f4ce9869de96e0160e778f32b042c621",
+    "src/wmd/roboreward_motion.py": "4757dc9bf8bfb90ff9ec91a8b0747b1f07b98a29e65ea8dd1503738040aaad9d",
+    "scripts/run_roboreward_motion_dgx.py": "59d8e9dd90dae29998887353a2a31425221a18ee0554454d791c24070b992de2",
+    "diagnostics/roboreward_motion_2026-11-10/worker.py": "e66401178d86c187483fec7fce6a6443ffbe53b3b41d367e584de61cd11eaa6d",
+    "diagnostics/judge_qualification_2026-11-10/preprocess.py": "66c166cd7a30fab26799841801e62c6f90f22a266e40f8ac70efd2e36bd046f1"
+  }
+}

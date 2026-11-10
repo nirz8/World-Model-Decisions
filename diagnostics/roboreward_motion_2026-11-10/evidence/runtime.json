@@ -1,0 +1,62 @@
+{
+  "mode": "infer",
+  "pack_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+  "prompt_sha256": "96cde23446272d4edbc11b291754e780a1d3dff34948dff8c5c23f4537fce4ef",
+  "model": {
+    "id": "teetone/RoboReward-8B",
+    "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+    "dtype": "float16",
+    "attention": "eager",
+    "max_new_tokens": 160
+  },
+  "versions": {
+    "torch": "2.7.0+cu126",
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.15.0"
+  },
+  "video_processor": {
+    "_processor_class": "Qwen3VLProcessor",
+    "size": {
+      "longest_edge": 802816,
+      "shortest_edge": 200704
+    },
+    "crop_size": null,
+    "pad_size": null,
+    "do_convert_rgb": true,
+    "do_resize": true,
+    "default_to_square": true,
+    "resample": 3,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_center_crop": null,
+    "data_format": "channels_first",
+    "input_data_format": null,
+    "device": null,
+    "do_sample_frames": true,
+    "video_metadata": null,
+    "fps": 2,
+    "num_frames": null,
+    "return_metadata": false,
+    "patch_size": 16,
+    "temporal_patch_size": 2,
+    "merge_size": 2,
+    "min_frames": 4,
+    "max_frames": 8,
+    "video_processor_type": "Qwen3VLVideoProcessor"
+  },
+  "cases": [],
+  "device": "Tesla V100-SXM2-32GB",
+  "load_seconds": 4.433658082038164
+}

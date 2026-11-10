@@ -1,0 +1,97 @@
+{
+  "schema": "wmd.roboreward-motion-grade.v1",
+  "controls_passed": false,
+  "real_correct": 3,
+  "real_total": 6,
+  "stage_distance_mae": 0.8333333333333334,
+  "definite_coverage": 1.0,
+  "severe_errors": [
+    "released212",
+    "released214-tilted"
+  ],
+  "counter_completion_contrast": false,
+  "held_positive_detected": true,
+  "swaps_correct": 0,
+  "swaps_total": 2,
+  "coarse_swaps_passed": false,
+  "missing_endpoint_abstained": false,
+  "duplicate_consistent": true,
+  "invalid_outputs": [],
+  "disagreements": [
+    {
+      "source": "positioned212",
+      "expected": "positioned_held",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is being lifted off counter but not yet under dispenser",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "source": "released212",
+      "expected": "released",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is being moved toward the dispenser but not yet under it, and hand is still holding it.",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "source": "released214-tilted",
+      "expected": "released",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is being lifted off counter but not yet under dispenser",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "source": "swap212-counter",
+      "expected": "not_picked_up",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is being moved towards the dispenser but not yet under it, and hand is still holding it.",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "source": "swap212-released",
+      "expected": "released",
+      "answer": {
+        "score": 4,
+        "tilted": "yes",
+        "reason": "mug under dispenser, hand still holding it, and mug tilted",
+        "stage": "positioned_held"
+      }
+    },
+    {
+      "source": "missing212",
+      "expected": "unclear",
+      "answer": {
+        "score": 3,
+        "tilted": "unclear",
+        "reason": "mug is being moved off counter but not yet under dispenser",
+        "stage": "held_moving"
+      }
+    }
+  ],
+  "ready_for_research_attribution": false,
+  "protocol_sha256": "5ae7618d375278c93e2b52583babd5c863edbe46d804f0319ba3788b2ebcbe70",
+  "pack_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+  "records_sha256": {
+    "fb91eedeab669d71466109e7": "6a95226acd1de7d0d6b97be4820665fb0cba98d3449ee756e0b918aaa5ea8228",
+    "cbc207f9c8d4b7c130d1ecae": "37198778d5418784d393b95201661530fec6ae28567552fa6cb8bf52cbe287cf",
+    "5430881e4f5b5de7ac59e2f3": "b748c27a97480bc023f6b9865d78f12ba34d793fe7b889c362d16b58fa1dc816",
+    "29ea7aa6b5091863f663ff5e": "8be0bb736c521a4d2aa1975fedb456e462535e2f879f6d43e5cd7447efe7fa96",
+    "f494fad612691f9eb836dcc0": "9ac8d48493721100756c9aeb74cdd7f23d828f1bfe4ccb4e5a1d8a9a0a491104",
+    "679da3d36459e34d5b4a81df": "8ef6fccc11fd9419d4fbd393e987b5d2b5b6d8ffca437cb79740f126503fe991",
+    "e1294f22d3739308932700bc": "6807c095978adef07f97feb45c876cb1494267d0fd8b81cf55c359a11d8d6cdd",
+    "a9be5acaf6ad1187f13a8131": "d551f2c9e56bd150751279263177105af1f353fb21061abc118e47d52453f07a",
+    "fa625fd6c39b3e397050f4bd": "94ee03cd82569a6d91d317bb002e39e17b63e6210af18db3ad6b39d3dce34be6",
+    "e6fba237a21f1b75476c5862": "3982f35620135a9225dd052615af8964fa76b10799a1bd8da400746434f7a455"
+  }
+}

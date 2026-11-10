@@ -1,0 +1,26 @@
+{
+  "schema": "wmd.roboreward-motion-protocol.v1",
+  "model": {
+    "id": "teetone/RoboReward-8B",
+    "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+    "dtype": "float16",
+    "attention": "eager",
+    "max_new_tokens": 160
+  },
+  "calls_by_stage": {"controls": 10, "plans": 24},
+  "max_requests": 34,
+  "gpu_timeout_per_stage": 1200,
+  "max_total_gpu_seconds": 2400,
+  "cpu_timeout_per_stage": 300,
+  "fps": 20.0,
+  "frame_count_per_view": 4,
+  "plan_history_actions": [80, 96],
+  "plan_endpoint_action": 128,
+  "plan_frame_indices": [0, 16, 48, 48],
+  "gate": "Before inference, revised per user objection to exact matching: four-stage ordinal MAE<=0.5 on definite clear references, coverage>=80%, zero >=2-stage errors; counter scores1/2, both released scores4/5, at least one of two held scores3/4. Both swaps must preserve counter1/2 versus near/released4/5; missing endpoint null, deterministic duplicate score/tilt consistent, all parseable. No universal statistical certification from six references.",
+  "generated_gate": "210/213 plan195 human-held scores3/4 for provisional assistance. Human-unclear211/212 remain ungraded, not required model abstentions: clips add information. Report ambiguity and inspect differences separately; no general ranking certification.",
+  "no_new_models_or_prompt_retries": true,
+  "new_simulator_episodes": 0,
+  "new_cosmos_calls": 0,
+  "training": false
+}
