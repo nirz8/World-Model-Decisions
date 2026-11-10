@@ -1,0 +1,9 @@
+{
+  "source_sha256": "8db1c0644e2e97c16b5bafe236bc068c59ee704eb4af7229a63eac1c63647287",
+  "input_pack_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+  "sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+  "runtime_provenance_sha256": "8cadf5d4a0c68ce15ee71c348b76148a390c0c09dd8ec83c39771006d9b953ba",
+  "model_loaded": false,
+  "model_calls": 0,
+  "installed_gemma4_module": false
+}

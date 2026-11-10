@@ -1,0 +1,8 @@
+{
+  "schema_version": "wmd.job-result.v1",
+  "state": "succeeded",
+  "exit_code": 0,
+  "error": null,
+  "finished_at": "2026-11-10T19:45:34.461896+00:00",
+  "elapsed_seconds": 9.284755646251142
+}

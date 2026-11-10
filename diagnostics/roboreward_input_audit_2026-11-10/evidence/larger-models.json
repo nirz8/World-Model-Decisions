@@ -1,0 +1,27 @@
+{
+  "checked_date": "2026-11-10",
+  "source": "Official Hugging Face model metadata via hf models info --expand sha,safetensors,gated,config --format json; relevant fields transcribed; full chat templates omitted.",
+  "models": [
+    {
+      "model": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "architecture": "Gemma4ForConditionalGeneration",
+      "gated": false,
+      "reported_BF16_parameters": 31273088876,
+      "two_byte_weight_bytes": 62546177752,
+      "weight_GiB": 58.25066729635,
+      "status": "metadata_only_not_installed_or_executed"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-32B-Instruct",
+      "revision": "0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+      "architecture": "Qwen3VLForConditionalGeneration",
+      "gated": false,
+      "reported_BF16_parameters": 33357390064,
+      "two_byte_weight_bytes": 66714780128,
+      "weight_GiB": 62.13298079371452,
+      "status": "metadata_only_not_installed_or_executed"
+    }
+  ],
+  "capacity_plan": "Three healthy freshly idle32GiB devices, explicit model sharding; memory/numerics/runtime not yet measured."
+}

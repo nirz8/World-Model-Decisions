@@ -1,0 +1,1821 @@
+{
+  "schema": "wmd.roboreward-payload-forensics.v1",
+  "pack_sha256": "48f3d898aa1e4072c639d70dfe5d9e55ff5dab350c01ee0183ae6ac331538bc7",
+  "cases": [
+    {
+      "id": "fb91eedeab669d71466109e7",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "reconstructed_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.70133722494285,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "reconstructed_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.70133722494285,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "reconstructed_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.70133722494285,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "reconstructed_rgb_sha256": "7e947857fd1c54e92be547e4a0f071f928a84a8a8c30080d6f659f65766336d9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.70133722494285,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "reconstructed_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 49.617867863771636,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "reconstructed_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 49.617867863771636,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "reconstructed_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 49.617867863771636,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "reconstructed_rgb_sha256": "269ae18f642d4d4d5b558c8e5a2e2a1ccdf1c4b6866e0aa983692dca70aa1750",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 49.617867863771636,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "reconstructed_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 48.81388408400452,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "reconstructed_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 48.81388408400452,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "reconstructed_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 48.81388408400452,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "reconstructed_rgb_sha256": "fc594e169fd5af1f953a734abf02e11c574b1d979853a899fae69c9ffd63ce9c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 48.81388408400452,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.0 seconds>",
+        "<0.0 seconds>",
+        "<0.0 seconds>",
+        "<0.0 seconds>",
+        "<0.0 seconds>",
+        "<0.0 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "d1bcf9cc768cdbd90948b1e7ab7425e100c60e0ae555afb568bb609b49159b10"
+    },
+    {
+      "id": "cbc207f9c8d4b7c130d1ecae",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "reconstructed_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.303986077961504,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "reconstructed_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.722091858354155,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "reconstructed_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.51533207333066,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "reconstructed_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.51533207333066,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "reconstructed_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.94180538810424,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "reconstructed_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 55.847212379676826,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "reconstructed_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 52.861366880179744,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "reconstructed_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 52.861366880179744,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "reconstructed_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 48.26343725172791,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "reconstructed_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 60.46330930273949,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "reconstructed_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 41.10326020914733,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "reconstructed_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 41.10326020914733,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "c9bf28289a2461bd76e68179be59530a3924a09d34eaed80a8bad02bc62a227f"
+    },
+    {
+      "id": "5430881e4f5b5de7ac59e2f3",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "reconstructed_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.303986077961504,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "reconstructed_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.722091858354155,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "217fb4bba77853e95fb2444df502bd717aae475ece6d18e75b4fa2a3d7f16798",
+              "reconstructed_rgb_sha256": "217fb4bba77853e95fb2444df502bd717aae475ece6d18e75b4fa2a3d7f16798",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.54806295659677,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "217fb4bba77853e95fb2444df502bd717aae475ece6d18e75b4fa2a3d7f16798",
+              "reconstructed_rgb_sha256": "217fb4bba77853e95fb2444df502bd717aae475ece6d18e75b4fa2a3d7f16798",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.54806295659677,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "reconstructed_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.94180538810424,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "reconstructed_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 55.847212379676826,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "03eec769382e8972a1a8f4eafe6695e2eb4918acd9c1e34a934d3dc6a76003d3",
+              "reconstructed_rgb_sha256": "03eec769382e8972a1a8f4eafe6695e2eb4918acd9c1e34a934d3dc6a76003d3",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 52.88555872363708,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "03eec769382e8972a1a8f4eafe6695e2eb4918acd9c1e34a934d3dc6a76003d3",
+              "reconstructed_rgb_sha256": "03eec769382e8972a1a8f4eafe6695e2eb4918acd9c1e34a934d3dc6a76003d3",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 52.88555872363708,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "reconstructed_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 48.26343725172791,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "reconstructed_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 60.46330930273949,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "e340042b836dce0c9e7e4688e9ffb3ccbdc74883c7d6db2734b1af7bd3fde5bd",
+              "reconstructed_rgb_sha256": "e340042b836dce0c9e7e4688e9ffb3ccbdc74883c7d6db2734b1af7bd3fde5bd",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 40.72901258615595,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "e340042b836dce0c9e7e4688e9ffb3ccbdc74883c7d6db2734b1af7bd3fde5bd",
+              "reconstructed_rgb_sha256": "e340042b836dce0c9e7e4688e9ffb3ccbdc74883c7d6db2734b1af7bd3fde5bd",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 40.72901258615595,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "d2d9d29844396934a8fa10fccb7e29e8f87b29ad7b200732f06d48db2e71e44e"
+    },
+    {
+      "id": "29ea7aa6b5091863f663ff5e",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "216dd3e11ca0e096c846ced49f18070e26d8b79d43538705b9ab71ac9fc49474",
+              "reconstructed_rgb_sha256": "216dd3e11ca0e096c846ced49f18070e26d8b79d43538705b9ab71ac9fc49474",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.29051465481871,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "454aaceaa0648b5dad346778b3e8acbc59875da32d84f99761c5c6c37bbdd223",
+              "reconstructed_rgb_sha256": "454aaceaa0648b5dad346778b3e8acbc59875da32d84f99761c5c6c37bbdd223",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.23029229571413,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "12aa42e63f0d158c1b4badfee05184b197275bd5d805f72570eb7120f0b88e39",
+              "reconstructed_rgb_sha256": "12aa42e63f0d158c1b4badfee05184b197275bd5d805f72570eb7120f0b88e39",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.7231975895884,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "12aa42e63f0d158c1b4badfee05184b197275bd5d805f72570eb7120f0b88e39",
+              "reconstructed_rgb_sha256": "12aa42e63f0d158c1b4badfee05184b197275bd5d805f72570eb7120f0b88e39",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.7231975895884,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "d0ea361f2140ac6b073ea3d85c602310960f6885ae826ed22249831276099400",
+              "reconstructed_rgb_sha256": "d0ea361f2140ac6b073ea3d85c602310960f6885ae826ed22249831276099400",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.02192944237229,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "99f4459e51e274e73ecd00bb428580bdb71cbd832c90c69c1fd77b3086198f63",
+              "reconstructed_rgb_sha256": "99f4459e51e274e73ecd00bb428580bdb71cbd832c90c69c1fd77b3086198f63",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 54.30319955326178,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "2cfa999a6e13d0a5cd9c849e62ce70e5d73cc6eb46783b9346c75350aea79bb6",
+              "reconstructed_rgb_sha256": "2cfa999a6e13d0a5cd9c849e62ce70e5d73cc6eb46783b9346c75350aea79bb6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 54.99573245841101,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "2cfa999a6e13d0a5cd9c849e62ce70e5d73cc6eb46783b9346c75350aea79bb6",
+              "reconstructed_rgb_sha256": "2cfa999a6e13d0a5cd9c849e62ce70e5d73cc6eb46783b9346c75350aea79bb6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 54.99573245841101,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "f584b6bee5a05cf2ebd71b306ef1a19fb3b285f818009304c4d5f90737039e39",
+              "reconstructed_rgb_sha256": "f584b6bee5a05cf2ebd71b306ef1a19fb3b285f818009304c4d5f90737039e39",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 46.70786947030388,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "41dbadc1c80e7d4ee533b441135d7d98b8e016beb42622fdf10722b176f0b2ad",
+              "reconstructed_rgb_sha256": "41dbadc1c80e7d4ee533b441135d7d98b8e016beb42622fdf10722b176f0b2ad",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 56.496588774820616,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "d84f49421eb0943616e931996b2b39b134ce7f814e36560e07cb1ba200e47948",
+              "reconstructed_rgb_sha256": "d84f49421eb0943616e931996b2b39b134ce7f814e36560e07cb1ba200e47948",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 66.75641598665166,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "d84f49421eb0943616e931996b2b39b134ce7f814e36560e07cb1ba200e47948",
+              "reconstructed_rgb_sha256": "d84f49421eb0943616e931996b2b39b134ce7f814e36560e07cb1ba200e47948",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 66.75641598665166,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "80c37b8b6b4ff5e9f4342ad1873abca2802a84e8fa04ed5d52c2110797cbef3e"
+    },
+    {
+      "id": "f494fad612691f9eb836dcc0",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "dafb81abfaae2929cdc7650bbee3cba2f3cc14eb6bfc1e01534fe4e1a7b31d26",
+              "reconstructed_rgb_sha256": "dafb81abfaae2929cdc7650bbee3cba2f3cc14eb6bfc1e01534fe4e1a7b31d26",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.3920196608243,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "7984005bd53557e586202d06ad35fe1e1a794c1f93a8883a35109fb691f4b7e5",
+              "reconstructed_rgb_sha256": "7984005bd53557e586202d06ad35fe1e1a794c1f93a8883a35109fb691f4b7e5",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.12768418567682,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "reconstructed_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 44.70682200493875,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "reconstructed_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 44.70682200493875,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "1a0a3cf1a6405170ac5ff3cfbe4d1a20931cfd1037c15b87d5381728e5ee164e",
+              "reconstructed_rgb_sha256": "1a0a3cf1a6405170ac5ff3cfbe4d1a20931cfd1037c15b87d5381728e5ee164e",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 54.721733353945595,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "b63a473ff9b8a3a3ca63de5c2d3e19cae960f3d63d7abe3a22b23b2daf0c49b1",
+              "reconstructed_rgb_sha256": "b63a473ff9b8a3a3ca63de5c2d3e19cae960f3d63d7abe3a22b23b2daf0c49b1",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 54.75226329076629,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "reconstructed_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.474798691470596,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "reconstructed_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.474798691470596,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a321252c928accc2cba46776bc6af04482fe579c81cfa8d47c2088180663568c",
+              "reconstructed_rgb_sha256": "a321252c928accc2cba46776bc6af04482fe579c81cfa8d47c2088180663568c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 77.93033626621562,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "1eca571b9a774676873a09bccf72ef88af9ad405e20034b13b2ad6a9ba33eca8",
+              "reconstructed_rgb_sha256": "1eca571b9a774676873a09bccf72ef88af9ad405e20034b13b2ad6a9ba33eca8",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 73.09258325694896,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "reconstructed_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.41309082780141,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "reconstructed_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.41309082780141,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<1.7 seconds>",
+        "<0.4 seconds>",
+        "<1.7 seconds>",
+        "<0.4 seconds>",
+        "<1.7 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "43db51a1c8fc0189988b4e4e47faebecc1b229f5d74695dcfc9739ed63f59997"
+    },
+    {
+      "id": "679da3d36459e34d5b4a81df",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "1223eb6df71273a91d904a460b8e0a2372bdc4447ee754b0526a1f482040d9b0",
+              "reconstructed_rgb_sha256": "1223eb6df71273a91d904a460b8e0a2372bdc4447ee754b0526a1f482040d9b0",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 84.78919581145436,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "bea800b4d40ca28dd7ae20e708a34282fbca33ee9f5d62fbb9f119535b48a0a9",
+              "reconstructed_rgb_sha256": "bea800b4d40ca28dd7ae20e708a34282fbca33ee9f5d62fbb9f119535b48a0a9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 85.24710589007395,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "2460267126dc155b63c506c4ac80eb6866e81ef56de8783ee2d7a74bf120082b",
+              "reconstructed_rgb_sha256": "2460267126dc155b63c506c4ac80eb6866e81ef56de8783ee2d7a74bf120082b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 84.09907364096907,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "2460267126dc155b63c506c4ac80eb6866e81ef56de8783ee2d7a74bf120082b",
+              "reconstructed_rgb_sha256": "2460267126dc155b63c506c4ac80eb6866e81ef56de8783ee2d7a74bf120082b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 84.09907364096907,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "045300afe1a6c922f95d8836cf384b77d9ac20c80df936497ccc7d3c91ee2ff4",
+              "reconstructed_rgb_sha256": "045300afe1a6c922f95d8836cf384b77d9ac20c80df936497ccc7d3c91ee2ff4",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 85.9389839048086,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "bc99d2480f25d5c3bed4bb723ccb5793130a5f374c3349e8e9144ac7aac7fe2c",
+              "reconstructed_rgb_sha256": "bc99d2480f25d5c3bed4bb723ccb5793130a5f374c3349e8e9144ac7aac7fe2c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 83.79116052039547,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "2d5b60a01bf3f585df8232e9e626beca4150e795c36d9d8c115c9ac5f472f677",
+              "reconstructed_rgb_sha256": "2d5b60a01bf3f585df8232e9e626beca4150e795c36d9d8c115c9ac5f472f677",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 84.13107064146719,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "2d5b60a01bf3f585df8232e9e626beca4150e795c36d9d8c115c9ac5f472f677",
+              "reconstructed_rgb_sha256": "2d5b60a01bf3f585df8232e9e626beca4150e795c36d9d8c115c9ac5f472f677",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 84.13107064146719,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "0ac6468ab55d9cf07235602183946b65dd443e74d3f991bc0b5a0c77096edff6",
+              "reconstructed_rgb_sha256": "0ac6468ab55d9cf07235602183946b65dd443e74d3f991bc0b5a0c77096edff6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 93.12855948984331,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "cd9c8a1a7c1513364a6f7d4415e95ac00f4b269b8e68886caebda2e17c0fa8bb",
+              "reconstructed_rgb_sha256": "cd9c8a1a7c1513364a6f7d4415e95ac00f4b269b8e68886caebda2e17c0fa8bb",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 81.32868546903869,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "5222400383b70e7c373c7881e17ea3b4da8afe8eb134c0ffcbeb871c056f7235",
+              "reconstructed_rgb_sha256": "5222400383b70e7c373c7881e17ea3b4da8afe8eb134c0ffcbeb871c056f7235",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 86.91254512417267,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "5222400383b70e7c373c7881e17ea3b4da8afe8eb134c0ffcbeb871c056f7235",
+              "reconstructed_rgb_sha256": "5222400383b70e7c373c7881e17ea3b4da8afe8eb134c0ffcbeb871c056f7235",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 86.91254512417267,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<1.3 seconds>",
+        "<0.4 seconds>",
+        "<1.3 seconds>",
+        "<0.4 seconds>",
+        "<1.3 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "ce99144756c80a605d861dd03638943ec4d05eb14f0ba5cde7aa201a3f12a223"
+    },
+    {
+      "id": "e1294f22d3739308932700bc",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "reconstructed_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.303986077961504,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "reconstructed_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.722091858354155,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "fd0595aa534d8a8931ac3a1f485e7511b75871079ac9e8b36e8f371614c0b119",
+              "reconstructed_rgb_sha256": "fd0595aa534d8a8931ac3a1f485e7511b75871079ac9e8b36e8f371614c0b119",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 48.472318918573926,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "fd0595aa534d8a8931ac3a1f485e7511b75871079ac9e8b36e8f371614c0b119",
+              "reconstructed_rgb_sha256": "fd0595aa534d8a8931ac3a1f485e7511b75871079ac9e8b36e8f371614c0b119",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 48.472318918573926,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "reconstructed_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.94180538810424,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "reconstructed_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 55.847212379676826,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "8c075e7825a08d596affe66d5ab65ed379447fe23ab5eeca870f766889bdec75",
+              "reconstructed_rgb_sha256": "8c075e7825a08d596affe66d5ab65ed379447fe23ab5eeca870f766889bdec75",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 57.548633749044704,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "8c075e7825a08d596affe66d5ab65ed379447fe23ab5eeca870f766889bdec75",
+              "reconstructed_rgb_sha256": "8c075e7825a08d596affe66d5ab65ed379447fe23ab5eeca870f766889bdec75",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 57.548633749044704,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "reconstructed_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 48.26343725172791,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "reconstructed_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 60.46330930273949,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "a6b60c702549fbddd2edceef93ed190d5dbccf888a1b6afa0967cd63f91042a5",
+              "reconstructed_rgb_sha256": "a6b60c702549fbddd2edceef93ed190d5dbccf888a1b6afa0967cd63f91042a5",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 51.68250009370572,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "a6b60c702549fbddd2edceef93ed190d5dbccf888a1b6afa0967cd63f91042a5",
+              "reconstructed_rgb_sha256": "a6b60c702549fbddd2edceef93ed190d5dbccf888a1b6afa0967cd63f91042a5",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 51.68250009370572,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "c130ee87bc4a9ff5c20cb196dfb8cf5072d9921d7c73547e8f6276903ef62179"
+    },
+    {
+      "id": "a9be5acaf6ad1187f13a8131",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "reconstructed_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.303986077961504,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "reconstructed_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.722091858354155,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "reconstructed_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 44.70682200493875,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "reconstructed_rgb_sha256": "218f986bcb7e62029813f124034076dc09933a1b880a0b3d39e668fb0e2c7b62",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 44.70682200493875,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "reconstructed_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.94180538810424,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "reconstructed_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 55.847212379676826,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "reconstructed_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.474798691470596,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "reconstructed_rgb_sha256": "3b8c9c585bd4a61b27d9f132fe9eee860c5e9cdf6a0b82e34b32716fea190101",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.474798691470596,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "reconstructed_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 48.26343725172791,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "reconstructed_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 60.46330930273949,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "reconstructed_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.41309082780141,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "reconstructed_rgb_sha256": "141eaa6cabff8afc3a2e1c270b673c0bbda3a61ebfea1f98c34b1cb262a2e39b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 45.41309082780141,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "181698c68afe19b4c254fc6f1db16bf7de699574e7308685901b5e41b7076838"
+    },
+    {
+      "id": "fa625fd6c39b3e397050f4bd",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "reconstructed_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.303986077961504,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "reconstructed_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.722091858354155,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "reconstructed_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "raw_min": 0,
+              "raw_max": 0,
+              "raw_std": 0.0,
+              "normalized_min": -1.0,
+              "normalized_max": -1.0,
+              "all_black": true
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "reconstructed_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "raw_min": 0,
+              "raw_max": 0,
+              "raw_std": 0.0,
+              "normalized_min": -1.0,
+              "normalized_max": -1.0,
+              "all_black": true
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "reconstructed_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.94180538810424,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "reconstructed_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 55.847212379676826,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "reconstructed_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "raw_min": 0,
+              "raw_max": 0,
+              "raw_std": 0.0,
+              "normalized_min": -1.0,
+              "normalized_max": -1.0,
+              "all_black": true
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "reconstructed_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "raw_min": 0,
+              "raw_max": 0,
+              "raw_std": 0.0,
+              "normalized_min": -1.0,
+              "normalized_max": -1.0,
+              "all_black": true
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "reconstructed_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 48.26343725172791,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "reconstructed_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 60.46330930273949,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "reconstructed_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "raw_min": 0,
+              "raw_max": 0,
+              "raw_std": 0.0,
+              "normalized_min": -1.0,
+              "normalized_max": -1.0,
+              "all_black": true
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "reconstructed_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+              "raw_min": 0,
+              "raw_max": 0,
+              "raw_std": 0.0,
+              "normalized_min": -1.0,
+              "normalized_max": -1.0,
+              "all_black": true
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "444c662599a6af0fbb25378ae3ac8b47414d935a80b988fc5b9327edd8753212"
+    },
+    {
+      "id": "e6fba237a21f1b75476c5862",
+      "views": [
+        {
+          "camera_index": 0,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "reconstructed_rgb_sha256": "42d59ab1bc342714250f1ae6ec1c91bb130a42d0461fa7e94ee98d10f5923b8c",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 47.303986077961504,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "reconstructed_rgb_sha256": "f987a363c23b62304676e44946c1021686711255638ca3b3cb7efaffc6f325e9",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.722091858354155,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "reconstructed_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.51533207333066,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "reconstructed_rgb_sha256": "7b270ca217bcaf043a0f56eb6d8feb91018d07060b8d373d1a7cb2cba29029a8",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 46.51533207333066,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 1,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "reconstructed_rgb_sha256": "a53ccf98884706014cd847873ac0a3f22114467175cd660a4325c7e7fc8d92d6",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 53.94180538810424,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "reconstructed_rgb_sha256": "16685ccafaf8758a53228a5018130338f2cb3d106d0ac6ed3e60192c88189775",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 55.847212379676826,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "reconstructed_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 52.861366880179744,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "reconstructed_rgb_sha256": "b4c3cf05642209ae3851f8bff9aca33d0abed93e1b295918986e386f3987d73b",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 52.861366880179744,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            }
+          ]
+        },
+        {
+          "camera_index": 2,
+          "max_rgb_difference": 0,
+          "frames": [
+            {
+              "index": 0,
+              "raw_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "reconstructed_rgb_sha256": "5e0b157b10f560f688e96f991fbe743fe532dce864bb3cbd24471310a7b6c1a9",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 48.26343725172791,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 1,
+              "raw_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "reconstructed_rgb_sha256": "4a77ec10f3dcdc63ba681371bbc5c835a1e16819727cf5ca4501c2ca10511c73",
+              "raw_min": 0,
+              "raw_max": 255,
+              "raw_std": 60.46330930273949,
+              "normalized_min": -1.0,
+              "normalized_max": 1.0,
+              "all_black": false
+            },
+            {
+              "index": 2,
+              "raw_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "reconstructed_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 41.10326020914733,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            },
+            {
+              "index": 3,
+              "raw_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "reconstructed_rgb_sha256": "b0ae28ac390b8edfc3e8c7d1f86c8401eff3d7b30242956ece81e0c33dd0c4c2",
+              "raw_min": 0,
+              "raw_max": 254,
+              "raw_std": 41.10326020914733,
+              "normalized_min": -1.0,
+              "normalized_max": 0.9921568632125854,
+              "all_black": false
+            }
+          ]
+        }
+      ],
+      "timestamp_markers": [
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>",
+        "<0.4 seconds>",
+        "<2.4 seconds>"
+      ],
+      "grid": [
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ],
+        [
+          2,
+          14,
+          14
+        ]
+      ],
+      "packed_tensor_sha256": "c9bf28289a2461bd76e68179be59530a3924a09d34eaed80a8bad02bc62a227f"
+    }
+  ],
+  "method": "Invert the installed patch permutation and normalization; compare every RGB value to original PNG frames.",
+  "cuda_initialized": false,
+  "model_loaded": false,
+  "model_calls": 0,
+  "frames_exactly_reconstructed": 120
+}
