@@ -1,0 +1,23 @@
+{
+  "stage": "qualification",
+  "protocol_sha256": "5d527338cf960dcbf0e718c9b76a9645d8d011dea59e143138ec8387607380ce",
+  "sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+  "precision_profile": "bf16-repair",
+  "repair_sha256": "e8d523a300841cb09acbbcc4faf6ec2754319aaafa3f8c21a89a9050026bca00",
+  "base_runtime_provenance_sha256": "8cadf5d4a0c68ce15ee71c348b76148a390c0c09dd8ec83c39771006d9b953ba",
+  "gpu_before": {
+    "1": "GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0",
+    "2": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+    "3": "GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0"
+  },
+  "input_sha256": "2c7b8249bbcd0bf0cd21ae0898e2be2c386593b4afdfb97bafe9533402c8a22d",
+  "source_sha256": {
+    "diagnostics/gemma_judge_2026-11-10/assets.py": "dd390f479a4c3ca33f5f832a24287914c3c9a114f0718bb8cd953eb5500683b6",
+    "diagnostics/gemma_judge_2026-11-10/setup_runtime.py": "e639341bf355c546511686e094936c462cbb541fd10aa58df2e4efa42d407fc7",
+    "diagnostics/gemma_judge_2026-11-10/worker.py": "4cccbc5f015e2fefffe64483d3b7acf7e61617c174be42b1ac6643df78a9a418",
+    "diagnostics/gemma_judge_2026-11-10/inspect_meta.py": "ecd3bb26c6757fdb62b8b1b1db5f5ddcc0140671e4b019aedf38f1cb32392898",
+    "scripts/run_gemma_judge_dgx.py": "adee262937473c5abb0485fa2193d1f7884b362a12c01f9758568bd6ae6d7b9c",
+    "configs/gemma-judge-2026-11-10.json": "5d527338cf960dcbf0e718c9b76a9645d8d011dea59e143138ec8387607380ce",
+    "src/wmd/gemma_judge.py": "c0a9fdbe5b4eda2122c35e34e2f7fe71d00f01d4ca2a9d035771f33298e24c43"
+  }
+}

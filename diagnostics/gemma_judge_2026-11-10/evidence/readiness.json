@@ -1,0 +1,14 @@
+{
+  "schema": "wmd.judge-readiness.v1",
+  "scope": "coffee actual-video visible-fact assistance",
+  "qualified": false,
+  "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "prompt_sha256": "f2daa4f617624ca03286d2aa521bf53645e086f7e5079fdf8bc48e9ed5917cfe",
+  "protocol_sha256": "5d527338cf960dcbf0e718c9b76a9645d8d011dea59e143138ec8387607380ce",
+  "repair_sha256": "e8d523a300841cb09acbbcc4faf6ec2754319aaafa3f8c21a89a9050026bca00",
+  "evaluation_sha256": "78e9f067daeb2333bf115a9ef9bd832586d8fc6975accad17265633331c954de",
+  "input_domain": "Canonical224 RGB, three synchronized saved actual camera clips, eight sampled frames/view; native Gemma video processor70-token budget; BF16/eager on three V100s.",
+  "ready_for_eventual_utility_ranking": false,
+  "ready_for_generated_interpretation": false,
+  "reason": "Factual gate failed: movement negatives, release positives and black-final abstention were missed."
+}

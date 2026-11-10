@@ -1,0 +1,17 @@
+{
+  "schema": "wmd.gemma-bf16-engineering-repair.v1",
+  "reason": "FP16 compatibility produced nonfinite prefill logits before any answer. Use the pinned checkpoint's published BF16 dtype, preserving the failed FP16 profile and all semantic inputs/thresholds.",
+  "profile": "bf16-repair",
+  "dtype": "bfloat16",
+  "prior_failed_requests": 1,
+  "requests": {"compatibility": 2, "qualification": 10},
+  "max_new_requests": 12,
+  "max_total_requests_including_failed_fp16": 13,
+  "max_new_gpu_job_seconds": 2100,
+  "max_total_gpu_job_seconds_including_fp16": 2700,
+  "required_failure": "Nonfinite FP16 prefill logits",
+  "generated_stage": "Not allocated in this repair; all four original generated cards remain unrun. The original16-request ceiling leaves only3 after the failed FP16 request and12 repaired real controls.",
+  "new_model_downloads": 0,
+  "semantic_prompt_reference_or_gate_changes": false,
+  "further_automatic_precision_or_model_retries": false
+}

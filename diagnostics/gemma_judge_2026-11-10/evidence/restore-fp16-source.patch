@@ -1,0 +1,60 @@
+--- current/diagnostics/gemma_judge_2026-11-10/worker.py
++++ executed-fp16/diagnostics/gemma_judge_2026-11-10/worker.py
+@@ -18,2 +17,0 @@
+-profile=os.environ.get('WMD_GEMMA_PROFILE','fp16')
+-dtype=torch.bfloat16 if profile=='bf16-repair' else torch.float16
+@@ -26,2 +24 @@
+-report={'schema':'wmd.gemma-runtime.v1','mode':mode,'model':dict(config['model'],dtype='bfloat16' if profile=='bf16-repair' else 'float16'),
+-        'precision_profile':profile,'executed_dtype':str(dtype),'checkpoint_dtype':str(model_config.dtype),
++report={'schema':'wmd.gemma-runtime.v1','mode':mode,'model':config['model'],
+@@ -57 +54 @@
+-        trust_remote_code=False,dtype=dtype,attn_implementation='eager',device_map='auto',
++        trust_remote_code=False,dtype=torch.float16,attn_implementation='eager',device_map='auto',
+@@ -62 +59 @@
+-    assert all(p.device.type=='cuda' and p.dtype==dtype for p in model.parameters())
++    assert all(p.device.type=='cuda' and p.dtype==torch.float16 for p in model.parameters())
+@@ -107 +104 @@
+-    inputs={k:v.to(device=device,dtype=dtype if torch.is_floating_point(v) else v.dtype) for k,v in inputs.items()}
++    inputs={k:v.to(device=device,dtype=torch.float16 if torch.is_floating_point(v) else v.dtype) for k,v in inputs.items()}
+@@ -113,5 +110 @@
+-        numerical={'id':case['id'],'precision_profile':profile,'dtype':str(logits.dtype),
+-                   'logit_elements':logits.numel(),'finite_elements':int(torch.isfinite(logits).sum()),
+-                   'nan_elements':int(torch.isnan(logits).sum()),'inf_elements':int(torch.isinf(logits).sum())}
+-        with Path('/out/'+case['id']+'-numerics.json').open('x') as f:json.dump(numerical,f,indent=2)
+-        assert torch.isfinite(logits).all(),'Nonfinite '+str(dtype)+' prefill logits'
++        assert torch.isfinite(logits).all(),'Nonfinite FP16 prefill logits'
+@@ -128 +121 @@
+-    record=dict(audit,precision_profile=profile,raw=raw,clean=clean,parsed=answer,parse_error=error,
++    record=dict(audit,raw=raw,clean=clean,parsed=answer,parse_error=error,
+--- current/scripts/run_gemma_judge_dgx.py
++++ executed-fp16/scripts/run_gemma_judge_dgx.py
+@@ -13 +12,0 @@
+-p.add_argument('--bf16-repair',action='store_true')
+@@ -23,10 +21,0 @@
+-profile='bf16-repair' if a.bf16_repair else 'fp16'
+-suffix=a.stage+('-bf16' if a.bf16_repair else '')
+-if a.bf16_repair:
+-    assert a.stage in ('compatibility','qualification')
+-    failed=root/'outputs/jobs/gemmajudge-20261110-compatibility'
+-    assert json.loads((failed/'result.json').read_text())['state']=='failed'
+-    assert 'Nonfinite FP16 prefill logits' in (failed/'stderr.log').read_text()
+-    assert not (base/'compatibility/completed.json').exists()
+-    repair_path=source/'configs/gemma-bf16-repair-2026-11-10.json'
+-    repair=json.loads(repair_path.read_text());assert repair['max_total_requests_including_failed_fp16']<=config['max_model_requests']
+@@ -49 +38 @@
+-        gate=json.loads((base/('compatibility-bf16-gate.json' if a.bf16_repair else 'compatibility-gate.json')).read_text())
++        gate=json.loads((base/'compatibility-gate.json').read_text())
+@@ -51 +39,0 @@
+-        if a.bf16_repair:assert gate['repair_sha256']==sha256_file(repair_path)
+@@ -55,2 +43,2 @@
+-out=base/suffix;out.mkdir()
+-work=root/'tmp'/('gemmajudge-20261110-'+suffix);work.mkdir()
++out=base/a.stage;out.mkdir()
++work=root/'tmp'/('gemmajudge-20261110-'+a.stage);work.mkdir()
+@@ -77 +64,0 @@
+-envs+=['WMD_GEMMA_PROFILE='+profile]
+@@ -126 +112,0 @@
+-    'precision_profile':profile,'repair_sha256':sha256_file(repair_path) if a.bf16_repair else None,
+@@ -137 +123 @@
+-job,result=launch(root/'outputs/jobs','gemmajudge-20261110-'+suffix,cmd,timeout,root,source/'scripts/run_job.py')
++job,result=launch(root/'outputs/jobs','gemmajudge-20261110-'+a.stage,cmd,timeout,root,source/'scripts/run_job.py')

@@ -10,6 +10,7 @@ import sys
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('--source',type=Path,required=True)
 p.add_argument('--stage',choices=['runtime','metadata','preprocess','cpu','cpu02','download','audit','compatibility','qualification','generated'],required=True)
+p.add_argument('--bf16-repair',action='store_true')
 a=p.parse_args()
 root=Path('/raid/users_data/nsassy/World-Model-Decisions');assert os.getuid()==1005
 source=a.source.resolve(strict=True);assert source.is_relative_to(root)
@@ -19,6 +20,16 @@ from wmd.jobs import launch
 config_path=source/'configs/gemma-judge-2026-11-10.json';config=json.loads(config_path.read_text())
 base=root/'outputs/gemma_judge_2026-11-10';base.mkdir(exist_ok=True)
 gpu_stage=a.stage in config['requests']
+profile='bf16-repair' if a.bf16_repair else 'fp16'
+suffix=a.stage+('-bf16' if a.bf16_repair else '')
+if a.bf16_repair:
+    assert a.stage in ('compatibility','qualification')
+    failed=root/'outputs/jobs/gemmajudge-20261110-compatibility'
+    assert json.loads((failed/'result.json').read_text())['state']=='failed'
+    assert 'Nonfinite FP16 prefill logits' in (failed/'stderr.log').read_text()
+    assert not (base/'compatibility/completed.json').exists()
+    repair_path=source/'configs/gemma-bf16-repair-2026-11-10.json'
+    repair=json.loads(repair_path.read_text());assert repair['max_total_requests_including_failed_fp16']<=config['max_model_requests']
 def passed(stage):
     assert json.loads((root/'outputs/jobs'/('gemmajudge-20261110-'+stage)/'result.json').read_text())['state']=='succeeded'
 if a.stage in ('cpu','cpu02','download','audit') or gpu_stage:
@@ -35,13 +46,14 @@ if gpu_stage:
     suite=json.loads((base/'suite.json').read_text())
     assert suite['protocol_sha256']==sha256_file(config_path)
     if a.stage!='compatibility':
-        gate=json.loads((base/'compatibility-gate.json').read_text())
+        gate=json.loads((base/('compatibility-bf16-gate.json' if a.bf16_repair else 'compatibility-gate.json')).read_text())
         assert gate['passed'] and gate['protocol_sha256']==suite['protocol_sha256']
+        if a.bf16_repair:assert gate['repair_sha256']==sha256_file(repair_path)
     if a.stage=='generated':
         gate=json.loads((base/'qualification-grade.json').read_text())
         assert gate['passed'] and gate['protocol_sha256']==suite['protocol_sha256']
-out=base/a.stage;out.mkdir()
-work=root/'tmp'/('gemmajudge-20261110-'+a.stage);work.mkdir()
+out=base/suffix;out.mkdir()
+work=root/'tmp'/('gemmajudge-20261110-'+suffix);work.mkdir()
 overlay=root/'containers/python/gemma55-overlay-v1'
 model=root/'models/judge-gemma4-31b-842da37'
 if a.stage=='runtime':overlay.mkdir()
@@ -62,6 +74,7 @@ cmd+=['--bind',f'{out}:/out:rw']
 envs=['PYTHONDONTWRITEBYTECODE=1','OMP_NUM_THREADS=2','OPENBLAS_NUM_THREADS=2','MKL_NUM_THREADS=2',
       'HF_HUB_DISABLE_IMPLICIT_TOKEN=1','TOKENIZERS_PARALLELISM=false','HF_HOME=/out/hf',
       'WMD_GEMMA_MODE='+('cpu' if a.stage=='cpu02' else a.stage),'PYTORCH_KERNEL_CACHE_PATH=/tmp/torch-kernels']
+envs+=['WMD_GEMMA_PROFILE='+profile]
 if not online:envs+=['HF_HUB_OFFLINE=1','TRANSFORMERS_OFFLINE=1']
 if a.stage in ('runtime','metadata','download','preprocess'):
     envs+=['PYTHONPATH=/workspace/src']
@@ -110,6 +123,7 @@ worker={'runtime':diag+'setup_runtime.py','metadata':diag+'assets.py','download'
         'preprocess':'/workspace/diagnostics/judge_qualification_2026-11-10/preprocess.py'}.get(a.stage,diag+'worker.py')
 cmd+=[str(image),'/opt/wmd-python/bin/python',worker]
 provenance={'stage':a.stage,'protocol_sha256':sha256_file(config_path),'sif_sha256':identity['sif_sha256'],
+    'precision_profile':profile,'repair_sha256':sha256_file(repair_path) if a.bf16_repair else None,
     'base_runtime_provenance_sha256':sha256_file(env/'provenance.json'),'gpu_before':before,
     'input_sha256':sha256_file(incoming/('spec.json' if a.stage=='preprocess' else 'pack.json')) if incoming else None,
     'source_sha256':{str(f.relative_to(source)):sha256_file(f) for f in
@@ -120,7 +134,7 @@ os.sched_setaffinity(0,sorted(os.sched_getaffinity(0))[:2])
 os.environ['SINGULARITY_CACHEDIR']=str(root/'cache/singularity');os.environ['SINGULARITY_TMPDIR']=str(root/'tmp')
 timeout=(config['gpu_timeouts'][a.stage] if gpu_stage else config['runtime']['setup_timeout_seconds']
          if a.stage=='runtime' else config['download_timeout_seconds'] if a.stage=='download' else config['cpu_timeout_seconds'])
-job,result=launch(root/'outputs/jobs','gemmajudge-20261110-'+a.stage,cmd,timeout,root,source/'scripts/run_job.py')
+job,result=launch(root/'outputs/jobs','gemmajudge-20261110-'+suffix,cmd,timeout,root,source/'scripts/run_job.py')
 if gpu_stage:
     (out/'gpu-after.txt').write_text(subprocess.check_output(['nvidia-smi','--query-gpu=index,uuid,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True))
 print(json.dumps({'job':str(job),'result':result}))

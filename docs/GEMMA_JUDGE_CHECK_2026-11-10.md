@@ -70,3 +70,27 @@ frames are not dense video; multicamera inference is an adaptation; FP16 on V100
 and a newer runtime need explicit checks; one reviewer/few origins limit claims;
 and short visible progress is not eventual task success. These motivate the
 bounded gates, unknown labels and retained native outcomes, not new allocation.
+
+## Preserved FP16 failure and one native-dtype setup correction
+
+The first GPU compatibility request loaded entirely on GPUs1/2/3 but failed on
+nonfinite FP16 prefill logits before generating any answer. Preserve the failed
+profile; do not interpret missing answers as incorrect task judgments. Larger
+semantic stages for that profile are stopped.
+
+Within the user-authorized model setup, freeze [one bounded BF16 correction](../configs/gemma-bf16-repair-2026-11-10.json)
+before any further GPU call. The pinned official checkpoint declares BF16;
+the correction changes only runtime precision to that published format, with
+no new download or prompt/reference/gate change. V100 native BF16 support is
+not assumed: finite actual model logits must be measured. One two-request
+compatibility stage, then the same ten qualification requests only if passed;
+no further automatic precision/model repair if it fails. Max13 case attempts
+including the failed FP16 prefill,<=2700 total GPU-job seconds, original three
+idle/locked GPUs and memory limits unchanged. The four generated requests stay
+unrun: only three requests would remain under the original16-attempt ceiling.
+
+Strongest objection: choosing a precision after failure could hide instability
+or change behavior. Keep the failed FP16 run, exact runtime/source hashes and
+new dtype distinct; no semantic answer had been observed, and the selected
+dtype is the checkpoint's existing published format, not one chosen to improve
+case accuracy. This is a bounded setup correction, not a relaxed factual gate.

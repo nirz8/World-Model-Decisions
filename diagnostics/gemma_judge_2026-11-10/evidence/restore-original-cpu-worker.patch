@@ -1,0 +1,42 @@
+--- current-worker.py
++++ original-cpu-worker.py
+@@ -18,2 +17,0 @@
+-profile=os.environ.get('WMD_GEMMA_PROFILE','fp16')
+-dtype=torch.bfloat16 if profile=='bf16-repair' else torch.float16
+@@ -26,2 +24 @@
+-report={'schema':'wmd.gemma-runtime.v1','mode':mode,'model':dict(config['model'],dtype='bfloat16' if profile=='bf16-repair' else 'float16'),
+-        'precision_profile':profile,'executed_dtype':str(dtype),'checkpoint_dtype':str(model_config.dtype),
++report={'schema':'wmd.gemma-runtime.v1','mode':mode,'model':config['model'],
+@@ -36,8 +33 @@
+-    state=model.state_dict()
+-    checkpoint=json.loads(Path('/model/model.safetensors.index.json').read_text())
+-    expected=set(checkpoint['weight_map'])
+-    # Hub tensor totals include2364 persistent buffer elements, not just parameters.
+-    assert count==31273086512 and all(p.device.type=='meta' for p in model.parameters())
+-    assert not expected-set(state) and set(state)-expected=={'lm_head.weight'}
+-    checkpoint_elements=sum(state[n].numel() for n in expected)
+-    assert checkpoint_elements==31273088876 and checkpoint_elements*2==checkpoint['metadata']['total_size']
++    assert count==31273088876 and all(p.device.type=='meta' for p in model.parameters())
+@@ -45,2 +35 @@
+-    report.update(meta_parameters=count,checkpoint_elements=checkpoint_elements,persistent_buffer_elements=2364,
+-                  cuda_initialized=False,model_weights_loaded=False,seconds=time.monotonic()-started)
++    report.update(meta_parameters=count,cuda_initialized=False,model_weights_loaded=False,seconds=time.monotonic()-started)
+@@ -57 +46 @@
+-        trust_remote_code=False,dtype=dtype,attn_implementation='eager',device_map='auto',
++        trust_remote_code=False,dtype=torch.float16,attn_implementation='eager',device_map='auto',
+@@ -62 +51 @@
+-    assert all(p.device.type=='cuda' and p.dtype==dtype for p in model.parameters())
++    assert all(p.device.type=='cuda' and p.dtype==torch.float16 for p in model.parameters())
+@@ -107 +96 @@
+-    inputs={k:v.to(device=device,dtype=dtype if torch.is_floating_point(v) else v.dtype) for k,v in inputs.items()}
++    inputs={k:v.to(device=device,dtype=torch.float16 if torch.is_floating_point(v) else v.dtype) for k,v in inputs.items()}
+@@ -113,5 +102 @@
+-        numerical={'id':case['id'],'precision_profile':profile,'dtype':str(logits.dtype),
+-                   'logit_elements':logits.numel(),'finite_elements':int(torch.isfinite(logits).sum()),
+-                   'nan_elements':int(torch.isnan(logits).sum()),'inf_elements':int(torch.isinf(logits).sum())}
+-        with Path('/out/'+case['id']+'-numerics.json').open('x') as f:json.dump(numerical,f,indent=2)
+-        assert torch.isfinite(logits).all(),'Nonfinite '+str(dtype)+' prefill logits'
++        assert torch.isfinite(logits).all(),'Nonfinite FP16 prefill logits'
+@@ -128 +113 @@
+-    record=dict(audit,precision_profile=profile,raw=raw,clean=clean,parsed=answer,parse_error=error,
++    record=dict(audit,raw=raw,clean=clean,parsed=answer,parse_error=error,

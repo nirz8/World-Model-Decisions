@@ -1,0 +1,56 @@
+{
+  "schema": "wmd.gemma-final.v1",
+  "model": "google/gemma-4-31B-it",
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "executed_valid_dtype": "bfloat16",
+  "factual_gate_passed": false,
+  "real_cases": 9,
+  "known_real_facts": 27,
+  "correct_facts": 19,
+  "agreement": 0.7037037037037037,
+  "macro_balanced_accuracy": 0.5833333333333334,
+  "definite_coverage": 1.0,
+  "missing_controls_passed": false,
+  "duplicate_consistent": true,
+  "false_released": [],
+  "invalid_outputs": [],
+  "case_attempts_including_failed_fp16": 13,
+  "completed_bf16_requests": 12,
+  "failed_fp16_prefill_requests": 1,
+  "generated_requests": 0,
+  "ranking_requests": 0,
+  "failed_fp16_interpretation": "Nonfinite prefill logits before generation; no semantic answer or accuracy measurement.",
+  "gpu_job_seconds": 625.7468299139291,
+  "device_seconds": 1877.2404897417873,
+  "gpu_job_seconds_by_stage": {
+    "gemmajudge-20261110-compatibility": 55.276280330494046,
+    "gemmajudge-20261110-compatibility-bf16": 111.79316518455744,
+    "gemmajudge-20261110-qualification-bf16": 458.6773843988776
+  },
+  "peak_cuda_bytes_by_visible_device": [
+    22597085696,
+    23571857408,
+    23938025984
+  ],
+  "input_hashes": "All12 inference payloads matched the frozen CPU audit exactly.",
+  "scope": "Evaluated actual-video coffee-mug facts; not qualified.",
+  "unqualified_scopes": [
+    "generated-image interpretation",
+    "eventual-utility ranking",
+    "prediction-versus-scoring attribution"
+  ],
+  "generated_stage_status": "Original4 cards unrun; native-dtype repair used one attempt, leaving3 under original16 ceiling.",
+  "new_simulator_episodes": 0,
+  "new_cosmos_calls": 0,
+  "training": false,
+  "software_validation": {
+    "unit_checks_before_gpu": 89,
+    "bf16_finite_logits": true,
+    "input_hashes_matched": true,
+    "output_format_valid": true
+  },
+  "limitations": "Nine cases from six originating episodes, held pair shares212; development references combine user review and private native facts; sparse multiview clips and changed task interface are not an isolated model-size ablation.",
+  "protocol_sha256": "5d527338cf960dcbf0e718c9b76a9645d8d011dea59e143138ec8387607380ce",
+  "repair_sha256": "e8d523a300841cb09acbbcc4faf6ec2754319aaafa3f8c21a89a9050026bca00",
+  "prompt_sha256": "f2daa4f617624ca03286d2aa521bf53645e086f7e5079fdf8bc48e9ed5917cfe"
+}

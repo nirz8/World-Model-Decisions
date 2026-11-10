@@ -15,13 +15,16 @@ from wmd.assets import sha256_file
 from wmd.gemma_judge import parse_answer,validate_public
 
 started=time.monotonic();mode=os.environ['WMD_GEMMA_MODE']
+profile=os.environ.get('WMD_GEMMA_PROFILE','fp16')
+dtype=torch.bfloat16 if profile=='bf16-repair' else torch.float16
 config=json.loads(Path('/workspace/configs/gemma-judge-2026-11-10.json').read_text())
 assert md.version('transformers')=='5.5.0' and torch.__version__=='2.7.0+cu126'
 assert '/opt/wmd-gemma/' in __import__('transformers').__file__
 processor=AutoProcessor.from_pretrained('/model',local_files_only=True,trust_remote_code=False)
 model_config=AutoConfig.from_pretrained('/model',local_files_only=True,trust_remote_code=False)
 assert model_config.model_type=='gemma4' and processor.video_processor.max_soft_tokens==70
-report={'schema':'wmd.gemma-runtime.v1','mode':mode,'model':config['model'],
+report={'schema':'wmd.gemma-runtime.v1','mode':mode,'model':dict(config['model'],dtype='bfloat16' if profile=='bf16-repair' else 'float16'),
+        'precision_profile':profile,'executed_dtype':str(dtype),'checkpoint_dtype':str(model_config.dtype),
         'versions':{n:md.version(n) for n in ('torch','transformers','huggingface_hub','tokenizers','accelerate','numpy')},
         'processor':processor.video_processor.to_dict(),'model_config_sha256':sha256_file(Path('/model/config.json'))}
 if mode=='cpu':
@@ -51,12 +54,12 @@ if gpu_mode:
     assert torch.cuda.device_count()==3 and all(torch.cuda.get_device_capability(i)==(7,0) for i in range(3))
     torch.manual_seed(0)
     model,load_info=Gemma4ForConditionalGeneration.from_pretrained('/model',local_files_only=True,
-        trust_remote_code=False,dtype=torch.float16,attn_implementation='eager',device_map='auto',
+        trust_remote_code=False,dtype=dtype,attn_implementation='eager',device_map='auto',
         max_memory={int(k):f'{v}GiB' for k,v in config['max_memory_GiB'].items()},
         output_loading_info=True)
     model.eval()
     assert set(model.hf_device_map.values())=={0,1,2},model.hf_device_map
-    assert all(p.device.type=='cuda' and p.dtype==torch.float16 for p in model.parameters())
+    assert all(p.device.type=='cuda' and p.dtype==dtype for p in model.parameters())
     assert not load_info.get('unexpected_keys') and not load_info.get('mismatched_keys')
     assert set(load_info.get('missing_keys',[]))<=set(model._tied_weights_keys)
     report.update(device_map=model.hf_device_map,loading_info=load_info,
@@ -101,13 +104,17 @@ for index,case in enumerate(pack['cases']):
     audits.append(audit)
     if mode=='audit':continue
     device=model.get_input_embeddings().weight.device
-    inputs={k:v.to(device=device,dtype=torch.float16 if torch.is_floating_point(v) else v.dtype) for k,v in inputs.items()}
+    inputs={k:v.to(device=device,dtype=dtype if torch.is_floating_point(v) else v.dtype) for k,v in inputs.items()}
     t0=time.monotonic()
     # Check actual prefill logits before generation. No numerical corrections or masking.
     with torch.inference_mode():
         prefill=model(**inputs,use_cache=False,logits_to_keep=1,return_dict=True)
         logits=prefill.logits
-        assert torch.isfinite(logits).all(),'Nonfinite FP16 prefill logits'
+        numerical={'id':case['id'],'precision_profile':profile,'dtype':str(logits.dtype),
+                   'logit_elements':logits.numel(),'finite_elements':int(torch.isfinite(logits).sum()),
+                   'nan_elements':int(torch.isnan(logits).sum()),'inf_elements':int(torch.isinf(logits).sum())}
+        with Path('/out/'+case['id']+'-numerics.json').open('x') as f:json.dump(numerical,f,indent=2)
+        assert torch.isfinite(logits).all(),'Nonfinite '+str(dtype)+' prefill logits'
         bounds=[float(logits.min()),float(logits.max())];del logits,prefill
         output=model.generate(**inputs,do_sample=False,max_new_tokens=256,use_cache=True,
                               return_dict_in_generate=True,output_scores=True)
@@ -118,7 +125,7 @@ for index,case in enumerate(pack['cases']):
     clean=processor.batch_decode(tail,skip_special_tokens=True,clean_up_tokenization_spaces=False)[0]
     try:answer,error=parse_answer(clean),None
     except (ValueError,TypeError) as exc:answer,error=None,str(exc)
-    record=dict(audit,raw=raw,clean=clean,parsed=answer,parse_error=error,
+    record=dict(audit,precision_profile=profile,raw=raw,clean=clean,parsed=answer,parse_error=error,
         prefill_logits_finite=True,prefill_logits_range=bounds,generation_scores_valid=bool(scores_finite),
         seconds=time.monotonic()-t0,new_tokens=int(tail.shape[1]),
         peak_cuda_bytes=[torch.cuda.max_memory_allocated(i) for i in range(3)])

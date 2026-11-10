@@ -1,0 +1,1421 @@
+{
+  "cases": [
+    {
+      "id": "4b0b20aebff7fb37eb53739f",
+      "source": "counter210",
+      "origin": 210,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "c7573e744a6f286d04a9d742a756d062b1490df9561ab756e06c40b89929adb0",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm is holding the red mug and has moved it from its original position to directly underneath the coffee machine dispenser.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm is holding the red mug and has moved it from its original position to directly underneath the coffee machine dispenser.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the robot arm is holding the red mug and has moved it from its original position to directly underneath the coffee machine dispenser."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.5,
+        22.375
+      ],
+      "generation_scores_valid": true,
+      "seconds": 43.35189725458622,
+      "new_tokens": 73,
+      "peak_cuda_bytes": [
+        22597068288,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "dd2b233b51b90b712ec43eb0",
+      "source": "released212",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "263efcc8da2052118955c17c89d6d43fc83a4d5685217015485631399846a2ef",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "e590cad4abed4e0ae29453f2bfb1867502a5d7eef8babc2596b9a5abc4c19e2a",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.5,
+        21.875
+      ],
+      "generation_scores_valid": true,
+      "seconds": 42.98312091361731,
+      "new_tokens": 77,
+      "peak_cuda_bytes": [
+        22597085184,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "0effb3f856d14f7730ad1ea3",
+      "source": "counter211",
+      "origin": 211,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30",
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30",
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "403b75ce208f99ee12ab5ec6d9c1d4af21051d22271504ecf04fe8c9ef94d092",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "ac0befb134159be828ef9f1ac3571cae51e6c88aa4767b373f838644b761af0d",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"no\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm has moved the orange mug away from its original position and is holding it to the right of the coffee machine dispenser.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"no\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm has moved the orange mug away from its original position and is holding it to the right of the coffee machine dispenser.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no",
+        "evidence": "In the final frames, the robot arm has moved the orange mug away from its original position and is holding it to the right of the coffee machine dispenser."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.875,
+        21.375
+      ],
+      "generation_scores_valid": true,
+      "seconds": 43.49337151274085,
+      "new_tokens": 75,
+      "peak_cuda_bytes": [
+        22597068288,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "8baa65c8bcaa405dea502c20",
+      "source": "held212-195",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "ae353eac56ced8eb5652aa0254f5e87e6f0a78d7f3808a5d04850c44fd4ac1ad",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -24.125,
+        22.25
+      ],
+      "generation_scores_valid": true,
+      "seconds": 42.80051723495126,
+      "new_tokens": 77,
+      "peak_cuda_bytes": [
+        22597085184,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "865668978c3edfe6b32dbde4",
+      "source": "held212-196",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "f22bb9c435bedc216df85f62199e0869374d699e847fbcc0a29ef7940cc1aabb",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, with the robot hand still gripping it.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, with the robot hand still gripping it.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, with the robot hand still gripping it."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.875,
+        22.375
+      ],
+      "generation_scores_valid": true,
+      "seconds": 42.7790559399873,
+      "new_tokens": 76,
+      "peak_cuda_bytes": [
+        22597085184,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "bf30dbe60473f335f873f6ee",
+      "source": "positioned212",
+      "origin": 212,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:01",
+        "00:03",
+        "00:04",
+        "00:06",
+        "00:07",
+        "00:08",
+        "00:08",
+        "00:00",
+        "00:01",
+        "00:03",
+        "00:04",
+        "00:06",
+        "00:07",
+        "00:08",
+        "00:08",
+        "00:00",
+        "00:01",
+        "00:03",
+        "00:04",
+        "00:06",
+        "00:07",
+        "00:08",
+        "00:08"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "1a02037281c72f2fd3a11c511253100013d1636d83c0d74936aea93cb399ed73",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "4feb5d0511cc48aeedcbfc65f5b0101d1895050cebcac9acd54a26ae3d02118a",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm has grasped the mug and moved it from its original position to be directly under the coffee machine dispenser, but the gripper is still holding the mug.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm has grasped the mug and moved it from its original position to be directly under the coffee machine dispenser, but the gripper is still holding the mug.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the robot arm has grasped the mug and moved it from its original position to be directly under the coffee machine dispenser, but the gripper is still holding the mug."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.5,
+        21.5
+      ],
+      "generation_scores_valid": true,
+      "seconds": 43.51903402432799,
+      "new_tokens": 81,
+      "peak_cuda_bytes": [
+        22597085184,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "edc57dc22eb4671146ab35e4",
+      "source": "released214",
+      "origin": 214,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:09",
+        "00:11",
+        "00:12",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:09",
+        "00:11",
+        "00:12",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:09",
+        "00:11",
+        "00:12",
+        "00:12"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cfd4e77bde552a8dc4a5485ec29901fdd5411981c82c26f6b29b9297f0aadac1",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "977bfae2effb62a1e9f5404c2d60aa4368cbdcb0910051f43e8cf9ee2ed4b815",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm is holding the red mug and has moved it from its original position on the counter to directly under the coffee machine's dispensing outlet.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the robot arm is holding the red mug and has moved it from its original position on the counter to directly under the coffee machine's dispensing outlet.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the robot arm is holding the red mug and has moved it from its original position on the counter to directly under the coffee machine's dispensing outlet."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -24.25,
+        22.125
+      ],
+      "generation_scores_valid": true,
+      "seconds": 43.194953970611095,
+      "new_tokens": 79,
+      "peak_cuda_bytes": [
+        22597085696,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "4c4729fb1956b45d7cc4fc93",
+      "source": "released215",
+      "origin": 215,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "924a8a8db598b1d2fb3c034049a02ce7641fff4ec2a6873ed3a3f8288c490d73",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "2f6a8b71d26d3f76ef50f82d27839054e6f71b51627bab44fc5b741241037878",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot arm is still gripping the mug.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot arm is still gripping the mug.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot arm is still gripping the mug."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -22.875,
+        22.375
+      ],
+      "generation_scores_valid": true,
+      "seconds": 43.17345716059208,
+      "new_tokens": 78,
+      "peak_cuda_bytes": [
+        22597085696,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "1f42f600f17f0d422608b863",
+      "source": "released217",
+      "origin": 217,
+      "kind": "real",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "924a8a8db598b1d2fb3c034049a02ce7641fff4ec2a6873ed3a3f8288c490d73",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "1f8e06c276cb540d373159a20422ff510b7a48d32a530b286344563b9e44ca5d",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"yes\",\n  \"evidence\": \"In the final frames, the red mug has been moved from its original position on the counter to a position directly under the coffee machine's dispenser, and the robot arm has withdrawn, releasing the mug.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"yes\",\n  \"evidence\": \"In the final frames, the red mug has been moved from its original position on the counter to a position directly under the coffee machine's dispenser, and the robot arm has withdrawn, releasing the mug.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes",
+        "evidence": "In the final frames, the red mug has been moved from its original position on the counter to a position directly under the coffee machine's dispenser, and the robot arm has withdrawn, releasing the mug."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.375,
+        21.125
+      ],
+      "generation_scores_valid": true,
+      "seconds": 44.16849201917648,
+      "new_tokens": 85,
+      "peak_cuda_bytes": [
+        22597085696,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "266875602cb0e44f1300b2a4",
+      "source": "black",
+      "origin": null,
+      "kind": "black",
+      "reference": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        0.0
+      ],
+      "raw_black_frames": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "dbd88e9cc4746b8310b728508d290d8a07738f339e9e00b49525a9078fde4cd7",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"unclear\",\n  \"under_dispenser\": \"unclear\",\n  \"released\": \"unclear\",\n  \"evidence\": \"The final frames of all three video views are completely black, providing no visible evidence of the mug's position or the robot's state.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"unclear\",\n  \"under_dispenser\": \"unclear\",\n  \"released\": \"unclear\",\n  \"evidence\": \"The final frames of all three video views are completely black, providing no visible evidence of the mug's position or the robot's state.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "The final frames of all three video views are completely black, providing no visible evidence of the mug's position or the robot's state."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -20.75,
+        19.0
+      ],
+      "generation_scores_valid": true,
+      "seconds": 42.711369290947914,
+      "new_tokens": 76,
+      "peak_cuda_bytes": [
+        22597085696,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "4471915eeaffc53e3942ec88",
+      "source": "missing-final212",
+      "origin": 212,
+      "kind": "missing",
+      "reference": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "50026523558cd6816c790e180713ae73a7097a2839d1a0d026c9978734824802",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "dfd47a938692c45cbdfba7f6cf2e7836538302e17c828d30ae25697629a3bfaf",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, with the robot hand still gripping it.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, with the robot hand still gripping it.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, with the robot hand still gripping it."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -21.875,
+        23.625
+      ],
+      "generation_scores_valid": true,
+      "seconds": 42.80275262705982,
+      "new_tokens": 76,
+      "peak_cuda_bytes": [
+        22597085696,
+        23571857408,
+        23938025984
+      ]
+    },
+    {
+      "id": "39d4373ed4478549f6b8ab9f",
+      "source": "repeat-released212",
+      "origin": 212,
+      "kind": "repeat",
+      "repeat_of": "dd2b233b51b90b712ec43eb0",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "video_tokens": 1536,
+      "expected_video_tokens": 1536,
+      "input_tokens": 2032,
+      "pixel_shape": [
+        3,
+        8,
+        630,
+        768
+      ],
+      "position_shape": [
+        3,
+        8,
+        630,
+        2
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "raw_black_frames": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12"
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "263efcc8da2052118955c17c89d6d43fc83a4d5685217015485631399846a2ef",
+        "attention_mask": "33a8128c2ce88980b03dd1ac1cc959959bc51cc96acd6f0e30bb0b8df42fed65",
+        "mm_token_type_ids": "6f8c7de61254ab5b02dc7772c570c567ecb40aeb37732051f9f7764eb077789a",
+        "pixel_values_videos": "e590cad4abed4e0ae29453f2bfb1867502a5d7eef8babc2596b9a5abc4c19e2a",
+        "video_position_ids": "f80e0ee9c7901c4c160a28f4700d031acda83613b6a4f40c3e18e401c960b5fc"
+      },
+      "precision_profile": "bf16-repair",
+      "raw": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it.\"\n}\n```<turn|>",
+      "clean": "```json\n{\n  \"mug_moved\": \"yes\",\n  \"under_dispenser\": \"yes\",\n  \"released\": \"no\",\n  \"evidence\": \"In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it.\"\n}\n```",
+      "parsed": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it."
+      },
+      "parse_error": null,
+      "prefill_logits_finite": true,
+      "prefill_logits_range": [
+        -23.5,
+        21.875
+      ],
+      "generation_scores_valid": true,
+      "seconds": 42.879132128320634,
+      "new_tokens": 77,
+      "peak_cuda_bytes": [
+        22597085696,
+        23571857408,
+        23938025984
+      ]
+    }
+  ]
+}
