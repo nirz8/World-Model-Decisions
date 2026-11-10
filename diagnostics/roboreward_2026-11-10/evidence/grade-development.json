@@ -1,0 +1,70 @@
+{
+  "schema": "wmd.roboreward-grade.v1",
+  "real_control_gate": false,
+  "clear_actual_cases": 4,
+  "correct": 0,
+  "agreement": 0.0,
+  "answered": 4,
+  "coverage": 1.0,
+  "released_positives": 2,
+  "released_positive_correct": 0,
+  "false_released": [],
+  "blank_guard_passed": true,
+  "duplicate_consistent": true,
+  "invalid_outputs": [],
+  "ungraded_unknown_actual_references": [
+    "b20e4be4c8a9589b35a588c7",
+    "13b7b545d65551a7d6924cf1"
+  ],
+  "generated_references_pending": [],
+  "disagreements": [
+    {
+      "id": "e05e09c2b937fb5ec5b1998d",
+      "reference": "not_picked_up",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is visibly held and moving off original counter in 3rd view, but not yet under dispenser.",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "id": "1528fcf5544d5ac162030b56",
+      "reference": "positioned_held",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is visibly held and moving off original counter in the middle view, but not yet under dispenser; wrist view shows mug upright.",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "id": "87df9901731e69962d1b32bb",
+      "reference": "released",
+      "answer": {
+        "score": 3,
+        "tilted": "no",
+        "reason": "mug is visibly held and moving off original counter in wrist view, but not yet under dispenser in any view.",
+        "stage": "held_moving"
+      }
+    },
+    {
+      "id": "dc2755dff42a894cc94475f0",
+      "reference": "released",
+      "answer": {
+        "score": 4,
+        "tilted": "yes",
+        "reason": "mug under dispenser, hand still holding it, and mug appears tilted",
+        "stage": "positioned_held"
+      }
+    }
+  ],
+  "ready_for_research_attribution": false,
+  "protocol_sha256": "ff9008a33f767e24e2788dfaa0af2f35509a3b1848a618e986e891a73039a905",
+  "prompt_sha256": "ecce98d0acfe40f9a150a32557ec579ee572b8e511ff4163c7359839db98567a",
+  "pack_sha256": "bca9fcd7c0350918144a36c012388c30963cb2fd9e88eebacafe2699252f82db",
+  "completed_sha256": "7137a4f25a3aca71f6332d272814656f95303d66ce069b6d519287c8ffda49f0",
+  "model_invocations": 7,
+  "wrapper_black_abstentions": 1,
+  "seconds": 25.58021993469447
+}

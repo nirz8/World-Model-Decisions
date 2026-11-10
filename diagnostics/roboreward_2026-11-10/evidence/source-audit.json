@@ -1,0 +1,14 @@
+{
+  "access_date": "2026-11-10",
+  "model_id": "teetone/RoboReward-8B",
+  "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+  "architectures": [
+    "Qwen3VLForConditionalGeneration"
+  ],
+  "official_model_card_url": "https://huggingface.co/teetone/RoboReward-8B/blob/3a185b4fce2b1253643105be1f234ae618b9732f/README.md",
+  "card_sha256": "af487e6ec8cc8d30f07c915879aa2486c69f0c72abab974179270c60d5f30a82",
+  "reading_depth": "Complete53-line official pinned model card via hf download; metadata via hf models info. Earlier selected RoboReward paper sections, not full paper or training-code audit.",
+  "source_claim": "Model trained on real robot videos to predict1-5 progress; Qwen3-VL-8B base.",
+  "experiment_adaptation": "Three simultaneous still images with fixed stage/tilt rubric; then a separately frozen two-case video-token/static-clip representation diagnostic.",
+  "not_established": "Published video-rollout performance, native numerics, simulation/generated-domain transfer, eventual-utility ranking."
+}

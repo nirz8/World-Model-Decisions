@@ -1,0 +1,18 @@
+{
+  "schema": "wmd.roboreward-format-probe.v1",
+  "reason": "Still-image adaptation failed; check the documented video-token path without adding visual information.",
+  "original_image_calls": 8,
+  "probe_calls": 2,
+  "max_total_requests_in_original_allocation": 44,
+  "gpu_timeout_seconds": 300,
+  "model_revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+  "prompt_sha256": "a36deb9ecd1b284b1e01d5d2f9e83059c92ed75477822fe895ca14935accdb0f",
+  "pack_sha256": "d2e2c5c99118853752faf999067b998e9e0b4eb7f53cabd33fa8bb4f5f53ae55",
+  "required_results": {
+    "210-initial": "not_picked_up",
+    "212-terminal": "released"
+  },
+  "stop": "Both must be correct; otherwise no further model/prompt change in this cycle. No qualification from this two-case probe alone.",
+  "visual_evidence": "Same three canonical224 views; each frame repeated twice as a separate static video. No added temporal information.",
+  "future_budget_if_passes": "A separate frozen continuation within the remaining34-request ceiling, preserving old failures and unused grouped test data."
+}

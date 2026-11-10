@@ -1,0 +1,22 @@
+{
+  "schema": "wmd.roboreward-suite.v1",
+  "protocol_sha256": "ff9008a33f767e24e2788dfaa0af2f35509a3b1848a618e986e891a73039a905",
+  "prompt_sha256": "ecce98d0acfe40f9a150a32557ec579ee572b8e511ff4163c7359839db98567a",
+  "prior_suite_sha256": "7e2e55ccf2b1adc1ba6874a74aa47b01debcbacf86ba2c7f4c53c7e5b259e5fc",
+  "prior_human_review_sha256": "b73a19cc98bc441a0b0f8b679a74d6fc60e9399323b02b4d45e42b94efc357db",
+  "reference_status": "User stage references on development; private native initial/terminal controls on test; generated content awaits separate human labels.",
+  "packs": {
+    "development": {
+      "requests": 8,
+      "sha256": "bca9fcd7c0350918144a36c012388c30963cb2fd9e88eebacafe2699252f82db"
+    },
+    "test": {
+      "requests": 12,
+      "sha256": "67dc9aee4f97a7e480e8da73d0bccebedece75d03ff42379f5cf2eeb0e5a7ebd"
+    },
+    "plans": {
+      "requests": 24,
+      "sha256": "fca7594c20a83f1af826bbbd73fa28b3419fe0c63db5e806ccea64678f842531"
+    }
+  }
+}

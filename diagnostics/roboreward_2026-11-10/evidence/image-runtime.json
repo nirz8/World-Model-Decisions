@@ -1,0 +1,69 @@
+{
+  "schema": "wmd.roboreward-runtime.v1",
+  "model": {
+    "id": "teetone/RoboReward-8B",
+    "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+    "architecture": "Qwen3VLForConditionalGeneration",
+    "dtype": "float16",
+    "attention": "eager",
+    "trust_remote_code": false,
+    "do_sample": false,
+    "max_new_tokens": 160,
+    "image_size": 224
+  },
+  "versions": {
+    "torch": "2.7.0+cu126",
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "0.36.0",
+    "accelerate": "1.15.0"
+  },
+  "device": "Tesla V100-SXM2-32GB",
+  "capability": [
+    7,
+    0
+  ],
+  "prompt_sha256": "ecce98d0acfe40f9a150a32557ec579ee572b8e511ff4163c7359839db98567a",
+  "pack_sha256": "bca9fcd7c0350918144a36c012388c30963cb2fd9e88eebacafe2699252f82db",
+  "config_sha256": "266236a41ed0059c5e3abad61d276561bdf4b1147d5b93bd0b19c521a828d9af",
+  "processor": {
+    "_processor_class": "Qwen3VLProcessor",
+    "size": {
+      "longest_edge": 50176,
+      "shortest_edge": 784
+    },
+    "min_pixels": 50176,
+    "max_pixels": 50176,
+    "crop_size": null,
+    "data_format": "channels_first",
+    "default_to_square": true,
+    "device": null,
+    "disable_grouping": null,
+    "do_center_crop": null,
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_pad": null,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_processor_type": "Qwen2VLImageProcessorFast",
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "input_data_format": null,
+    "merge_size": 2,
+    "pad_size": null,
+    "patch_size": 16,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "return_tensors": null,
+    "temporal_patch_size": 2
+  },
+  "load_seconds": 5.194595036096871
+}

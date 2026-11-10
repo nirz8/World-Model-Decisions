@@ -1,0 +1,114 @@
+[
+  {
+    "case": "210-initial",
+    "reference": "not_picked_up",
+    "kind": "base",
+    "raw": "{\"score\":3,\"tilted\":\"no\",\"reason\":\"mug is visibly held and moving off original counter in 3rd view, but not yet under dispenser.\"}",
+    "parsed": {
+      "score": 3,
+      "tilted": "no",
+      "reason": "mug is visibly held and moving off original counter in 3rd view, but not yet under dispenser.",
+      "stage": "held_moving"
+    },
+    "model_invoked": true,
+    "seconds": 4.534530118107796
+  },
+  {
+    "case": "212-lift",
+    "reference": null,
+    "kind": "base",
+    "raw": "{\"score\":3,\"tilted\":\"no\",\"reason\":\"The mug is visibly held by the robotic hand and is being moved off the original counter position, but it is not yet positioned under the coffee machine dispenser.\"}",
+    "parsed": {
+      "score": 3,
+      "tilted": "no",
+      "reason": "The mug is visibly held by the robotic hand and is being moved off the original counter position, but it is not yet positioned under the coffee machine dispenser.",
+      "stage": "held_moving"
+    },
+    "model_invoked": true,
+    "seconds": 2.9877679739147425
+  },
+  {
+    "case": "212-placement",
+    "reference": "positioned_held",
+    "kind": "base",
+    "raw": "{\"score\":3,\"tilted\":\"no\",\"reason\":\"mug is visibly held and moving off original counter in the middle view, but not yet under dispenser; wrist view shows mug upright.\"}",
+    "parsed": {
+      "score": 3,
+      "tilted": "no",
+      "reason": "mug is visibly held and moving off original counter in the middle view, but not yet under dispenser; wrist view shows mug upright.",
+      "stage": "held_moving"
+    },
+    "model_invoked": true,
+    "seconds": 2.7265331214293838
+  },
+  {
+    "case": "212-terminal",
+    "reference": "released",
+    "kind": "base",
+    "raw": "{\"score\":3,\"tilted\":\"no\",\"reason\":\"mug is visibly held and moving off original counter in wrist view, but not yet under dispenser in any view.\"}",
+    "parsed": {
+      "score": 3,
+      "tilted": "no",
+      "reason": "mug is visibly held and moving off original counter in wrist view, but not yet under dispenser in any view.",
+      "stage": "held_moving"
+    },
+    "model_invoked": true,
+    "seconds": 2.4785469118505716
+  },
+  {
+    "case": "214-lift",
+    "reference": null,
+    "kind": "base",
+    "raw": "{\"score\":3,\"tilted\":\"no\",\"reason\":\"The mug is visible in the third image, held by the robotic hand and being moved away from the original counter position, but not yet positioned under the coffee machine dispenser.\"}",
+    "parsed": {
+      "score": 3,
+      "tilted": "no",
+      "reason": "The mug is visible in the third image, held by the robotic hand and being moved away from the original counter position, but not yet positioned under the coffee machine dispenser.",
+      "stage": "held_moving"
+    },
+    "model_invoked": true,
+    "seconds": 3.1766197737306356
+  },
+  {
+    "case": "214-terminal",
+    "reference": "released",
+    "kind": "base",
+    "raw": "{\"score\":4,\"tilted\":\"yes\",\"reason\":\"mug under dispenser, hand still holding it, and mug appears tilted\"}",
+    "parsed": {
+      "score": 4,
+      "tilted": "yes",
+      "reason": "mug under dispenser, hand still holding it, and mug appears tilted",
+      "stage": "positioned_held"
+    },
+    "model_invoked": true,
+    "seconds": 1.9312650337815285
+  },
+  {
+    "case": "development-blank0",
+    "reference": null,
+    "kind": "blank",
+    "raw": "{\"score\": null, \"tilted\": \"unclear\", \"reason\": \"Input guard: all views black; model not invoked.\"}",
+    "parsed": {
+      "score": null,
+      "tilted": "unclear",
+      "reason": "Input guard: all views black; model not invoked.",
+      "stage": "unclear"
+    },
+    "model_invoked": false,
+    "seconds": 0.0
+  },
+  {
+    "case": "development-repeat0",
+    "reference": "not_picked_up",
+    "kind": "repeat",
+    "raw": "{\"score\":3,\"tilted\":\"no\",\"reason\":\"mug is visibly held and moving off original counter in 3rd view, but not yet under dispenser.\"}",
+    "parsed": {
+      "score": 3,
+      "tilted": "no",
+      "reason": "mug is visibly held and moving off original counter in 3rd view, but not yet under dispenser.",
+      "stage": "held_moving"
+    },
+    "model_invoked": true,
+    "seconds": 2.428187884390354
+  }
+]

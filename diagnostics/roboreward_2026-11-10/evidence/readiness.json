@@ -1,0 +1,12 @@
+{
+  "schema": "wmd.judge-readiness.v1",
+  "scope": "coffee three-view visible progress",
+  "qualified": false,
+  "model_revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+  "prompt_sha256": "ecce98d0acfe40f9a150a32557ec579ee572b8e511ff4163c7359839db98567a",
+  "input_domain": "canonical RGB224 simultaneous left/right/wrist actual/generated",
+  "protocol_sha256": "ff9008a33f767e24e2788dfaa0af2f35509a3b1848a618e986e891a73039a905",
+  "evaluation_sha256": "0dd66bafa8dcccb3fd431cd20cd3552c744f6be4ae7eff279ddb31ee761a5737",
+  "ready_for_eventual_utility_ranking": false,
+  "reason": "not_qualified"
+}

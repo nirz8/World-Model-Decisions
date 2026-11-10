@@ -1,0 +1,38 @@
+{
+  "schema": "wmd.roboreward-format-probe-grade.v1",
+  "passed": false,
+  "correct": 1,
+  "requests": 2,
+  "cases": [
+    {
+      "id": "e05e09c2b937fb5ec5b1998d",
+      "source_key": "210-initial",
+      "reference": "not_picked_up",
+      "answer": {
+        "score": 2,
+        "tilted": "no",
+        "reason": "mug still on counter, hand approaching but not yet grasping",
+        "stage": "not_picked_up"
+      },
+      "correct": true,
+      "raw": "{\"score\":2,\"tilted\":\"no\",\"reason\":\"mug still on counter, hand approaching but not yet grasping\"}",
+      "seconds": 4.004148351959884
+    },
+    {
+      "id": "87df9901731e69962d1b32bb",
+      "source_key": "212-terminal",
+      "reference": "released",
+      "answer": {
+        "score": 2,
+        "tilted": "no",
+        "reason": "mug still on original counter, hand approaching but not yet grasping",
+        "stage": "not_picked_up"
+      },
+      "correct": false,
+      "raw": "{\"score\":2,\"tilted\":\"no\",\"reason\":\"mug still on original counter, hand approaching but not yet grasping\"}",
+      "seconds": 1.9149923864752054
+    }
+  ],
+  "ready_for_research_attribution": false,
+  "next_stages": "stopped under frozen rule"
+}

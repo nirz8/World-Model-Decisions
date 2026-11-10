@@ -1,0 +1,70 @@
+{
+  "schema": "wmd.roboreward-qualification.v1",
+  "model": {
+    "id": "teetone/RoboReward-8B",
+    "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+    "architecture": "Qwen3VLForConditionalGeneration",
+    "dtype": "float16",
+    "attention": "eager",
+    "trust_remote_code": false,
+    "do_sample": false,
+    "max_new_tokens": 160,
+    "image_size": 224
+  },
+  "development_origins": [
+    210,
+    212,
+    214,
+    216
+  ],
+  "test_origins": [
+    211,
+    213,
+    215,
+    217
+  ],
+  "calls_by_stage": {
+    "development": 8,
+    "test": 12,
+    "plans": 24
+  },
+  "max_requests": 44,
+  "gpu_timeout_per_stage": 1200,
+  "max_total_gpu_seconds": 3600,
+  "download_timeout_seconds": 1800,
+  "download_max_bytes": 22000000000,
+  "cpu_timeout_seconds": 300,
+  "rubric": {
+    "1": "Mug remains on counter, no pickup",
+    "2": "Approach or grasp attempt; mug still on counter",
+    "3": "Mug visibly held or moving away from original counter, not yet positioned under dispenser",
+    "4": "Mug positioned under dispenser, robot hand still holding or touching it",
+    "5": "Mug positioned under dispenser and hand visibly released/withdrawn"
+  },
+  "score_groups": {
+    "1": "not_picked_up",
+    "2": "not_picked_up",
+    "3": "held_moving",
+    "4": "positioned_held",
+    "5": "released"
+  },
+  "unclear_score": null,
+  "tilt": "yes/no/unclear; independent of position/release progress; unchanged native utility",
+  "input": "Three simultaneous canonical224 target RGB views, no anchor; same interface for real and generated. Official video-trained model is explicitly adapted to multi-image state input.",
+  "gate": {
+    "minimum_clear_agreement": 0.9,
+    "minimum_clear_coverage": 0.8,
+    "false_released_allowed": 0,
+    "released_positive_recall": 1.0,
+    "blank_abstention": true,
+    "duplicate_consistency": true,
+    "invalid_outputs_allowed": 0
+  },
+  "generated_reference_requirement": "At least two human-judgeable generated cards; >=90% stage agreement and >=80% coverage; ambiguous human cards require abstention, not inferred physical labels.",
+  "held_reference_requirement": "Two additional human-confirmed held/moving actual cards agree; otherwise this stage remains unqualified.",
+  "plan_usefulness": "Report predicted/actual within-origin score ranges, tied/fallback choices and native600 continuation utility versus first plan; flat scores cannot establish a useful selector. No predicted content labels inferred from actual outcomes.",
+  "new_cosmos_calls": 0,
+  "new_simulator_episodes": 0,
+  "training": false,
+  "automatic_model_or_prompt_retry": false
+}

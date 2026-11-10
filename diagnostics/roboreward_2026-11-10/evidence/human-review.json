@@ -1,0 +1,39 @@
+{
+  "schema": "wmd.roboreward-human-review.v1",
+  "pack_sha256": "f840a3a07a5e2e9b4fd3eb5ab5bc353dbd6a1165642ac37944dd8a307968f31a",
+  "model_answers_shown": false,
+  "simulator_labels_shown": false,
+  "answers": {
+    "fdbf53878a2c20c4075f4e5f": {
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": ""
+    },
+    "9a4966ef52b0b65da7ee9315": {
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": "same pics as in case 1"
+    },
+    "ce6e96bdf13b88c120fe999c": {
+      "stage": "unclear",
+      "tilted": "unclear",
+      "note": "seems like the robot is holding the cup but this cup color makes it very hard to understand"
+    },
+    "bbb62125b7844e3f14d0b47b": {
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": ""
+    },
+    "fb7d1ce0dd4c3ea35bb64f5d": {
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": "wrist image is distorted"
+    },
+    "315b2a4c00f971d0484864d7": {
+      "stage": "unclear",
+      "tilted": "unclear",
+      "note": "too much distortion"
+    }
+  },
+  "created_at": "2026-11-10T12:55:57.830Z"
+}

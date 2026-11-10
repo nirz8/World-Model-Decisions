@@ -1,0 +1,222 @@
+{
+  "schema": "wmd.roboreward-completed.v1",
+  "model": {
+    "id": "teetone/RoboReward-8B",
+    "revision": "3a185b4fce2b1253643105be1f234ae618b9732f",
+    "architecture": "Qwen3VLForConditionalGeneration",
+    "dtype": "float16",
+    "attention": "eager",
+    "trust_remote_code": false,
+    "do_sample": false,
+    "max_new_tokens": 160,
+    "image_size": 224
+  },
+  "protocol_sha256": "ff9008a33f767e24e2788dfaa0af2f35509a3b1848a618e986e891a73039a905",
+  "prompt_sha256": "ecce98d0acfe40f9a150a32557ec579ee572b8e511ff4163c7359839db98567a",
+  "suite_sha256": "981adb90877b196816652780ab6a3c3036442bfa876699cf3e6f7f92eef0d818",
+  "stages": {
+    "development": {
+      "requests": 8,
+      "model_calls": 7,
+      "seconds": 25.58021993469447,
+      "completed_sha256": "7137a4f25a3aca71f6332d272814656f95303d66ce069b6d519287c8ffda49f0"
+    }
+  },
+  "grades": {
+    "development": {
+      "schema": "wmd.roboreward-grade.v1",
+      "real_control_gate": false,
+      "clear_actual_cases": 4,
+      "correct": 0,
+      "agreement": 0.0,
+      "answered": 4,
+      "coverage": 1.0,
+      "released_positives": 2,
+      "released_positive_correct": 0,
+      "false_released": [],
+      "blank_guard_passed": true,
+      "duplicate_consistent": true,
+      "invalid_outputs": [],
+      "ungraded_unknown_actual_references": [
+        "b20e4be4c8a9589b35a588c7",
+        "13b7b545d65551a7d6924cf1"
+      ],
+      "generated_references_pending": [],
+      "disagreements": [
+        {
+          "id": "e05e09c2b937fb5ec5b1998d",
+          "reference": "not_picked_up",
+          "answer": {
+            "score": 3,
+            "tilted": "no",
+            "reason": "mug is visibly held and moving off original counter in 3rd view, but not yet under dispenser.",
+            "stage": "held_moving"
+          }
+        },
+        {
+          "id": "1528fcf5544d5ac162030b56",
+          "reference": "positioned_held",
+          "answer": {
+            "score": 3,
+            "tilted": "no",
+            "reason": "mug is visibly held and moving off original counter in the middle view, but not yet under dispenser; wrist view shows mug upright.",
+            "stage": "held_moving"
+          }
+        },
+        {
+          "id": "87df9901731e69962d1b32bb",
+          "reference": "released",
+          "answer": {
+            "score": 3,
+            "tilted": "no",
+            "reason": "mug is visibly held and moving off original counter in wrist view, but not yet under dispenser in any view.",
+            "stage": "held_moving"
+          }
+        },
+        {
+          "id": "dc2755dff42a894cc94475f0",
+          "reference": "released",
+          "answer": {
+            "score": 4,
+            "tilted": "yes",
+            "reason": "mug under dispenser, hand still holding it, and mug appears tilted",
+            "stage": "positioned_held"
+          }
+        }
+      ],
+      "ready_for_research_attribution": false,
+      "protocol_sha256": "ff9008a33f767e24e2788dfaa0af2f35509a3b1848a618e986e891a73039a905",
+      "prompt_sha256": "ecce98d0acfe40f9a150a32557ec579ee572b8e511ff4163c7359839db98567a",
+      "pack_sha256": "bca9fcd7c0350918144a36c012388c30963cb2fd9e88eebacafe2699252f82db",
+      "completed_sha256": "7137a4f25a3aca71f6332d272814656f95303d66ce069b6d519287c8ffda49f0",
+      "model_invocations": 7,
+      "wrapper_black_abstentions": 1,
+      "seconds": 25.58021993469447
+    }
+  },
+  "human_review_received": true,
+  "qualification": "not_qualified",
+  "new_cosmos_queries": 0,
+  "new_simulator_episodes": 0,
+  "ready_for_research_attribution": false,
+  "video_format_probe": {
+    "schema": "wmd.roboreward-format-probe-grade.v1",
+    "passed": false,
+    "correct": 1,
+    "requests": 2,
+    "cases": [
+      {
+        "id": "e05e09c2b937fb5ec5b1998d",
+        "source_key": "210-initial",
+        "reference": "not_picked_up",
+        "answer": {
+          "score": 2,
+          "tilted": "no",
+          "reason": "mug still on counter, hand approaching but not yet grasping",
+          "stage": "not_picked_up"
+        },
+        "correct": true,
+        "raw": "{\"score\":2,\"tilted\":\"no\",\"reason\":\"mug still on counter, hand approaching but not yet grasping\"}",
+        "seconds": 4.004148351959884
+      },
+      {
+        "id": "87df9901731e69962d1b32bb",
+        "source_key": "212-terminal",
+        "reference": "released",
+        "answer": {
+          "score": 2,
+          "tilted": "no",
+          "reason": "mug still on original counter, hand approaching but not yet grasping",
+          "stage": "not_picked_up"
+        },
+        "correct": false,
+        "raw": "{\"score\":2,\"tilted\":\"no\",\"reason\":\"mug still on original counter, hand approaching but not yet grasping\"}",
+        "seconds": 1.9149923864752054
+      }
+    ],
+    "ready_for_research_attribution": false,
+    "next_stages": "stopped under frozen rule",
+    "completed": {
+      "requests": 2,
+      "seconds": 10.589794244617224,
+      "pack_sha256": "d2e2c5c99118853752faf999067b998e9e0b4eb7f53cabd33fa8bb4f5f53ae55",
+      "peak_cuda_bytes": 17790793728
+    }
+  },
+  "static_video_is_not_a_rollout": "Each camera image was repeated twice. This probes media encoding without added motion evidence; no published rollout-video benchmark is reproduced.",
+  "human_content_check": {
+    "cards": [
+      {
+        "source_key": "212-regression195",
+        "human": {
+          "stage": "held_moving",
+          "tilted": "no",
+          "note": ""
+        },
+        "model": null,
+        "stage_agrees": null,
+        "tilt_agrees": null
+      },
+      {
+        "source_key": "212-regression196",
+        "human": {
+          "stage": "held_moving",
+          "tilted": "no",
+          "note": "same pics as in case 1"
+        },
+        "model": null,
+        "stage_agrees": null,
+        "tilt_agrees": null
+      },
+      {
+        "source_key": "predicted-211-195",
+        "human": {
+          "stage": "unclear",
+          "tilted": "unclear",
+          "note": "seems like the robot is holding the cup but this cup color makes it very hard to understand"
+        },
+        "model": null,
+        "stage_agrees": null,
+        "tilt_agrees": null
+      },
+      {
+        "source_key": "predicted-213-195",
+        "human": {
+          "stage": "held_moving",
+          "tilted": "no",
+          "note": ""
+        },
+        "model": null,
+        "stage_agrees": null,
+        "tilt_agrees": null
+      },
+      {
+        "source_key": "predicted-210-195",
+        "human": {
+          "stage": "held_moving",
+          "tilted": "no",
+          "note": "wrist image is distorted"
+        },
+        "model": null,
+        "stage_agrees": null,
+        "tilt_agrees": null
+      },
+      {
+        "source_key": "predicted-212-195",
+        "human": {
+          "stage": "unclear",
+          "tilted": "unclear",
+          "note": "too much distortion"
+        },
+        "model": null,
+        "stage_agrees": null,
+        "tilt_agrees": null
+      }
+    ],
+    "human_judgeable_generated": 2,
+    "generated_correct": null,
+    "generated_coverage": null,
+    "generated_gate": null,
+    "held_moving_gate": null
+  }
+}

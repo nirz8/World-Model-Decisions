@@ -1,0 +1,45 @@
+{
+  "schema": "wmd.roboreward-human-summary.v1",
+  "cases": [
+    {
+      "source": "212-regression195",
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": ""
+    },
+    {
+      "source": "212-regression196",
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": "same pics as in case 1"
+    },
+    {
+      "source": "predicted-211-195",
+      "stage": "unclear",
+      "tilted": "unclear",
+      "note": "seems like the robot is holding the cup but this cup color makes it very hard to understand"
+    },
+    {
+      "source": "predicted-213-195",
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": ""
+    },
+    {
+      "source": "predicted-210-195",
+      "stage": "held_moving",
+      "tilted": "no",
+      "note": "wrist image is distorted"
+    },
+    {
+      "source": "predicted-212-195",
+      "stage": "unclear",
+      "tilted": "unclear",
+      "note": "too much distortion"
+    }
+  ],
+  "clear_actual_held": 2,
+  "clear_generated_held": 2,
+  "unclear_generated": 2,
+  "model_answers_shown": false
+}

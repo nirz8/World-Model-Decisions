@@ -1,0 +1,10 @@
+--- a/diagnostics/roboreward_2026-11-10/video_cpu.py
++++ b/diagnostics/roboreward_2026-11-10/video_cpu.py
+@@ -24 +24 @@
+-        video_metadata=[{'fps':1.0,'total_num_frames':2,'duration':2.0,'frames_indices':[0,1]} for _ in images],
++        video_metadata=[{'fps':1.0,'total_num_frames':2,'duration':2.0} for _ in images],
+--- a/diagnostics/roboreward_2026-11-10/video_infer.py
++++ b/diagnostics/roboreward_2026-11-10/video_infer.py
+@@ -56 +56 @@
+-        video_metadata=[{'fps':1.0,'total_num_frames':2,'duration':2.0,'frames_indices':[0,1]} for _ in images],
++        video_metadata=[{'fps':1.0,'total_num_frames':2,'duration':2.0} for _ in images],
