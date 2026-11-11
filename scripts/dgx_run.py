@@ -48,6 +48,10 @@ def main():
  p.add_argument('--sampling-role',choices=['model','simulator'])
  p.add_argument('--sampling-phase')
  p.add_argument('--sampling-session')
+ p.add_argument('--independent-root',type=Path)
+ p.add_argument('--independent-role',choices=['model','simulator'])
+ p.add_argument('--independent-phase')
+ p.add_argument('--independent-session')
  p.add_argument('--coffee-root',type=Path)
  p.add_argument('--coffee-role',choices=['model','simulator'])
  p.add_argument('--coffee-phase')
@@ -147,10 +151,15 @@ def main():
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
   assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
   cmd+=['--bind',f'{candidate}:/candidate:ro']
- if a.pilot_root or a.comparison_root or a.contact_root or a.replanning_root or a.coffee_root or a.grasp_root or a.sampling_root:
+ if a.pilot_root or a.comparison_root or a.contact_root or a.replanning_root or a.coffee_root or a.grasp_root or a.sampling_root or a.independent_root:
   from wmd.pilot_exchange import label
-  assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root])==1
-  if a.sampling_root:
+  assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root])==1
+  if a.independent_root:
+   pilot=a.independent_root.resolve(strict=True);role=a.independent_role;phase=label(a.independent_phase)
+   assert pilot.is_relative_to(ROOT/'outputs/independent_cases_2026-11-11') and role
+   allowed=['model_worker.py'] if role=='model' else ['prefix_worker.py','branch_worker.py']
+   assert program.parent==Path('diagnostics/independent_cases_2026-11-11') and program.name in allowed
+  elif a.sampling_root:
    pilot=a.sampling_root.resolve(strict=True);role=a.sampling_role;phase=label(a.sampling_phase)
    assert pilot.is_relative_to(ROOT/'outputs/coffee_sampling_2026-11-11') and role
    assert str(program)==('diagnostics/coffee_sampling_2026-11-11/model_worker.py' if role=='model' else 'diagnostics/coffee_plan_comparison_2026-11-09/worker.py')
@@ -183,12 +192,12 @@ def main():
    control=pilot/phase/'model-control';replies=pilot/phase/'model-replies'
   else:
    assert a.image=='sim' and a.kitchen and a.readonly_xml and a.context_cleanup
-   session=label(a.sampling_session if a.sampling_root else (a.grasp_session if a.grasp_root else (a.coffee_session if a.coffee_root else (a.replanning_session if a.replanning_root else (a.contact_session if a.contact_root else (a.comparison_session if a.comparison_root else a.pilot_session))))))
+   session=label(a.independent_session if a.independent_root else (a.sampling_session if a.sampling_root else (a.grasp_session if a.grasp_root else (a.coffee_session if a.coffee_root else (a.replanning_session if a.replanning_root else (a.contact_session if a.contact_root else (a.comparison_session if a.comparison_root else a.pilot_session)))))))
    control=pilot/phase/'sim-control'/session;replies=pilot/phase/'sim-replies'/session
    if a.replanning_root:
     assert (pilot/'fragments').is_dir()
     cmd+=['--bind',f'{pilot / "fragments"}:/pilot/fragments:ro']
-   if a.grasp_root or a.contact_root or a.replanning_root or a.sampling_root:
+   if a.grasp_root or a.contact_root or a.replanning_root or a.sampling_root or a.independent_root:
     assert (pilot/'prefixes').is_dir()
     cmd+=['--bind',f'{pilot / "prefixes"}:/pilot/prefixes:ro']
   for origin,destination,mode in [(pilot/'observations','observations','ro' if role=='model' else 'rw'),
@@ -196,7 +205,7 @@ def main():
                                  (control,'control','ro'),(replies,'replies','rw')]:
    assert origin.is_dir()
    cmd+=['--bind',f'{origin}:/pilot/{destination}:{mode}']
- elif a.sampling_role or a.sampling_phase or a.sampling_session or a.grasp_role or a.grasp_phase or a.grasp_session or a.coffee_role or a.coffee_phase or a.coffee_session or a.replanning_role or a.replanning_phase or a.replanning_session or a.pilot_role or a.pilot_phase or a.pilot_session or a.comparison_role or a.comparison_phase or a.comparison_session or a.contact_role or a.contact_phase or a.contact_session:
+ elif a.independent_role or a.independent_phase or a.independent_session or a.sampling_role or a.sampling_phase or a.sampling_session or a.grasp_role or a.grasp_phase or a.grasp_session or a.coffee_role or a.coffee_phase or a.coffee_session or a.replanning_role or a.replanning_phase or a.replanning_session or a.pilot_role or a.pilot_phase or a.pilot_session or a.comparison_role or a.comparison_phase or a.comparison_session or a.contact_role or a.contact_phase or a.contact_session:
   p.error('Pilot options require an explicit pilot root')
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
