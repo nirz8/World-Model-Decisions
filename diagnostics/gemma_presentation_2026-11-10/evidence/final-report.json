@@ -1,0 +1,431 @@
+{
+  "schema": "wmd.gemma-presentation-final.v1",
+  "metrics": {
+    "video70": {
+      "correct": 10,
+      "known": 15,
+      "agreement": 0.6666666666666666,
+      "coverage": 1.0,
+      "per_fact": {
+        "mug_moved": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.0
+          },
+          "balanced_accuracy": 0.5
+        },
+        "under_dispenser": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.3333333333333333
+          },
+          "balanced_accuracy": 0.6666666666666666
+        },
+        "released": {
+          "recall": {
+            "yes": 0.5,
+            "no": 1.0
+          },
+          "balanced_accuracy": 0.75
+        }
+      },
+      "macro_balanced_accuracy": 0.6388888888888888,
+      "false_released": []
+    },
+    "stills70": {
+      "correct": 10,
+      "known": 15,
+      "agreement": 0.6666666666666666,
+      "coverage": 1.0,
+      "per_fact": {
+        "mug_moved": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.5
+          },
+          "balanced_accuracy": 0.75
+        },
+        "under_dispenser": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.3333333333333333
+          },
+          "balanced_accuracy": 0.6666666666666666
+        },
+        "released": {
+          "recall": {
+            "yes": 0.0,
+            "no": 1.0
+          },
+          "balanced_accuracy": 0.5
+        }
+      },
+      "macro_balanced_accuracy": 0.6388888888888888,
+      "false_released": []
+    },
+    "stills280": {
+      "correct": 12,
+      "known": 15,
+      "agreement": 0.8,
+      "coverage": 1.0,
+      "per_fact": {
+        "mug_moved": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.0
+          },
+          "balanced_accuracy": 0.5
+        },
+        "under_dispenser": {
+          "recall": {
+            "yes": 1.0,
+            "no": 1.0
+          },
+          "balanced_accuracy": 1.0
+        },
+        "released": {
+          "recall": {
+            "yes": 0.5,
+            "no": 1.0
+          },
+          "balanced_accuracy": 0.75
+        }
+      },
+      "macro_balanced_accuracy": 0.75,
+      "false_released": []
+    }
+  },
+  "new_case_attempts": 11,
+  "valid_still_answers": 10,
+  "failed_video_prefills": 1,
+  "reused_video_answers": 5,
+  "gpu_job_seconds": 378.701471529901,
+  "device_seconds": 1136.104414589703,
+  "cpu_job_seconds": 38.772361184470356,
+  "peak_cuda_bytes_completed_stills": [
+    22303842816,
+    23278258176,
+    27170023936
+  ],
+  "jobs": {
+    "audit": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-10T21:52:02.679064+00:00",
+        "elapsed_seconds": 19.414098194800317
+      },
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "gemmapres-20261110-audit",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-20261110-audit",
+          "--net",
+          "--network",
+          "none",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source01-20261110/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source01-20261110/diagnostics:/workspace/diagnostics:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source01-20261110/configs:/workspace/configs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v4:/opt/wmd-python:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/gemma55-overlay-v1:/opt/wmd-gemma:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/judge-gemma4-31b-842da37:/model:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/input:/inputs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/audit:/out:rw",
+          "--env-file",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/audit/container.env",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif",
+          "/opt/wmd-python/bin/python",
+          "/workspace/diagnostics/gemma_presentation_2026-11-10/worker.py"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 300,
+        "created_at": "2026-11-10T21:51:43.255329+00:00",
+        "git_commit": "32d76ce66f2efe57fa41ffe7a3d363d7d5833bd1",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "53789833cd4de561af10fe4dc216683ccf10ea7029cca0ca008d0a936aaa1d89"
+    },
+    "audit02": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-10T21:53:55.944531+00:00",
+        "elapsed_seconds": 19.358262989670038
+      },
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "gemmapres-20261110-audit02",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-20261110-audit02",
+          "--net",
+          "--network",
+          "none",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source02-20261110/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source02-20261110/diagnostics:/workspace/diagnostics:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source02-20261110/configs:/workspace/configs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v4:/opt/wmd-python:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/gemma55-overlay-v1:/opt/wmd-gemma:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/judge-gemma4-31b-842da37:/model:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/input:/inputs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/audit02:/out:rw",
+          "--env-file",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/audit02/container.env",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif",
+          "/opt/wmd-python/bin/python",
+          "/workspace/diagnostics/gemma_presentation_2026-11-10/worker.py"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 300,
+        "created_at": "2026-11-10T21:53:36.581541+00:00",
+        "git_commit": "32d76ce66f2efe57fa41ffe7a3d363d7d5833bd1",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "infer": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-10T21:55:02.629860+00:00",
+        "elapsed_seconds": 26.838369105011225
+      },
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "gemmapres-20261110-infer",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-20261110-infer",
+          "--net",
+          "--network",
+          "none",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source02-20261110/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source02-20261110/diagnostics:/workspace/diagnostics:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source02-20261110/configs:/workspace/configs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v4:/opt/wmd-python:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/gemma55-overlay-v1:/opt/wmd-gemma:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/judge-gemma4-31b-842da37:/model:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/input:/inputs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/infer:/out:rw",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/audit02:/audit:ro",
+          "--nv",
+          "--env-file",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/infer/container.env",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif",
+          "/opt/wmd-python/bin/python",
+          "/workspace/diagnostics/gemma_presentation_2026-11-10/worker.py"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 1800,
+        "created_at": "2026-11-10T21:54:35.786426+00:00",
+        "git_commit": "32d76ce66f2efe57fa41ffe7a3d363d7d5833bd1",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5d66c205e365fb8063b192d3cbe516404a6ca7d2c930c545c08f0a9488d93afb"
+    },
+    "infer-stills": {
+      "result": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-10T22:03:12.729475+00:00",
+        "elapsed_seconds": 351.8631024248898
+      },
+      "job": {
+        "schema_version": "wmd.job.v1",
+        "job_id": "gemmapres-20261110-infer-stills",
+        "argv": [
+          "singularity",
+          "exec",
+          "--cleanenv",
+          "--containall",
+          "--no-home",
+          "--no-mount",
+          "hostfs,bind-paths,cwd",
+          "--pwd",
+          "/workspace",
+          "--workdir",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-20261110-infer-stills",
+          "--net",
+          "--network",
+          "none",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source03-20261110/src:/workspace/src:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source03-20261110/diagnostics:/workspace/diagnostics:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source03-20261110/configs:/workspace/configs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/cosmos-torch270-v4:/opt/wmd-python:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/python/gemma55-overlay-v1:/opt/wmd-gemma:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/models/judge-gemma4-31b-842da37:/model:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/input:/inputs:ro",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/infer-stills:/out:rw",
+          "--bind",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/audit02:/audit:ro",
+          "--nv",
+          "--env-file",
+          "/raid/users_data/nsassy/World-Model-Decisions/outputs/gemma_presentation_2026-11-10/infer-stills/container.env",
+          "/raid/users_data/nsassy/World-Model-Decisions/containers/sif/pytorch-2.7.0-cu126.sif",
+          "/opt/wmd-python/bin/python",
+          "/workspace/diagnostics/gemma_presentation_2026-11-10/worker.py"
+        ],
+        "cwd": "/raid/users_data/nsassy/World-Model-Decisions",
+        "timeout_seconds": 1730,
+        "created_at": "2026-11-10T21:57:20.860611+00:00",
+        "git_commit": "32d76ce66f2efe57fa41ffe7a3d363d7d5833bd1",
+        "git_status": "",
+        "scope": "host foreground process group; Docker daemon cleanup not qualified"
+      },
+      "stdout_sha256": "fc2abdd497f92447ef024c6f52e07fb45c731f728bdb3b7df4f811d183c7e064",
+      "stderr_sha256": "411480df024280d74e79d78ba2188ccc70fd48357e476dfbd0d65a86f72cc8fa"
+    }
+  },
+  "closing": {
+    "at": "2026-11-10T22:03:27.717651+00:00",
+    "jobs": {
+      "audit": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-10T21:52:02.679064+00:00",
+        "elapsed_seconds": 19.414098194800317
+      },
+      "audit02": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-10T21:53:55.944531+00:00",
+        "elapsed_seconds": 19.358262989670038
+      },
+      "infer": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "failed",
+        "exit_code": 1,
+        "error": null,
+        "finished_at": "2026-11-10T21:55:02.629860+00:00",
+        "elapsed_seconds": 26.838369105011225
+      },
+      "infer-stills": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-10T22:03:12.729475+00:00",
+        "elapsed_seconds": 351.8631024248898
+      }
+    },
+    "selected_gpus": [
+      {
+        "index": 1,
+        "uuid": "GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0",
+        "memory_MiB": 0,
+        "utilization_percent": 0
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09",
+        "memory_MiB": 0,
+        "utilization_percent": 0
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-6b69d275-646d-d504-acc9-85d6c56297e3",
+        "memory_MiB": 0,
+        "utilization_percent": 0
+      }
+    ],
+    "selected_gpus_idle": true,
+    "all_gpu_snapshot": "0, GPU-3c1b6984-f910-e202-17cf-ba0a630b952f, 0, 100\n1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0\n4, GPU-963aa64d-2ccc-9e78-2c86-d2cd42466654, 0, 0\n5, GPU-603950d2-e2fe-f148-9d18-55374dba8c72, 0, 0\n6, GPU-97784c86-b087-20ec-f118-27df4403ec1e, 0, 0\n7, GPU-7f488246-abf8-f541-cf72-77319ccfe8a4, 0, 0\n",
+    "all_compute_apps": "",
+    "excluded_gpu_uuids": {
+      "GPU-3c1b6984-f910-e202-17cf-ba0a630b952f": "GPU0 reported sustained 99-100% utilization, no compute PID and zero allocated memory after dgx-model-joint-fp32-01 failed with CUDA misaligned address. Cause unresolved; do not reset or reuse pending administrator/health review."
+    }
+  },
+  "all_completed_payloads_match_cpu": true,
+  "all_completed_numerics_finite": true,
+  "unmeasured_conditions": {
+    "video280": "First prefill ran out of memory before an answer; other four cases unrun. No video-detail or factorial-interaction estimate."
+  },
+  "wrapper_guard_controls_passed": true,
+  "visible_fact_readiness": false,
+  "generated_content_readiness": false,
+  "eventual_utility_readiness": false,
+  "new_simulator_episodes": 0,
+  "new_cosmos_calls": 0,
+  "new_downloads": 0,
+  "training": false,
+  "limitations": "Five inspected development cases from four origins; no unseen-case qualification. Video280 missing after OOM; no factorial-interaction estimate. Stills alter temporal context, media representation, labelling and total tokens together."
+}

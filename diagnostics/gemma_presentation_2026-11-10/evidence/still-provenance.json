@@ -1,0 +1,32 @@
+{
+  "stage": "infer-stills",
+  "freeze": {
+    "config_sha256": "56d9fab9a6bd9a5296fb3c3a2633076c1455095117103038a5f67b68c19f7590",
+    "pack_sha256": "3b1d1f5d73b29cb5dfb567df21c0ecce8c45bd05b77f27b9a32cac8babb456f1",
+    "private_key_sha256": "18badfac9ea31f9a87d1865ec9171faf77db59b2e2a1b707435fdc6e39605146",
+    "baseline_sha256": "42c6b1d36c64f79c050a8495150e2cbe2e77da547c3eb194557d1d9f10f278fd",
+    "original_suite_sha256": "8e462e3e446d09c284f747c42be615929ee19e1364253a1abdd0eb0cb8f5b943",
+    "original_reference_sha256": "683fbef753e72ba88b8c7a61bb7257e4f43d2e898791424f8e929f47f8b7b93f",
+    "source_sha256": {
+      "src/wmd/gemma_presentation.py": "74a9e842040e9a9ef18b3d0ebb09239464369447dc269d1e7225a13b96bc5c2d",
+      "src/wmd/gemma_judge.py": "c0a9fdbe5b4eda2122c35e34e2f7fe71d00f01d4ca2a9d035771f33298e24c43",
+      "diagnostics/gemma_presentation_2026-11-10/worker.py": "a31e78a6cc357d6da4c953ad818347a719e0d4d1c0681fcd01a35efc574d630a",
+      "scripts/run_gemma_presentation_dgx.py": "6c78e35afa407bf0a05e5afc94e1804ec314b6d06b90c5b8c4dccab453dabb28",
+      "docs/GEMMA_PRESENTATION_DIAGNOSTIC_2026-11-10.md": "6b3917bec86c232d99c437619fc7683de0d15c1aca1ab3f9cc43d190ccd04a4f"
+    },
+    "requests": 15,
+    "guards": 3,
+    "parent_freeze_sha256": "448f0989598ede765bb7f51befa8287137aab16ed454592142e6e9ebb4c30e81",
+    "unaffected_stills_only": true,
+    "model_calls_including_failed_video_ceiling": 11
+  },
+  "gpu_before": {
+    "1": "GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0",
+    "2": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+    "3": "GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0"
+  },
+  "sif_sha256": "d4a53c1f35c5be6486eb0147bd6a3af9d6e66a33b63eec1ac8ec12f821ff071a",
+  "base_runtime_sha256": "8cadf5d4a0c68ce15ee71c348b76148a390c0c09dd8ec83c39771006d9b953ba",
+  "overlay_sha256": "d4c9fc583c9ad7f1237b1e4b58c027350735203dce24fb2a3f43ee1e942b0935",
+  "source": "/raid/users_data/nsassy/World-Model-Decisions/tmp/gemmapres-source03-20261110"
+}

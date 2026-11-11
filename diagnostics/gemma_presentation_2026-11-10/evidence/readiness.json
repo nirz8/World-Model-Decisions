@@ -1,0 +1,11 @@
+{
+  "schema": "wmd.judge-readiness.v1",
+  "scope": "coffee presentation diagnostic",
+  "qualified": false,
+  "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "evaluation_sha256": "6e878158264968a98f69d0f249c089e946971580524d99dc26c1f4a9c83e1de7",
+  "protocol_sha256": "56d9fab9a6bd9a5296fb3c3a2633076c1455095117103038a5f67b68c19f7590",
+  "ready_for_eventual_utility_ranking": false,
+  "ready_for_generated_interpretation": false,
+  "reason": "Development presentation comparison cannot qualify an unseen-case judge or future/utility scorer."
+}

@@ -1,0 +1,1167 @@
+{
+  "pack_sha256": "3b1d1f5d73b29cb5dfb567df21c0ecce8c45bd05b77f27b9a32cac8babb456f1",
+  "config_sha256": "56d9fab9a6bd9a5296fb3c3a2633076c1455095117103038a5f67b68c19f7590",
+  "model": {
+    "id": "google/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "dtype": "bfloat16",
+    "attention": "eager",
+    "max_new_tokens": 256
+  },
+  "processor_image": {
+    "do_convert_rgb": true,
+    "do_normalize": false,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "image_processor_type": "Gemma4ImageProcessor",
+    "image_seq_length": 280,
+    "image_std": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_soft_tokens": 280,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098
+  },
+  "processor_video": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "do_sample_frames": true,
+    "image_mean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "image_std": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_soft_tokens": 70,
+    "num_frames": 32,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "return_metadata": false,
+    "video_processor_type": "Gemma4VideoProcessor"
+  },
+  "versions": {
+    "torch": "2.7.0+cu126",
+    "transformers": "5.5.0",
+    "huggingface_hub": "1.5.0",
+    "numpy": "2.2.5"
+  },
+  "guards": [
+    {
+      "id": "4651a57321c79fe8d609ccfa",
+      "blocked": true,
+      "reasons": [
+        {
+          "view": 0,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 1,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 2,
+          "reason": "exact_black_final"
+        }
+      ],
+      "model_invoked": false,
+      "answer": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "Final image unavailable."
+      }
+    },
+    {
+      "id": "98135243d0db4f715f980fbf",
+      "blocked": true,
+      "reasons": [
+        {
+          "view": 0,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 1,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 2,
+          "reason": "exact_black_final"
+        }
+      ],
+      "model_invoked": false,
+      "answer": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "Final image unavailable."
+      }
+    },
+    {
+      "id": "1da2b807b8b798eae7575698",
+      "blocked": true,
+      "reasons": [
+        {
+          "view": 0,
+          "reason": "missing_final"
+        }
+      ],
+      "model_invoked": false,
+      "answer": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "Final image unavailable."
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "7a626d056a1df4b4f549690d",
+      "condition": "video280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "LEFT:0",
+        "LEFT:16",
+        "LEFT:32",
+        "LEFT:48",
+        "LEFT:64",
+        "LEFT:80",
+        "LEFT:96",
+        "LEFT:128",
+        "RIGHT:0",
+        "RIGHT:16",
+        "RIGHT:32",
+        "RIGHT:48",
+        "RIGHT:64",
+        "RIGHT:80",
+        "RIGHT:96",
+        "RIGHT:128",
+        "WRIST:0",
+        "WRIST:16",
+        "WRIST:32",
+        "WRIST:48",
+        "WRIST:64",
+        "WRIST:80",
+        "WRIST:96",
+        "WRIST:128"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 6144,
+      "input_tokens": 6640,
+      "pixel_shape": [
+        3,
+        8,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "be69c3a496424d6054d4f5f85904c29c5ab5412b33f084ea1027ab157ec69ac2",
+        "attention_mask": "ecffc52a1d155eebcf8c0b378a60a40431012388b03baf323748cde1e7842deb",
+        "mm_token_type_ids": "52ef005fef5cc9c8fa6dbf9d6a32c68920979198f7c06f93f110ee58c52fc109",
+        "pixel_values_videos": "593aafc70bbb28d1b9fd52183e91a264728b5148d16526850810c4d4b5681385",
+        "video_position_ids": "00c97c18d8a0e9bdb3666bc49feb723fe5a053855c47fd73034c87dcf5c15b8e"
+      }
+    },
+    {
+      "id": "727a01aadd5e1d4f5be427db",
+      "condition": "stills70",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 70,
+      "visual_tokens": 384,
+      "input_tokens": 702,
+      "pixel_shape": [
+        6,
+        630,
+        768
+      ],
+      "valid_patches": [
+        576,
+        576,
+        576,
+        576,
+        576,
+        576
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "ce8896a77928682f3619a998975826cc0dcf4fa372d7e9009c8ac8b9237a9a23",
+        "attention_mask": "fcad5f27f363c1820d5266b2ecd8ccf444d2d9f980b65808e0e2291ee7566181",
+        "mm_token_type_ids": "93fa05d1a828ed332c18c31dd504d4c378cbdc4c4cfdef73db6fdaccf887ff41",
+        "pixel_values": "85d5f53e0953856f9034bd0945074070e35cb5afa01843cc7ad548f48948fe95",
+        "image_position_ids": "3047bdc28719be0f513572ff13d242efb77e923ec40f599c20f14e3baa80c8bc"
+      }
+    },
+    {
+      "id": "0e1c9c8a85fa6cc27eecdd51",
+      "condition": "stills280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 1536,
+      "input_tokens": 1854,
+      "pixel_shape": [
+        6,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        2304,
+        2304,
+        2304,
+        2304,
+        2304,
+        2304
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cc8b23d204537afb0c65396799e5a9006f096693b92db6e20c49e9fc16543826",
+        "attention_mask": "bbe69b2d5778d875ca9ac6aa3c1156362cea885360c95f6aa47c6b2304e57063",
+        "mm_token_type_ids": "0541727c05034f7a0948b0525a9a570d917281ecdf5aeb0a11d50465fb91546b",
+        "pixel_values": "21561f987ed497c5b1bef5d064a9dc0e84e059101b5cca8c8fd268f97465e9a1",
+        "image_position_ids": "db98a87987978d8a10bd95099d0785676e0ddeb33eb3b506e08624a65ccee28f"
+      }
+    },
+    {
+      "id": "f23881bfca30774e905420d0",
+      "condition": "video280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "LEFT:0",
+        "LEFT:80",
+        "LEFT:160",
+        "LEFT:240",
+        "LEFT:320",
+        "LEFT:400",
+        "LEFT:496",
+        "LEFT:600",
+        "RIGHT:0",
+        "RIGHT:80",
+        "RIGHT:160",
+        "RIGHT:240",
+        "RIGHT:320",
+        "RIGHT:400",
+        "RIGHT:496",
+        "RIGHT:600",
+        "WRIST:0",
+        "WRIST:80",
+        "WRIST:160",
+        "WRIST:240",
+        "WRIST:320",
+        "WRIST:400",
+        "WRIST:496",
+        "WRIST:600"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 6144,
+      "input_tokens": 6640,
+      "pixel_shape": [
+        3,
+        8,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30",
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30",
+        "00:00",
+        "00:04",
+        "00:08",
+        "00:12",
+        "00:16",
+        "00:20",
+        "00:24",
+        "00:30"
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "1aff18e23f36d9cef2a5a301351fe3f886af85b23bd1d405a644fa0ce409f656",
+        "attention_mask": "ecffc52a1d155eebcf8c0b378a60a40431012388b03baf323748cde1e7842deb",
+        "mm_token_type_ids": "52ef005fef5cc9c8fa6dbf9d6a32c68920979198f7c06f93f110ee58c52fc109",
+        "pixel_values_videos": "3346b16ed8ebdc1768c11a6d4059f88e5f234d82e183c4742d1364175b5fea94",
+        "video_position_ids": "00c97c18d8a0e9bdb3666bc49feb723fe5a053855c47fd73034c87dcf5c15b8e"
+      }
+    },
+    {
+      "id": "091ce0530ee64b8f59d1c8eb",
+      "condition": "stills70",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 70,
+      "visual_tokens": 384,
+      "input_tokens": 702,
+      "pixel_shape": [
+        6,
+        630,
+        768
+      ],
+      "valid_patches": [
+        576,
+        576,
+        576,
+        576,
+        576,
+        576
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "ce8896a77928682f3619a998975826cc0dcf4fa372d7e9009c8ac8b9237a9a23",
+        "attention_mask": "fcad5f27f363c1820d5266b2ecd8ccf444d2d9f980b65808e0e2291ee7566181",
+        "mm_token_type_ids": "93fa05d1a828ed332c18c31dd504d4c378cbdc4c4cfdef73db6fdaccf887ff41",
+        "pixel_values": "f57582de8c37cccc4dec0de1c57de48dbd9150b2ff62c25d314b6ec1dfea0f36",
+        "image_position_ids": "3047bdc28719be0f513572ff13d242efb77e923ec40f599c20f14e3baa80c8bc"
+      }
+    },
+    {
+      "id": "35f032693c5a72dde4b2a23f",
+      "condition": "stills280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 1536,
+      "input_tokens": 1854,
+      "pixel_shape": [
+        6,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        2304,
+        2304,
+        2304,
+        2304,
+        2304,
+        2304
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cc8b23d204537afb0c65396799e5a9006f096693b92db6e20c49e9fc16543826",
+        "attention_mask": "bbe69b2d5778d875ca9ac6aa3c1156362cea885360c95f6aa47c6b2304e57063",
+        "mm_token_type_ids": "0541727c05034f7a0948b0525a9a570d917281ecdf5aeb0a11d50465fb91546b",
+        "pixel_values": "91c97e01bccdcb6ef7a3b8ff22aa53c513c4fe4a79b010b1ad26d4c22f012fe5",
+        "image_position_ids": "db98a87987978d8a10bd95099d0785676e0ddeb33eb3b506e08624a65ccee28f"
+      }
+    },
+    {
+      "id": "82d92bafb0cfe65160a90266",
+      "condition": "video280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "LEFT:0",
+        "LEFT:16",
+        "LEFT:32",
+        "LEFT:48",
+        "LEFT:64",
+        "LEFT:80",
+        "LEFT:96",
+        "LEFT:128",
+        "RIGHT:0",
+        "RIGHT:16",
+        "RIGHT:32",
+        "RIGHT:48",
+        "RIGHT:64",
+        "RIGHT:80",
+        "RIGHT:96",
+        "RIGHT:128",
+        "WRIST:0",
+        "WRIST:16",
+        "WRIST:32",
+        "WRIST:48",
+        "WRIST:64",
+        "WRIST:80",
+        "WRIST:96",
+        "WRIST:128"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 6144,
+      "input_tokens": 6640,
+      "pixel_shape": [
+        3,
+        8,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:02",
+        "00:03",
+        "00:04",
+        "00:04",
+        "00:06"
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "be69c3a496424d6054d4f5f85904c29c5ab5412b33f084ea1027ab157ec69ac2",
+        "attention_mask": "ecffc52a1d155eebcf8c0b378a60a40431012388b03baf323748cde1e7842deb",
+        "mm_token_type_ids": "52ef005fef5cc9c8fa6dbf9d6a32c68920979198f7c06f93f110ee58c52fc109",
+        "pixel_values_videos": "fa70726cc01dba3740c73aa3f1fdf500669483ceb22446fc452909334a50ba6b",
+        "video_position_ids": "00c97c18d8a0e9bdb3666bc49feb723fe5a053855c47fd73034c87dcf5c15b8e"
+      }
+    },
+    {
+      "id": "fdaa92093415d733f87e8107",
+      "condition": "stills70",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 70,
+      "visual_tokens": 384,
+      "input_tokens": 702,
+      "pixel_shape": [
+        6,
+        630,
+        768
+      ],
+      "valid_patches": [
+        576,
+        576,
+        576,
+        576,
+        576,
+        576
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "ce8896a77928682f3619a998975826cc0dcf4fa372d7e9009c8ac8b9237a9a23",
+        "attention_mask": "fcad5f27f363c1820d5266b2ecd8ccf444d2d9f980b65808e0e2291ee7566181",
+        "mm_token_type_ids": "93fa05d1a828ed332c18c31dd504d4c378cbdc4c4cfdef73db6fdaccf887ff41",
+        "pixel_values": "a33d73508074dfa275c8c3836140676bc82ece850594a2d157be2c70a5c422bb",
+        "image_position_ids": "3047bdc28719be0f513572ff13d242efb77e923ec40f599c20f14e3baa80c8bc"
+      }
+    },
+    {
+      "id": "b005fc54f8eae3f5a315832e",
+      "condition": "stills280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 1536,
+      "input_tokens": 1854,
+      "pixel_shape": [
+        6,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        2304,
+        2304,
+        2304,
+        2304,
+        2304,
+        2304
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cc8b23d204537afb0c65396799e5a9006f096693b92db6e20c49e9fc16543826",
+        "attention_mask": "bbe69b2d5778d875ca9ac6aa3c1156362cea885360c95f6aa47c6b2304e57063",
+        "mm_token_type_ids": "0541727c05034f7a0948b0525a9a570d917281ecdf5aeb0a11d50465fb91546b",
+        "pixel_values": "8e9e239ded9c96afa6d03b9adf69ac079e48ed09fc0416b450987d631de166f1",
+        "image_position_ids": "db98a87987978d8a10bd95099d0785676e0ddeb33eb3b506e08624a65ccee28f"
+      }
+    },
+    {
+      "id": "17fea2d6349de5dcea481d21",
+      "condition": "video280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "LEFT:0",
+        "LEFT:48",
+        "LEFT:96",
+        "LEFT:128",
+        "LEFT:176",
+        "LEFT:208",
+        "LEFT:224",
+        "LEFT:242",
+        "RIGHT:0",
+        "RIGHT:48",
+        "RIGHT:96",
+        "RIGHT:128",
+        "RIGHT:176",
+        "RIGHT:208",
+        "RIGHT:224",
+        "RIGHT:242",
+        "WRIST:0",
+        "WRIST:48",
+        "WRIST:96",
+        "WRIST:128",
+        "WRIST:176",
+        "WRIST:208",
+        "WRIST:224",
+        "WRIST:242"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 6144,
+      "input_tokens": 6640,
+      "pixel_shape": [
+        3,
+        8,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:06",
+        "00:08",
+        "00:10",
+        "00:11",
+        "00:12"
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "5af43d586d1fdf112909546846f93cda4aa82ac9f4c3c6f51ad531606f5d89c9",
+        "attention_mask": "ecffc52a1d155eebcf8c0b378a60a40431012388b03baf323748cde1e7842deb",
+        "mm_token_type_ids": "52ef005fef5cc9c8fa6dbf9d6a32c68920979198f7c06f93f110ee58c52fc109",
+        "pixel_values_videos": "be6c4c18e79721fb12492f610c0e71dfee57d1a7032b05045196f131292a53e5",
+        "video_position_ids": "00c97c18d8a0e9bdb3666bc49feb723fe5a053855c47fd73034c87dcf5c15b8e"
+      }
+    },
+    {
+      "id": "b4d7dc6b6506de0c63f86144",
+      "condition": "stills70",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 70,
+      "visual_tokens": 384,
+      "input_tokens": 702,
+      "pixel_shape": [
+        6,
+        630,
+        768
+      ],
+      "valid_patches": [
+        576,
+        576,
+        576,
+        576,
+        576,
+        576
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "ce8896a77928682f3619a998975826cc0dcf4fa372d7e9009c8ac8b9237a9a23",
+        "attention_mask": "fcad5f27f363c1820d5266b2ecd8ccf444d2d9f980b65808e0e2291ee7566181",
+        "mm_token_type_ids": "93fa05d1a828ed332c18c31dd504d4c378cbdc4c4cfdef73db6fdaccf887ff41",
+        "pixel_values": "2550b05224e0f8ba4b891b3d9084a79447cf2d359593bed10c0032bfcc3756a0",
+        "image_position_ids": "3047bdc28719be0f513572ff13d242efb77e923ec40f599c20f14e3baa80c8bc"
+      }
+    },
+    {
+      "id": "97c66d8e174eeeecf41ce676",
+      "condition": "stills280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 1536,
+      "input_tokens": 1854,
+      "pixel_shape": [
+        6,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        2304,
+        2304,
+        2304,
+        2304,
+        2304,
+        2304
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cc8b23d204537afb0c65396799e5a9006f096693b92db6e20c49e9fc16543826",
+        "attention_mask": "bbe69b2d5778d875ca9ac6aa3c1156362cea885360c95f6aa47c6b2304e57063",
+        "mm_token_type_ids": "0541727c05034f7a0948b0525a9a570d917281ecdf5aeb0a11d50465fb91546b",
+        "pixel_values": "ee1d8d17c9ad794dfec1f17a43e6d0242c9edd9d3ea01d88b0451573ee56eee1",
+        "image_position_ids": "db98a87987978d8a10bd95099d0785676e0ddeb33eb3b506e08624a65ccee28f"
+      }
+    },
+    {
+      "id": "62653ae3cfeead7c268e6a2b",
+      "condition": "video280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "LEFT:0",
+        "LEFT:48",
+        "LEFT:96",
+        "LEFT:144",
+        "LEFT:208",
+        "LEFT:240",
+        "LEFT:256",
+        "LEFT:261",
+        "RIGHT:0",
+        "RIGHT:48",
+        "RIGHT:96",
+        "RIGHT:144",
+        "RIGHT:208",
+        "RIGHT:240",
+        "RIGHT:256",
+        "RIGHT:261",
+        "WRIST:0",
+        "WRIST:48",
+        "WRIST:96",
+        "WRIST:144",
+        "WRIST:208",
+        "WRIST:240",
+        "WRIST:256",
+        "WRIST:261"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 6144,
+      "input_tokens": 6640,
+      "pixel_shape": [
+        3,
+        8,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ],
+        [
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304,
+          2304
+        ]
+      ],
+      "timestamps": [
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13",
+        "00:00",
+        "00:02",
+        "00:04",
+        "00:07",
+        "00:10",
+        "00:12",
+        "00:12",
+        "00:13"
+      ],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "72664308ba3d5dbeb088affe731a7a63c4d8f003bccccacfe9c60deb7a144ebe",
+        "attention_mask": "ecffc52a1d155eebcf8c0b378a60a40431012388b03baf323748cde1e7842deb",
+        "mm_token_type_ids": "52ef005fef5cc9c8fa6dbf9d6a32c68920979198f7c06f93f110ee58c52fc109",
+        "pixel_values_videos": "17c7d1f5f5f03798f99c7f39d3c8a37c4841c592dd8df6de979dc2358736051e",
+        "video_position_ids": "00c97c18d8a0e9bdb3666bc49feb723fe5a053855c47fd73034c87dcf5c15b8e"
+      }
+    },
+    {
+      "id": "1c71247ef70f50ea123b898f",
+      "condition": "stills70",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 70,
+      "visual_tokens": 384,
+      "input_tokens": 702,
+      "pixel_shape": [
+        6,
+        630,
+        768
+      ],
+      "valid_patches": [
+        576,
+        576,
+        576,
+        576,
+        576,
+        576
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "ce8896a77928682f3619a998975826cc0dcf4fa372d7e9009c8ac8b9237a9a23",
+        "attention_mask": "fcad5f27f363c1820d5266b2ecd8ccf444d2d9f980b65808e0e2291ee7566181",
+        "mm_token_type_ids": "93fa05d1a828ed332c18c31dd504d4c378cbdc4c4cfdef73db6fdaccf887ff41",
+        "pixel_values": "0708d1b5425e3a83433e3bd1ca4bfefeeeac07aa1a11102b8bd5dde3c92bdc4c",
+        "image_position_ids": "3047bdc28719be0f513572ff13d242efb77e923ec40f599c20f14e3baa80c8bc"
+      }
+    },
+    {
+      "id": "95c27fa52a1c17c123e74934",
+      "condition": "stills280",
+      "guard": {
+        "blocked": false,
+        "reasons": [],
+        "model_invoked": false,
+        "answer": null
+      },
+      "media_order": [
+        "INITIAL LEFT",
+        "INITIAL RIGHT",
+        "INITIAL WRIST",
+        "FINAL LEFT",
+        "FINAL RIGHT",
+        "FINAL WRIST"
+      ],
+      "max_soft_tokens": 280,
+      "visual_tokens": 1536,
+      "input_tokens": 1854,
+      "pixel_shape": [
+        6,
+        2520,
+        768
+      ],
+      "valid_patches": [
+        2304,
+        2304,
+        2304,
+        2304,
+        2304,
+        2304
+      ],
+      "timestamps": [],
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "input_tensor_sha256": {
+        "input_ids": "cc8b23d204537afb0c65396799e5a9006f096693b92db6e20c49e9fc16543826",
+        "attention_mask": "bbe69b2d5778d875ca9ac6aa3c1156362cea885360c95f6aa47c6b2304e57063",
+        "mm_token_type_ids": "0541727c05034f7a0948b0525a9a570d917281ecdf5aeb0a11d50465fb91546b",
+        "pixel_values": "b63d5ce8569420fa882f872492f9283cbedf8c7d6dc7f23d8f31a58519497469",
+        "image_position_ids": "db98a87987978d8a10bd95099d0785676e0ddeb33eb3b506e08624a65ccee28f"
+      }
+    }
+  ],
+  "cuda_initialized": false
+}

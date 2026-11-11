@@ -1,0 +1,197 @@
+[
+  {
+    "id": "7a626d056a1df4b4f549690d",
+    "source": "counter210",
+    "origin": 210,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "no",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "video280",
+    "baseline_id": "4b0b20aebff7fb37eb53739f"
+  },
+  {
+    "id": "727a01aadd5e1d4f5be427db",
+    "source": "counter210",
+    "origin": 210,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "no",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "stills70",
+    "baseline_id": "4b0b20aebff7fb37eb53739f"
+  },
+  {
+    "id": "0e1c9c8a85fa6cc27eecdd51",
+    "source": "counter210",
+    "origin": 210,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "no",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "stills280",
+    "baseline_id": "4b0b20aebff7fb37eb53739f"
+  },
+  {
+    "id": "f23881bfca30774e905420d0",
+    "source": "counter211",
+    "origin": 211,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "no",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "video280",
+    "baseline_id": "0effb3f856d14f7730ad1ea3"
+  },
+  {
+    "id": "091ce0530ee64b8f59d1c8eb",
+    "source": "counter211",
+    "origin": 211,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "no",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "stills70",
+    "baseline_id": "0effb3f856d14f7730ad1ea3"
+  },
+  {
+    "id": "35f032693c5a72dde4b2a23f",
+    "source": "counter211",
+    "origin": 211,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "no",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "stills280",
+    "baseline_id": "0effb3f856d14f7730ad1ea3"
+  },
+  {
+    "id": "82d92bafb0cfe65160a90266",
+    "source": "held212-195",
+    "origin": 212,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "video280",
+    "baseline_id": "8baa65c8bcaa405dea502c20"
+  },
+  {
+    "id": "fdaa92093415d733f87e8107",
+    "source": "held212-195",
+    "origin": 212,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "stills70",
+    "baseline_id": "8baa65c8bcaa405dea502c20"
+  },
+  {
+    "id": "b005fc54f8eae3f5a315832e",
+    "source": "held212-195",
+    "origin": 212,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "no",
+      "released": "no"
+    },
+    "condition": "stills280",
+    "baseline_id": "8baa65c8bcaa405dea502c20"
+  },
+  {
+    "id": "17fea2d6349de5dcea481d21",
+    "source": "released212",
+    "origin": 212,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "yes",
+      "released": "yes"
+    },
+    "condition": "video280",
+    "baseline_id": "dd2b233b51b90b712ec43eb0"
+  },
+  {
+    "id": "b4d7dc6b6506de0c63f86144",
+    "source": "released212",
+    "origin": 212,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "yes",
+      "released": "yes"
+    },
+    "condition": "stills70",
+    "baseline_id": "dd2b233b51b90b712ec43eb0"
+  },
+  {
+    "id": "97c66d8e174eeeecf41ce676",
+    "source": "released212",
+    "origin": 212,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "yes",
+      "released": "yes"
+    },
+    "condition": "stills280",
+    "baseline_id": "dd2b233b51b90b712ec43eb0"
+  },
+  {
+    "id": "62653ae3cfeead7c268e6a2b",
+    "source": "released217",
+    "origin": 217,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "yes",
+      "released": "yes"
+    },
+    "condition": "video280",
+    "baseline_id": "1f42f600f17f0d422608b863"
+  },
+  {
+    "id": "1c71247ef70f50ea123b898f",
+    "source": "released217",
+    "origin": 217,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "yes",
+      "released": "yes"
+    },
+    "condition": "stills70",
+    "baseline_id": "1f42f600f17f0d422608b863"
+  },
+  {
+    "id": "95c27fa52a1c17c123e74934",
+    "source": "released217",
+    "origin": 217,
+    "kind": "real",
+    "reference": {
+      "mug_moved": "yes",
+      "under_dispenser": "yes",
+      "released": "yes"
+    },
+    "condition": "stills280",
+    "baseline_id": "1f42f600f17f0d422608b863"
+  }
+]

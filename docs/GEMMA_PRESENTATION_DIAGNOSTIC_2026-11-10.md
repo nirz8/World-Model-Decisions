@@ -12,7 +12,7 @@ the installed pinned Gemma-4-31B judge distinguish missed grasps, holding and
 release? Reuse five reviewed actual cases: counter210, counter211, held212-195,
 released212 and released217. These include two failed counter cases, one held
 case, one previously missed release and one previously recognized release.
-They are development examples from only three origins, not held-out validation.
+They are development examples from only four origins, not held-out validation.
 
 Cross two factors: eight-frame synchronized clips versus explicitly labelled
 INITIAL and FINAL still views, and70 versus280 maximum soft tokens per image
@@ -110,3 +110,8 @@ This is an explicitly recorded deviation from the original all-condition stop
 rule, not a successful four-cell factorial experiment. Video70/still70/still280
 can still answer the authorized presentation question; the missing video280 cell
 prevents estimating a presentation-by-detail interaction.
+
+Reporting correction at closure: the five frozen cases span four origins
+(210,211,212,217), not the three stated in the original prose. Case identities,
+labels and tensors were unchanged; immutable execution snapshots preserve that
+prose error. See the completed diagnostic report for measured results.

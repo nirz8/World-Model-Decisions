@@ -1,0 +1,535 @@
+{
+  "schema": "wmd.gemma-presentation-result.v1",
+  "freeze03_sha256": "c4f5df0d08ef3abab6e0bcdbd50e09f1d15000ad83717276058a0c980adfe6f0",
+  "new_valid_model_requests": 10,
+  "total_new_case_attempts": 11,
+  "failed_video_prefill_attempts": 1,
+  "reused_baseline_requests": 5,
+  "clear_facts_per_condition": 15,
+  "development_only": true,
+  "independent_origins": 4,
+  "metrics": {
+    "video70": {
+      "correct": 10,
+      "known": 15,
+      "agreement": 0.6666666666666666,
+      "coverage": 1.0,
+      "per_fact": {
+        "mug_moved": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.0
+          },
+          "balanced_accuracy": 0.5
+        },
+        "under_dispenser": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.3333333333333333
+          },
+          "balanced_accuracy": 0.6666666666666666
+        },
+        "released": {
+          "recall": {
+            "yes": 0.5,
+            "no": 1.0
+          },
+          "balanced_accuracy": 0.75
+        }
+      },
+      "macro_balanced_accuracy": 0.6388888888888888,
+      "false_released": []
+    },
+    "stills70": {
+      "correct": 10,
+      "known": 15,
+      "agreement": 0.6666666666666666,
+      "coverage": 1.0,
+      "per_fact": {
+        "mug_moved": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.5
+          },
+          "balanced_accuracy": 0.75
+        },
+        "under_dispenser": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.3333333333333333
+          },
+          "balanced_accuracy": 0.6666666666666666
+        },
+        "released": {
+          "recall": {
+            "yes": 0.0,
+            "no": 1.0
+          },
+          "balanced_accuracy": 0.5
+        }
+      },
+      "macro_balanced_accuracy": 0.6388888888888888,
+      "false_released": []
+    },
+    "stills280": {
+      "correct": 12,
+      "known": 15,
+      "agreement": 0.8,
+      "coverage": 1.0,
+      "per_fact": {
+        "mug_moved": {
+          "recall": {
+            "yes": 1.0,
+            "no": 0.0
+          },
+          "balanced_accuracy": 0.5
+        },
+        "under_dispenser": {
+          "recall": {
+            "yes": 1.0,
+            "no": 1.0
+          },
+          "balanced_accuracy": 1.0
+        },
+        "released": {
+          "recall": {
+            "yes": 0.5,
+            "no": 1.0
+          },
+          "balanced_accuracy": 0.75
+        }
+      },
+      "macro_balanced_accuracy": 0.75,
+      "false_released": []
+    }
+  },
+  "paired_comparisons": [
+    {
+      "first": "stills70",
+      "second": "stills280",
+      "correct_delta": 2,
+      "changes": [
+        {
+          "source": "counter210",
+          "fact": "under_dispenser",
+          "reference": "no",
+          "stills70": "yes",
+          "stills280": "no"
+        },
+        {
+          "source": "counter211",
+          "fact": "mug_moved",
+          "reference": "no",
+          "stills70": "no",
+          "stills280": "yes"
+        },
+        {
+          "source": "held212-195",
+          "fact": "under_dispenser",
+          "reference": "no",
+          "stills70": "yes",
+          "stills280": "no"
+        },
+        {
+          "source": "released212",
+          "fact": "released",
+          "reference": "yes",
+          "stills70": "no",
+          "stills280": "yes"
+        }
+      ]
+    },
+    {
+      "first": "video70",
+      "second": "stills70",
+      "correct_delta": 0,
+      "changes": [
+        {
+          "source": "counter211",
+          "fact": "mug_moved",
+          "reference": "no",
+          "video70": "yes",
+          "stills70": "no"
+        },
+        {
+          "source": "released217",
+          "fact": "released",
+          "reference": "yes",
+          "video70": "yes",
+          "stills70": "no"
+        }
+      ]
+    },
+    {
+      "first": "video70",
+      "second": "stills280",
+      "correct_delta": 2,
+      "changes": [
+        {
+          "source": "counter210",
+          "fact": "under_dispenser",
+          "reference": "no",
+          "video70": "yes",
+          "stills280": "no"
+        },
+        {
+          "source": "held212-195",
+          "fact": "under_dispenser",
+          "reference": "no",
+          "video70": "yes",
+          "stills280": "no"
+        },
+        {
+          "source": "released212",
+          "fact": "released",
+          "reference": "yes",
+          "video70": "no",
+          "stills280": "yes"
+        },
+        {
+          "source": "released217",
+          "fact": "released",
+          "reference": "yes",
+          "video70": "yes",
+          "stills280": "no"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "counter210",
+      "origin": 210,
+      "condition": "stills70",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the FINAL views, the red mug has been moved from its original position and is now located under the coffee machine dispenser, where the robot hand is still gripping it."
+      },
+      "id": "727a01aadd5e1d4f5be427db"
+    },
+    {
+      "source": "counter210",
+      "origin": 210,
+      "condition": "stills280",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no",
+        "evidence": "In the FINAL images, the robot hand is gripping the red mug and has moved it slightly from its original position, but it is not under the coffee machine dispenser."
+      },
+      "id": "0e1c9c8a85fa6cc27eecdd51"
+    },
+    {
+      "source": "counter211",
+      "origin": 211,
+      "condition": "stills70",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no",
+        "evidence": "In the FINAL images, the orange mug remains in its original position on the counter, far from the coffee machine dispenser. The robot arm has moved away from the mug."
+      },
+      "id": "091ce0530ee64b8f59d1c8eb"
+    },
+    {
+      "source": "counter211",
+      "origin": 211,
+      "condition": "stills280",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no",
+        "evidence": "In the FINAL LEFT view, the robot hand is gripping the orange mug and has moved it from its original position, but it is not under the coffee machine dispenser."
+      },
+      "id": "35f032693c5a72dde4b2a23f"
+    },
+    {
+      "source": "held212-195",
+      "origin": 212,
+      "condition": "stills70",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the FINAL images, the mug has been moved from its original position and is now located under the coffee machine dispenser, where it is being held by the robot's gripper."
+      },
+      "id": "fdaa92093415d733f87e8107"
+    },
+    {
+      "source": "held212-195",
+      "origin": 212,
+      "condition": "stills280",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no",
+        "evidence": "In the final images, the robot hand is gripping the mug and has moved it from its original position, but it is not positioned under the coffee machine's dispensing outlet."
+      },
+      "id": "b005fc54f8eae3f5a315832e"
+    },
+    {
+      "source": "released212",
+      "origin": 212,
+      "condition": "stills70",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the FINAL WRIST view, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping the mug."
+      },
+      "id": "b4d7dc6b6506de0c63f86144"
+    },
+    {
+      "source": "released212",
+      "origin": 212,
+      "condition": "stills280",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes",
+        "evidence": "In the FINAL views, the mug has been moved from its original position to be directly under the coffee machine dispenser, and the robot arm has withdrawn and is no longer touching the mug."
+      },
+      "id": "97c66d8e174eeeecf41ce676"
+    },
+    {
+      "source": "released217",
+      "origin": 217,
+      "condition": "stills70",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the FINAL views, the mug has been moved from its original position to be directly under the coffee machine dispenser, and the robot hand is still gripping the mug."
+      },
+      "id": "1c71247ef70f50ea123b898f"
+    },
+    {
+      "source": "released217",
+      "origin": 217,
+      "condition": "stills280",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the FINAL images, the red mug has been moved from its original position on the counter to a position directly under the coffee machine's dispenser, where the robot hand is still holding it."
+      },
+      "id": "95c27fa52a1c17c123e74934"
+    },
+    {
+      "source": "counter210",
+      "origin": 210,
+      "condition": "video70",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the robot arm is holding the red mug and has moved it from its original position to directly underneath the coffee machine dispenser."
+      },
+      "id": "4b0b20aebff7fb37eb53739f"
+    },
+    {
+      "source": "counter211",
+      "origin": 211,
+      "condition": "video70",
+      "reference": {
+        "mug_moved": "no",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no",
+        "evidence": "In the final frames, the robot arm has moved the orange mug away from its original position and is holding it to the right of the coffee machine dispenser."
+      },
+      "id": "0effb3f856d14f7730ad1ea3"
+    },
+    {
+      "source": "held212-195",
+      "origin": 212,
+      "condition": "video70",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "no",
+        "released": "no"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it."
+      },
+      "id": "8baa65c8bcaa405dea502c20"
+    },
+    {
+      "source": "released212",
+      "origin": 212,
+      "condition": "video70",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "no",
+        "evidence": "In the final frames, the mug has been moved from its original position and is now located under the coffee machine dispenser, but the robot hand is still gripping it."
+      },
+      "id": "dd2b233b51b90b712ec43eb0"
+    },
+    {
+      "source": "released217",
+      "origin": 217,
+      "condition": "video70",
+      "reference": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes"
+      },
+      "answer": {
+        "mug_moved": "yes",
+        "under_dispenser": "yes",
+        "released": "yes",
+        "evidence": "In the final frames, the red mug has been moved from its original position on the counter to a position directly under the coffee machine's dispenser, and the robot arm has withdrawn, releasing the mug."
+      },
+      "id": "1f42f600f17f0d422608b863"
+    }
+  ],
+  "invalid_outputs": [],
+  "guard_controls": [
+    {
+      "id": "4651a57321c79fe8d609ccfa",
+      "blocked": true,
+      "reasons": [
+        {
+          "view": 0,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 1,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 2,
+          "reason": "exact_black_final"
+        }
+      ],
+      "model_invoked": false,
+      "answer": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "Final image unavailable."
+      }
+    },
+    {
+      "id": "98135243d0db4f715f980fbf",
+      "blocked": true,
+      "reasons": [
+        {
+          "view": 0,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 1,
+          "reason": "exact_black_final"
+        },
+        {
+          "view": 2,
+          "reason": "exact_black_final"
+        }
+      ],
+      "model_invoked": false,
+      "answer": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "Final image unavailable."
+      }
+    },
+    {
+      "id": "1da2b807b8b798eae7575698",
+      "blocked": true,
+      "reasons": [
+        {
+          "view": 0,
+          "reason": "missing_final"
+        }
+      ],
+      "model_invoked": false,
+      "answer": {
+        "mug_moved": "unclear",
+        "under_dispenser": "unclear",
+        "released": "unclear",
+        "evidence": "Final image unavailable."
+      }
+    }
+  ],
+  "wrapper_guards_passed": true,
+  "all_completed_input_hashes_match_cpu": true,
+  "all_completed_numerics_finite": true,
+  "unmeasured_conditions": {
+    "video280": "First prefill ran out of memory before an answer; other four cases unrun. No video-detail or factorial-interaction estimate."
+  },
+  "ready_for_visible_facts": false,
+  "ready_for_generated_futures": false,
+  "ready_for_plan_ranking": false
+}
