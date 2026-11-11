@@ -1,0 +1,9 @@
+{
+  "source_commit": "d1b382b",
+  "coordinator_job": "coffee-sampling-20261111-01",
+  "local_follower_job": "coffee-sampling-follow-20261111-03",
+  "remote_export_job": "coffee-sampling-export-20261111-01",
+  "remote_run": "/raid/users_data/nsassy/World-Model-Decisions/outputs/coffee_sampling_2026-11-11/sampling-01",
+  "local_followup": "outputs/coffee_sampling_followup_2026-11-11/sampling-01",
+  "operational_note": "Local watcher01 could not access tmux socket in sandbox; watcher02 had restricted-network SSH errors and was interrupted, preserving its directory under sampling-01-follower02-network-restricted. Watcher03 runs with approved SSH access. No scientific trial or model query was restarted."
+}

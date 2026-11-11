@@ -1,0 +1,29 @@
+{
+  "jobs": {
+    "coffee-sampling-follow-20261111-01": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "launch_failed",
+      "exit_code": null,
+      "error": "Command '['tmux', '-L', 'wmd', 'new-session', '-d', '-s', 'wmd-coffee-sampling-follow-20261111-01', '/usr/bin/python3 /home/nir-sassy/SAIL/World-Model-Decisions/scripts/run_job.py --worker /home/nir-sassy/SAIL/World-Model-Decisions/outputs/jobs/coffee-sampling-follow-20261111-01']' returned non-zero exit status 1.",
+      "finished_at": "2026-11-11T10:32:28.669899+00:00"
+    },
+    "coffee-sampling-follow-20261111-02": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "interrupted",
+      "exit_code": -2,
+      "error": "signal 15",
+      "finished_at": "2026-11-11T10:37:56.295425+00:00",
+      "elapsed_seconds": 302.9938228779938
+    },
+    "coffee-sampling-follow-20261111-03": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T11:28:14.015545+00:00",
+      "elapsed_seconds": 2998.7624829320703
+    }
+  },
+  "scientific_trials_restarted": 0,
+  "note": "01 sandbox tmux launch failure;02 interrupted after sandbox-restricted SSH errors, preserving its output directory;03 SSH-enabled watcher succeeded. Collection stayed at source d1b382b and was never relaunched."
+}

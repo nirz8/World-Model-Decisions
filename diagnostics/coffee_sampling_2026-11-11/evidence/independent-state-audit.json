@@ -1,0 +1,626 @@
+{
+  "recomputed_frozen_admissions": 36,
+  "expected_admissions": 36,
+  "all_match_recorded": true,
+  "checks": [
+    {
+      "job": "cs-sampling-01-e210-check5-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-check5-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-check5-sim",
+      "boundary": "afterfirst",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-check5-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": false,
+      "image_comparison": {
+        "max_abs": 1,
+        "changed_channels": 2,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-check5-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-check5-sim",
+      "boundary": "afterfirst",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-check5-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-check5-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-check5-sim",
+      "boundary": "afterfirst",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-check5-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-check5-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-check5-sim",
+      "boundary": "afterfirst",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-p20-r0-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-p20-r0-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-p20-r1-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-p20-r1-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-p20-r2-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e210-p20-r2-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-p20-r0-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": false,
+      "image_comparison": {
+        "max_abs": 1,
+        "changed_channels": 2,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-p20-r0-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-p20-r1-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-p20-r1-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-p20-r2-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e211-p20-r2-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-p20-r0-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-p20-r0-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-p20-r1-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-p20-r1-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-p20-r2-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e212-p20-r2-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-p20-r0-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-p20-r0-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-p20-r1-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-p20-r1-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-p20-r2-sim",
+      "boundary": "initial",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    },
+    {
+      "job": "cs-sampling-01-e213-p20-r2-sim",
+      "boundary": "decision",
+      "development_admitted": true,
+      "nonimage_private_exact": true,
+      "physics_max_abs": 0.0,
+      "strict_legal_equality": true,
+      "image_comparison": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      }
+    }
+  ],
+  "twenty_endpoint_repeat_diagnostics": [
+    {
+      "origin": 210,
+      "repeat": 1,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 210,
+      "repeat": 2,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 211,
+      "repeat": 1,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 211,
+      "repeat": 2,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 212,
+      "repeat": 1,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 212,
+      "repeat": 2,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 213,
+      "repeat": 1,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    },
+    {
+      "origin": 213,
+      "repeat": 2,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true,
+      "raw_image_delta": {
+        "max_abs": 0,
+        "changed_channels": 0,
+        "proprio_exact": true,
+        "views_distinct": true
+      },
+      "scope": "descriptive endpoint repeatability, not a new post-outcome admission rule"
+    }
+  ],
+  "script_sha256": "d4a07dac7359698e4a85b2b5a140330dcde26025261fd3004434235f011a6859"
+}

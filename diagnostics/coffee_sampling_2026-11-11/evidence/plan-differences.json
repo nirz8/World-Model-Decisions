@@ -1,0 +1,90 @@
+{
+  "at": "2026-11-11T10:39:27.668222+00:00",
+  "scope": "Frozen-plan descriptive differences; no new outcome or quality judgment",
+  "rows": [
+    {
+      "origin": 210,
+      "native_value5": 0.22482112050056458,
+      "native_value20": 0.22505760192871094,
+      "native_selected": 20,
+      "per_coordinate_action_rms_difference": [
+        0.0021879318219840452,
+        0.0010826001364749986,
+        0.0009061053352031549,
+        0.0005503812800604434,
+        0.0009151087075415034,
+        0.0007387837100537229,
+        0.02677101338318101
+      ],
+      "changed_action_coordinates": 224,
+      "future_pixel_changed_channels": {
+        "future_image": 50925,
+        "future_image2": 45625,
+        "future_wrist_image": 73564
+      }
+    },
+    {
+      "origin": 211,
+      "native_value5": 0.2748110294342041,
+      "native_value20": 0.274280846118927,
+      "native_selected": 5,
+      "per_coordinate_action_rms_difference": [
+        0.0076101276125054105,
+        0.002110545892447496,
+        0.007182909993434478,
+        0.0005599234330635341,
+        0.0018256526378549586,
+        0.0009957590659071135,
+        0.0037120384863468425
+      ],
+      "changed_action_coordinates": 224,
+      "future_pixel_changed_channels": {
+        "future_image": 48103,
+        "future_image2": 48658,
+        "future_wrist_image": 61069
+      }
+    },
+    {
+      "origin": 212,
+      "native_value5": 0.2509922981262207,
+      "native_value20": 0.25145474076271057,
+      "native_selected": 20,
+      "per_coordinate_action_rms_difference": [
+        0.0038270709438006857,
+        0.0011766270247550803,
+        0.004283056748769828,
+        0.0007631902743993328,
+        0.0006181698962886204,
+        0.0011562954188170979,
+        0.030571576990651793
+      ],
+      "changed_action_coordinates": 224,
+      "future_pixel_changed_channels": {
+        "future_image": 47761,
+        "future_image2": 45784,
+        "future_wrist_image": 71200
+      }
+    },
+    {
+      "origin": 213,
+      "native_value5": 0.25096407532691956,
+      "native_value20": 0.250967800617218,
+      "native_selected": 20,
+      "per_coordinate_action_rms_difference": [
+        0.0017010473976432651,
+        0.001429260443974976,
+        0.0017094159673047774,
+        0.00045810549752251303,
+        0.0006774312374187377,
+        0.0006535401448813946,
+        0.045877493316922965
+      ],
+      "changed_action_coordinates": 224,
+      "future_pixel_changed_channels": {
+        "future_image": 45006,
+        "future_image2": 42865,
+        "future_wrist_image": 53222
+      }
+    }
+  ]
+}

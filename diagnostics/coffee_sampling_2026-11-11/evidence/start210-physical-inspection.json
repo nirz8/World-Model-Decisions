@@ -1,0 +1,163 @@
+{
+  "scope": "Post-outcome descriptive start210 inspection; no new model calls, labels or physical-cause claim",
+  "rows": [
+    {
+      "profile": "standard5",
+      "stream": 195,
+      "success": true,
+      "actions": 260,
+      "object_xyz_at128": [
+        4.233553666908177,
+        -0.5498821767754041,
+        0.9834128544067742
+      ],
+      "gripper_xyz_at128": [
+        4.277101199946954,
+        -0.5328345731642845,
+        0.9609990976971603
+      ],
+      "object_height_change_at128_m": 0.015515481698103795,
+      "gripper_object_distance_at128_m": 0.05185927990710037,
+      "grasp_proxy_at128": true,
+      "first_grasp_proxy": 118,
+      "first_machine_contact": 204,
+      "final_target_xy_distance_m": 0.032317541370918065,
+      "final_gripper_object_distance_m": 0.2545312165101181
+    },
+    {
+      "profile": "standard5",
+      "stream": 196,
+      "success": false,
+      "actions": 600,
+      "object_xyz_at128": [
+        4.233553666908177,
+        -0.5498821767754041,
+        0.9834128544067742
+      ],
+      "gripper_xyz_at128": [
+        4.277101199946954,
+        -0.5328345731642845,
+        0.9609990976971603
+      ],
+      "object_height_change_at128_m": 0.015515481698103795,
+      "gripper_object_distance_at128_m": 0.05185927990710037,
+      "grasp_proxy_at128": true,
+      "first_grasp_proxy": 118,
+      "first_machine_contact": 200,
+      "final_target_xy_distance_m": 0.1443160001564768,
+      "final_gripper_object_distance_m": 0.4178534989826494
+    },
+    {
+      "profile": "standard5",
+      "stream": 197,
+      "success": false,
+      "actions": 600,
+      "object_xyz_at128": [
+        4.233553666908177,
+        -0.5498821767754041,
+        0.9834128544067742
+      ],
+      "gripper_xyz_at128": [
+        4.277101199946954,
+        -0.5328345731642845,
+        0.9609990976971603
+      ],
+      "object_height_change_at128_m": 0.015515481698103795,
+      "gripper_object_distance_at128_m": 0.05185927990710037,
+      "grasp_proxy_at128": true,
+      "first_grasp_proxy": 118,
+      "first_machine_contact": 200,
+      "final_target_xy_distance_m": 0.11988881943190326,
+      "final_gripper_object_distance_m": 0.2667889587931046
+    },
+    {
+      "profile": "twenty20",
+      "stream": 195,
+      "success": true,
+      "actions": 266,
+      "object_xyz_at128": [
+        4.230793670666793,
+        -0.5464155911921647,
+        0.983216979837167
+      ],
+      "gripper_xyz_at128": [
+        4.277245587530241,
+        -0.5326193811332586,
+        0.9614518942158573
+      ],
+      "object_height_change_at128_m": 0.01531960712849667,
+      "gripper_object_distance_at128_m": 0.05312094638069938,
+      "grasp_proxy_at128": true,
+      "first_grasp_proxy": 119,
+      "first_machine_contact": 193,
+      "final_target_xy_distance_m": 0.02753442268863817,
+      "final_gripper_object_distance_m": 0.2519549221309789
+    },
+    {
+      "profile": "twenty20",
+      "stream": 196,
+      "success": true,
+      "actions": 265,
+      "object_xyz_at128": [
+        4.230793670666793,
+        -0.5464155911921647,
+        0.983216979837167
+      ],
+      "gripper_xyz_at128": [
+        4.277245587530241,
+        -0.5326193811332586,
+        0.9614518942158573
+      ],
+      "object_height_change_at128_m": 0.01531960712849667,
+      "gripper_object_distance_at128_m": 0.05312094638069938,
+      "grasp_proxy_at128": true,
+      "first_grasp_proxy": 119,
+      "first_machine_contact": 197,
+      "final_target_xy_distance_m": 0.022364014222312777,
+      "final_gripper_object_distance_m": 0.26059256493429783
+    },
+    {
+      "profile": "twenty20",
+      "stream": 197,
+      "success": true,
+      "actions": 269,
+      "object_xyz_at128": [
+        4.230793670666793,
+        -0.5464155911921647,
+        0.983216979837167
+      ],
+      "gripper_xyz_at128": [
+        4.277245587530241,
+        -0.5326193811332586,
+        0.9614518942158573
+      ],
+      "object_height_change_at128_m": 0.01531960712849667,
+      "gripper_object_distance_at128_m": 0.05312094638069938,
+      "grasp_proxy_at128": true,
+      "first_grasp_proxy": 119,
+      "first_machine_contact": 191,
+      "final_target_xy_distance_m": 0.025470968268423867,
+      "final_gripper_object_distance_m": 0.2572187376665643
+    }
+  ],
+  "twenty_endpoint_repeat_checks": [
+    {
+      "repeat": 0,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true
+    },
+    {
+      "repeat": 1,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true
+    },
+    {
+      "repeat": 2,
+      "nonimage_exact": true,
+      "physics_max_abs": 0.0,
+      "legal_hashes_exact": true
+    }
+  ]
+}

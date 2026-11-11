@@ -1,0 +1,197 @@
+{
+  "scope": "post-outcome quaternion diagnostic only; no threshold or relabelled native outcomes",
+  "rows": [
+    {
+      "origin": 210,
+      "profile": "standard5",
+      "stream": 195,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 0.3899232108875933,
+      "actions": 260
+    },
+    {
+      "origin": 210,
+      "profile": "standard5",
+      "stream": 196,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 89.87092792774482,
+      "actions": 600
+    },
+    {
+      "origin": 210,
+      "profile": "standard5",
+      "stream": 197,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 89.80587339705563,
+      "actions": 600
+    },
+    {
+      "origin": 210,
+      "profile": "twenty20",
+      "stream": 195,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 0.1914534349729357,
+      "actions": 266
+    },
+    {
+      "origin": 210,
+      "profile": "twenty20",
+      "stream": 196,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 0.10109812169260265,
+      "actions": 265
+    },
+    {
+      "origin": 210,
+      "profile": "twenty20",
+      "stream": 197,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 0.12864733811290785,
+      "actions": 269
+    },
+    {
+      "origin": 211,
+      "profile": "standard5",
+      "stream": 195,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 4.587509938134194,
+      "actions": 600
+    },
+    {
+      "origin": 211,
+      "profile": "standard5",
+      "stream": 196,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 4.588133302847254,
+      "actions": 600
+    },
+    {
+      "origin": 211,
+      "profile": "standard5",
+      "stream": 197,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 4.5874698153682365,
+      "actions": 600
+    },
+    {
+      "origin": 211,
+      "profile": "twenty20",
+      "stream": 195,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 4.588202133128143,
+      "actions": 600
+    },
+    {
+      "origin": 211,
+      "profile": "twenty20",
+      "stream": 196,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 4.587431044591137,
+      "actions": 600
+    },
+    {
+      "origin": 211,
+      "profile": "twenty20",
+      "stream": 197,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 4.5874608029012505,
+      "actions": 600
+    },
+    {
+      "origin": 212,
+      "profile": "standard5",
+      "stream": 195,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 6.328615777378156,
+      "actions": 243
+    },
+    {
+      "origin": 212,
+      "profile": "standard5",
+      "stream": 196,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 6.789576081133412,
+      "actions": 244
+    },
+    {
+      "origin": 212,
+      "profile": "standard5",
+      "stream": 197,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 7.733103706526182,
+      "actions": 244
+    },
+    {
+      "origin": 212,
+      "profile": "twenty20",
+      "stream": 195,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 24.843046139329306,
+      "actions": 254
+    },
+    {
+      "origin": 212,
+      "profile": "twenty20",
+      "stream": 196,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 22.09836757467236,
+      "actions": 252
+    },
+    {
+      "origin": 212,
+      "profile": "twenty20",
+      "stream": 197,
+      "native_success": true,
+      "final_tilt_degrees_relative_initial_upright": 22.811219892465683,
+      "actions": 253
+    },
+    {
+      "origin": 213,
+      "profile": "standard5",
+      "stream": 195,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 0.00022504670054042004,
+      "actions": 600
+    },
+    {
+      "origin": 213,
+      "profile": "standard5",
+      "stream": 196,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 0.0002239882930643436,
+      "actions": 600
+    },
+    {
+      "origin": 213,
+      "profile": "standard5",
+      "stream": 197,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 0.0002239882930643436,
+      "actions": 600
+    },
+    {
+      "origin": 213,
+      "profile": "twenty20",
+      "stream": 195,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 0.0002620918227384107,
+      "actions": 600
+    },
+    {
+      "origin": 213,
+      "profile": "twenty20",
+      "stream": 196,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 0.0002785605798460592,
+      "actions": 600
+    },
+    {
+      "origin": 213,
+      "profile": "twenty20",
+      "stream": 197,
+      "native_success": false,
+      "final_tilt_degrees_relative_initial_upright": 0.0006313677761430194,
+      "actions": 600
+    }
+  ]
+}
