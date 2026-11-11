@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "stages": [
+    {
+      "stage": "e210-02",
+      "exit_code": 0
+    },
+    {
+      "stage": "e211",
+      "exit_code": 0
+    },
+    {
+      "stage": "e212",
+      "exit_code": 0
+    },
+    {
+      "stage": "e213",
+      "exit_code": 0
+    }
+  ],
+  "seconds": 1934.7674196818843
+}

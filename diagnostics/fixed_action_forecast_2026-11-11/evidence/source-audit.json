@@ -1,0 +1,41 @@
+{
+  "unpatched": {
+    "file_sha256": "a95c74f33f519f4c0ce048c3ba2694989d3a7c431bf0f324a274413cde4c0b47",
+    "function_AST_sha256": {
+      "rescale_proprio": "f705162a5a5542fb2dc1f5a5792e332286bdc0d7d5aa3e75d8657358f711d53a",
+      "get_action": "ba6b1dcc27eb3f102c0db6bbc8a791184007c5f400b446083b7db3f30d1a176d",
+      "get_future_state_prediction": "bc312bd3defe2cc0a48e3d3085f8828a7b96e4f9e55a7f28494bd8b509ae7f5c",
+      "get_value_prediction": "9eec213e48002e0571025b8900e7a56b3e64bef07e8b6c34af3e3825f559489a",
+      "get_qvalue_prediction": "074183433bc4d70868d4ac61e037fd595af0309ebb378f25c98fee262b46e691"
+    },
+    "dtype_normalized_AST_sha256": {
+      "rescale_proprio": "f705162a5a5542fb2dc1f5a5792e332286bdc0d7d5aa3e75d8657358f711d53a",
+      "get_action": "ba6b1dcc27eb3f102c0db6bbc8a791184007c5f400b446083b7db3f30d1a176d",
+      "get_future_state_prediction": "bc312bd3defe2cc0a48e3d3085f8828a7b96e4f9e55a7f28494bd8b509ae7f5c",
+      "get_value_prediction": "9eec213e48002e0571025b8900e7a56b3e64bef07e8b6c34af3e3825f559489a",
+      "get_qvalue_prediction": "074183433bc4d70868d4ac61e037fd595af0309ebb378f25c98fee262b46e691"
+    }
+  },
+  "installed": {
+    "file_sha256": "9cc1e4d7c8060b0d7a0479803de91123858150f652ef31c6e7c0e038ce75f003",
+    "function_AST_sha256": {
+      "rescale_proprio": "f705162a5a5542fb2dc1f5a5792e332286bdc0d7d5aa3e75d8657358f711d53a",
+      "get_action": "ac8b18f73d23690f0409f4e3a5518e4ae0c582cf0007b40d1f4e96c1520a2648",
+      "get_future_state_prediction": "bc312bd3defe2cc0a48e3d3085f8828a7b96e4f9e55a7f28494bd8b509ae7f5c",
+      "get_value_prediction": "9eec213e48002e0571025b8900e7a56b3e64bef07e8b6c34af3e3825f559489a",
+      "get_qvalue_prediction": "074183433bc4d70868d4ac61e037fd595af0309ebb378f25c98fee262b46e691"
+    },
+    "dtype_normalized_AST_sha256": {
+      "rescale_proprio": "f705162a5a5542fb2dc1f5a5792e332286bdc0d7d5aa3e75d8657358f711d53a",
+      "get_action": "ba6b1dcc27eb3f102c0db6bbc8a791184007c5f400b446083b7db3f30d1a176d",
+      "get_future_state_prediction": "bc312bd3defe2cc0a48e3d3085f8828a7b96e4f9e55a7f28494bd8b509ae7f5c",
+      "get_value_prediction": "9eec213e48002e0571025b8900e7a56b3e64bef07e8b6c34af3e3825f559489a",
+      "get_qvalue_prediction": "074183433bc4d70868d4ac61e037fd595af0309ebb378f25c98fee262b46e691"
+    }
+  },
+  "conditional_helpers_AST_equal": true,
+  "all_equal_after_explicit_BF16_dtype_normalization": true,
+  "get_action_difference": "Five dtype=torch.bfloat16 become dtype=reference_dtype(); frozen runtime uses WMD_REFERENCE_DTYPE=bfloat16. Exact regeneration gate retained.",
+  "reading_depth": "Five full helper bodies, conditioning/sampler and training-mask paths; public model-card lines1-125. No new paper accuracy claim.",
+  "model_card_sha256": "1dc2d06184df442de0c0c3c3575a797b2e7355be389023b2c7f6edd21f1f7af9"
+}

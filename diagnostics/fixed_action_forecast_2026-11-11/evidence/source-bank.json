@@ -1,0 +1,7 @@
+{
+  "sampling_result_sha256": "dcc8cd64d004fd05c10bea10815447dfedbc6369a9babb16143d38efe92b070e",
+  "cached_baseline_sha256": "a1907fb2298974ecb2bedf88bfc969b3347ecdd0edaa86a298c1729a111e9a33",
+  "original_frozen_plans_sha256": "1d4063cd6a69e0b57f24ea08c52776ed3759f203c5b85d1cf5bfec6b307ab757",
+  "task_rollouts_reused": 24,
+  "new_task_rollouts": 0
+}

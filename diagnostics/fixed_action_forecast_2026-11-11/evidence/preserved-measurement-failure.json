@@ -1,0 +1,36 @@
+{
+  "status": "failed",
+  "origin": 210,
+  "error": "AssertionError()",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/diagnostics/fixed_action_forecast_2026-11-11/worker.py\", line 100, in <module>\n    assert roundtrip<=CFG['roundtrip_normalized_proprio_tolerance']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "context": {
+    "kind": "base",
+    "id": "71e1866e402a995614c3bf7f",
+    "origin": 210,
+    "plan_steps": 20
+  },
+  "generation_calls_completed": 2,
+  "base_controls": [
+    {
+      "kind": "base",
+      "id": "ffbb835db35fe89971ef8f46",
+      "origin": 210,
+      "plan_steps": 5,
+      "exact_actions_images_value": true,
+      "value": 0.22482112050056458,
+      "trace_file": "call001.npz"
+    },
+    {
+      "kind": "base",
+      "id": "71e1866e402a995614c3bf7f",
+      "origin": 210,
+      "plan_steps": 20,
+      "exact_actions_images_value": true,
+      "value": 0.22505760192871094,
+      "trace_file": "call002.npz"
+    }
+  ],
+  "future_predictions": [],
+  "scores": [],
+  "seconds": 64.38228790648282
+}

@@ -1,0 +1,97 @@
+{
+  "at": "2026-11-11T13:18:21.428367+00:00",
+  "remote_jobs": {
+    "preprocess": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T12:41:41.049878+00:00",
+      "elapsed_seconds": 6.3792069256305695
+    },
+    "e210": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-11T12:42:59.793905+00:00",
+      "elapsed_seconds": 70.26016231812537
+    },
+    "e210-02": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T12:53:25.749175+00:00",
+      "elapsed_seconds": 474.50736571941525
+    },
+    "e211": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T13:01:29.661883+00:00",
+      "elapsed_seconds": 475.41463205963373
+    },
+    "e212": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T13:09:33.761108+00:00",
+      "elapsed_seconds": 475.56406364869326
+    },
+    "e213": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T13:17:37.588691+00:00",
+      "elapsed_seconds": 475.3246581060812
+    },
+    "coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-11T12:42:59.892520+00:00",
+      "elapsed_seconds": 93.33773255068809
+    },
+    "coordinator02": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-11T13:17:37.729820+00:00",
+      "elapsed_seconds": 1934.8502160478383
+    }
+  },
+  "all_jobs_terminal": true,
+  "gpu_job_seconds": 1971.0708818519488,
+  "total_generation_calls": 154,
+  "freezes": [
+    {
+      "name": "freeze.json",
+      "sha256": "a69188feeca41d4d10ae2dc8157e48f942fecd7613518c0d81583c4bb2c30069",
+      "source_input_private_key_hashes_match": true
+    },
+    {
+      "name": "freeze02.json",
+      "sha256": "59c6f6b68694cb13932819c9afdb3df6ebc500a875d578f525e18743b7284e9b",
+      "source_input_private_key_hashes_match": true
+    }
+  ],
+  "earlier_result_sha256_unchanged": {
+    "outputs/coffee_qualification_2026-11-09/coffee-01/result.json": "fae31be9b028c1c62fb88c96a30bf7287ad8b8d18d2da8d2da30bd882be25588",
+    "outputs/comparison_bank_2026-11-05/b0-01/result.json": "016ee9152997a991a2c193632c082ceeb318f3d9b08b2da5a68711109a5b1db0",
+    "outputs/comparison_bank_2026-11-05/b1-01/result.json": "5673c961f5f37a8d99df4dd401a052318b71c8a44aee20490efe205716793b09",
+    "outputs/comparison_bank_2026-11-05/b2-01/result.json": "aa20ef580217aec42c33e73a2b81df927210098a567c1de0aabe9e3da3c183b1",
+    "outputs/comparison_bank_2026-11-05/b3-01/result.json": "d80dbcf8da94f8ae0a0cb026183366e0c4cec28289cc38cf0ccf743829840aab",
+    "outputs/contact_decisions_2026-11-08/contact-02/result.json": "6261586fe1dc30deb13adb3f9a0119ffd0c1174a7e512d1d6976ffb6f66fdc4b",
+    "outputs/replanning_control_2026-11-09/replan-01/result.json": "4057570551e5dc440a3431b221368f14f7499a916473ed28370e744e7b6fe932",
+    "outputs/coffee_plan_comparison_2026-11-09/grasp-01/result.json": "d9b7ea946bd20f748a0a07e598e4baf94a06bad5425536e4afd303b36d4bd4a6",
+    "outputs/coffee_sampling_2026-11-11/sampling-01/result.json": "dcc8cd64d004fd05c10bea10815447dfedbc6369a9babb16143d38efe92b070e"
+  },
+  "selected_gpu2": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+  "selected_gpu_idle": true
+}

@@ -1,0 +1,47 @@
+{
+  "display_domain": "official-evaluation-canonical-geometry.v1",
+  "torch_version": "2.7.0+cu126",
+  "cuda_initialized": false,
+  "source_functions_sha256": {
+    "apply_jpeg_compression_np": "07716bb4ab99dd52d4fcce6c6ca841ceb331289f882e7a71d1b66b24240c3e15",
+    "resize_images": "26c9f1f6347e1efc9ccd8a8e91ea1b33e281c635a522198127ce1a940d780fd3",
+    "check_images_format": "92b42f1ec5beabbdbf3c5237411bc44dafe61cdd8e1eb39fd9c2891b1e08f9b5",
+    "apply_image_transforms": "d3d1170dd4534d98d5d2081b70901f09867f64784bed470a144c6dd5fa0c44c3",
+    "prepare_images_for_model": "f4f3560f2300fcaa7def132207203eab1c8f212073ebb9ab6cf9167cdc9904d4"
+  },
+  "files": {
+    "4fe11310970d696eebcc4fbe961155c68625c483c71cc3001bc2a85b3dc221c0.npz": {
+      "sha256": "896928621f640e3ab6e7e027025a0af4785ab9cc4a0ab8276586d58a4d8babbc",
+      "source_npz_sha256": "4fe11310970d696eebcc4fbe961155c68625c483c71cc3001bc2a85b3dc221c0"
+    },
+    "0f4facb10c9ac06e7b2ab5c97413aaa8d786386f2a73228f58f1f86061acc71f.npz": {
+      "sha256": "eba1906671f3c6be6de8ce1c75122fc12c594ef54f3d8b6461443ffc29d8e635",
+      "source_npz_sha256": "0f4facb10c9ac06e7b2ab5c97413aaa8d786386f2a73228f58f1f86061acc71f"
+    },
+    "ec7d076d8647e5c24ebe8caa6e0546b1c637622dfec11d0fb58cd7bf374a2cd7.npz": {
+      "sha256": "95d986fbee1d2824a579655b9201d623fa4111566383220de92b76e543874589",
+      "source_npz_sha256": "ec7d076d8647e5c24ebe8caa6e0546b1c637622dfec11d0fb58cd7bf374a2cd7"
+    },
+    "f393b01292e360426a8170c2487944d23ca088c5d0f8d92bfa8c0c1c9afb94b0.npz": {
+      "sha256": "7febb94ca1e4c88b5324fa200a2e7702feca773fb7f2d3d9f954b63ac1460029",
+      "source_npz_sha256": "f393b01292e360426a8170c2487944d23ca088c5d0f8d92bfa8c0c1c9afb94b0"
+    },
+    "101d2d1eec0d89c3757fb8b0a21b86e58f08ad6fabcff588207e08eb3112177d.npz": {
+      "sha256": "a3ad1f17d8cdfafbc31728b94cd04b222ecf4e2d54ca31937ca53e10f2869506",
+      "source_npz_sha256": "101d2d1eec0d89c3757fb8b0a21b86e58f08ad6fabcff588207e08eb3112177d"
+    },
+    "b9589773ccbe92977092615cfb2f5c183b921ea8db15548978935e0c7159f1bc.npz": {
+      "sha256": "b534c0e9033125e7f13ef8504bbc05e1c9d9e2f5a535f611d106f1fdafba5e88",
+      "source_npz_sha256": "b9589773ccbe92977092615cfb2f5c183b921ea8db15548978935e0c7159f1bc"
+    },
+    "6c17213e6727a88cd73ee1231cc06c432ff450fdcaddc2665fbf4b8b9337bbd4.npz": {
+      "sha256": "9fd8c67cbe2649e50c8eb5f961937366d07764d66ea6cc10858b4adeb7ab8702",
+      "source_npz_sha256": "6c17213e6727a88cd73ee1231cc06c432ff450fdcaddc2665fbf4b8b9337bbd4"
+    },
+    "fc6f1c9676795ed7eddaeaf996138182c213135850a567596a5d164bbc777d44.npz": {
+      "sha256": "b57a11659a944efb29851d1074afe2d4e3158e68d232687f608fa0d63118d53c",
+      "source_npz_sha256": "fc6f1c9676795ed7eddaeaf996138182c213135850a567596a5d164bbc777d44"
+    }
+  },
+  "processing": "flip raw once; official JPEG95,212 center crop then224 resize"
+}

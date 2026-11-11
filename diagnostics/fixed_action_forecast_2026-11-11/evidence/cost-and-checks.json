@@ -1,0 +1,45 @@
+{
+  "calls": 154,
+  "configured_denoising_steps": 1637,
+  "peak_allocated_bytes": 9686351872,
+  "timings": [
+    {
+      "kind": "base",
+      "steps": 5,
+      "calls": 5,
+      "mean_seconds": 6.763145188614726
+    },
+    {
+      "kind": "base",
+      "steps": 20,
+      "calls": 5,
+      "mean_seconds": 20.799556400813163
+    },
+    {
+      "kind": "future",
+      "steps": 1,
+      "calls": 24,
+      "mean_seconds": 0.9784750835970044
+    },
+    {
+      "kind": "future",
+      "steps": 20,
+      "calls": 24,
+      "mean_seconds": 19.463092796814937
+    },
+    {
+      "kind": "value",
+      "steps": 1,
+      "calls": 48,
+      "mean_seconds": 0.9786295795929618
+    },
+    {
+      "kind": "value",
+      "steps": 20,
+      "calls": 48,
+      "mean_seconds": 19.46302807016764
+    }
+  ],
+  "local_tests": 105,
+  "raw_analysis_sha256": "5f0cd56010e7e7fd6dcb3b7f27de656912fa33087e14401629189013c5f8b073"
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wmd.fixed-action-forecast.v1",
+  "origins": [
+    210,
+    211,
+    212,
+    213
+  ],
+  "plan_steps": [
+    5,
+    20
+  ],
+  "proposal_seed": 195,
+  "future_steps": [
+    1,
+    20
+  ],
+  "value_steps": [
+    1,
+    20
+  ],
+  "future_seeds": [
+    305,
+    306,
+    307
+  ],
+  "value_seeds": [
+    405,
+    406,
+    407
+  ],
+  "primary_selection": "argmax mean raw value over three evaluator seeds; ties choose plan5",
+  "decision_action_index": 96,
+  "forecast_action_index": 128,
+  "source_execution_commit": "d1b382b",
+  "source_sampling_result_sha256": "dcc8cd64d004fd05c10bea10815447dfedbc6369a9babb16143d38efe92b070e",
+  "source_original_result_sha256": "d9b7ea946bd20f748a0a07e598e4baf94a06bad5425536e4afd303b36d4bd4a6",
+  "installed_cosmos_utils_sha256": "9cc1e4d7c8060b0d7a0479803de91123858150f652ef31c6e7c0e038ce75f003",
+  "base_regenerations": 10,
+  "future_calls": 48,
+  "value_calls": 96,
+  "max_total_generation_calls": 154,
+  "gpu": 2,
+  "origin_timeout_seconds": 1200,
+  "max_total_gpu_job_seconds": 4800,
+  "cpu_timeout_seconds": 300,
+  "coordinator_timeout_seconds": 5400,
+  "output_limit_bytes": 536870912,
+  "new_simulator_trials": 0,
+  "new_states": 0,
+  "new_weights": 0,
+  "training": false,
+  "visual_judge_calls": 0,
+  "value_current_action_mask": false,
+  "conditional_action_frame_bit_equality_required": true,
+  "conditional_future_frames_bit_equality_required_for_value": true,
+  "roundtrip_normalized_proprio_tolerance": 1e-06,
+  "scope": "fixed inspected eight-plan bank, one utility-informative origin; released autoregressive helper intervention, not a qualified separate RoboCasa planning checkpoint",
+  "measurement_setup_correction": "Preserve original two exact regenerations. Before any conditional answers, correct CPU repeated-vector mean accumulator float32 to float64; no model or threshold change. One rerun of origin210 controls. Total GPU time cap unchanged."
+}

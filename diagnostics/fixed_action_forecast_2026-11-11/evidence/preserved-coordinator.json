@@ -1,0 +1,14 @@
+{
+  "status": "stopped",
+  "stages": [
+    {
+      "stage": "preprocess",
+      "exit_code": 0
+    },
+    {
+      "stage": "e210",
+      "exit_code": 1
+    }
+  ],
+  "seconds": 93.30000504478812
+}

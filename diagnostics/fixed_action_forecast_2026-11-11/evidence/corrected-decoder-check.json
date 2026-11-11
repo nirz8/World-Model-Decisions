@@ -1,0 +1,4 @@
+{
+  "normalized_roundtrip_max_error": 0.0,
+  "reference": "official-injection dtype quantized input"
+}
