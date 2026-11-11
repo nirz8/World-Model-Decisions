@@ -1,5 +1,13 @@
 # Gemma presentation diagnostic: useful detail, still an unreliable judge
 
+**11 November interpretation correction:** the frozen field `released` is the
+combined condition **mug under dispenser AND hand withdrawn**, not simply
+“hand empty” or “not holding.” Counter211 visibly has an empty hand. The
+review page now displays “Placed + hand withdrawn”; all frozen prompts,
+references, model answers and scores remain unchanged. Agreement on the
+combined no does not establish hand-state recognition. See the user feedback
+and methodological reassessment below.
+
 Completed11 November2026 Israel time (10 November UTC). **Detailed stills improve
 this five-case development panel from10/15 to12/15 correct facts, but do not
 qualify the judge.** Location under the dispenser becomes correct on all five
@@ -103,3 +111,75 @@ Full packs, immutable source snapshots and raw job logs remain under the ignored
 local/DGX outputs/gemma_presentation_2026-11-10 and DGX tmp/gemmapres-source* paths.
 Original protocol prose incorrectly said three origins; closure corrects that
 count to four without changing any case, label, analysis or execution artifact.
+
+## User feedback and methodological reassessment,11 November
+
+The user observed that counter211 has an empty final hand in the right and
+wrist views and questioned the repeated qualification loop. Both saved images
+were inspected again; the hand is visibly empty. For the separate endpoint
+question “hand empty?” the answer is yes. The original combined condition is
+no because the mug is not under the dispenser. An endpoint alone does not
+prove that an earlier release event occurred; never grasping also yields an
+empty hand. Our short display label and hand-state interpretations obscured
+this distinction. This is a question/display-design problem, not a reason to
+rewrite old answers under a new question.
+
+Some model explanations independently claim a held mug in counter211; those
+remain visible errors. The stills70 explanation correctly says the arm has
+moved away, while answering no to the combined placement condition. Therefore
+agreement on the no alone says nothing about hand-state recognition. Earlier
+“release recall” numbers concern positives of the compound predicate, not
+accuracy of a standalone holding/not-holding classifier. They must not be used
+as the latter. [Feedback, display hashes and unchanged artifacts](evidence/label-clarification-2026-11-11.json).
+The original HTML is preserved beside the clarified page. No inference or
+regrading occurred.
+
+**Recommendation for discussion, not a new experiment allocation:** end
+open-ended general-VLM qualification as the next project milestone. We do not
+need a perfect scorer to measure whether its choices help. Use actual simulator
+outcomes under the frozen continuation as independent evaluation truth, retain
+repetitions and whole-origin uncertainty, and assess each selector by the
+success of the plans it chooses. A scorer can be imperfect and still improve
+choices; a correct-looking explanation does not establish such improvement.
+The current numeric qualification gates were below100%, but making repeated
+factual screens the prerequisite for all progress has become unproductive.
+
+This decision-level evaluation machinery and native-value/first/uniform
+baselines already exist. Do not present rerunning them as a new milestone.
+The completed48-run bank shows first-plan4/12, native-value3/12 and same-bank
+best4/12. No observed alternative beats the first plan; uncertainty with three
+continuations and four selected origins remains substantial. Thus a better
+judge has no demonstrated gain over retaining the first plan to recover in
+this bank. The next prospective design should specify a scientifically
+motivated contrast in candidate strategies or a decision boundary, with a
+fixed collection budget, matched action-conditioned forecasts, unchanged task
+utility, and retention of every success/failure/unknown. First test whether
+that contrast supplies repeatable useful choices. Do not hunt until an
+improvement appears, reuse a forecast after modifying its actions, or repeat
+already completed full32/feedback16 or cached-tail controls as new evidence.
+
+Cosmos already generates both future images and a value readout
+([official project](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/)).
+A judge-free decision/value analysis is therefore available, and its local
+baseline is already measured. This does **not** make values calibrated success
+probabilities, nor does it solve the original predicted-versus-realized visual
+information question. Simulator state labels only actual states/outcomes; it
+cannot label what an imagined picture depicts. That later attribution still
+needs independently checked narrow measurements or human labels with explicit
+ambiguity, grouped validation and uncertainty. A failed finite visual probe
+cannot establish absent predictive information. Keep privileged state in
+evaluation/explicit oracle arms, out of deployable selectors.
+
+Strongest objections: outcome evaluation alone cannot distinguish forecast
+error from scoring error; a biased candidate panel can manufacture headroom;
+a short future may not determine eventual completion; current data are tiny
+and inspected. These remain explicit limits. This recommendation changes the
+next milestone, not the task objective, and endorses no new algorithm. No new
+GPU/model/simulator jobs, training, download or collection was launched.
+
+Source reading: on11 November, read the official Cosmos project abstract and
+horizon paragraph (web lines3–7 and40–42), not the full paper. It describes
+joint future-image/value generation and RoboCasa's differing execution/prediction
+horizons. The existing pinned source and local measured baseline remain the
+execution evidence. A Dreamer Nature search result was also located, but its
+page fetch failed through the publisher redirect; no new claim relies on it.

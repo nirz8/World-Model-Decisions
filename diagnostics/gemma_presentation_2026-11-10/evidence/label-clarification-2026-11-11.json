@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-11",
+  "kind": "user-feedback-and-display-clarification",
+  "source": "User inspected counter211 final right/wrist views; assistant inspected the same two saved images.",
+  "counter211": {
+    "user_hand_empty": "yes",
+    "assistant_visible_hand_empty": "yes",
+    "under_dispenser_reference": "no",
+    "frozen_released_reference": "no",
+    "release_event_from_endpoint_alone": "not established"
+  },
+  "frozen_released_definition": "mug under dispenser AND robot hand released/withdrawn",
+  "display_alias": "Placed + hand withdrawn",
+  "original_html_sha256": "a98e2120e63608f283699375489e241b53314cfda75548492a515ba2a1176f90",
+  "clarified_html_sha256": "35efebf58001d5e00fbe9458ea4675b473d3de4de3a169220dcc8ba7f13f3ded",
+  "protected_artifacts_sha256_unchanged": {
+    "analysis.json": "6e878158264968a98f69d0f249c089e946971580524d99dc26c1f4a9c83e1de7",
+    "answers.json": "3013ef84c42e9bc6c8ca5b18fe3043d0c6c91da3233981761a680f703f4fc458",
+    "private-key.json": "18badfac9ea31f9a87d1865ec9171faf77db59b2e2a1b707435fdc6e39605146",
+    "baseline.json": "42c6b1d36c64f79c050a8495150e2cbe2e77da547c3eb194557d1d9f10f278fd",
+    "final-report.json": "8d6545a24d5bfe10f8c89779222c3ea4beb0165b7a0bfef49a841b34d9411deb",
+    "readiness.json": "f748c015409027bbe57b334c867123080a529260f6bd948d76879b1e71633c55"
+  },
+  "new_model_calls": 0,
+  "regraded_facts": 0,
+  "interpretation": "Agreement on the combined no does not demonstrate hand-state recognition. Prior release metrics concern the compound predicate, not a standalone holding classifier."
+}

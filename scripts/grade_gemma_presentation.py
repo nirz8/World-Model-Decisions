@@ -69,14 +69,14 @@ for name in cfg['sources']:
     key=next(k for k in keys if k['source']==name);case=public[key['id']]
     pictures=''.join('<figure><figcaption>'+moment+' '+camera+'</figcaption><img src="input/images/'+case['views'][v][t]['file']+'"></figure>'
         for moment,t in [('INITIAL',0),('FINAL',7)] for v,camera in enumerate(('LEFT','RIGHT','WRIST')))
-    table='<tr><th>Condition</th><th>Moved / Under / Released</th><th>Explanation</th></tr>'
+    table='<tr><th>Condition</th><th>Moved / Under dispenser / Placed + hand withdrawn</th><th>Explanation</th></tr>'
     for condition in conditions:
         row=lookup[name,condition];answer=row['answer']
         table+='<tr><td>'+condition+'</td><td>'+(' / '.join(answer[f] for f in FACTS) if answer else 'invalid')+'</td><td>'+html.escape(answer['evidence'] if answer else '')+'</td></tr>'
     reference=' / '.join(key['reference'][f] for f in FACTS)
-    cards.append('<article><h2>'+name+'</h2><p>Private factual reference (moved / under / released): '+reference+'</p><div class="pictures">'+pictures+'</div><table>'+table+'</table></article>')
+    cards.append('<article><h2>'+name+'</h2><p>Private factual reference (moved / under dispenser / placed + hand withdrawn): '+reference+'</p><div class="pictures">'+pictures+'</div><table>'+table+'</table></article>')
 page='''<!doctype html><meta charset="utf-8"><title>Gemma presentation comparison</title>
 <style>body{font:16px system-ui;max-width:1160px;margin:32px auto;padding:0 20px;background:#f5f6f8;color:#17212b}article{background:white;padding:20px;margin:24px 0;border-radius:10px}.pictures{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}figure{margin:0}img{width:100%;max-width:330px}figcaption{font-size:14px;font-weight:bold}table{border-collapse:collapse;width:100%;margin-top:16px}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #ddd}th{background:#eef1f5}</style>
-<h1>Same model, different picture presentation</h1><p>Saved development cases; no new human review task. Private evaluation references are shown here, but were excluded from inference. Video280 ran out of memory and is unmeasured. Missing-image guards ran on CPU without model calls. Readiness remains false.</p>'''+''.join(cards)
+<h1>Same model, different picture presentation</h1><p>The frozen JSON field released means mug under dispenser AND hand withdrawn. It does not mean merely that the hand is empty. Saved development cases; no new human review task. Private evaluation references are shown here, but were excluded from inference. Video280 ran out of memory and is unmeasured. Missing-image guards ran on CPU without model calls. Readiness remains false.</p>'''+''.join(cards)
 with (base/'comparison.html').open('x') as f:f.write(page)
 print(json.dumps({'metrics':metrics,'wrapper_guards_passed':report['wrapper_guards_passed'],'readiness':False},indent=2))

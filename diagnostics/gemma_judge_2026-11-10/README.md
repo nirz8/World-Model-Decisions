@@ -1,5 +1,11 @@
 # Completed Gemma-4-31B saved-video check
 
+**11 November label clarification:** `released` is the frozen compound
+“mug under dispenser AND hand withdrawn.” Its negative answer does not mean
+“hand holding mug.” Keep the numerical results under their original definition;
+do not interpret them as standalone hand-empty/holding accuracy.
+[User feedback and corrected presentation](../gemma_presentation_2026-11-10/README.md#user-feedback-and-methodological-reassessment11-november).
+
 **The runtime works in BF16, but the judge does not pass.** It answered19/27
 clear actual-state facts correctly (70.4%), with58.3% macro balanced accuracy.
 It recognized hand release in only1/4 completed placements. It abstained on a
