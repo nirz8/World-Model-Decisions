@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "stages": [
+    {
+      "stage": "setup",
+      "exit_code": 0
+    },
+    {
+      "stage": "collection",
+      "exit_code": 0
+    },
+    {
+      "stage": "preprocess",
+      "exit_code": 0
+    },
+    {
+      "stage": "evidence",
+      "status": "unrun_no_measured_candidate_utility_difference"
+    }
+  ],
+  "seconds": 8045.889176356606
+}

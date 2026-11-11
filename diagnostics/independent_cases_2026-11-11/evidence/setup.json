@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "generation_calls": 1,
+  "codec_repeat_exact": true,
+  "changed_future_preserves_encoded_past": true,
+  "constructed_prefix_exact": true,
+  "injected_proprio_roundtrip_error": 0.0,
+  "controls": [
+    {
+      "kind": "base",
+      "origin": 210,
+      "plan_steps": 5,
+      "id": "ffbb835db35fe89971ef8f46",
+      "exact_actions_images_value": true,
+      "codec_repeat_exact": true,
+      "file": "source-p5.npz",
+      "sha256": "125cb4e2178fb6f7b073a4e0e4c9acb8bcd268175196fef00d184348c0783494"
+    }
+  ],
+  "semantic_value_calls": 0,
+  "seconds": 47.58951904717833
+}

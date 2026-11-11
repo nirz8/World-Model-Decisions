@@ -61,3 +61,5 @@ Keep new source claims in dated notes and add source revisions/reading depth. Ke
 - [Completed CoffeeSetupMug qualification](COFFEE_QUALIFICATION_2026-11-09.md): eight fixed native-distribution episodes,5 successes/3 failures,600-command limit and16-command feedback; [completed audit](../diagnostics/coffee_qualification_2026-11-09/README.md).
 
 - [Completed Coffee grasp plan comparison](COFFEE_PLAN_COMPARISON_2026-11-09.md):36 matched32 branches and12 original-plan16-feedback controls, four saved starts;13 successes/35 failures, limited visual-judge coverage. [Completed report](../diagnostics/coffee_plan_comparison_2026-11-09/README.md).
+
+- [Completed independent comparison cases](INDEPENDENT_CASES_2026-11-11.md):24 trials from four new starts; both plan settings have identical measured success within every start. Future-evidence inference intentionally unrun under the prospective opportunity gate. [Completed report](../diagnostics/independent_cases_2026-11-11/README.md).

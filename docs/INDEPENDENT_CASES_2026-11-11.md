@@ -1,5 +1,11 @@
 # Prospective independent cases and accurate-future control
 
+**Completed11 November2026:** all24 new task trials are valid,6 successes/18
+failures, with equal5/20 success means in every new start. The frozen gate below
+intentionally left evidence inference unrun. [Completed report and audit](../diagnostics/independent_cases_2026-11-11/README.md).
+The following design was frozen at execution source`edd212f`; this completion
+annotation changes no input, gate or outcome.
+
 The user authorizes more independent comparisons to clarify whether better
 future predictions lead to better choices. This allocates one finite new block,
 not replacement states, an unbounded campaign, training or another picture judge.

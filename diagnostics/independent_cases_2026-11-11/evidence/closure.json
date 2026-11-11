@@ -1,0 +1,38 @@
+{
+  "executed_source_commit": "edd212f7453fc5bb68d46d0b3fabe8cbe671b588",
+  "tests": {
+    "command": "PYTHONPATH=src python3 -m unittest discover -s tests",
+    "count": 114,
+    "passed": true
+  },
+  "all_16_selector_utilities_equal": true,
+  "future_evidence_utility_effect": "unmeasured; prospectively unrun",
+  "evidence_files_sha256": {
+    "diagnostics/independent_cases_2026-11-11/evidence/allocation.json": "21dad21372ded018be3e54c183c706aece046703e2b4f7561d31d64dc85a5ac4",
+    "diagnostics/independent_cases_2026-11-11/evidence/comparison.png": "1199f00c653cf8a2dd9a46bc31da6c6e3e59fcb18055398fe543d057c7d3e9bb",
+    "diagnostics/independent_cases_2026-11-11/evidence/coordinator-result.json": "e952f0a5c1e4b216320af59cf0cbc8a037b5b6d527176949e2c1b5aef620ed2f",
+    "diagnostics/independent_cases_2026-11-11/evidence/export-manifest.json": "2e5a3cafd69180bf2fe35273ad39ee5ef8ed907e8a059a2f8d5095b380ca0310",
+    "diagnostics/independent_cases_2026-11-11/evidence/final-report.json": "1e1c16681136f21f3ed989b015e3a98feb3838f8835a9e3b34327199c2b9398c",
+    "diagnostics/independent_cases_2026-11-11/evidence/independent-quantization-check.json": "b4143b970324e05474c647e0adcdc7ff67e2084bbaecaf02dee2bf89ce9cb451",
+    "diagnostics/independent_cases_2026-11-11/evidence/preprocess-report.json": "e03a6b06f5a5c457e56087fb28880759aeb63f27650f25b249d90351ff72a7aa",
+    "diagnostics/independent_cases_2026-11-11/evidence/setup.json": "b4ce2cae23b60f74dd6b08c53e31ceb82a23997eb850e55030a0f2673e23f2c3",
+    "diagnostics/independent_cases_2026-11-11/evidence/task-outcomes.json": "890a5fddb8096a27732c523c66203cb7b5f5bdbff8952b25e8b1f0c80283fd69",
+    "diagnostics/independent_cases_2026-11-11/evidence/terminal-audit.json": "474c8290e31eecd7f72705fd96594a24d1a8ff55d619280658cb78b4c5034c1e",
+    "diagnostics/independent_cases_2026-11-11/evidence/visual-integrity-review.json": "161c9729dee1c51baade4b84db0516457d46fd1dd1b7ed39f9bae5fb66f9684d"
+  },
+  "postprocessing_source_sha256": {
+    "diagnostics/independent_cases_2026-11-11/analyze.py": "e0b8935f06d3c36e25fdfbdcd0d88217d08d340a83768eb04bce9c18fcb53294",
+    "diagnostics/independent_cases_2026-11-11/audit_export.py": "d87ca95a6944d02dfbe938b926559ca06054147b88a6b232961c3c0161fd3afd",
+    "diagnostics/independent_cases_2026-11-11/branch_worker.py": "6177994661bbbe7739d960234b7b85fa545d7bfb67e8b3a78999e6e5aa1af528",
+    "diagnostics/independent_cases_2026-11-11/model_worker.py": "9ee5147bfb266473d3807577d69dcdfa066873fa41d8b484bbb75dd6883d25b5",
+    "diagnostics/independent_cases_2026-11-11/oracle_worker.py": "51f6378376379f3e8ae770ff2bea0d0a5b3b496709626808c20b64240fda1961",
+    "diagnostics/independent_cases_2026-11-11/plot.py": "4a401e4d88832c1f9a6133c4b3d3a692f30339fa5e76dc3fc99bab916383b71f",
+    "diagnostics/independent_cases_2026-11-11/prefix_worker.py": "07f9e7ba00966f65e970bbfcdcfcbbd3e6492b23a4fa13faaa9950cf6bb468a0",
+    "diagnostics/independent_cases_2026-11-11/prepare_evaluation.py": "3e3df17b7feea37877f553e6b86bde349750bc775015fa46d04cad42aeeff950",
+    "diagnostics/independent_cases_2026-11-11/status_readonly.py": "e8ea6551ad6d008602047e363fcfb1e8795978125e651e8644971916756990df"
+  },
+  "historical_scope_metadata_preserved": true,
+  "later_metadata_fix": "scripts/dgx_run.py independent-root scope label only; no numerical rerun",
+  "remote_execution_source_left_frozen": true,
+  "further_execution_allocated": false
+}
