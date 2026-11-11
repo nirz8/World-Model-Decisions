@@ -3,6 +3,15 @@ from pathlib import Path
 from ..ports import COSMOS_ROBOCASA_V1
 
 
+def sampling_profile(runtime_profile, steps):
+    if type(steps) is not int or steps not in (5, 20):
+        raise ValueError('Only the standard5 and frozen20-step profiles are allocated')
+    # Preserve the existing default candidate identity and every continuation.
+    if steps == 5:
+        return runtime_profile
+    return dict(runtime_profile, joint_denoising_steps=steps)
+
+
 class CosmosCandidateModel:
     interface = COSMOS_ROBOCASA_V1
 
@@ -73,7 +82,8 @@ class CosmosCandidateModel:
         t5_text_embeddings_cache.update({k: v.to("cuda") if isinstance(v, torch.Tensor) else v
                                          for k, v in embeddings.items()})
 
-    def generate(self, observation, instruction, seed):
+    def generate(self, observation, instruction, seed, *, denoising_steps=5):
+        profile = sampling_profile(self.runtime_profile, denoising_steps)
         import numpy as np
         import torch
         from cosmos_policy.experiments.robot.robocasa.run_robocasa_eval import prepare_observation
@@ -84,11 +94,11 @@ class CosmosCandidateModel:
         with torch.inference_mode():
             result = get_action(self.cfg, self.model, self.stats, obs, instruction,
                                 seed=seed, randomize_seed=False,
-                                num_denoising_steps_action=5,
+                                num_denoising_steps_action=denoising_steps,
                                 generate_future_state_and_value_in_parallel=True)
         actions = np.asarray(result["actions"])
         if actions.shape != (32, 7) or not np.isfinite(actions).all():
             raise ValueError(f"Unexpected complete action chunk {actions.shape}")
         # No truncation here. Preserve native future/value slots for qualified decoding later.
         return {"actions": actions, "future_image_predictions": result["future_image_predictions"],
-                "value_prediction": result["value_prediction"], "seed": seed, "runtime_profile": self.runtime_profile}
+                "value_prediction": result["value_prediction"], "seed": seed, "runtime_profile": profile}

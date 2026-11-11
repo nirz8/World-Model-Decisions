@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-11",
+  "unit_checks_passed": 98,
+  "model_calls_before_freeze": 0,
+  "baseline_result_sha256": "d9b7ea946bd20f748a0a07e598e4baf94a06bad5425536e4afd303b36d4bd4a6",
+  "installed_cosmos_utils_sha256": "9cc1e4d7c8060b0d7a0479803de91123858150f652ef31c6e7c0e038ce75f003",
+  "protocol_sha256": "bef233cef59ada5acced59abedeb68de576f1400adf234914ebd9d12066494e1",
+  "cpu_check_scope": "Full98-test suite; includes frozen request bounds, actual outcome accounting, unknown/tie handling, origin grouping, stdlib NPZ image/proprio comparison, default metadata identity and mocked official sampler argument forwarding. No native-parity or model-quality claim."
+}
