@@ -8,6 +8,9 @@ from wmd.jobs import launch
 p=argparse.ArgumentParser();p.add_argument('--stage',choices=['setup','preprocess','e218','e219','e220','e221'],required=True);a=p.parse_args()
 assert ROOT==Path('/raid/users_data/nsassy/World-Model-Decisions') and os.getuid()==1005
 base=ROOT/'outputs/independent_cases_2026-11-11';cfg=json.loads((ROOT/'configs/independent-cases-2026-11-11.json').read_text());require_protocol(cfg)
+allocation=json.loads((base/'allocation.json').read_text())
+assert allocation['protocol_sha256']==sha256_file(ROOT/'configs/independent-cases-2026-11-11.json')
+assert all(sha256_file(ROOT/n)==h for n,h in allocation['source_sha256'].items()),'Changed allocated source'
 gpu=a.stage!='preprocess';out=base/a.stage;out.mkdir();work=ROOT/'tmp'/('independent01-'+a.stage);work.mkdir()
 if a.stage!='setup':
     assert json.loads((base/'indep-01/result.json').read_text())['status']=='completed'
@@ -15,6 +18,7 @@ if a.stage!='setup':
     assert all(sha256_file(ROOT/n)==h for n,h in frozen.items()),'Changed frozen source'
 if gpu:
     incoming=base/'setup-input' if a.stage=='setup' else base/'preprocess/input'
+    if a.stage=='setup':assert all(sha256_file(incoming/n)==h for n,h in allocation['setup_input_sha256'].items())
     if a.stage!='setup':
         prep=json.loads((base/'preprocess/report.json').read_text());assert prep['cuda_initialized'] is False
         assert all(sha256_file(incoming/n)==h for n,h in prep['input_sha256'].items())
