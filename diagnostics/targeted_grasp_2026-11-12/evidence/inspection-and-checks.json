@@ -1,0 +1,47 @@
+{
+  "representative_sheets_inspected": [
+    "e218.png",
+    "e219.png",
+    "e220.png",
+    "e221.png"
+  ],
+  "representative_sequences": 12,
+  "source": "actual simulator observations; upright once via flipud",
+  "inspection": "No apparent missing/black/color/orientation defect. Targeted final side views support held/lift contact measurements; original missed starts remain on counter. Not human labels or visual judge outputs.",
+  "state_admissions": 68,
+  "nonimage_physics_proprio_all_exact": true,
+  "changed_image_comparisons": [
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    }
+  ],
+  "all12_replay_endpoint_images_exact": true,
+  "tests_before_run": {
+    "unit": 124,
+    "candidate_contract_diagnostics": 13
+  },
+  "posthoc_helpers_ast_parse": true,
+  "new_model_calls": 0,
+  "new_full_task_trials": 0
+}

@@ -126,3 +126,18 @@ targets. A regression covers sparse rim/base vertices and a low handle. The
 second and last CPU compilation/check must report its own provenance; final
 grasp source must use that same geometry implementation. Waypoints, gains,
 contact/lift criteria, states and simulator attempt bounds stay unchanged.
+
+## Completed allocation, 12 November 2026
+
+All24 slots complete with no invalids, retries or replacements. Both targeted
+recipes rescue218/220/221 under the unchanged contact/lift screen;219 remains
+positive. Seven/eight first targeted trajectories pass the pre-close pose screen;
+219 handle position error13.03mm is retained. All12 complete kinematic paths and
+terminal images/state replay exactly. The two CPU geometry checks remain
+preserved (16/18 then18/18 resolved before any physical results). All27 jobs
+succeeded/terminal, selected GPU1idle. Native full-task utility and prediction
+benefit remain unmeasured; no further execution is allocated. See the
+[completed report](../diagnostics/targeted_grasp_2026-11-12/README.md) and frozen
+[execution protocol snapshot](../diagnostics/targeted_grasp_2026-11-12/evidence/protocol.json).
+Sourcef84a8c9 and its input/source/prior hashes remain authoritative for execution;
+this completion note is post hoc and does not alter its frozen rules.

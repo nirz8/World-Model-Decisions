@@ -1,0 +1,974 @@
+{
+  "cpu_only": true,
+  "environment_resets": 0,
+  "physics_steps": 0,
+  "model_calls": 0,
+  "mujoco_version": "3.2.6",
+  "assets": [
+    {
+      "asset": "mug_0",
+      "xml_sha256": "48f30da77726f77128eb7c204509bc4f7598d2955c5de4f190bdb2e07d4a3ce2",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.00019026010802443736,
+          0.0596261,
+          0.01740348
+        ],
+        "handle_point": [
+          -0.0014727,
+          -0.0595256,
+          0.0010618
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0585486,
+        "body_radius_m": 0.05526968009501016,
+        "body_diameter_m": 0.11053936019002032,
+        "handle_bar_width_m": 0.0057594,
+        "bounds_min": [
+          -0.05435,
+          -0.0612124,
+          -0.0294354
+        ],
+        "bounds_max": [
+          0.0537258,
+          0.0616261,
+          0.0291132
+        ],
+        "unique_collision_vertices": 1167,
+        "body_circle_inliers": 420,
+        "body_circle_radius_m": 0.0534261793273312,
+        "handle_vertices": 15,
+        "outer_bar_vertices": 15
+      }
+    },
+    {
+      "asset": "mug_1",
+      "xml_sha256": "630e3724842abd117b76369bab65bc14a6388259f6352540515d0d558eaa3283",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          4.623780509910666e-05,
+          0.0547692,
+          0.033164799999999994
+        ],
+        "handle_point": [
+          -0.00161605,
+          -0.053359149999999994,
+          0.0034074000000000005
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0903371,
+        "body_radius_m": 0.039667441116895796,
+        "body_diameter_m": 0.07933488223379159,
+        "handle_bar_width_m": 0.0114302,
+        "bounds_min": [
+          -0.0392807,
+          -0.0565002,
+          -0.0451723
+        ],
+        "bounds_max": [
+          0.0392807,
+          0.0567692,
+          0.0451648
+        ],
+        "unique_collision_vertices": 589,
+        "body_circle_inliers": 291,
+        "body_circle_radius_m": 0.03812013698402621,
+        "handle_vertices": 78,
+        "outer_bar_vertices": 72
+      }
+    },
+    {
+      "asset": "mug_10",
+      "xml_sha256": "ccc7161525d291192a784876abe6767a50f289a7bc7cc98d04bcfe3bdacdb7de",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.0006333580645673935,
+          0.059372999999999995,
+          0.0187376
+        ],
+        "handle_point": [
+          -0.00107255,
+          -0.057867,
+          -0.0014037
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.061471200000000004,
+        "body_radius_m": 0.05335336243798219,
+        "body_diameter_m": 0.10670672487596437,
+        "handle_bar_width_m": 0.0091995,
+        "bounds_min": [
+          -0.0520741,
+          -0.0618336,
+          -0.0307336
+        ],
+        "bounds_max": [
+          0.0518233,
+          0.061373,
+          0.0307376
+        ],
+        "unique_collision_vertices": 1003,
+        "body_circle_inliers": 290,
+        "body_circle_radius_m": 0.050850783514836295,
+        "handle_vertices": 48,
+        "outer_bar_vertices": 48
+      }
+    },
+    {
+      "asset": "mug_11",
+      "xml_sha256": "b3a9cb7462d43a41b658ef1b6213181b7195631f96b988e173750b5eaa9a6bfe",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          3.682833717885321e-05,
+          0.0499241,
+          0.032662800000000006
+        ],
+        "handle_point": [
+          -0.0033276499999999997,
+          -0.04915245,
+          0.010073
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0893314,
+        "body_radius_m": 0.03854162526767005,
+        "body_diameter_m": 0.0770832505353401,
+        "handle_bar_width_m": 0.010391000000000001,
+        "bounds_min": [
+          -0.038021,
+          -0.051541,
+          -0.0446686
+        ],
+        "bounds_max": [
+          0.0380354,
+          0.0519241,
+          0.0446628
+        ],
+        "unique_collision_vertices": 633,
+        "body_circle_inliers": 397,
+        "body_circle_radius_m": 0.03697909164638195,
+        "handle_vertices": 43,
+        "outer_bar_vertices": 32
+      }
+    },
+    {
+      "asset": "mug_12",
+      "xml_sha256": "32f8f4a2c0e385df026a914f4a8b525b5153636aa6f2cd20045e90851edde1eb",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -0.0005747936538096495,
+          0.05944239999999999,
+          0.01736152
+        ],
+        "handle_point": [
+          -4.38e-05,
+          -0.05887575,
+          0.0049704499999999995
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0589354,
+        "body_radius_m": 0.049621184729415665,
+        "body_diameter_m": 0.09924236945883133,
+        "handle_bar_width_m": 0.0056536,
+        "bounds_min": [
+          -0.0484845,
+          -0.0614647,
+          -0.0297868
+        ],
+        "bounds_max": [
+          0.0483037,
+          0.0614424,
+          0.0291486
+        ],
+        "unique_collision_vertices": 1077,
+        "body_circle_inliers": 425,
+        "body_circle_radius_m": 0.04779868958443352,
+        "handle_vertices": 39,
+        "outer_bar_vertices": 34
+      }
+    },
+    {
+      "asset": "mug_13",
+      "xml_sha256": "d0442056f62fdc0ffda2ca96fe9516c2058e483ac300773a870abfbcc93b459b",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.0017759884596681293,
+          0.05272527380801634,
+          0.0336375
+        ],
+        "handle_point": [
+          0.0001378,
+          -0.0506161,
+          0.0120204
+        ],
+        "body_jaw_axis_local": [
+          -0.04906767432741803,
+          -0.9987954562051724,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          0.9987954562051724,
+          -0.04906767432741803,
+          0.0
+        ],
+        "radial_axis_local": [
+          -0.04906767432741803,
+          -0.9987954562051724,
+          0.0
+        ],
+        "height_m": 0.091275,
+        "body_radius_m": 0.03957413726914931,
+        "body_diameter_m": 0.07914827453829862,
+        "handle_bar_width_m": 0.011304392577844387,
+        "bounds_min": [
+          -0.0382064,
+          -0.0540094,
+          -0.0456375
+        ],
+        "bounds_max": [
+          0.0389393,
+          0.0548858,
+          0.0456375
+        ],
+        "unique_collision_vertices": 532,
+        "body_circle_inliers": 258,
+        "body_circle_radius_m": 0.03837294148246551,
+        "handle_vertices": 107,
+        "outer_bar_vertices": 70
+      }
+    },
+    {
+      "asset": "mug_14",
+      "xml_sha256": "609d7f0ef8f58a844ad6d3cb4caa89f87ea58da46371c74f8932a815be2762dc",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.00011228674804805698,
+          0.052343299999999995,
+          0.0355819
+        ],
+        "handle_point": [
+          -0.0020103,
+          -0.0503568,
+          0.0079635
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0951598,
+        "body_radius_m": 0.03946782290219978,
+        "body_diameter_m": 0.07893564580439956,
+        "handle_bar_width_m": 0.0141735,
+        "bounds_min": [
+          -0.0382885,
+          -0.0539721,
+          -0.0475779
+        ],
+        "bounds_max": [
+          0.0382924,
+          0.0543433,
+          0.0475819
+        ],
+        "unique_collision_vertices": 602,
+        "body_circle_inliers": 299,
+        "body_circle_radius_m": 0.038405214649670075,
+        "handle_vertices": 67,
+        "outer_bar_vertices": 65
+      }
+    },
+    {
+      "asset": "mug_15",
+      "xml_sha256": "9f9a2dd21d3d80d407edfe183365690c8bbe9229e53c25bb82ab286385f4d9f6",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -0.003846572340017949,
+          0.05448641824666559,
+          0.03638329999999999
+        ],
+        "handle_point": [
+          -0.007614,
+          -0.055698,
+          0.0114059
+        ],
+        "body_jaw_axis_local": [
+          -0.04906767432741803,
+          -0.9987954562051724,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          0.9987954562051724,
+          -0.04906767432741803,
+          0.0
+        ],
+        "radial_axis_local": [
+          -0.04906767432741803,
+          -0.9987954562051724,
+          0.0
+        ],
+        "height_m": 0.0967272,
+        "body_radius_m": 0.037883014650725855,
+        "body_diameter_m": 0.07576602930145171,
+        "handle_bar_width_m": 0.016184163337075,
+        "bounds_min": [
+          -0.0434556,
+          -0.0605285,
+          -0.0483439
+        ],
+        "bounds_max": [
+          0.032258,
+          0.0566293,
+          0.0483833
+        ],
+        "unique_collision_vertices": 866,
+        "body_circle_inliers": 430,
+        "body_circle_radius_m": 0.03643490029008469,
+        "handle_vertices": 122,
+        "outer_bar_vertices": 69
+      }
+    },
+    {
+      "asset": "mug_16",
+      "xml_sha256": "774439065761d606b645efca37374df0abbc82a1c3442f4065a552e7135efe6c",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          7.150693236326338e-05,
+          0.0523864,
+          0.0353966
+        ],
+        "handle_point": [
+          0.00064055,
+          -0.051621,
+          0.01555725
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.094893,
+        "body_radius_m": 0.0380906054534494,
+        "body_diameter_m": 0.0761812109068988,
+        "handle_bar_width_m": 0.005570500000000001,
+        "bounds_min": [
+          -0.0374328,
+          -0.0542511,
+          -0.0474964
+        ],
+        "bounds_max": [
+          0.0378758,
+          0.0543864,
+          0.0473966
+        ],
+        "unique_collision_vertices": 501,
+        "body_circle_inliers": 302,
+        "body_circle_radius_m": 0.03698970684246101,
+        "handle_vertices": 42,
+        "outer_bar_vertices": 42
+      }
+    },
+    {
+      "asset": "mug_17",
+      "xml_sha256": "04e245d49c5b59b6b3519c3af7d82f5b5f1dead7655face51e4c839093c80dc4",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -0.000889123802656753,
+          0.0521655,
+          0.036267900000000006
+        ],
+        "handle_point": [
+          0.0029363,
+          -0.0504643,
+          -0.0038199
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0965634,
+        "body_radius_m": 0.040369653909321214,
+        "body_diameter_m": 0.08073930781864243,
+        "handle_bar_width_m": 0.0107539,
+        "bounds_min": [
+          -0.0390536,
+          -0.0541968,
+          -0.0482955
+        ],
+        "bounds_max": [
+          0.0392253,
+          0.0541655,
+          0.0482679
+        ],
+        "unique_collision_vertices": 969,
+        "body_circle_inliers": 450,
+        "body_circle_radius_m": 0.037541262526128605,
+        "handle_vertices": 67,
+        "outer_bar_vertices": 47
+      }
+    },
+    {
+      "asset": "mug_18",
+      "xml_sha256": "6865332fe87a78e2516dfea7cd2d75d7274b8c435b31621a9e527e706080c7b6",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -1.8078673217848488e-05,
+          0.0498268,
+          0.0358072
+        ],
+        "handle_point": [
+          0.0013613,
+          -0.0482095,
+          -0.0085851
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0957482,
+        "body_radius_m": 0.037449400957571335,
+        "body_diameter_m": 0.07489880191514267,
+        "handle_bar_width_m": 0.0102837,
+        "bounds_min": [
+          -0.0371583,
+          -0.0514913,
+          -0.047941
+        ],
+        "bounds_max": [
+          0.0371586,
+          0.0518268,
+          0.0478072
+        ],
+        "unique_collision_vertices": 714,
+        "body_circle_inliers": 305,
+        "body_circle_radius_m": 0.03609878858766864,
+        "handle_vertices": 98,
+        "outer_bar_vertices": 65
+      }
+    },
+    {
+      "asset": "mug_2",
+      "xml_sha256": "5c7fc9f07dbd8bd54eab9412f7777b272560386c5422a2d7c47fd57f0302fe3c",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.003940169069542649,
+          0.05014604491613793,
+          0.0335052
+        ],
+        "handle_point": [
+          -0.00415175,
+          -0.046798099999999995,
+          -0.00459235
+        ],
+        "body_jaw_axis_local": [
+          -0.09801714032956045,
+          -0.9951847266721969,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          0.9951847266721969,
+          -0.09801714032956045,
+          0.0
+        ],
+        "radial_axis_local": [
+          -0.09801714032956045,
+          -0.9951847266721969,
+          0.0
+        ],
+        "height_m": 0.0910104,
+        "body_radius_m": 0.03655206948876891,
+        "body_diameter_m": 0.07310413897753781,
+        "handle_bar_width_m": 0.014904774906033383,
+        "bounds_min": [
+          -0.0342672,
+          -0.0515437,
+          -0.0455052
+        ],
+        "bounds_max": [
+          0.0342468,
+          0.0524847,
+          0.0455052
+        ],
+        "unique_collision_vertices": 583,
+        "body_circle_inliers": 132,
+        "body_circle_radius_m": 0.034028493938893026,
+        "handle_vertices": 114,
+        "outer_bar_vertices": 86
+      }
+    },
+    {
+      "asset": "mug_3",
+      "xml_sha256": "24b40f5139ce3dda39ea77e36c275a94b8fac0679c4c19a1588cfc60cda9902d",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -0.0007625043482090495,
+          0.0642402,
+          0.0293761
+        ],
+        "handle_point": [
+          1.4299999999999995e-05,
+          -0.06407155,
+          -0.00520085
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0827734,
+        "body_radius_m": 0.04968906242398003,
+        "body_diameter_m": 0.09937812484796006,
+        "handle_bar_width_m": 0.0053593,
+        "bounds_min": [
+          -0.0484556,
+          -0.0662574,
+          -0.0413973
+        ],
+        "bounds_max": [
+          0.0484568,
+          0.0662402,
+          0.0413761
+        ],
+        "unique_collision_vertices": 922,
+        "body_circle_inliers": 276,
+        "body_circle_radius_m": 0.04738616521789692,
+        "handle_vertices": 51,
+        "outer_bar_vertices": 30
+      }
+    },
+    {
+      "asset": "mug_4",
+      "xml_sha256": "e109440758cf20b09943ed29ed4ce0b9c27c3089e2de188d8f72e0df66484e1c",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -0.00212564024883939,
+          0.05247769009457827,
+          0.0314441
+        ],
+        "handle_point": [
+          0.0080399,
+          -0.0506257,
+          0.0038742
+        ],
+        "body_jaw_axis_local": [
+          0.04906767432741766,
+          -0.9987954562051724,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          0.9987954562051724,
+          0.04906767432741766,
+          0.0
+        ],
+        "radial_axis_local": [
+          0.04906767432741766,
+          -0.9987954562051724,
+          0.0
+        ],
+        "height_m": 0.0868882,
+        "body_radius_m": 0.039577106621581294,
+        "body_diameter_m": 0.07915421324316259,
+        "handle_bar_width_m": 0.020223645099745446,
+        "bounds_min": [
+          -0.0387446,
+          -0.0539656,
+          -0.0434441
+        ],
+        "bounds_max": [
+          0.0392673,
+          0.0544487,
+          0.0434441
+        ],
+        "unique_collision_vertices": 573,
+        "body_circle_inliers": 161,
+        "body_circle_radius_m": 0.038562847639637035,
+        "handle_vertices": 78,
+        "outer_bar_vertices": 73
+      }
+    },
+    {
+      "asset": "mug_5",
+      "xml_sha256": "8896d2618329ac15409f95026a2be55229f42a99de70fc13da6d3266852db952",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.00011757167559065397,
+          0.0545321,
+          0.030628899999999997
+        ],
+        "handle_point": [
+          -0.00046164999999999997,
+          -0.05108555,
+          -0.00734335
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0854365,
+        "body_radius_m": 0.04291885925218913,
+        "body_diameter_m": 0.08583771850437825,
+        "handle_bar_width_m": 0.009076299999999999,
+        "bounds_min": [
+          -0.0419499,
+          -0.0563744,
+          -0.0428076
+        ],
+        "bounds_max": [
+          0.0420348,
+          0.0565321,
+          0.0426289
+        ],
+        "unique_collision_vertices": 1098,
+        "body_circle_inliers": 382,
+        "body_circle_radius_m": 0.04136241073713055,
+        "handle_vertices": 59,
+        "outer_bar_vertices": 38
+      }
+    },
+    {
+      "asset": "mug_7",
+      "xml_sha256": "eae6f1dd85c3748a09c344f173f1a39eb1894bc52cc7981c12195ac185f4d3fe",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.00013366016325930299,
+          0.059347,
+          0.01708482
+        ],
+        "handle_point": [
+          0.0011446,
+          -0.0592378,
+          0.0037085
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.0571819,
+        "body_radius_m": 0.050823686063392326,
+        "body_diameter_m": 0.10164737212678465,
+        "handle_bar_width_m": 0.006971,
+        "bounds_min": [
+          -0.0494966,
+          -0.0615058,
+          -0.0286607
+        ],
+        "bounds_max": [
+          0.0492223,
+          0.061347,
+          0.0285212
+        ],
+        "unique_collision_vertices": 1048,
+        "body_circle_inliers": 411,
+        "body_circle_radius_m": 0.04879850160775311,
+        "handle_vertices": 27,
+        "outer_bar_vertices": 27
+      }
+    },
+    {
+      "asset": "mug_8",
+      "xml_sha256": "90a25543667610f2f53225bb5a3009fecec06bd9620b76b34e48ccb1b1d6f1ef",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          0.0016959467485557968,
+          0.057124848008248734,
+          0.035762100000000005
+        ],
+        "handle_point": [
+          -0.0036567,
+          -0.0553177,
+          0.0075234
+        ],
+        "body_jaw_axis_local": [
+          -0.04906767432741803,
+          -0.9987954562051724,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          0.9987954562051724,
+          -0.04906767432741803,
+          0.0
+        ],
+        "radial_axis_local": [
+          -0.04906767432741803,
+          -0.9987954562051724,
+          0.0
+        ],
+        "height_m": 0.0954409,
+        "body_radius_m": 0.040110917372073944,
+        "body_diameter_m": 0.08022183474414789,
+        "handle_bar_width_m": 0.005665736092349627,
+        "bounds_min": [
+          -0.0396417,
+          -0.0588052,
+          -0.0476788
+        ],
+        "bounds_max": [
+          0.0388363,
+          0.0592843,
+          0.0477621
+        ],
+        "unique_collision_vertices": 1032,
+        "body_circle_inliers": 297,
+        "body_circle_radius_m": 0.03868488990366243,
+        "handle_vertices": 80,
+        "outer_bar_vertices": 49
+      }
+    },
+    {
+      "asset": "mug_9",
+      "xml_sha256": "071b0eb0b431fccd9c86bae0fe3186674ebd5064ea1fb6eb769883893969bb98",
+      "colliders": 32,
+      "status": "resolved",
+      "targets": {
+        "body_point": [
+          -0.00025680387511610496,
+          0.0571292,
+          0.0327099
+        ],
+        "handle_point": [
+          -0.0004026,
+          -0.0566423,
+          0.0030057
+        ],
+        "body_jaw_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "handle_jaw_axis_local": [
+          1.0,
+          -1.8369701987210297e-16,
+          0.0
+        ],
+        "radial_axis_local": [
+          -1.8369701987210297e-16,
+          -1.0,
+          0.0
+        ],
+        "height_m": 0.08965,
+        "body_radius_m": 0.04593877775631277,
+        "body_diameter_m": 0.09187755551262554,
+        "handle_bar_width_m": 0.0095248,
+        "bounds_min": [
+          -0.0427671,
+          -0.0588872,
+          -0.0449401
+        ],
+        "bounds_max": [
+          0.0426033,
+          0.0591292,
+          0.0447099
+        ],
+        "unique_collision_vertices": 875,
+        "body_circle_inliers": 215,
+        "body_circle_radius_m": 0.033729812915831714,
+        "handle_vertices": 59,
+        "outer_bar_vertices": 39
+      }
+    }
+  ],
+  "pad": {
+    "gripper": "PandaGripper",
+    "xml_sha256": "066fd7ae45afb11e1844869360e587646e9768210ba5389aa3cd35292cde29c1",
+    "open_pad_centres_local": [
+      [
+        -0.0435,
+        0.0,
+        -0.0035999999999999912
+      ],
+      [
+        0.0435,
+        0.0,
+        -0.0035999999999999912
+      ]
+    ],
+    "pad_offset_local": [
+      0.0,
+      0.0,
+      -0.0035999999999999912
+    ],
+    "jaw_axis_local": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "open_pad_center_gap_m": 0.087
+  },
+  "target_module_sha256": "63700e5d9f7133e054ff241a2b44057c65ccb10f24e2fd7d04142ffb1095d6e9",
+  "all_resolved": true
+}

@@ -1,0 +1,2285 @@
+{
+  "status": "completed",
+  "valid_completed_slots": 24,
+  "unknown_invalid_slots": 0,
+  "simulator_attempts": 24,
+  "source_commit": "f84a8c9f3d9ea0b62c58616d1249dac1737013f6",
+  "commands_checked": 4608,
+  "admissions_recomputed": 68,
+  "feedback_commands_recomputed": 768,
+  "maximum_feedback_recompute_error": 2.220446049250313e-16,
+  "endpoint_replay_pairs": 12,
+  "all_owned_jobs_terminal": true,
+  "jobs": {
+    "targeted01-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:58:39.288420+00:00",
+      "elapsed_seconds": 1058.9048528037965
+    },
+    "tg01-e218-base_hold-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:41:42.852526+00:00",
+      "elapsed_seconds": 40.37053303420544
+    },
+    "tg01-e218-base_hold-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:42:27.358379+00:00",
+      "elapsed_seconds": 40.41233781166375
+    },
+    "tg01-e218-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:43:12.052814+00:00",
+      "elapsed_seconds": 39.95809534192085
+    },
+    "tg01-e218-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:43:55.554686+00:00",
+      "elapsed_seconds": 39.96557988598943
+    },
+    "tg01-e218-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:44:39.923910+00:00",
+      "elapsed_seconds": 40.273581015877426
+    },
+    "tg01-e218-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:45:23.444963+00:00",
+      "elapsed_seconds": 39.97229084931314
+    },
+    "tg01-e219-base_hold-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:46:07.872852+00:00",
+      "elapsed_seconds": 40.36817840579897
+    },
+    "tg01-e219-base_hold-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:46:52.467208+00:00",
+      "elapsed_seconds": 40.51486871577799
+    },
+    "tg01-e219-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:47:36.642442+00:00",
+      "elapsed_seconds": 39.619567037560046
+    },
+    "tg01-e219-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:48:20.378808+00:00",
+      "elapsed_seconds": 40.21419405285269
+    },
+    "tg01-e219-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:49:04.685071+00:00",
+      "elapsed_seconds": 40.25832064356655
+    },
+    "tg01-e219-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:49:48.171946+00:00",
+      "elapsed_seconds": 39.95933195296675
+    },
+    "tg01-e220-base_hold-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:50:32.598331+00:00",
+      "elapsed_seconds": 40.40960403252393
+    },
+    "tg01-e220-base_hold-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:51:17.083286+00:00",
+      "elapsed_seconds": 40.319860592484474
+    },
+    "tg01-e220-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:52:01.449284+00:00",
+      "elapsed_seconds": 39.80620461516082
+    },
+    "tg01-e220-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:52:44.952655+00:00",
+      "elapsed_seconds": 39.90896845050156
+    },
+    "tg01-e220-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:53:29.270064+00:00",
+      "elapsed_seconds": 40.30461416300386
+    },
+    "tg01-e220-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:54:12.679687+00:00",
+      "elapsed_seconds": 39.90908514801413
+    },
+    "tg01-e221-base_hold-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:54:57.253688+00:00",
+      "elapsed_seconds": 40.60724016930908
+    },
+    "tg01-e221-base_hold-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:55:41.695564+00:00",
+      "elapsed_seconds": 40.41469275113195
+    },
+    "tg01-e221-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:56:26.124825+00:00",
+      "elapsed_seconds": 39.90559752564877
+    },
+    "tg01-e221-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:57:09.542153+00:00",
+      "elapsed_seconds": 39.8194254366681
+    },
+    "tg01-e221-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:57:53.556168+00:00",
+      "elapsed_seconds": 39.96432635001838
+    },
+    "tg01-e221-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:58:37.162683+00:00",
+      "elapsed_seconds": 40.057140729390085
+    },
+    "tg01-geometry": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:23:53.745426+00:00",
+      "elapsed_seconds": 2.5208717361092567
+    },
+    "tg02-geometry": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-12T18:39:24.681388+00:00",
+      "elapsed_seconds": 3.4225997999310493
+    }
+  },
+  "simulator_gpu_job_seconds": 963.3136387113482,
+  "cpu_job_seconds": 5.943471536040306,
+  "coordinator_job_seconds": 1058.9048528037965,
+  "reference_storage_bytes": 124180584,
+  "selected_gpu": "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0",
+  "selected_gpu_idle": true,
+  "positive219_baseline_held_lift": true,
+  "routes": {
+    "body_target": {
+      "rescued_missed_baseline_origins": [
+        218,
+        220,
+        221
+      ],
+      "passed_both_replays_origins": [
+        218,
+        219,
+        220,
+        221
+      ],
+      "preclose_pass_both_replays_origins": [
+        218,
+        219,
+        220,
+        221
+      ]
+    },
+    "handle_target": {
+      "rescued_missed_baseline_origins": [
+        218,
+        220,
+        221
+      ],
+      "passed_both_replays_origins": [
+        218,
+        219,
+        220,
+        221
+      ],
+      "preclose_pass_both_replays_origins": [
+        218,
+        220,
+        221
+      ]
+    }
+  },
+  "prior_results_sha256_unchanged": {
+    "outputs/coffee_plan_comparison_2026-11-09/grasp-01/result.json": "d9b7ea946bd20f748a0a07e598e4baf94a06bad5425536e4afd303b36d4bd4a6",
+    "outputs/coffee_qualification_2026-11-09/coffee-01/result.json": "fae31be9b028c1c62fb88c96a30bf7287ad8b8d18d2da8d2da30bd882be25588",
+    "outputs/coffee_sampling_2026-11-11/sampling-01/result.json": "dcc8cd64d004fd05c10bea10815447dfedbc6369a9babb16143d38efe92b070e",
+    "outputs/comparison_bank_2026-11-05/b0-01/result.json": "016ee9152997a991a2c193632c082ceeb318f3d9b08b2da5a68711109a5b1db0",
+    "outputs/comparison_bank_2026-11-05/b1-01/result.json": "5673c961f5f37a8d99df4dd401a052318b71c8a44aee20490efe205716793b09",
+    "outputs/comparison_bank_2026-11-05/b2-01/result.json": "aa20ef580217aec42c33e73a2b81df927210098a567c1de0aabe9e3da3c183b1",
+    "outputs/comparison_bank_2026-11-05/b3-01/result.json": "d80dbcf8da94f8ae0a0cb026183366e0c4cec28289cc38cf0ccf743829840aab",
+    "outputs/contact_decisions_2026-11-08/contact-02/result.json": "6261586fe1dc30deb13adb3f9a0119ffd0c1174a7e512d1d6976ffb6f66fdc4b",
+    "outputs/fixed_action_forecast_2026-11-11/analysis.json": "5f0cd56010e7e7fd6dcb3b7f27de656912fa33087e14401629189013c5f8b073",
+    "outputs/grasp_approaches_2026-11-12/grasp-01/result.json": "f45e0884a664ef087204e59c40d40ce01fb5ea9f67244b1bc2ace3a46daeac14",
+    "outputs/independent_cases_2026-11-11/indep-01/result.json": "99427ed4d15cf559691ca4827f1b358fcdf1760be65fdb0677f28a0c0062e6ce",
+    "outputs/recovery_calibration_2026-11-12/result02.json": "b28bc18ed9b5605a99c3ebc11932f80c62b9ac8bbd05418ea3b947c8c9b71255",
+    "outputs/replanning_control_2026-11-09/replan-01/result.json": "4057570551e5dc440a3431b221368f14f7499a916473ed28370e744e7b6fe932"
+  },
+  "preserved_setup_failure_hashes_verified": 30,
+  "source_hashes_verified": 134,
+  "input_hashes_verified": 154,
+  "cpu_geometry_controls_sha256": {
+    "tg01-geometry": {
+      "provenance_sha256": "47485ec8d80fdcdafaaa1404a968e17119ce4da2a7e864f5fcc27a18032208cf",
+      "report_sha256": "1ab50cf84eeb6ffe06c6de74ebdb766bd0be5476ba3ef5f07185f1716c4e0ce4",
+      "result_sha256": "0be68e45eb8cdccad9085bb8860f8f814ee2bf4bcce46848de455dc8707d4f87"
+    },
+    "tg02-geometry": {
+      "provenance_sha256": "12792740015fb7095ce5096d6009a65d8fa849e8f3766e56e44a0c967fdbfccb",
+      "report_sha256": "48b44bbbc4da04bdc3922f9c06b449f79155c50fab5436f7aaa936354433238c",
+      "result_sha256": "d7b14ac65a635922739e31b8b580f2dad24d1402da84c8cc52e4fd443495a99b"
+    }
+  },
+  "model_calls": 0,
+  "full_task_trials": 0,
+  "privileged_geometry_proposer": true,
+  "episodes": [
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "79f766adedc356d1e215932eadadbc0b9529a975bf4d6201bb61e42ddde06978",
+      "grasp_diagnostic": {
+        "held_lift_proxy": false,
+        "last8_contact_count": 0,
+        "last8_counter_contact_count": 8,
+        "mug_height_delta_from96_m": -0.010184154486462926
+      },
+      "job": "tg01-e218-base_hold-r0",
+      "job_result": {
+        "elapsed_seconds": 40.37053303420544,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:41:42.852526+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 218,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5055640,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 2,
+            "max_abs": 1,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": false
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "79f766adedc356d1e215932eadadbc0b9529a975bf4d6201bb61e42ddde06978",
+      "grasp_diagnostic": {
+        "held_lift_proxy": false,
+        "last8_contact_count": 0,
+        "last8_counter_contact_count": 8,
+        "mug_height_delta_from96_m": -0.010184154486462926
+      },
+      "job": "tg01-e218-base_hold-r1",
+      "job_result": {
+        "elapsed_seconds": 40.41233781166375,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:42:27.358379+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 218,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5055642,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 2,
+            "max_abs": 1,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": false
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "79f766adedc356d1e215932eadadbc0b9529a975bf4d6201bb61e42ddde06978",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.047205508304899446
+      },
+      "job": "tg01-e218-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 39.95809534192085,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:43:12.052814+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 2.220446049250313e-16,
+      "native_success_observed": false,
+      "origin": 218,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 18.529994546879262,
+          "position_error_m": 0.006813122392412622
+        },
+        "close": {
+          "orientation_error_degrees": 0.1028372024306758,
+          "position_error_m": 0.0005001367523854211
+        },
+        "descend": {
+          "orientation_error_degrees": 0.7015892063723673,
+          "position_error_m": 0.003838755175830827
+        },
+        "hold": {
+          "orientation_error_degrees": 0.08097691484066616,
+          "position_error_m": 0.00027890928587437515
+        },
+        "lift": {
+          "orientation_error_degrees": 0.12028841942382722,
+          "position_error_m": 0.0005200955206028153
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5129021,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 2,
+            "max_abs": 1,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": false
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "79f766adedc356d1e215932eadadbc0b9529a975bf4d6201bb61e42ddde06978",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.047205508304899446
+      },
+      "job": "tg01-e218-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 39.96557988598943,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:43:55.554686+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 218,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 18.529994546879262,
+          "position_error_m": 0.006813122392412622
+        },
+        "close": {
+          "orientation_error_degrees": 0.1028372024306758,
+          "position_error_m": 0.0005001367523854211
+        },
+        "descend": {
+          "orientation_error_degrees": 0.7015892063723673,
+          "position_error_m": 0.003838755175830827
+        },
+        "hold": {
+          "orientation_error_degrees": 0.08097691484066616,
+          "position_error_m": 0.00027890928587437515
+        },
+        "lift": {
+          "orientation_error_degrees": 0.12028841942382722,
+          "position_error_m": 0.0005200955206028153
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5129021,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 2,
+            "max_abs": 1,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": false
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "79f766adedc356d1e215932eadadbc0b9529a975bf4d6201bb61e42ddde06978",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.043640714256279356
+      },
+      "job": "tg01-e218-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 40.273581015877426,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:44:39.923910+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 1.196959198423997e-16,
+      "native_success_observed": false,
+      "origin": 218,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 0.24470808795346966,
+          "position_error_m": 0.001450512503952456
+        },
+        "close": {
+          "orientation_error_degrees": 0.040161821658648525,
+          "position_error_m": 0.004297861132120599
+        },
+        "descend": {
+          "orientation_error_degrees": 0.2629456866002644,
+          "position_error_m": 0.0040590793357621925
+        },
+        "hold": {
+          "orientation_error_degrees": 0.026979561302984168,
+          "position_error_m": 0.00019595265565391535
+        },
+        "lift": {
+          "orientation_error_degrees": 0.04817864399900034,
+          "position_error_m": 0.0003015281016449131
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 4969195,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "79f766adedc356d1e215932eadadbc0b9529a975bf4d6201bb61e42ddde06978",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.043640714256279356
+      },
+      "job": "tg01-e218-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 39.97229084931314,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:45:23.444963+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 218,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 0.24470808795346966,
+          "position_error_m": 0.001450512503952456
+        },
+        "close": {
+          "orientation_error_degrees": 0.040161821658648525,
+          "position_error_m": 0.004297861132120599
+        },
+        "descend": {
+          "orientation_error_degrees": 0.2629456866002644,
+          "position_error_m": 0.0040590793357621925
+        },
+        "hold": {
+          "orientation_error_degrees": 0.026979561302984168,
+          "position_error_m": 0.00019595265565391535
+        },
+        "lift": {
+          "orientation_error_degrees": 0.04817864399900034,
+          "position_error_m": 0.0003015281016449131
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 4969193,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "738de4672bf23ef505c43a4fd48bf11cfa45fef663b0f82dd153df8630366cf1",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.048211346077842276
+      },
+      "job": "tg01-e219-base_hold-r0",
+      "job_result": {
+        "elapsed_seconds": 40.36817840579897,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:46:07.872852+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 219,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5141604,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "738de4672bf23ef505c43a4fd48bf11cfa45fef663b0f82dd153df8630366cf1",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.048211346077842276
+      },
+      "job": "tg01-e219-base_hold-r1",
+      "job_result": {
+        "elapsed_seconds": 40.51486871577799,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:46:52.467208+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 219,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5141604,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "738de4672bf23ef505c43a4fd48bf11cfa45fef663b0f82dd153df8630366cf1",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.05768142875723481
+      },
+      "job": "tg01-e219-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 39.619567037560046,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:47:36.642442+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 2.220446049250313e-16,
+      "native_success_observed": false,
+      "origin": 219,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 4.859090939101097,
+          "position_error_m": 0.01028185653156448
+        },
+        "close": {
+          "orientation_error_degrees": 0.11160801783004205,
+          "position_error_m": 0.0006011489667300979
+        },
+        "descend": {
+          "orientation_error_degrees": 0.666957553813928,
+          "position_error_m": 0.003643177973391358
+        },
+        "hold": {
+          "orientation_error_degrees": 0.062147962181005316,
+          "position_error_m": 0.0002642223563388553
+        },
+        "lift": {
+          "orientation_error_degrees": 0.0868200817235603,
+          "position_error_m": 0.0003784895901267247
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5249945,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "738de4672bf23ef505c43a4fd48bf11cfa45fef663b0f82dd153df8630366cf1",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.05768142875723481
+      },
+      "job": "tg01-e219-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 40.21419405285269,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:48:20.378808+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 219,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 4.859090939101097,
+          "position_error_m": 0.01028185653156448
+        },
+        "close": {
+          "orientation_error_degrees": 0.11160801783004205,
+          "position_error_m": 0.0006011489667300979
+        },
+        "descend": {
+          "orientation_error_degrees": 0.666957553813928,
+          "position_error_m": 0.003643177973391358
+        },
+        "hold": {
+          "orientation_error_degrees": 0.062147962181005316,
+          "position_error_m": 0.0002642223563388553
+        },
+        "lift": {
+          "orientation_error_degrees": 0.0868200817235603,
+          "position_error_m": 0.0003784895901267247
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5249945,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "738de4672bf23ef505c43a4fd48bf11cfa45fef663b0f82dd153df8630366cf1",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.04510066386431799
+      },
+      "job": "tg01-e219-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 40.25832064356655,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:49:04.685071+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 2.220446049250313e-16,
+      "native_success_observed": false,
+      "origin": 219,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 0.8564929315367753,
+          "position_error_m": 0.0036802600353064534
+        },
+        "close": {
+          "orientation_error_degrees": 0.6201897722584183,
+          "position_error_m": 0.012597446397928258
+        },
+        "descend": {
+          "orientation_error_degrees": 0.5505929122044716,
+          "position_error_m": 0.0130323464337594
+        },
+        "hold": {
+          "orientation_error_degrees": 0.03338327464111675,
+          "position_error_m": 0.0002169265531543517
+        },
+        "lift": {
+          "orientation_error_degrees": 0.3149273539226166,
+          "position_error_m": 0.0016798914374045086
+        },
+        "preclose_screen": false
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5181066,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "738de4672bf23ef505c43a4fd48bf11cfa45fef663b0f82dd153df8630366cf1",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.04510066386431799
+      },
+      "job": "tg01-e219-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 39.95933195296675,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:49:48.171946+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 219,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 0.8564929315367753,
+          "position_error_m": 0.0036802600353064534
+        },
+        "close": {
+          "orientation_error_degrees": 0.6201897722584183,
+          "position_error_m": 0.012597446397928258
+        },
+        "descend": {
+          "orientation_error_degrees": 0.5505929122044716,
+          "position_error_m": 0.0130323464337594
+        },
+        "hold": {
+          "orientation_error_degrees": 0.03338327464111675,
+          "position_error_m": 0.0002169265531543517
+        },
+        "lift": {
+          "orientation_error_degrees": 0.3149273539226166,
+          "position_error_m": 0.0016798914374045086
+        },
+        "preclose_screen": false
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5181066,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b966f7c6c6bf3b5f6d0da6ba8ef9875d520965102eb401545ddc7601a704881d",
+      "grasp_diagnostic": {
+        "held_lift_proxy": false,
+        "last8_contact_count": 0,
+        "last8_counter_contact_count": 8,
+        "mug_height_delta_from96_m": -3.226574118997405e-09
+      },
+      "job": "tg01-e220-base_hold-r0",
+      "job_result": {
+        "elapsed_seconds": 40.40960403252393,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:50:32.598331+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 220,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5289372,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b966f7c6c6bf3b5f6d0da6ba8ef9875d520965102eb401545ddc7601a704881d",
+      "grasp_diagnostic": {
+        "held_lift_proxy": false,
+        "last8_contact_count": 0,
+        "last8_counter_contact_count": 8,
+        "mug_height_delta_from96_m": -3.226574118997405e-09
+      },
+      "job": "tg01-e220-base_hold-r1",
+      "job_result": {
+        "elapsed_seconds": 40.319860592484474,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:51:17.083286+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 220,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5289372,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b966f7c6c6bf3b5f6d0da6ba8ef9875d520965102eb401545ddc7601a704881d",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.059116686120162076
+      },
+      "job": "tg01-e220-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 39.80620461516082,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:52:01.449284+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 2.220446049250313e-16,
+      "native_success_observed": false,
+      "origin": 220,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 2.0586488759618797,
+          "position_error_m": 0.010921345774407563
+        },
+        "close": {
+          "orientation_error_degrees": 0.1046310220277989,
+          "position_error_m": 0.0006896490681273544
+        },
+        "descend": {
+          "orientation_error_degrees": 0.4923444173536251,
+          "position_error_m": 0.002675889842372553
+        },
+        "hold": {
+          "orientation_error_degrees": 0.08706598392529198,
+          "position_error_m": 0.0003551555366527876
+        },
+        "lift": {
+          "orientation_error_degrees": 0.11868077658569119,
+          "position_error_m": 0.0005772312681510862
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5262113,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b966f7c6c6bf3b5f6d0da6ba8ef9875d520965102eb401545ddc7601a704881d",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.059116686120162076
+      },
+      "job": "tg01-e220-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 39.90896845050156,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:52:44.952655+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 220,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 2.0586488759618797,
+          "position_error_m": 0.010921345774407563
+        },
+        "close": {
+          "orientation_error_degrees": 0.1046310220277989,
+          "position_error_m": 0.0006896490681273544
+        },
+        "descend": {
+          "orientation_error_degrees": 0.4923444173536251,
+          "position_error_m": 0.002675889842372553
+        },
+        "hold": {
+          "orientation_error_degrees": 0.08706598392529198,
+          "position_error_m": 0.0003551555366527876
+        },
+        "lift": {
+          "orientation_error_degrees": 0.11868077658569119,
+          "position_error_m": 0.0005772312681510862
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5262113,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b966f7c6c6bf3b5f6d0da6ba8ef9875d520965102eb401545ddc7601a704881d",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.051495586769207846
+      },
+      "job": "tg01-e220-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 40.30461416300386,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:53:29.270064+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 2.220446049250313e-16,
+      "native_success_observed": false,
+      "origin": 220,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 1.399440606431585,
+          "position_error_m": 0.0037339374779179744
+        },
+        "close": {
+          "orientation_error_degrees": 0.50771644515402,
+          "position_error_m": 0.008254083974243848
+        },
+        "descend": {
+          "orientation_error_degrees": 0.5920560818967151,
+          "position_error_m": 0.0076363241317129816
+        },
+        "hold": {
+          "orientation_error_degrees": 0.05339677125642987,
+          "position_error_m": 0.00023925226318480844
+        },
+        "lift": {
+          "orientation_error_degrees": 0.18138179053960216,
+          "position_error_m": 0.0009874405811035817
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5183782,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b966f7c6c6bf3b5f6d0da6ba8ef9875d520965102eb401545ddc7601a704881d",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.051495586769207846
+      },
+      "job": "tg01-e220-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 39.90908514801413,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:54:12.679687+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 220,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 1.399440606431585,
+          "position_error_m": 0.0037339374779179744
+        },
+        "close": {
+          "orientation_error_degrees": 0.50771644515402,
+          "position_error_m": 0.008254083974243848
+        },
+        "descend": {
+          "orientation_error_degrees": 0.5920560818967151,
+          "position_error_m": 0.0076363241317129816
+        },
+        "hold": {
+          "orientation_error_degrees": 0.05339677125642987,
+          "position_error_m": 0.00023925226318480844
+        },
+        "lift": {
+          "orientation_error_degrees": 0.18138179053960216,
+          "position_error_m": 0.0009874405811035817
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5183782,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b8139098c5a34c508be0389d4b32260056c779f8f1110062f62e84746287e296",
+      "grasp_diagnostic": {
+        "held_lift_proxy": false,
+        "last8_contact_count": 0,
+        "last8_counter_contact_count": 8,
+        "mug_height_delta_from96_m": 2.1239894299807105e-05
+      },
+      "job": "tg01-e221-base_hold-r0",
+      "job_result": {
+        "elapsed_seconds": 40.60724016930908,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:54:57.253688+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 221,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5128934,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "after32": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b8139098c5a34c508be0389d4b32260056c779f8f1110062f62e84746287e296",
+      "grasp_diagnostic": {
+        "held_lift_proxy": false,
+        "last8_contact_count": 0,
+        "last8_counter_contact_count": 8,
+        "mug_height_delta_from96_m": 2.1239894299807105e-05
+      },
+      "job": "tg01-e221-base_hold-r1",
+      "job_result": {
+        "elapsed_seconds": 40.41469275113195,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:55:41.695564+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 221,
+      "plan": "base_hold",
+      "pose_diagnostics": {},
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5128934,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b8139098c5a34c508be0389d4b32260056c779f8f1110062f62e84746287e296",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.059619228374380606
+      },
+      "job": "tg01-e221-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 39.90559752564877,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:56:26.124825+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 2.220446049250313e-16,
+      "native_success_observed": false,
+      "origin": 221,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 12.671336283141144,
+          "position_error_m": 0.006485699171558556
+        },
+        "close": {
+          "orientation_error_degrees": 0.0936652562464464,
+          "position_error_m": 0.000609132866700778
+        },
+        "descend": {
+          "orientation_error_degrees": 0.6139412566259506,
+          "position_error_m": 0.0033719226296601346
+        },
+        "hold": {
+          "orientation_error_degrees": 0.08178645350875234,
+          "position_error_m": 0.00028055126971341814
+        },
+        "lift": {
+          "orientation_error_degrees": 0.09547351524842398,
+          "position_error_m": 0.00039755374859490864
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5260106,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b8139098c5a34c508be0389d4b32260056c779f8f1110062f62e84746287e296",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.059619228374380606
+      },
+      "job": "tg01-e221-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 39.8194254366681,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:57:09.542153+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 221,
+      "plan": "body_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 12.671336283141144,
+          "position_error_m": 0.006485699171558556
+        },
+        "close": {
+          "orientation_error_degrees": 0.0936652562464464,
+          "position_error_m": 0.000609132866700778
+        },
+        "descend": {
+          "orientation_error_degrees": 0.6139412566259506,
+          "position_error_m": 0.0033719226296601346
+        },
+        "hold": {
+          "orientation_error_degrees": 0.08178645350875234,
+          "position_error_m": 0.00028055126971341814
+        },
+        "lift": {
+          "orientation_error_degrees": 0.09547351524842398,
+          "position_error_m": 0.00039755374859490864
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5260106,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 96,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b8139098c5a34c508be0389d4b32260056c779f8f1110062f62e84746287e296",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.05695200777318288
+      },
+      "job": "tg01-e221-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 39.96432635001838,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:57:53.556168+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 1.1102230246251565e-16,
+      "native_success_observed": false,
+      "origin": 221,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 0.10809487474114281,
+          "position_error_m": 0.0008466413785578262
+        },
+        "close": {
+          "orientation_error_degrees": 0.06989968032219827,
+          "position_error_m": 0.002497754726034161
+        },
+        "descend": {
+          "orientation_error_degrees": 0.36958918008573105,
+          "position_error_m": 0.0019514374059752414
+        },
+        "hold": {
+          "orientation_error_degrees": 0.023471490749475177,
+          "position_error_m": 0.00015195064082950907
+        },
+        "lift": {
+          "orientation_error_degrees": 0.0349828860552694,
+          "position_error_m": 0.00021147417766657534
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5239514,
+      "repeat": 0,
+      "replay_endpoint_admission": null
+    },
+    {
+      "admissions": {
+        "decision": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "initial": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "calibration_complete": true,
+      "commands_checked": 192,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "full_task_outcome": null,
+      "geometry_file_sha256": "b8139098c5a34c508be0389d4b32260056c779f8f1110062f62e84746287e296",
+      "grasp_diagnostic": {
+        "held_lift_proxy": true,
+        "last8_contact_count": 8,
+        "last8_counter_contact_count": 0,
+        "mug_height_delta_from96_m": 0.05695200777318288
+      },
+      "job": "tg01-e221-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 40.057140729390085,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-12T18:58:37.162683+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 0.0,
+      "native_success_observed": false,
+      "origin": 221,
+      "plan": "handle_target",
+      "pose_diagnostics": {
+        "align": {
+          "orientation_error_degrees": 0.10809487474114281,
+          "position_error_m": 0.0008466413785578262
+        },
+        "close": {
+          "orientation_error_degrees": 0.06989968032219827,
+          "position_error_m": 0.002497754726034161
+        },
+        "descend": {
+          "orientation_error_degrees": 0.36958918008573105,
+          "position_error_m": 0.0019514374059752414
+        },
+        "hold": {
+          "orientation_error_degrees": 0.023471490749475177,
+          "position_error_m": 0.00015195064082950907
+        },
+        "lift": {
+          "orientation_error_degrees": 0.0349828860552694,
+          "position_error_m": 0.00021147417766657534
+        },
+        "preclose_screen": true
+      },
+      "provenance_sha256": "e9aaa4f5cf82e48fe8df3c4c73e90c9c8e4c58e483fdfadf0eb2bd38d0dcb324",
+      "reference_storage_bytes": 5239514,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      }
+    }
+  ],
+  "scope": "Four development starts; short privileged geometry grasp diagnostic. Native full-task utility and prediction benefit unmeasured."
+}

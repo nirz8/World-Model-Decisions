@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Completed mug/handle-targeted grasp diagnostic,12 November](../diagnostics/targeted_grasp_2026-11-12/README.md), [frozen design](TARGETED_GRASP_2026-11-12.md) and [audit](../diagnostics/targeted_grasp_2026-11-12/evidence/terminal-audit.json). Both privileged geometry recipes rescue all three missed grasps; full-task utility and prediction benefit remain unmeasured. Allocation closed.
+
 - [Completed short recovery calibration,12 November](../diagnostics/recovery_calibration_2026-11-12/README.md), [frozen design/setup amendment](RECOVERY_CALIBRATION_2026-11-12.md) and [audit](../diagnostics/recovery_calibration_2026-11-12/evidence/terminal-audit.json).4cm motions repeat; no missed-grasp rescue, no new model/full-task runs. Allocation closed.
 
 - [Completed grasp approach/timing and actual-future comparison,12 November](../diagnostics/grasp_approaches_2026-11-12/README.md), [frozen design](GRASP_APPROACHES_2026-11-12.md) and [audited evidence](../diagnostics/grasp_approaches_2026-11-12/evidence/final-report.json). More accurate evidence leaves choices unchanged; all candidate success rates tie within each start. Allocation closed.
