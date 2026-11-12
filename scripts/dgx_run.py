@@ -28,6 +28,8 @@ def main():
  p.add_argument('--input-bundle',type=Path)
  p.add_argument('--candidate-bundle',type=Path)
  p.add_argument('--observation-peer',type=Path)
+ p.add_argument('--recovery-input',type=Path)
+ p.add_argument('--recovery-replay',type=Path)
  p.add_argument('--pilot-root',type=Path)
  p.add_argument('--pilot-role',choices=['model','simulator'])
  p.add_argument('--pilot-phase',choices=['competence','branches'])
@@ -155,6 +157,20 @@ def main():
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
   assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
   cmd+=['--bind',f'{candidate}:/candidate:ro']
+ if a.recovery_input:
+  incoming=a.recovery_input.resolve(strict=True)
+  assert incoming==ROOT/'outputs/recovery_calibration_2026-11-12/input'
+  assert str(program)=='diagnostics/recovery_calibration_2026-11-12/worker.py'
+  assert a.image=='sim' and a.gpu==1 and a.kitchen and a.readonly_xml and a.context_cleanup and not a.models and not a.reference
+  assert not any([a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root,a.input_bundle,a.candidate_bundle,a.observation_peer])
+  cmd+=['--bind',f'{incoming}:/calibration:ro']
+  if a.recovery_replay:
+   replay=a.recovery_replay.resolve(strict=True)
+   assert replay.parent==ROOT/'outputs/recovery_calibration_2026-11-12/recorded'
+   assert {p.name for p in replay.iterdir()}=={'manifest.json','commands.npz'}
+   cmd+=['--bind',f'{replay}:/recorded:ro']
+ elif a.recovery_replay:
+  p.error('Recovery replay requires the calibrated input root')
  if a.pilot_root or a.comparison_root or a.contact_root or a.replanning_root or a.coffee_root or a.grasp_root or a.sampling_root or a.independent_root or a.approach_root:
   from wmd.pilot_exchange import label
   assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root])==1
@@ -220,7 +236,7 @@ def main():
  write_once(out/'provenance.json',{'cpu_affinity':selected_cpus,'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
    'model_deployment':'sealed-reference' if a.image=='reference' else ('mounted-reference' if a.reference else None),
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-   'scope':'DGX grasp approach/timing comparison' if a.approach_root else 'DGX independent CoffeeSetupMug comparison cases' if a.independent_root else 'DGX CoffeeSetupMug5-vs20-step outcome comparison' if a.sampling_root else 'DGX CoffeeSetupMug matched plan comparison' if a.grasp_root else 'DGX CoffeeSetupMug task qualification' if a.coffee_root else 'DGX cached-fragment replanning control' if a.replanning_root else 'DGX fixed later-decision pilot' if a.contact_root else ('DGX exploratory paired-future comparison bank' if a.comparison_root else ('DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection')),'selection_is_not_hardware_partition':True})
+   'scope':'DGX short robot-only recovery calibration' if a.recovery_input else 'DGX grasp approach/timing comparison' if a.approach_root else 'DGX independent CoffeeSetupMug comparison cases' if a.independent_root else 'DGX CoffeeSetupMug5-vs20-step outcome comparison' if a.sampling_root else 'DGX CoffeeSetupMug matched plan comparison' if a.grasp_root else 'DGX CoffeeSetupMug task qualification' if a.coffee_root else 'DGX cached-fragment replanning control' if a.replanning_root else 'DGX fixed later-decision pilot' if a.contact_root else ('DGX exploratory paired-future comparison bank' if a.comparison_root else ('DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection')),'selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
  print(json.dumps({'job_id':a.job_id,'result':result}))
  return 0 if result['state']=='succeeded' else 1
