@@ -159,7 +159,7 @@ def main():
   cmd+=['--bind',f'{candidate}:/candidate:ro']
  if a.recovery_input:
   incoming=a.recovery_input.resolve(strict=True)
-  assert incoming==ROOT/'outputs/recovery_calibration_2026-11-12/input'
+  assert incoming in [ROOT/'outputs/recovery_calibration_2026-11-12'/n for n in ('input','input02')]
   assert str(program)=='diagnostics/recovery_calibration_2026-11-12/worker.py'
   assert a.image=='sim' and a.gpu==1 and a.kitchen and a.readonly_xml and a.context_cleanup and not a.models and not a.reference
   assert not any([a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root,a.input_bundle,a.candidate_bundle,a.observation_peer])

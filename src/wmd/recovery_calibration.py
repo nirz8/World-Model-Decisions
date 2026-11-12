@@ -36,17 +36,20 @@ def phase_target(index, plan):
     return phase, target, (-1. if phase in ('open', 'retreat', 'realign', 'reapproach') else 1.)
 
 
-def recovery_command(index, plan, anchor_world, current_world, origin_rotation):
-    """Inputs are legal robot position and fixed robot-frame kinematics only."""
+def recovery_command(index, plan, anchor_world, current_world, origin_rotation, current_origin_rotation=None):
+    """Fixed world targets, converted with the current robot-controller frame."""
     import numpy as np
     anchor, current, rotation = map(np.asarray, (anchor_world, current_world, origin_rotation))
     if anchor.shape != (3,) or current.shape != (3,) or rotation.shape != (3, 3):
         raise ValueError('Malformed robot inputs')
     if not all(np.isfinite(x).all() for x in (anchor, current, rotation)):
         raise ValueError('Nonfinite robot inputs')
+    current_rotation=rotation if current_origin_rotation is None else np.asarray(current_origin_rotation)
+    if current_rotation.shape!=(3,3) or not np.isfinite(current_rotation).all():
+        raise ValueError('Malformed current robot frame')
     phase, offset, grip = phase_target(index, plan)
     target_world = anchor + rotation @ np.asarray(offset)
-    command = np.r_[np.clip(rotation.T @ (target_world-current) / .05, -.8, .8), [0., 0., 0., grip]]
+    command = np.r_[np.clip(current_rotation.T @ (target_world-current) / .05, -.8, .8), [0., 0., 0., grip]]
     return command, phase, target_world
 
 

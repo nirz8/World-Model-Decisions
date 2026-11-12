@@ -19,20 +19,23 @@ def state(p):
 
 def audit_episode(root,base,job,origin,plan,repeat):
     out=root/'outputs/dgx_limits_2026-11-04'/job;ep=read(out/'episode.json')
-    ss=lines(out/'steps.jsonl');tt=lines(out/'task-trace.jsonl');cfg=read(base/'input/protocol.json')
-    prefix=read(base/'input/prefixes'/f'origin{origin}.json');pack=read(base/'input/pack.json')
+    incoming=base/('input02' if (base/'allocation02.json').exists() else 'input')
+    ss=lines(out/'steps.jsonl');tt=lines(out/'task-trace.jsonl');cfg=read(incoming/'protocol.json')
+    prefix=read(incoming/'prefixes'/f'origin{origin}.json');pack=read(incoming/'pack.json')
     case=next(x for x in pack['cases'] if x['origin']==origin)
     assert ep['status']=='completed' and ep['full_task_outcome'] is None and ep['model_calls']==0
     assert ep['origin']==origin and ep['plan']==plan and ep['repeat']==repeat
     n=ep['actions_executed'];assert 96<n<=160 and len(ss)==n and len(tt)==n+1
     assert ep['calibration_complete']==(n==160)
     source=[]
-    for chunk in prefix['source_chunks']:source+=read_commands(base/'input/candidates'/chunk/'candidate.npz',32)[:16]
+    for chunk in prefix['source_chunks']:source+=read_commands(incoming/'candidates'/chunk/'candidate.npz',32)[:16]
     assert source==prefix['actions']==[x['actual_action'][:7] for x in ss[:96]]
     commands=read_commands(out/'commands.npz',n-96)
     assert commands==[x['actual_action'][:7] for x in ss[96:]]
-    original=read_commands(base/'input/candidates'/case['candidate']/'candidate.npz',32)
-    if repeat:
+    original=read_commands(incoming/'candidates'/case['candidate']/'candidate.npz',32)
+    unpaired=ep.get('unpaired_due_preserved_setup_failure',False)
+    if unpaired:assert (origin,plan,repeat)==(218,'base_hold',1) and cfg['frame_setup_amendment']==2
+    if repeat and not unpaired:
         recorded=base/'recorded'/f'e{origin}-{plan}';manifest=read(recorded/'manifest.json')
         assert sha256_file(recorded/'commands.npz')==manifest['commands_sha256']
         assert commands==read_commands(recorded/'commands.npz',manifest['command_count'])
@@ -50,7 +53,8 @@ def audit_episode(root,base,job,origin,plan,repeat):
             if 16<=k<28:offset[1]=side*.04
             r=ep['robot_origin_rotation'];anchor=ep['anchor_world'];current=tt[i-1]['eef_position']
             target=[anchor[j]+sum(r[j][h]*offset[h] for h in range(3)) for j in range(3)]
-            error=[sum(r[j][h]*(target[j]-current[j]) for j in range(3)) for h in range(3)]
+            current_r=s['command_origin_rotation']
+            error=[sum(current_r[j][h]*(target[j]-current[j]) for j in range(3)) for h in range(3)]
             expected=[max(-.8,min(.8,e/.05)) for e in error]+[0.,0.,0.,-1. if k<44 else 1.]
             delta=max(abs(a-b) for a,b in zip(commands[k],expected));assert delta<=1e-12
             max_feedback_error=max(max_feedback_error,delta)
@@ -58,10 +62,10 @@ def audit_episode(root,base,job,origin,plan,repeat):
     assert (positives==[n]) if ep['native_success_observed'] else not positives
     assert n==160 or ep['native_success_observed']
     admissions={}
-    refs=base/'input/references'/f'origin{origin}'
+    refs=incoming/'references'/f'origin{origin}'
     for name,ref,obs in [('initial','initial',prefix['initial_observation']),('decision','decision',prefix['decision_observation'])]+([('after32','baseline128',case['baseline128_observation'])] if plan=='base_hold' and n>=128 else []):
         count=0 if name=='initial' else 96 if name=='decision' else 128
-        delta=legal_delta(base/'input/observations'/obs/'observation.npz',out/ep['observations'][str(count)]['folder']/'observation.npz')
+        delta=legal_delta(incoming/'observations'/obs/'observation.npz',out/ep['observations'][str(count)]['folder']/'observation.npz')
         check=admit_start(*state(refs/ref),*state(out/name),delta,cfg)
         assert check==ep['admissions'][name] and check['development_admitted'];admissions[name]=check
     for folder,entry in ep['references'].items():
@@ -89,19 +93,19 @@ def audit_episode(root,base,job,origin,plan,repeat):
         diagnostic={'last8_contact_count':contact,'mug_height_delta_from96_m':height,
                     'held_lift_proxy':contact>=cfg['held_contact_minimum_last8'] and height>=cfg['held_lift_minimum_m']}
     replay_check=None
-    if repeat:
+    if repeat and not unpaired:
         first=root/'outputs/dgx_limits_2026-11-04'/f'rc01-e{origin}-{plan}-r0';fep=read(first/'episode.json')
         assert fep['actions_executed']==n
         delta=legal_delta(first/fep['observations'][str(n)]['folder']/'observation.npz',out/ep['observations'][str(n)]['folder']/'observation.npz')
         replay_check=admit_start(*state(first/'terminal'),*state(out/'terminal'),delta,cfg)
         assert replay_check['development_admitted']
     jr=read(root/'outputs/jobs'/job/'result.json');js=read(root/'outputs/jobs'/job/'job.json');prov=read(out/'provenance.json')
-    allocation=read(base/'allocation.json');assert jr['state']=='succeeded' and js['timeout_seconds']==180
+    allocation=read(base/('allocation02.json' if (base/'allocation02.json').exists() else 'allocation.json'));assert jr['state']=='succeeded' and js['timeout_seconds']==180
     assert js['git_commit']==prov['source_commit']==allocation['source_commit'] and js['git_status']==''
     uuid,used,util=[x.strip() for x in prov['gpu_before'].split(',')]
     assert int(used)<=512 and int(util)==0 and uuid not in read(root/'configs/dgx-exclusions.json')['excluded_gpu_uuids']
     return {'origin':origin,'plan':plan,'repeat':repeat,'job':job,'commands_checked':n,
             'native_success_observed':ep['native_success_observed'],'full_task_outcome':None,'calibration_complete':ep['calibration_complete'],
-            'admissions':admissions,'exact_command_replay':bool(repeat),'replay_endpoint_admission':replay_check,
+            'admissions':admissions,'exact_command_replay':bool(repeat and not unpaired),'unpaired_due_preserved_setup_failure':unpaired,'replay_endpoint_admission':replay_check,
             'motion':metric,'grasp_diagnostic':diagnostic,'maximum_feedback_recompute_error':max_feedback_error,
             'reference_storage_bytes':ep['reference_storage_bytes'],'job_result':jr,'provenance_sha256':sha256_file(out/'provenance.json')}

@@ -1,5 +1,6 @@
 {
   "schema": "wmd.recovery-calibration.v1",
+  "frame_setup_amendment": 2,
   "origins": [218,219,220,221],
   "plans": ["base_hold","recover_minus","recover_plus"],
   "repeats": 2,

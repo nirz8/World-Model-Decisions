@@ -20,7 +20,7 @@ from wmd.recovery_calibration import ORIGINS, PLANS, require_protocol, recovery_
 INPUT, OUT = Path('/calibration'), Path('/outputs')
 
 
-def run(origin, plan, repeat):
+def run(origin, plan, repeat, record_only=False):
     cfg=json.loads((INPUT/'protocol.json').read_text());require_protocol(cfg)
     prefix=json.loads((INPUT/'prefixes'/f'origin{origin}.json').read_text())
     prefix_actions=validate_prefix(prefix,origin)
@@ -28,7 +28,8 @@ def run(origin, plan, repeat):
     baseline,bm=read_candidate(INPUT/'candidates'/case['candidate'],prefix['decision_input_digest'])
     assert bm['input_digest']==prefix['decision_input_digest']
     replay=None
-    if repeat:
+    if record_only:assert (origin,plan,repeat)==(218,'base_hold',1) and cfg.get('frame_setup_amendment')==2
+    if repeat and not record_only:
         manifest=json.loads(Path('/recorded/manifest.json').read_text())
         assert manifest['origin']==origin and manifest['plan']==plan and manifest['repeat']==0
         assert sha256_file('/recorded/commands.npz')==manifest['commands_sha256']
@@ -37,8 +38,9 @@ def run(origin, plan, repeat):
     sim=RoboCasaSimulator(task='CoffeeSetupMug');started=time.monotonic()
     report={'origin':origin,'plan':plan,'repeat':repeat,'status':'running','full_task_outcome':None,
             'native_success_observed':False,'actions_executed':0,'references':{},'observations':{},
-            'calibration_complete':False,'recording_or_replay':'exact_open_loop_replay' if repeat else 'record',
-            'command_input_whitelist':['robot0_eef_pos','fixed_robot_controller_origin_rotation'],
+            'calibration_complete':False,'recording_or_replay':'exact_open_loop_replay' if repeat and not record_only else 'record',
+            'unpaired_due_preserved_setup_failure':record_only,
+            'command_input_whitelist':['robot0_eef_pos','initial_and_current_robot_controller_origin_rotation'],
             'model_calls':0,'reference_storage_bytes':0}
     count=0;success=False;commands=[];rotation=None;anchor=None
 
@@ -98,10 +100,12 @@ def run(origin, plan, repeat):
             def execute(action,kind,phase=None,target=None):
                 nonlocal count,success
                 assert not success
+                frame_before=None if kind=='prefix' else np.asarray(sim.env.robots[0].part_controllers['right'].origin_ori).copy().tolist()
                 result=sim.step(action);count+=1;success=bool(result['success'])
                 assert result['actual_action']==list(map(float,action))+[0.,0.,0.,0.,-1.]
                 row={k:result[k] for k in ('actual_action','step','sim_time','reward','done','success')}
                 row.update(episode_action_index=count,command_kind=kind,phase=phase,
+                           command_origin_rotation=frame_before,
                            target_world=None if target is None else np.asarray(target).tolist())
                 steps.write(json.dumps(row,allow_nan=False)+'\n');steps.flush()
                 task.write(json.dumps(task_row(),allow_nan=False)+'\n');task.flush()
@@ -120,14 +124,15 @@ def run(origin, plan, repeat):
                           controller_frame='base',controller_goal_update_mode='achieved')
             for i in range(64 if replay is None else len(replay)):
                 obs=sim.observe();assert np.linalg.norm(obs['robot0_eef_pos']-anchor)<.15
-                assert np.allclose(controller.origin_ori,rotation,rtol=0,atol=1e-10)
+                current_rotation=np.asarray(controller.origin_ori).copy()
+                assert np.allclose(current_rotation.T@current_rotation,np.eye(3),rtol=0,atol=1e-10)
                 if replay is not None:
                     action=replay[i];phase='replay';target=None
                 elif plan=='base_hold':
                     action=baseline['actions'][i] if i<32 else np.r_[np.zeros(6),baseline['actions'][-1,6]]
                     phase='original32' if i<32 else 'hold';target=None
                 else:
-                    action,phase,target=recovery_command(i,plan,anchor,obs['robot0_eef_pos'],rotation)
+                    action,phase,target=recovery_command(i,plan,anchor,obs['robot0_eef_pos'],rotation,current_rotation)
                 commands.append(np.asarray(action,dtype=np.float64).copy());execute(action,'calibration',phase,target)
                 if i+1 in (4,16,28,32,44,52,64):observe()
                 if i==31:
@@ -148,4 +153,5 @@ def run(origin, plan, repeat):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--origin',type=int,choices=ORIGINS,required=True)
     p.add_argument('--plan',choices=PLANS,required=True);p.add_argument('--repeat',type=int,choices=[0,1],required=True)
-    a=p.parse_args();run(a.origin,a.plan,a.repeat)
+    p.add_argument('--record-only',action='store_true')
+    a=p.parse_args();run(a.origin,a.plan,a.repeat,a.record_only)

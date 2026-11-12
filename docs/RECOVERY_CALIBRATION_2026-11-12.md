@@ -82,3 +82,36 @@ actuation. No automatic retry, new starts or parameter sweep. Freeze source,
 input and all twelve previous result hashes before execution; audit commands,
 state, replay, resource/job records and retained outcomes. Save a small report
 and synchronized entrypoints, preserve private raw runs, and close the allocation.
+
+## Preserved setup failure; resume only the23 unrun slots
+
+Source4e07bd0 stopped on the first baseline at action97, after one original-plan
+command and before any recovery motion. Reset/96 admissions passed. A newly
+introduced assumption that the controller base rotation stayed constant to1e−10
+was false. Existing archived baseline states already show a rotation-matrix
+change0.000672 and origin-position change0.407mm by128 under zero base commands.
+This is a setup assertion failure, not evidence of a bad recovery grasp.
+
+Freeze one frame-conversion correction before any recovery results: keep every
+world waypoint fixed using the initial robot rotation, but convert world error
+with the current robot-controller rotation, recording that pre-command matrix.
+Do not alter controller gains, physical commands' clipping, waypoints, durations,
+motion/grasp thresholds or state/replay admissions. The added CPU regression
+checks a moving conversion frame with an unchanged world target.
+
+Preserve original source, allocation, inputs, incomplete result and both failed
+job records/hashes. Do **not** retry/replace218 base_hold repeat0. Run only the23
+previously unrun slots under source02 and input02. The preallocated218 baseline
+repeat1 executes its originally specified64 commands as a single unpaired
+control; it cannot supply baseline repeatability. All eight recovery pairs and
+three other baseline pairs retain their exact-command replay checks. Report one
+invalid attempt and23 completed slots if all remaining work passes. A subsequent
+integrity/runtime failure stops this resumption without another automatic repair.
+
+There remain at most24 simulator attempts total. Include the33.05s failed job in
+4320 simulator-GPU job seconds and its reference bytes in1GiB. Include the35.29s
+failed coordinator in4500 total coordinator seconds; the second coordinator is
+capped at4464s. No new model calls, parameter sweep, starts, full-task episodes or
+successful-outcome filtering are allocated. The positive219 and route-across-all-
+four-origins recommendation gates remain unchanged, with218's missing paired
+baseline explicitly limiting interpretation.
