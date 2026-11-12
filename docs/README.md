@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Authorized rim/handle full-task comparison](GRASP_COMPLETION_2026-11-12.md):36 prospective trials plus12 cached originals; preparation tested, launch pending DGX connectivity. [Execution handoff](../diagnostics/grasp_completion_2026-11-12/README.md).
+
 - [Completed mug/handle-targeted grasp diagnostic,12 November](../diagnostics/targeted_grasp_2026-11-12/README.md), [frozen design](TARGETED_GRASP_2026-11-12.md) and [audit](../diagnostics/targeted_grasp_2026-11-12/evidence/terminal-audit.json). Both privileged geometry recipes rescue all three missed grasps; full-task utility and prediction benefit remain unmeasured. Allocation closed.
 
 - [Completed short recovery calibration,12 November](../diagnostics/recovery_calibration_2026-11-12/README.md), [frozen design/setup amendment](RECOVERY_CALIBRATION_2026-11-12.md) and [audit](../diagnostics/recovery_calibration_2026-11-12/evidence/terminal-audit.json).4cm motions repeat; no missed-grasp rescue, no new model/full-task runs. Allocation closed.

@@ -52,6 +52,10 @@ def main():
  p.add_argument('--sampling-role',choices=['model','simulator'])
  p.add_argument('--sampling-phase')
  p.add_argument('--sampling-session')
+ p.add_argument('--completion-root',type=Path)
+ p.add_argument('--completion-role',choices=['model','simulator'])
+ p.add_argument('--completion-phase')
+ p.add_argument('--completion-session')
  p.add_argument('--approach-root',type=Path)
  p.add_argument('--approach-role',choices=['model','simulator'])
  p.add_argument('--approach-phase')
@@ -167,7 +171,7 @@ def main():
   assert incoming in [ROOT/f'outputs/{kind}_2026-11-12'/n for n in ('input','input02')]
   assert str(program)==f'diagnostics/{kind}_2026-11-12/worker.py'
   assert a.image=='sim' and a.gpu==1 and a.kitchen and a.readonly_xml and a.context_cleanup and not a.models and not a.reference
-  assert not any([a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root,a.input_bundle,a.candidate_bundle,a.observation_peer])
+  assert not any([a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root,a.completion_root,a.input_bundle,a.candidate_bundle,a.observation_peer])
   cmd+=['--bind',f'{incoming}:/calibration:ro']
   replay_arg=a.targeted_replay if a.targeted_input else a.recovery_replay
   if replay_arg:
@@ -177,10 +181,15 @@ def main():
    cmd+=['--bind',f'{replay}:/recorded:ro']
  elif a.recovery_replay or a.targeted_replay:
   p.error('Recovery replay requires the calibrated input root')
- if a.pilot_root or a.comparison_root or a.contact_root or a.replanning_root or a.coffee_root or a.grasp_root or a.sampling_root or a.independent_root or a.approach_root:
+ if a.pilot_root or a.comparison_root or a.contact_root or a.replanning_root or a.coffee_root or a.grasp_root or a.sampling_root or a.independent_root or a.approach_root or a.completion_root:
   from wmd.pilot_exchange import label
-  assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root])==1
-  if a.approach_root:
+  assert sum(bool(x) for x in [a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root,a.completion_root])==1
+  if a.completion_root:
+   pilot=a.completion_root.resolve(strict=True);role=a.completion_role;phase=label(a.completion_phase)
+   assert pilot.is_relative_to(ROOT/'outputs/grasp_completion_2026-11-12') and role
+   assert str(program)==('diagnostics/grasp_completion_2026-11-12/model_worker.py' if role=='model' else 'diagnostics/grasp_completion_2026-11-12/worker.py')
+   assert a.gpu==(2 if role=='model' else 1)
+  elif a.approach_root:
    pilot=a.approach_root.resolve(strict=True);role=a.approach_role;phase=label(a.approach_phase)
    assert pilot.is_relative_to(ROOT/'outputs/grasp_approaches_2026-11-12') and role
    assert str(program)==('diagnostics/grasp_approaches_2026-11-12/model_worker.py' if role=='model' else 'diagnostics/grasp_approaches_2026-11-12/branch_worker.py')
@@ -222,8 +231,11 @@ def main():
    control=pilot/phase/'model-control';replies=pilot/phase/'model-replies'
   else:
    assert a.image=='sim' and a.kitchen and a.readonly_xml and a.context_cleanup
-   session=label(a.approach_session) if a.approach_root else label(a.independent_session if a.independent_root else (a.sampling_session if a.sampling_root else (a.grasp_session if a.grasp_root else (a.coffee_session if a.coffee_root else (a.replanning_session if a.replanning_root else (a.contact_session if a.contact_root else (a.comparison_session if a.comparison_root else a.pilot_session)))))))
+   session=label(a.completion_session) if a.completion_root else label(a.approach_session) if a.approach_root else label(a.independent_session if a.independent_root else (a.sampling_session if a.sampling_root else (a.grasp_session if a.grasp_root else (a.coffee_session if a.coffee_root else (a.replanning_session if a.replanning_root else (a.contact_session if a.contact_root else (a.comparison_session if a.comparison_root else a.pilot_session)))))))
    control=pilot/phase/'sim-control'/session;replies=pilot/phase/'sim-replies'/session
+   if a.completion_root:
+    assert (pilot/'input').is_dir()
+    cmd+=['--bind',f'{pilot / "input"}:/calibration:ro']
    if a.replanning_root:
     assert (pilot/'fragments').is_dir()
     cmd+=['--bind',f'{pilot / "fragments"}:/pilot/fragments:ro']
@@ -235,14 +247,14 @@ def main():
                                  (control,'control','ro'),(replies,'replies','rw')]:
    assert origin.is_dir()
    cmd+=['--bind',f'{origin}:/pilot/{destination}:{mode}']
- elif a.approach_role or a.approach_phase or a.approach_session or a.independent_role or a.independent_phase or a.independent_session or a.sampling_role or a.sampling_phase or a.sampling_session or a.grasp_role or a.grasp_phase or a.grasp_session or a.coffee_role or a.coffee_phase or a.coffee_session or a.replanning_role or a.replanning_phase or a.replanning_session or a.pilot_role or a.pilot_phase or a.pilot_session or a.comparison_role or a.comparison_phase or a.comparison_session or a.contact_role or a.contact_phase or a.contact_session:
+ elif a.completion_role or a.completion_phase or a.completion_session or a.approach_role or a.approach_phase or a.approach_session or a.independent_role or a.independent_phase or a.independent_session or a.sampling_role or a.sampling_phase or a.sampling_session or a.grasp_role or a.grasp_phase or a.grasp_session or a.coffee_role or a.coffee_phase or a.coffee_session or a.replanning_role or a.replanning_phase or a.replanning_session or a.pilot_role or a.pilot_phase or a.pilot_session or a.comparison_role or a.comparison_phase or a.comparison_session or a.contact_role or a.contact_phase or a.contact_session:
   p.error('Pilot options require an explicit pilot root')
  cmd+=[str(image),python,'-B','/workspace/'+str(program),*a.arguments]
  overlays={x.split(':',1)[0]:sha256_file(x.split(':',1)[0]) for x in cmd if '/containers/source/' in x and x.endswith('.py:ro')}
  write_once(out/'provenance.json',{'cpu_affinity':selected_cpus,'sif':identity,'gpu_before':gpu_before,'extra_driver_library':extra,'source_overlay_sha256':overlays,
    'model_deployment':'sealed-reference' if a.image=='reference' else ('mounted-reference' if a.reference else None),
    'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-   'scope':'DGX privileged mug/handle-targeted grasp diagnostic' if a.targeted_input else 'DGX targeted-grasp CPU mesh preflight' if program.parent==Path('diagnostics/targeted_grasp_2026-11-12') else 'DGX short robot-only recovery calibration' if a.recovery_input else 'DGX grasp approach/timing comparison' if a.approach_root else 'DGX independent CoffeeSetupMug comparison cases' if a.independent_root else 'DGX CoffeeSetupMug5-vs20-step outcome comparison' if a.sampling_root else 'DGX CoffeeSetupMug matched plan comparison' if a.grasp_root else 'DGX CoffeeSetupMug task qualification' if a.coffee_root else 'DGX cached-fragment replanning control' if a.replanning_root else 'DGX fixed later-decision pilot' if a.contact_root else ('DGX exploratory paired-future comparison bank' if a.comparison_root else ('DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection')),'selection_is_not_hardware_partition':True})
+   'scope':'DGX rim/handle full-task completion comparison' if a.completion_root else 'DGX privileged mug/handle-targeted grasp diagnostic' if a.targeted_input else 'DGX targeted-grasp CPU mesh preflight' if program.parent==Path('diagnostics/targeted_grasp_2026-11-12') else 'DGX short robot-only recovery calibration' if a.recovery_input else 'DGX grasp approach/timing comparison' if a.approach_root else 'DGX independent CoffeeSetupMug comparison cases' if a.independent_root else 'DGX CoffeeSetupMug5-vs20-step outcome comparison' if a.sampling_root else 'DGX CoffeeSetupMug matched plan comparison' if a.grasp_root else 'DGX CoffeeSetupMug task qualification' if a.coffee_root else 'DGX cached-fragment replanning control' if a.replanning_root else 'DGX fixed later-decision pilot' if a.contact_root else ('DGX exploratory paired-future comparison bank' if a.comparison_root else ('DGX reference research-qualification pilot; not E1 collection' if a.pilot_root else 'DGX pipeline engineering; no scientific collection')),'selection_is_not_hardware_partition':True})
  _,result=launch(ROOT/'outputs/jobs',a.job_id,cmd,a.timeout,ROOT,ROOT/'scripts/run_job.py')
  print(json.dumps({'job_id':a.job_id,'result':result}))
  return 0 if result['state']=='succeeded' else 1
