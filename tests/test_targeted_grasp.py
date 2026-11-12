@@ -32,3 +32,10 @@ class TargetedGraspTests(unittest.TestCase):
 
     def test_fixed_phases(self):
         self.assertEqual([phase(i) for i in (0,12,32,52,68,88)],['open_retreat','align','descend','close','lift','hold'])
+
+    def test_sparse_rim_layers_and_low_handle_do_not_bias_body_center(self):
+        points=self.mesh();points=points[(abs(points[:,2])==.05)|(points[:,0]>.05)]
+        points=np.r_[points,[[.065,-.004,-.05],[.065,.004,-.05]]]
+        g=geometry_targets(points)
+        self.assertLess(g['body_point'][0],-.03)
+        self.assertGreater(g['handle_point'][0],.05)

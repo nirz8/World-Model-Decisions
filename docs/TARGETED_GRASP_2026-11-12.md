@@ -33,11 +33,15 @@ each run96 commands at20Hz:
 |88–95|Hold the lifted pose to inspect sustained contact/lift|
 
 At the end of opening/retreat, capture the actual mug pose once and freeze the
-target. Body centre comes from the lowest15% of collision vertices. The body
+target. Body centre uses a deterministic512-candidate XY circle fit, fixed seed
+20261112,2mm inliers with coverage in at least9/12 angular bins, then least-squares
+refinement. Using all height layers preserves sparse rim/base rings. The body
 recipe pinches the rim wall opposite the handle,12mm below the rim capped at20%
-of mug height, with a2mm inward wall offset; it does not assume the entire mug
+of mug height, using the whole-cloud opposite radial support and a2mm inward
+wall offset; it does not assume the entire mug
 diameter fits between the fingers. The handle direction maximizes
-opposite-side projection asymmetry over128 fixed azimuths at20–80% mug height.
+opposite-side whole-cloud projection asymmetry over128 fixed azimuths; handle
+bar vertices are selected at20–80% mug height.
 Estimate body radius from its opposite half; use the median of handle vertices
 beyond body radius+4mm and within12mm of the outermost bar. No case-specific
 hand labels, chosen mesh IDs or post-outcome point edits. Unresolved geometry is
@@ -109,3 +113,16 @@ source; [MuJoCo3.2.6 mesh-frame documentation](https://mujoco.readthedocs.io/en/
 explains composition of compiled mesh offsets with geom poses. Read the relevant
 mesh/geom discussion, not the entire reference; this is source guidance, not
 an executed grasp result.
+
+## CPU geometry correction before grasp trials
+
+The first CPU job completed without physics or environment resets and resolved
+16/18 target sets. A bottom-slice centre estimate was fragile for a low handle
+and a sparse vertex layout. Preserve that report/source41941f1. Before any grasp
+result, replace that estimate with the generic circle fit and whole-cloud
+opposite radial support above, avoiding empty middle-height vertex slices. This
+uses all18 saved geometry clouds, not task outcomes or manually chosen asset
+targets. A regression covers sparse rim/base vertices and a low handle. The
+second and last CPU compilation/check must report its own provenance; final
+grasp source must use that same geometry implementation. Waypoints, gains,
+contact/lift criteria, states and simulator attempt bounds stay unchanged.

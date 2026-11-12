@@ -31,5 +31,8 @@ pad={'gripper':'PandaGripper','xml_sha256':sha256_file(source),'open_pad_centres
      'pad_offset_local':mid.tolist(),'jaw_axis_local':axis.tolist(),'open_pad_center_gap_m':gap}
 with (OUT/'report.json').open('x') as f:
     json.dump({'cpu_only':True,'environment_resets':0,'physics_steps':0,'model_calls':0,
-               'mujoco_version':mujoco.__version__,'assets':rows,'pad':pad},f,indent=2);f.write('\n')
+               'mujoco_version':mujoco.__version__,'assets':rows,'pad':pad,
+               'target_module_sha256':sha256_file('/workspace/src/wmd/targeted_grasp.py'),
+               'all_resolved':all(x['status']=='resolved' for x in rows)},f,indent=2);f.write('\n')
+assert all(x['status']=='resolved' for x in rows),'CPU target geometry remains unresolved'
 print(json.dumps({'geometry_assets':len(rows),'resolved':sum(x['status']=='resolved' for x in rows),'pad':pad}))

@@ -25,14 +25,30 @@ def geometry_targets(vertices):
     if p.ndim!=2 or p.shape[1]!=3 or len(p)<20 or not np.isfinite(p).all():raise ValueError('Invalid mug mesh')
     lo,hi=p.min(axis=0),p.max(axis=0);height=hi[2]-lo[2]
     if not .02<height<.30:raise ValueError('Unexpected mug height')
-    bottom=p[p[:,2]<=lo[2]+.15*height]
-    center=(bottom[:,:2].min(axis=0)+bottom[:,:2].max(axis=0))/2
+    # Whole-cloud XY projection includes rim/base rings even for sparse meshes.
+    xy_all=np.unique(p[:,:2],axis=0);rng=np.random.default_rng(20261112);best=None
+    for _ in range(512):
+        q=xy_all[rng.choice(len(xy_all),3,replace=False)]
+        a=2*(q[1:]-q[0]);b=(q[1:]**2).sum(axis=1)-(q[0]**2).sum()
+        if abs(np.linalg.det(a))<1e-10:continue
+        center=np.linalg.solve(a,b);r=float(np.linalg.norm(q[0]-center))
+        if not .02<r<.075:continue
+        error=np.abs(np.linalg.norm(xy_all-center,axis=1)-r);mask=error<=.002
+        angles=np.arctan2((xy_all-center)[mask,1],(xy_all-center)[mask,0])
+        if len(np.unique((angles+np.pi)//(2*np.pi/12)))<9:continue
+        score=(int(mask.sum()),-float(error[mask].mean()))
+        if best is None or score>best[0]:best=(score,center,r,mask)
+    if best is None:raise ValueError('Body circle not geometrically resolved')
+    circle_points=xy_all[best[3]]
+    fit=np.linalg.lstsq(np.c_[2*circle_points,np.ones(len(circle_points))],(circle_points**2).sum(axis=1),rcond=None)[0]
+    center=fit[:2]
     mid=p[(p[:,2]>=lo[2]+.2*height)&(p[:,2]<=lo[2]+.8*height)]
     xy=mid[:,:2]-center
     angles=np.arange(128)*2*np.pi/128;directions=np.c_[np.cos(angles),np.sin(angles)]
-    projections=xy@directions.T;asymmetry=projections.max(axis=0)+projections.min(axis=0)
+    all_xy=p[:,:2]-center
+    projections=all_xy@directions.T;asymmetry=projections.max(axis=0)+projections.min(axis=0)
     radial=directions[int(np.argmax(asymmetry))]
-    projected=xy@radial;opposite=xy[projected<0]
+    projected=xy@radial;opposite=all_xy[all_xy@radial<0]
     radius=float(np.max(np.linalg.norm(opposite,axis=1)))
     handle=mid[projected>=radius+.004]
     if len(handle)<4:raise ValueError('Handle protrusion not geometrically resolved')
@@ -40,10 +56,8 @@ def geometry_targets(vertices):
     bar=handle[extent>=extent.max()-.012]
     handle_point=np.median(bar,axis=0)
     body_z=hi[2]-min(.012,.2*height)
-    upper=p[np.abs(p[:,2]-body_z)<=.008]
-    wall_projection=(upper[:,:2]-center)@radial
-    wall=upper[wall_projection<=wall_projection.min()+.004]
-    body_point=np.r_[np.median(wall[:,:2],axis=0)+.002*radial,body_z]
+    opposite_support=float(np.min(all_xy@radial))
+    body_point=np.r_[center+(opposite_support+.002)*radial,body_z]
     tangent=np.array([-radial[1],radial[0],0.])
     return {'body_point':body_point.tolist(),'handle_point':handle_point.tolist(),
             'body_jaw_axis_local':np.r_[radial,0.].tolist(),'handle_jaw_axis_local':tangent.tolist(),
@@ -51,6 +65,7 @@ def geometry_targets(vertices):
             'height_m':float(height),'body_radius_m':radius,'body_diameter_m':2*radius,
             'handle_bar_width_m':float(np.ptp(bar@tangent)),
             'bounds_min':lo.tolist(),'bounds_max':hi.tolist(),'unique_collision_vertices':len(p),
+            'body_circle_inliers':int(best[0][0]),'body_circle_radius_m':float(best[2]),
             'handle_vertices':len(handle),'outer_bar_vertices':len(bar)}
 
 
