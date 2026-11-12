@@ -1,0 +1,27 @@
+{
+  "zip_checkpoint": true,
+  "new_inference_calls": 0,
+  "pickle_entries": [
+    {
+      "name": "model/data.pkl",
+      "bytes": 91311
+    }
+  ],
+  "initial_strings": [
+    "net.accum_video_sample_counter",
+    "torch._utils _rebuild_tensor_v2",
+    "storage",
+    "torch LongStorage",
+    "0",
+    "cpu",
+    "collections OrderedDict",
+    "net.accum_image_sample_counter",
+    "1",
+    "net.accum_iteration",
+    "2",
+    "net.accum_train_in_hours",
+    "torch BFloat16Storage",
+    "3"
+  ],
+  "conditioning_or_training_metadata_strings": []
+}

@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "stages": [
+    {
+      "stage": "preflight",
+      "exit_code": 0
+    },
+    {
+      "stage": "prepare-e218",
+      "exit_code": 0
+    },
+    {
+      "stage": "prepare-e219",
+      "exit_code": 0
+    },
+    {
+      "stage": "prepare-e220",
+      "exit_code": 0
+    },
+    {
+      "stage": "prepare-e221",
+      "exit_code": 0
+    },
+    {
+      "stage": "collection",
+      "exit_code": 0
+    },
+    {
+      "stage": "preprocess",
+      "exit_code": 0
+    },
+    {
+      "stage": "post-e218",
+      "exit_code": 0
+    },
+    {
+      "stage": "post-e219",
+      "exit_code": 0
+    },
+    {
+      "stage": "post-e220",
+      "exit_code": 0
+    },
+    {
+      "stage": "post-e221",
+      "exit_code": 0
+    }
+  ],
+  "seconds": 14785.89125490468
+}

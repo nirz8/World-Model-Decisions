@@ -1,5 +1,7 @@
 # Frozen grasp approach/timing comparison
 
+**Completed and audited,12 November2026:** [Report](../diagnostics/grasp_approaches_2026-11-12/README.md).36 new trials and all96 post-evidence calls completed. All63 owned jobs terminal. More accurate actual evidence leaves choices unchanged; every plan ties in native utility within each start. The allocation is closed; no further execution or retry. The frozen methods below are preserved; this completion annotation was added after execution source27b71d5.
+
 The12 November user authorizes different grasp approaches and timing, followed
 by an action-matched predicted/actual-future choice comparison. Execute one
 finite development diagnostic on the existing218–221 bank. Preserve every

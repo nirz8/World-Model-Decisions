@@ -1,0 +1,20 @@
+{
+  "recorded_at_utc": "2026-11-12T11:39:16.372789+00:00",
+  "stage": "secondary descriptive diagnostic after partial task outcomes, before any bridge/oracle scores",
+  "completed_new_trials_when_recorded": 12,
+  "primary_success_utility_unchanged": true,
+  "selector_unchanged": true,
+  "gamma": 0.99,
+  "target": "native-success terminal reward times 0.99**max(actions-128-1,0); failures within600 get0; average the three continuation outcomes before comparison to mean score",
+  "metrics": [
+    "mean absolute and squared raw-value error to source-aligned analytic discounted return",
+    "discounted return of unchanged chosen plans"
+  ],
+  "scope": "Post hoc source-semantics diagnostic; not binary probability calibration or a replacement primary utility. Training mixture/horizon remains unverified. No fitting or parameter search.",
+  "source_sha256": {
+    "cosmos_policy/datasets/dataset_common.py": "217b01576f015fb2da57a9233767c8377d3ca5b36aa1068f2f81f7db17f761a1",
+    "cosmos_policy/datasets/robocasa_dataset.py": "966d8496a98fcbadce31c6eec397bae5439f461d85789b828eef866695abe893",
+    "cosmos_policy/config/experiment/cosmos_policy_experiment_configs.py": "16b8c0d1e2112ebf09cc5393f3f38f07cbc82b9ee2844ad79f35fd6532a566fb"
+  },
+  "new_inference_calls": 0
+}

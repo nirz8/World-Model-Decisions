@@ -1,0 +1,28 @@
+{
+  "scope": "Post-outcome engineering visual inspection; no human semantic labels or changed task outcomes.",
+  "generated_sheets": 28,
+  "inspected_sheets": [
+    "e218-wrist-encoded-evidence.png",
+    "e219-wrist-encoded-evidence.png",
+    "e220-wrist-encoded-evidence.png",
+    "e221-wrist-encoded-evidence.png",
+    "e218-all-finals.png",
+    "e219-all-finals.png",
+    "e220-all-finals.png",
+    "e221-all-finals.png",
+    "e218-left-encoded-evidence.png",
+    "e219-right-encoded-evidence.png"
+  ],
+  "observation": "No obvious missing/black, camera-order or color-channel defect in inspected sheets. Encoded actual views visually preserve the nominal endpoint.",
+  "all_final_trials_inspected": 48,
+  "tensor_conditioning_checks": 192,
+  "value_future_preservation_checks": 144,
+  "source_array_audit_passed": true,
+  "archive_sha256_verified": true,
+  "safe_extracted_regular_files": 9685,
+  "tests": {
+    "core_cpu": 117,
+    "candidate_contract": 13,
+    "analysis_python_parse": 10
+  }
+}
