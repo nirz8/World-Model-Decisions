@@ -1,5 +1,7 @@
 # Frozen short recovery calibration
 
+**Completed and audited,12 November2026:** [Report](../diagnostics/recovery_calibration_2026-11-12/README.md).23 valid completed slots and one preserved setup failure; no invalid-slot retry. Eleven exact path pairs; no missed-grasp rescue. Zero model calls and full-task trials; both full-task recommendation gates remain false. All26 jobs terminal and GPU1idle. Allocation closed; no additional execution or automatic retry. Frozen methods and pre-recovery amendment below remain preserved; this status annotation was added after source0044cfa.
+
 The user said “Run it” for the recommendation to calibrate a substantially
 different recovery movement in short replays before another full experiment.
 This authorizes the finite calibration below, not another full-task or model

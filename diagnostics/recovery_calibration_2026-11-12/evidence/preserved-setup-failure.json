@@ -1,0 +1,199 @@
+{
+  "episode": {
+    "actions_executed": 97,
+    "admissions": {
+      "decision": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 4,
+          "max_abs": 1,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": false
+      },
+      "initial": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 2,
+          "max_abs": 1,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": false
+      }
+    },
+    "anchor_world": [
+      4.968186854910306,
+      -0.49895440422028015,
+      1.021410285264678
+    ],
+    "calibration_complete": false,
+    "command_input_whitelist": [
+      "robot0_eef_pos",
+      "fixed_robot_controller_origin_rotation"
+    ],
+    "controller_frame": "base",
+    "controller_goal_update_mode": "achieved",
+    "error": "AssertionError()",
+    "full_task_outcome": null,
+    "initial_step": 10,
+    "initial_time": 1.0000000000000007,
+    "model_calls": 0,
+    "native_success_observed": false,
+    "observations": {
+      "0": {
+        "folder": "observations/0",
+        "manifest": {
+          "bytes": 154336,
+          "digest": "9059791209dd68102b12cffe1e4e09ee52225b2317fddf277a6c38116be78bb3",
+          "file": "observation.npz",
+          "instruction": "pick the mug from the counter and place it under the coffee machine dispenser",
+          "interface": {
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32,
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1"
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "provenance": {
+            "boundary": "after0",
+            "layout": 1,
+            "seed": 218,
+            "settling_steps": 10,
+            "style": 1,
+            "task": "CoffeeSetupMug"
+          },
+          "schema_version": "wmd.observation.v1",
+          "sha256": "4e0148711d9a8b17c30aee3fef5401ea09bd3e78a2ed998f732e72d0444b9363"
+        }
+      },
+      "96": {
+        "folder": "observations/96",
+        "manifest": {
+          "bytes": 142279,
+          "digest": "0259a172c8d141386f7a7b7fd21a48183c36f95c3dbc876b1863091cdf704ad2",
+          "file": "observation.npz",
+          "instruction": "pick the mug from the counter and place it under the coffee machine dispenser",
+          "interface": {
+            "action": "robocasa.osc_pose7.denormalized.base_delta20hz.v1",
+            "forecast_steps": 32,
+            "observation": "robocasa.three_rgb224.proprio9.raw_bottom_up.v1"
+          },
+          "preprocessing": "raw native cameras; official Cosmos adapter performs orientation/JPEG/resize",
+          "provenance": {
+            "boundary": "after96",
+            "layout": 1,
+            "seed": 218,
+            "settling_steps": 10,
+            "style": 1,
+            "task": "CoffeeSetupMug"
+          },
+          "schema_version": "wmd.observation.v1",
+          "sha256": "e27eddecd823f8a6be5e7e6e105ebaee6497006fe1620201845ea3cf6c1d7e8b"
+        }
+      }
+    },
+    "origin": 218,
+    "plan": "base_hold",
+    "recording_or_replay": "record",
+    "reference_storage_bytes": 2549003,
+    "references": {
+      "decision": {
+        "episode_action_index": 96,
+        "files": {
+          "initial-nonimage-state.json": {
+            "bytes": 23729,
+            "sha256": "e3eadb6bbac80a5e9f081b0d9021211eb29d9c07670e94d1cdd4669cabf44d53"
+          },
+          "initial-physics.json": {
+            "bytes": 11216,
+            "sha256": "8523e3192925056f9c196007fd200693075299856df695c926e4ccdfb5d4f621"
+          },
+          "initial-physics.npz": {
+            "bytes": 3295,
+            "sha256": "501d4bfde7027b2a06b0609567fc7161ca30488873299c65d9ffeeac9b2901e7"
+          },
+          "initial-private-state.json.gz": {
+            "bytes": 1203140,
+            "sha256": "7011ddabacc1b20e84d843bd594669b0e90095fad8c0312621ec12b04a5d4d00",
+            "uncompressed_bytes": 21024783,
+            "uncompressed_sha256": "3b4d92252379eacaafa930a5f32bc6b6603f77b17ebd5a6a7c842308c8bdb86c"
+          }
+        }
+      },
+      "initial": {
+        "episode_action_index": 0,
+        "files": {
+          "initial-nonimage-state.json": {
+            "bytes": 23822,
+            "sha256": "170a31505ac717aa8c4498ce33f7b2795a698c01c0869e63a2e8d7f320d499a0"
+          },
+          "initial-physics.json": {
+            "bytes": 11350,
+            "sha256": "951476920b4dc0ffc4910373a0ee9abac6e63457901f2b4c4ccc3793e54e37b2"
+          },
+          "initial-physics.npz": {
+            "bytes": 3258,
+            "sha256": "62244c2dd3f877a0c8ed1db8b73f48c352bee51908bb3d7ae4bf4d23175661ec"
+          },
+          "initial-private-state.json.gz": {
+            "bytes": 1269193,
+            "sha256": "f97961f6db74b82ebd4df0f33ea3dd7a77634fac815e05c888c56c6f890ac8db",
+            "uncompressed_bytes": 21071569,
+            "uncompressed_sha256": "bc887fc93bb9319c2721ed3e981db156b376912e7cd56ad004d5216a69d74a81"
+          }
+        }
+      }
+    },
+    "repeat": 0,
+    "robot_origin_rotation": [
+      [
+        0.0032497623329513226,
+        -0.9999947195084476,
+        0.0
+      ],
+      [
+        0.9999947195084476,
+        0.0032497623329513226,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.9999999999999998
+      ]
+    ],
+    "seconds": 31.811020095832646,
+    "status": "incomplete"
+  },
+  "simulator_job": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "failed",
+    "exit_code": 1,
+    "error": null,
+    "finished_at": "2026-11-12T15:36:17.025072+00:00",
+    "elapsed_seconds": 33.05366656091064
+  },
+  "first_coordinator": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "failed",
+    "exit_code": 1,
+    "error": null,
+    "finished_at": "2026-11-12T15:36:17.153060+00:00",
+    "elapsed_seconds": 35.29134712740779
+  },
+  "second_coordinator": {
+    "schema_version": "wmd.job-result.v1",
+    "state": "succeeded",
+    "exit_code": 0,
+    "error": null,
+    "finished_at": "2026-11-12T15:59:56.258130+00:00",
+    "elapsed_seconds": 981.6098113656044
+  },
+  "first_source_preserved": true,
+  "invalid_slot_not_retried": true
+}

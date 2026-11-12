@@ -1,0 +1,21 @@
+{
+  "engineering_inspection_only": true,
+  "inspected_sheets": [
+    "e218.png",
+    "e219.png",
+    "e220.png",
+    "e221.png"
+  ],
+  "representative_cases": 12,
+  "scope": "Upright raw actual wrist at96/140/148/160 and endpoint left views; no predicted images or visual judge labels.",
+  "observation": "No obvious missing/black or orientation/color-channel defect in the inspected sheets. Contact and lift remain separately reported;219 recovery20mm-screen false does not mean no grasp.",
+  "numpy_feedback_commands_bit_exact": 512,
+  "source_commands_checked": 3777,
+  "replayed_eef_paths_bit_exact": 11,
+  "replayed_object_paths_bit_exact": 11,
+  "cpu_tests": 120,
+  "candidate_contract_diagnostics": 13,
+  "safe_extracted_regular_files": 1341,
+  "model_calls": 0,
+  "full_task_trials": 0
+}

@@ -2,6 +2,8 @@
 
 ## Active project documents
 
+- [Completed short recovery calibration,12 November](../diagnostics/recovery_calibration_2026-11-12/README.md), [frozen design/setup amendment](RECOVERY_CALIBRATION_2026-11-12.md) and [audit](../diagnostics/recovery_calibration_2026-11-12/evidence/terminal-audit.json).4cm motions repeat; no missed-grasp rescue, no new model/full-task runs. Allocation closed.
+
 - [Completed grasp approach/timing and actual-future comparison,12 November](../diagnostics/grasp_approaches_2026-11-12/README.md), [frozen design](GRASP_APPROACHES_2026-11-12.md) and [audited evidence](../diagnostics/grasp_approaches_2026-11-12/evidence/final-report.json). More accurate evidence leaves choices unchanged; all candidate success rates tie within each start. Allocation closed.
 
 - [Harder task selection: mug grasp and placement](HARDER_TASK_SELECTION_2026-11-09.md), [source audit](../diagnostics/task_design_2026-11-09/source-audit.json) and [proposed eight-episode qualification](../configs/proposals/coffee-qualification-2026-11-09.json). Historical design, superseded by the completed eight-episode qualification and48-branch comparison below.
