@@ -1,7 +1,4 @@
 """Geometry-targeted diagnostic grasps; privileged proposer, no learned policy."""
-import numpy as np
-from scipy.spatial.transform import Rotation
-
 ORIGINS=(218,219,220,221)
 PLANS=('base_hold','body_target','handle_target')
 PHASES=((12,'open_retreat'),(32,'align'),(52,'descend'),(68,'close'),(88,'lift'),(96,'hold'))
@@ -21,6 +18,7 @@ def require_protocol(p):
 
 def geometry_targets(vertices):
     """Deterministic local body/outer-handle targets from collision vertices."""
+    import numpy as np
     p=np.unique(np.round(np.asarray(vertices,dtype=np.float64),7),axis=0)
     if p.ndim!=2 or p.shape[1]!=3 or len(p)<20 or not np.isfinite(p).all():raise ValueError('Invalid mug mesh')
     lo,hi=p.min(axis=0),p.max(axis=0);height=hi[2]-lo[2]
@@ -72,6 +70,7 @@ def geometry_targets(vertices):
 def compiled_vertices(model,data,geom_ids,object_position,object_rotation):
     """Compiled geom-frame vertices -> object body frame, including mesh offsets."""
     import mujoco
+    import numpy as np
     clouds=[]
     for gid in geom_ids:
         if int(model.geom_type[gid])!=int(mujoco.mjtGeom.mjGEOM_MESH):raise ValueError('Non-mesh mug collider')
@@ -83,6 +82,8 @@ def compiled_vertices(model,data,geom_ids,object_position,object_rotation):
 
 
 def world_grasp(targets,plan,object_position,object_rotation,current_eef_rotation,pad_offset_local):
+    import numpy as np
+    from scipy.spatial.transform import Rotation
     if plan not in PLANS[1:]:raise ValueError('Unknown target recipe')
     position=np.asarray(object_position);rotation=np.asarray(object_rotation)
     grasp=position+rotation@np.asarray(targets['body_point' if plan=='body_target' else 'handle_point'])
@@ -96,6 +97,8 @@ def world_grasp(targets,plan,object_position,object_rotation,current_eef_rotatio
 
 
 def pose_command(target_position,target_rotation,current_position,current_rotation,controller_rotation,grip):
+    import numpy as np
+    from scipy.spatial.transform import Rotation
     position=np.asarray(current_position);rotation=np.asarray(current_rotation);frame=np.asarray(controller_rotation)
     error=np.asarray(target_position)-position
     angular_world=Rotation.from_matrix(np.asarray(target_rotation)@rotation.T).as_rotvec()
