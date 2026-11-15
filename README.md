@@ -1,6 +1,6 @@
 # World Model Decisions
 
-Active: [post-pickup placement diagnosis](docs/PLACEMENT_REPAIR_2026-11-15.md), followed by [one bounded release-condition repair](docs/PLACEMENT_RELEASE_2026-11-15.md) after first-stage closure. Existing states and native outcomes are preserved.
+Completed 15 November: [post-pickup diagnosis and working reference plans](diagnostics/placement_repair_2026-11-15/README.md). Four of eight origin/grasp cells complete; three provide upright, steady references. All runs are terminal; prediction-quality/selection gains remain untested.
 
 **What makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?**
 

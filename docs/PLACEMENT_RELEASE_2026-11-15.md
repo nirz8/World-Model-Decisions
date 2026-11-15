@@ -21,3 +21,7 @@ This tests whether a different release condition is sufficient after a working c
 ## Secondary usability diagnostic frozen before stage2 outcomes
 
 A saved stage1 native-positive220 handle endpoint is tilted15.28deg. Preserve it as native-positive and record that quality concern. For choosing a useful complete reference plan, separately report native success plus terminal tilt<=10deg, coffee-machine contact, no counter contact and maximum pairwise mug-position span over the last8 commands<=2mm. This secondary diagnostic is not a new task utility or a changed acceptance threshold for native outcomes; it prevents presenting a tilted/transient native-positive as a clean upright reference. Inspect all final views and report every native-positive that misses it.
+
+## Completion and retained results
+
+Completed and independently audited 15 November2026. See [the joint report](../diagnostics/placement_repair_2026-11-15/README.md). Stage1 completes2/8 unique cells (4/16 executions including exact replays); stage2 completes4/8 (5/9 executions). Three stage2 cells pass the separately frozen upright/steady reference screen. All native outcomes and failures are retained, and the unchanged first384 commands/state are independently checked. This allocation is closed; do not relaunch it. No new future/model comparison was executed.

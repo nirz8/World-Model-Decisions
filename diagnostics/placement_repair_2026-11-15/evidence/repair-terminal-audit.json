@@ -1,0 +1,1382 @@
+{
+  "status": "completed",
+  "stage": "repair",
+  "source_commit": "3632038e5db4e95e775af274ff57c7dacbad24c9",
+  "trials": 16,
+  "independent_origins": 4,
+  "unique_origin_grasp_cells": 8,
+  "successes": 4,
+  "first_execution_successes": 2,
+  "unknown_invalid": 0,
+  "commands_checked": 9120,
+  "native_geometry_frames_checked": 9136,
+  "maximum_geometry_metric_error": 5.551115123125783e-17,
+  "feedback_commands_recomputed": 3024,
+  "admissions_recomputed": 48,
+  "reference_storage_bytes": 309621580,
+  "exact_replays": [
+    {
+      "job": "pr01-e218-body_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e218-handle_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e219-body_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e219-handle_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e220-body_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e220-handle_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e221-body_target-r1",
+      "entire_task_path_exact": true
+    },
+    {
+      "job": "pr01-e221-handle_target-r1",
+      "entire_task_path_exact": true
+    }
+  ],
+  "model_calls": 0,
+  "all_jobs_terminal": true,
+  "jobs": {
+    "placement-repair-20261115-01": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:22:16.882410+00:00",
+      "elapsed_seconds": 1252.0046551087871
+    },
+    "pr01-e218-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:02:41.961083+00:00",
+      "elapsed_seconds": 74.92849385365844
+    },
+    "pr01-e218-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:04:02.333462+00:00",
+      "elapsed_seconds": 75.09180917032063
+    },
+    "pr01-e218-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:05:23.402898+00:00",
+      "elapsed_seconds": 75.38345774170011
+    },
+    "pr01-e218-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:06:43.292701+00:00",
+      "elapsed_seconds": 74.72506436519325
+    },
+    "pr01-e219-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:08:04.289344+00:00",
+      "elapsed_seconds": 75.2322923829779
+    },
+    "pr01-e219-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:09:24.080100+00:00",
+      "elapsed_seconds": 74.5812278278172
+    },
+    "pr01-e219-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:10:44.834974+00:00",
+      "elapsed_seconds": 75.07633022032678
+    },
+    "pr01-e219-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:12:04.834131+00:00",
+      "elapsed_seconds": 74.77701948024333
+    },
+    "pr01-e220-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:13:26.502079+00:00",
+      "elapsed_seconds": 76.04898170288652
+    },
+    "pr01-e220-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:14:47.512177+00:00",
+      "elapsed_seconds": 75.77509192563593
+    },
+    "pr01-e220-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:15:59.581560+00:00",
+      "elapsed_seconds": 66.12012664880604
+    },
+    "pr01-e220-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:17:11.499849+00:00",
+      "elapsed_seconds": 67.03010218311101
+    },
+    "pr01-e221-body_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:18:32.307381+00:00",
+      "elapsed_seconds": 75.38655175082386
+    },
+    "pr01-e221-body_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:19:53.836254+00:00",
+      "elapsed_seconds": 76.23135216813534
+    },
+    "pr01-e221-handle_target-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:21:04.143160+00:00",
+      "elapsed_seconds": 64.56474356446415
+    },
+    "pr01-e221-handle_target-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T14:22:13.411272+00:00",
+      "elapsed_seconds": 64.47217432130128
+    }
+  },
+  "coordinator_seconds": 1251.9106265567243,
+  "simulator_gpu_job_seconds": 1165.4248193074018,
+  "source_hashes_checked": 142,
+  "source_files_verified_via_historical_git_object": 0,
+  "input_hashes_checked": 241,
+  "prior_results_sha256_unchanged": {
+    "outputs/coffee_plan_comparison_2026-11-09/grasp-01/result.json": "d9b7ea946bd20f748a0a07e598e4baf94a06bad5425536e4afd303b36d4bd4a6",
+    "outputs/coffee_qualification_2026-11-09/coffee-01/result.json": "fae31be9b028c1c62fb88c96a30bf7287ad8b8d18d2da8d2da30bd882be25588",
+    "outputs/coffee_sampling_2026-11-11/sampling-01/result.json": "dcc8cd64d004fd05c10bea10815447dfedbc6369a9babb16143d38efe92b070e",
+    "outputs/comparison_bank_2026-11-05/b0-01/result.json": "016ee9152997a991a2c193632c082ceeb318f3d9b08b2da5a68711109a5b1db0",
+    "outputs/comparison_bank_2026-11-05/b1-01/result.json": "5673c961f5f37a8d99df4dd401a052318b71c8a44aee20490efe205716793b09",
+    "outputs/comparison_bank_2026-11-05/b2-01/result.json": "aa20ef580217aec42c33e73a2b81df927210098a567c1de0aabe9e3da3c183b1",
+    "outputs/comparison_bank_2026-11-05/b3-01/result.json": "d80dbcf8da94f8ae0a0cb026183366e0c4cec28289cc38cf0ccf743829840aab",
+    "outputs/contact_decisions_2026-11-08/contact-02/result.json": "6261586fe1dc30deb13adb3f9a0119ffd0c1174a7e512d1d6976ffb6f66fdc4b",
+    "outputs/fixed_action_forecast_2026-11-11/analysis.json": "5f0cd56010e7e7fd6dcb3b7f27de656912fa33087e14401629189013c5f8b073",
+    "outputs/grasp_approaches_2026-11-12/grasp-01/result.json": "f45e0884a664ef087204e59c40d40ce01fb5ea9f67244b1bc2ace3a46daeac14",
+    "outputs/grasp_completion_2026-11-12/full-01/result.json": "6d9f459176b55564df88a6211ce9b96f4078f54f6ca96e6c22f7c47c434e84d6",
+    "outputs/independent_cases_2026-11-11/indep-01/result.json": "99427ed4d15cf559691ca4827f1b358fcdf1760be65fdb0677f28a0c0062e6ce",
+    "outputs/recovery_calibration_2026-11-12/result02.json": "b28bc18ed9b5605a99c3ebc11932f80c62b9ac8bbd05418ea3b947c8c9b71255",
+    "outputs/replanning_control_2026-11-09/replan-01/result.json": "4057570551e5dc440a3431b221368f14f7499a916473ed28370e744e7b6fe932",
+    "outputs/targeted_grasp_2026-11-12/result.json": "cd6236b2040b039995111d98d8ed1ff30849e55b77a6851156bde12ac9725e7b"
+  },
+  "preserved_failure_hashes_checked": 30,
+  "selected_gpu_states": [
+    "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0",
+    "2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0"
+  ],
+  "selected_gpus_idle": true,
+  "episodes": [
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 408,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 60.72705071082623,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 5.066689467001354,
+      "final_xy_mm": 31.099630851434533,
+      "first_success": null,
+      "job": "pr01-e218-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 74.92849385365844,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:02:41.961083+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 218,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 20686099,
+      "release_index": null,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 60.72705071082623,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 5.066689467001354,
+      "final_xy_mm": 31.099630851434533,
+      "first_success": null,
+      "job": "pr01-e218-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 75.09180917032063,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:04:02.333462+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 218,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 20686099,
+      "release_index": null,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 408,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 51.330439769622636,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 4.152466681967051,
+      "final_xy_mm": 40.01560228145779,
+      "first_success": null,
+      "job": "pr01-e218-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 75.38345774170011,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:05:23.402898+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 218,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 19063963,
+      "release_index": null,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 51.330439769622636,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 4.152466681967051,
+      "final_xy_mm": 40.01560228145779,
+      "first_success": null,
+      "job": "pr01-e218-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 74.72506436519325,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:06:43.292701+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 218,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 19063963,
+      "release_index": null,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 408,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 60.320882451111686,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 8.124795543531341,
+      "final_xy_mm": 29.912141363673488,
+      "first_success": null,
+      "job": "pr01-e219-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 75.2322923829779,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:08:04.289344+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 219,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 21084017,
+      "release_index": null,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 60.320882451111686,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 8.124795543531341,
+      "final_xy_mm": 29.912141363673488,
+      "first_success": null,
+      "job": "pr01-e219-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 74.5812278278172,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:09:24.080100+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 219,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 21084017,
+      "release_index": null,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 408,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 48.62389023789373,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 4.353646241431993,
+      "final_xy_mm": 25.0220896972867,
+      "first_success": null,
+      "job": "pr01-e219-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 75.07633022032678,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:10:44.834974+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 6.245004513516506e-17,
+      "origin": 219,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 19878093,
+      "release_index": null,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 1,
+            "max_abs": 1,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": false
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 48.62389023789373,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 4.353646241431993,
+      "final_xy_mm": 25.0220896972867,
+      "first_success": null,
+      "job": "pr01-e219-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 74.77701948024333,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:12:04.834131+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 6.245004513516506e-17,
+      "origin": 219,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 19877753,
+      "release_index": null,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 408,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 61.488510171957984,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 6.925355194673326,
+      "final_xy_mm": 68.5509016608783,
+      "first_success": null,
+      "job": "pr01-e220-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 76.04898170288652,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:13:26.502079+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 1.1102230246251565e-16,
+      "origin": 220,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 20755922,
+      "release_index": null,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 61.488510171957984,
+      "final_machine_contact": false,
+      "final_tilt_degrees": 6.925355194673326,
+      "final_xy_mm": 68.5509016608783,
+      "first_success": null,
+      "job": "pr01-e220-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 75.77509192563593,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:14:47.512177+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 1.1102230246251565e-16,
+      "origin": 220,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 20755922,
+      "release_index": null,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 483,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 291,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 252.12228555793214,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 15.278102096833704,
+      "final_xy_mm": 15.233937000452212,
+      "first_success": 483,
+      "job": "pr01-e220-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 66.12012664880604,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:15:59.581560+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 5.355958732078392e-17,
+      "origin": 220,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 16492513,
+      "release_index": 384,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": true
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 483,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 252.12228555793214,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 15.278102096833704,
+      "final_xy_mm": 15.233937000452212,
+      "first_success": 483,
+      "job": "pr01-e220-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 67.03010218311101,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:17:11.499849+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 5.355958732078392e-17,
+      "origin": 220,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 16492513,
+      "release_index": 384,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": true
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 408,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 62.627653541220724,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 5.435268248236255,
+      "final_xy_mm": 36.320801617251774,
+      "first_success": null,
+      "job": "pr01-e221-body_target-r0",
+      "job_result": {
+        "elapsed_seconds": 75.38655175082386,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:18:32.307381+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 221,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 21110516,
+      "release_index": null,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 600,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 62.627653541220724,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 5.435268248236255,
+      "final_xy_mm": 36.320801617251774,
+      "first_success": null,
+      "job": "pr01-e221-body_target-r1",
+      "job_result": {
+        "elapsed_seconds": 76.23135216813534,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:19:53.836254+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 8.326672684688674e-17,
+      "origin": 221,
+      "plan": "body_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 21110516,
+      "release_index": null,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": false
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 477,
+      "exact_command_replay": false,
+      "feedback_commands_recomputed": 285,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 252.7244611128137,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 0.004918148325126863,
+      "final_xy_mm": 20.08364338996892,
+      "first_success": 477,
+      "job": "pr01-e221-handle_target-r0",
+      "job_result": {
+        "elapsed_seconds": 64.56474356446415,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:21:04.143160+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 5.551115123125783e-17,
+      "origin": 221,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 15739837,
+      "release_index": 384,
+      "repeat": 0,
+      "replay_endpoint_admission": null,
+      "success": true
+    },
+    {
+      "admissions": {
+        "0": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "192": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        },
+        "96": {
+          "development_admitted": true,
+          "image_comparison": {
+            "changed_channels": 0,
+            "max_abs": 0,
+            "proprio_exact": true,
+            "views_distinct": true
+          },
+          "nonimage_private_exact": true,
+          "physics_max_abs": 0.0,
+          "strict_legal_equality": true
+        }
+      },
+      "commands_checked": 477,
+      "exact_command_replay": true,
+      "feedback_commands_recomputed": 0,
+      "final_counter_contact": false,
+      "final_hand_distance_mm": 252.7244611128137,
+      "final_machine_contact": true,
+      "final_tilt_degrees": 0.004918148325126863,
+      "final_xy_mm": 20.08364338996892,
+      "first_success": 477,
+      "job": "pr01-e221-handle_target-r1",
+      "job_result": {
+        "elapsed_seconds": 64.47217432130128,
+        "error": null,
+        "exit_code": 0,
+        "finished_at": "2026-11-15T14:22:13.411272+00:00",
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded"
+      },
+      "maximum_feedback_recompute_error": 5.551115123125783e-17,
+      "origin": 221,
+      "plan": "handle_target",
+      "provenance_sha256": "f48fa6eb9d26f5c8c668485df284c1b262b99b69bd40d33617f69910d2762da1",
+      "reference_storage_bytes": 15739837,
+      "release_index": 384,
+      "repeat": 1,
+      "replay_endpoint_admission": {
+        "development_admitted": true,
+        "image_comparison": {
+          "changed_channels": 0,
+          "max_abs": 0,
+          "proprio_exact": true,
+          "views_distinct": true
+        },
+        "nonimage_private_exact": true,
+        "physics_max_abs": 0.0,
+        "strict_legal_equality": true
+      },
+      "success": true
+    }
+  ],
+  "posthoc_export_helper_sha256": "38abaaa280abd14b4ae7ebd6469868f0fd7c7e710fe10dab252447f26414dc5a"
+}

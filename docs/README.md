@@ -1,5 +1,7 @@
 # Documentation map
 
+Latest measured result: [post-pickup diagnosis and complete reference plans](../diagnostics/placement_repair_2026-11-15/README.md). [Prospective matched future comparison](POST_PICKUP_COMPARISON_NEXT_2026-11-15.md), not launched.
+
 ## Active project documents
 
 - [Completed rim/handle full-task comparison,15 November](../diagnostics/grasp_completion_2026-11-12/README.md), [frozen design](GRASP_COMPLETION_2026-11-12.md) and [audit](../diagnostics/grasp_completion_2026-11-12/evidence/terminal-audit.json). Original/time control3/12 each, rim/handle0/12 each despite24 initially held/lifted grasps; native near-miss details preserved. All36 new trials valid; allocation closed.

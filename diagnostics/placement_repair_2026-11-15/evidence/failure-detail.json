@@ -1,0 +1,37 @@
+{
+  "cpu_only": true,
+  "physics_steps": 0,
+  "model_calls": 0,
+  "job": "pr02-e219-body_target-r0",
+  "first_open_command": 436,
+  "first_lift_open_command": 460,
+  "first_withdrawal_command": 492,
+  "first_tilt_exceedances_degrees": {
+    "10": {
+      "episode_action_index": 439,
+      "phase": "open",
+      "xy_mm": 40.82355684767662
+    },
+    "20": {
+      "episode_action_index": 464,
+      "phase": "lift_open",
+      "xy_mm": 76.44867607964873
+    },
+    "30": {
+      "episode_action_index": 465,
+      "phase": "lift_open",
+      "xy_mm": 85.28154895220149
+    },
+    "60": {
+      "episode_action_index": 466,
+      "phase": "lift_open",
+      "xy_mm": 93.4541710141938
+    }
+  },
+  "source_sha256": {
+    "episode.json": "ce0a1719af7cf12a03a52c992b777ad691e2576b92f45c7bd4d815bbe649866a",
+    "task-trace.jsonl": "737c91486228cc851b06ae3f6b797b0b95a5b756708cb1434ef56d78ebb276b8",
+    "steps.jsonl": "e9d72299f6597c7e3d07e49d6ee039e2860df564812f05c35ce289fc50da7082"
+  },
+  "interpretation": "Initial tilt/region exit occurs during stationary opening, before the scheduled lift and withdrawal. Exact contact cause is not established."
+}

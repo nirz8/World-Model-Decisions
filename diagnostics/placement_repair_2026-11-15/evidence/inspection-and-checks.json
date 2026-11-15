@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-15",
+  "all_eight_hover_gate_final_camera_triplets_visually_inspected": true,
+  "working_snapshot_gif_frames": 13,
+  "working_snapshot_gif_dimensions": [
+    1008,
+    366
+  ],
+  "snapshot_gif_is_not_continuous_video": true,
+  "plots_and_final_images_readable": true,
+  "quality_labels_agree_with_frozen_numeric_screen": true,
+  "native_outcomes_not_relabelled": true,
+  "unit_tests_before_stage2": 138,
+  "worker_and_auditor_cpu_fixture_cases": 4,
+  "local_independent_audit": {
+    "commands_checked": 13957,
+    "geometry_frames": 13982,
+    "maximum_geometry_metric_error": 5.551115123125783e-17,
+    "feedback_commands_recomputed": 5833,
+    "admissions_recomputed": 84,
+    "cross_host_metadata_roundoff": [
+      {
+        "job": "pr01-e218-body_target-r0",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            1.1102230246251565e-16,
+            8.326672684688674e-17
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      },
+      {
+        "job": "pr01-e218-body_target-r1",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            1.1102230246251565e-16,
+            8.326672684688674e-17
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      },
+      {
+        "job": "pr01-e220-body_target-r0",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            8.326672684688674e-17,
+            1.1102230246251565e-16
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      },
+      {
+        "job": "pr01-e220-body_target-r1",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            8.326672684688674e-17,
+            1.1102230246251565e-16
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      },
+      {
+        "job": "pr02-e218-body_target-r0",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            8.326672684688674e-17,
+            5.551115123125783e-17
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      },
+      {
+        "job": "pr02-e218-body_target-r1",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            8.326672684688674e-17,
+            5.551115123125783e-17
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      },
+      {
+        "job": "pr02-e220-body_target-r0",
+        "differences": {
+          "maximum_feedback_recompute_error": [
+            8.326672684688674e-17,
+            1.1102230246251565e-16
+          ]
+        },
+        "unchanged_command_tolerance": 1e-10
+      }
+    ]
+  },
+  "review": "/home/nir-sassy/SAIL/World-Model-Decisions/outputs/placement_repair_2026-11-15/review/comparison.html"
+}
