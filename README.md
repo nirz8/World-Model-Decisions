@@ -1,6 +1,6 @@
 # World Model Decisions
 
-Active: [bounded post-pickup diagnosis and placement repair](docs/PLACEMENT_REPAIR_2026-11-15.md), authorized15November. Sixteen simulator jobs on existing states; native outcome and all prior evidence preserved.
+Active: [post-pickup placement diagnosis](docs/PLACEMENT_REPAIR_2026-11-15.md), followed by [one bounded release-condition repair](docs/PLACEMENT_RELEASE_2026-11-15.md) after first-stage closure. Existing states and native outcomes are preserved.
 
 **What makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?**
 

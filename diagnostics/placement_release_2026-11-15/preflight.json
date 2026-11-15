@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-15",
+  "unit_tests_passed": 138,
+  "placement_specific_tests_passed": 10,
+  "cpu_only_worker_audit_fixtures": {
+    "unchanged_precise_gate": [
+      {
+        "success": false,
+        "commands_checked": 600
+      },
+      {
+        "success": true,
+        "commands_checked": 456
+      }
+    ],
+    "changed_hover_gate": [
+      {
+        "success": false,
+        "commands_checked": 600
+      },
+      {
+        "success": true,
+        "commands_checked": 456
+      }
+    ]
+  },
+  "physics_steps": 0,
+  "model_calls": 0,
+  "scope": "Schedule, gate, action recording and independent auditor plumbing; not contact feasibility."
+}

@@ -40,10 +40,13 @@ class Controller:
         self.release_index = None
         self.release_position = None
 
+    def inside_release_gate(self, mug):
+        return math.dist(mug, self.frozen['desired_object_position']) <= .012
+
     def target(self, relative_index, mug, eef):
         desired = list(self.frozen['desired_object_position'])
         if self.release_index is None:
-            self.stable = self.stable+1 if math.dist(mug, desired) <= .012 else 0
+            self.stable = self.stable+1 if self.inside_release_gate(mug) else 0
             if relative_index >= 192 and self.stable >= 4:
                 self.release_index = relative_index
                 self.release_position = list(eef)
