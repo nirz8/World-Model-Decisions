@@ -1,0 +1,1159 @@
+{
+  "status": "completed",
+  "source_commit": "10f4e2af84f269f62f587c6c14b055b87e7dd9cc",
+  "new_trials": 36,
+  "cached_original_trials": 12,
+  "unknown_invalid": 0,
+  "new_commands_checked": 20786,
+  "cached_commands_checked": 6234,
+  "admissions_recomputed": 108,
+  "continuation_queries": 885,
+  "all_jobs_terminal": true,
+  "jobs": {
+    "gc01-e218-base_hold-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:31:51.234800+00:00",
+      "elapsed_seconds": 950.4409991893917
+    },
+    "gc01-e218-base_hold-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:21:37.664264+00:00",
+      "elapsed_seconds": 300.54905061703175
+    },
+    "gc01-e218-base_hold-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:26:42.086417+00:00",
+      "elapsed_seconds": 300.3891209559515
+    },
+    "gc01-e218-base_hold-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:31:46.479916+00:00",
+      "elapsed_seconds": 300.42980206385255
+    },
+    "gc01-e218-body_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:47:49.537424+00:00",
+      "elapsed_seconds": 950.1072780173272
+    },
+    "gc01-e218-body_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:37:36.855910+00:00",
+      "elapsed_seconds": 300.89477682858706
+    },
+    "gc01-e218-body_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:42:41.255059+00:00",
+      "elapsed_seconds": 300.33321042358875
+    },
+    "gc01-e218-body_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:47:44.944215+00:00",
+      "elapsed_seconds": 299.73054191470146
+    },
+    "gc01-e218-handle_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:03:52.143200+00:00",
+      "elapsed_seconds": 954.4043134432286
+    },
+    "gc01-e218-handle_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:53:36.446927+00:00",
+      "elapsed_seconds": 301.9907326530665
+    },
+    "gc01-e218-handle_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T10:58:41.964494+00:00",
+      "elapsed_seconds": 301.6019446467981
+    },
+    "gc01-e218-handle_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:03:47.582997+00:00",
+      "elapsed_seconds": 301.6415295517072
+    },
+    "gc01-e219-base_hold-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:11:21.220819+00:00",
+      "elapsed_seconds": 440.8465669490397
+    },
+    "gc01-e219-base_hold-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:06:48.119353+00:00",
+      "elapsed_seconds": 131.09636061266065
+    },
+    "gc01-e219-base_hold-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:09:02.194158+00:00",
+      "elapsed_seconds": 130.19066230673343
+    },
+    "gc01-e219-base_hold-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:11:16.368715+00:00",
+      "elapsed_seconds": 130.29230526089668
+    },
+    "gc01-e219-body_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:27:20.877918+00:00",
+      "elapsed_seconds": 951.4266339223832
+    },
+    "gc01-e219-body_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:17:07.234073+00:00",
+      "elapsed_seconds": 301.2933765379712
+    },
+    "gc01-e219-body_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:22:11.556820+00:00",
+      "elapsed_seconds": 300.35460696648806
+    },
+    "gc01-e219-body_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:27:16.017832+00:00",
+      "elapsed_seconds": 300.37182515580207
+    },
+    "gc01-e219-handle_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:43:18.381104+00:00",
+      "elapsed_seconds": 949.3142636986449
+    },
+    "gc01-e219-handle_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:33:07.040990+00:00",
+      "elapsed_seconds": 301.2937327437103
+    },
+    "gc01-e219-handle_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:38:10.237448+00:00",
+      "elapsed_seconds": 299.1854522014037
+    },
+    "gc01-e219-handle_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:43:13.583626+00:00",
+      "elapsed_seconds": 299.3322847215459
+    },
+    "gc01-e220-base_hold-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:59:19.880624+00:00",
+      "elapsed_seconds": 953.3018842376769
+    },
+    "gc01-e220-base_hold-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:49:04.927449+00:00",
+      "elapsed_seconds": 301.92411094065756
+    },
+    "gc01-e220-base_hold-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:54:09.959762+00:00",
+      "elapsed_seconds": 301.0866736760363
+    },
+    "gc01-e220-base_hold-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T11:59:15.219534+00:00",
+      "elapsed_seconds": 301.3362501626834
+    },
+    "gc01-e220-body_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:15:23.295177+00:00",
+      "elapsed_seconds": 955.1489000935107
+    },
+    "gc01-e220-body_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:05:07.051639+00:00",
+      "elapsed_seconds": 302.58386530261487
+    },
+    "gc01-e220-body_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:10:12.893721+00:00",
+      "elapsed_seconds": 301.85408741422
+    },
+    "gc01-e220-body_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:15:18.581672+00:00",
+      "elapsed_seconds": 301.7320204144344
+    },
+    "gc01-e220-handle_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:31:21.112049+00:00",
+      "elapsed_seconds": 949.5996699035168
+    },
+    "gc01-e220-handle_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:21:08.375161+00:00",
+      "elapsed_seconds": 300.4438860686496
+    },
+    "gc01-e220-handle_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:26:12.563947+00:00",
+      "elapsed_seconds": 300.2293553100899
+    },
+    "gc01-e220-handle_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:31:16.443267+00:00",
+      "elapsed_seconds": 299.90037463605404
+    },
+    "gc01-e221-base_hold-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:47:18.982832+00:00",
+      "elapsed_seconds": 949.6361245932057
+    },
+    "gc01-e221-base_hold-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:37:07.070476+00:00",
+      "elapsed_seconds": 300.8845241283998
+    },
+    "gc01-e221-base_hold-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:42:10.497244+00:00",
+      "elapsed_seconds": 299.48179124481976
+    },
+    "gc01-e221-base_hold-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:47:14.267148+00:00",
+      "elapsed_seconds": 299.8344290740788
+    },
+    "gc01-e221-body_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:03:14.231388+00:00",
+      "elapsed_seconds": 946.9338623033836
+    },
+    "gc01-e221-body_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:53:04.012952+00:00",
+      "elapsed_seconds": 300.0907952627167
+    },
+    "gc01-e221-body_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T12:58:06.686903+00:00",
+      "elapsed_seconds": 298.741627369076
+    },
+    "gc01-e221-body_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:03:09.581724+00:00",
+      "elapsed_seconds": 298.98295820783824
+    },
+    "gc01-e221-handle_target-model": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:19:11.929593+00:00",
+      "elapsed_seconds": 949.526464077644
+    },
+    "gc01-e221-handle_target-r0-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:08:59.688900+00:00",
+      "elapsed_seconds": 300.8975434238091
+    },
+    "gc01-e221-handle_target-r1-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:14:03.458633+00:00",
+      "elapsed_seconds": 299.82793158851564
+    },
+    "gc01-e221-handle_target-r2-sim": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:19:07.239984+00:00",
+      "elapsed_seconds": 299.84158925991505
+    },
+    "grasp-completion01-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T13:19:12.253636+00:00",
+      "elapsed_seconds": 10999.952400847338
+    }
+  },
+  "model_gpu_job_seconds": 10900.686960428953,
+  "simulator_gpu_job_seconds": 10310.645129647106,
+  "coordinator_seconds": 10999.952400847338,
+  "reference_storage_bytes": 184391359,
+  "selected_gpus": [
+    "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0",
+    "2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0"
+  ],
+  "selected_gpus_idle": true,
+  "summary": {
+    "baseline_trials_reused": 12,
+    "complete": true,
+    "contrasts": [
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "body_target",
+        "reference": "original",
+        "ties": 9,
+        "wins": 0
+      },
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "body_target",
+        "reference": "base_hold",
+        "ties": 9,
+        "wins": 0
+      },
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "handle_target",
+        "reference": "original",
+        "ties": 9,
+        "wins": 0
+      },
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "handle_target",
+        "reference": "base_hold",
+        "ties": 9,
+        "wins": 0
+      }
+    ],
+    "fixed_plan_successes": {
+      "base_hold": 3,
+      "body_target": 0,
+      "handle_target": 0,
+      "original": 3
+    },
+    "new_failures": 33,
+    "new_successes": 3,
+    "new_trials": 36,
+    "new_unknown": 0,
+    "origins": {
+      "218": {
+        "means": {
+          "base_hold": 0.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 0.0
+        },
+        "outcomes": {
+          "base_hold": [
+            false,
+            false,
+            false
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "219": {
+        "means": {
+          "base_hold": 1.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 1.0
+        },
+        "outcomes": {
+          "base_hold": [
+            true,
+            true,
+            true
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "220": {
+        "means": {
+          "base_hold": 0.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 0.0
+        },
+        "outcomes": {
+          "base_hold": [
+            false,
+            false,
+            false
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "221": {
+        "means": {
+          "base_hold": 0.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 0.0
+        },
+        "outcomes": {
+          "base_hold": [
+            false,
+            false,
+            false
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    }
+  },
+  "cached_audits": [
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 218,
+      "continuation_seed": 195,
+      "success": false,
+      "source_job": "ic01-e218-p5-r0-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.954344986467466,
+          -0.39806788207544735,
+          1.066339884516413
+        ],
+        "object_quaternion_wxyz": [
+          0.8317465425397979,
+          0.3269745509290223,
+          -0.14094438455729544,
+          0.4259342818788141
+        ],
+        "gripper_site_position": [
+          4.9828626316653875,
+          -0.39775471225347514,
+          1.026963240295614
+        ],
+        "target_site_position": [
+          4.9079070510461476,
+          -0.38619490666064304,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.04793171592375002,
+        "target_abs_z_distance": 0.06765848444675115,
+        "gripper_object_distance": 0.048619690178602765,
+        "gripper_qpos": [
+          0.006907557416650019,
+          -0.009863229751885621
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": false,
+        "coffee_machine_contact": true,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 218,
+      "continuation_seed": 196,
+      "success": false,
+      "source_job": "ic01-e218-p5-r1-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.933285626251563,
+          -0.5139867742470282,
+          0.96827433506657
+        ],
+        "object_quaternion_wxyz": [
+          0.7969889369699023,
+          0.00015926243465180608,
+          4.729036099284538e-05,
+          0.6039938797261799
+        ],
+        "gripper_site_position": [
+          4.786956872438648,
+          -0.62562259891212,
+          1.1700978832233841
+        ],
+        "target_site_position": [
+          4.9079070510461476,
+          -0.38619490666064304,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.1302875032406145,
+        "target_abs_z_distance": 0.03040706500309176,
+        "gripper_object_distance": 0.27314356322582745,
+        "gripper_qpos": [
+          0.03997493619186746,
+          -0.040001861054587716
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 218,
+      "continuation_seed": 197,
+      "success": false,
+      "source_job": "ic01-e218-p5-r2-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.934160391553124,
+          -0.5144854492989599,
+          0.9682743366753712
+        ],
+        "object_quaternion_wxyz": [
+          0.7936631776212523,
+          0.00015898061127166444,
+          4.8113378247066635e-05,
+          0.6083574055589401
+        ],
+        "gripper_site_position": [
+          5.0120824429154816,
+          -0.7209515890753524,
+          1.192444204208741
+        ],
+        "target_site_position": [
+          4.9079070510461476,
+          -0.38619490666064304,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.1309492314532965,
+        "target_abs_z_distance": 0.030407063394290557,
+        "gripper_object_distance": 0.31456675360344644,
+        "gripper_qpos": [
+          0.04000529165932422,
+          -0.03989606553219604
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 279,
+      "first_success": 279,
+      "origin": 219,
+      "continuation_seed": 195,
+      "success": true,
+      "source_job": "ic01-e219-p5-r0-sim",
+      "final_task_facts": {
+        "episode_action_index": 279,
+        "object_position": [
+          4.719773948679723,
+          -0.39964675249216397,
+          1.0448388671050461
+        ],
+        "object_quaternion_wxyz": [
+          0.7450721615500933,
+          0.08061837816687742,
+          -0.0579583133094882,
+          0.6595521094675787
+        ],
+        "gripper_site_position": [
+          4.779609473355139,
+          -0.5682306065558256,
+          1.2359339518866812
+        ],
+        "target_site_position": [
+          4.707602750824797,
+          -0.4063342998715145,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.013887452868500676,
+        "target_abs_z_distance": 0.04615746703538437,
+        "gripper_object_distance": 0.2617596937877192,
+        "gripper_qpos": [
+          0.03961854364686908,
+          -0.03978877553894151
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": false,
+        "coffee_machine_contact": true,
+        "native_success": true
+      }
+    },
+    {
+      "commands_checked": 276,
+      "first_success": 276,
+      "origin": 219,
+      "continuation_seed": 196,
+      "success": true,
+      "source_job": "ic01-e219-p5-r1-sim",
+      "final_task_facts": {
+        "episode_action_index": 276,
+        "object_position": [
+          4.7225296806648505,
+          -0.39998588811149294,
+          1.0445340200078561
+        ],
+        "object_quaternion_wxyz": [
+          0.7482481492570241,
+          0.07125673230439278,
+          -0.05400107015096999,
+          0.6573667695109697
+        ],
+        "gripper_site_position": [
+          4.784192233959977,
+          -0.5719897621444412,
+          1.2267455270051193
+        ],
+        "target_site_position": [
+          4.707602750824797,
+          -0.4063342998715145,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.01622083741132589,
+        "target_abs_z_distance": 0.04585261993819434,
+        "gripper_object_distance": 0.25804774062841607,
+        "gripper_qpos": [
+          0.039586519806019224,
+          -0.039769119830156185
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": false,
+        "coffee_machine_contact": true,
+        "native_success": true
+      }
+    },
+    {
+      "commands_checked": 279,
+      "first_success": 279,
+      "origin": 219,
+      "continuation_seed": 197,
+      "success": true,
+      "source_job": "ic01-e219-p5-r2-sim",
+      "final_task_facts": {
+        "episode_action_index": 279,
+        "object_position": [
+          4.718536288712588,
+          -0.40017084307205936,
+          1.0445974846596364
+        ],
+        "object_quaternion_wxyz": [
+          0.7534364594486147,
+          0.07409502514108827,
+          -0.05488060508681875,
+          0.6510234619490934
+        ],
+        "gripper_site_position": [
+          4.783103385661035,
+          -0.572040610472087,
+          1.2322294622387546
+        ],
+        "target_site_position": [
+          4.707602750824797,
+          -0.4063342998715145,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.012551113514845074,
+        "target_abs_z_distance": 0.04591608458997465,
+        "gripper_object_distance": 0.2625145442918172,
+        "gripper_qpos": [
+          0.03962590880073977,
+          -0.039807690304732794
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": false,
+        "coffee_machine_contact": true,
+        "native_success": true
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 220,
+      "continuation_seed": 195,
+      "success": false,
+      "source_job": "ic01-e220-p5-r0-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.223547122948329,
+          -0.5350642369958267,
+          0.9682743106197557
+        ],
+        "object_quaternion_wxyz": [
+          0.9738234241305141,
+          0.0001649779095717369,
+          -2.2219543435115154e-05,
+          0.22730576522231055
+        ],
+        "gripper_site_position": [
+          4.165169523956737,
+          -0.7209979553787775,
+          1.105130339113062
+        ],
+        "target_site_position": [
+          4.305196043534598,
+          -0.4185202424731407,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.14229915281619468,
+        "target_abs_z_distance": 0.03040708944990611,
+        "gripper_object_distance": 0.2381362304033013,
+        "gripper_qpos": [
+          0.03994376824460127,
+          -0.040000343623312735
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 220,
+      "continuation_seed": 196,
+      "success": false,
+      "source_job": "ic01-e220-p5-r1-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.2235471230375845,
+          -0.5350642370475555,
+          0.9682743106197557
+        ],
+        "object_quaternion_wxyz": [
+          0.9738234241455209,
+          0.00016497790957122613,
+          -2.2219543443608103e-05,
+          0.2273057651580189
+        ],
+        "gripper_site_position": [
+          4.1454454726384,
+          -0.8249220057114043,
+          1.1606523894086158
+        ],
+        "target_site_position": [
+          4.305196043534598,
+          -0.4185202424731407,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.1422991528073474,
+        "target_abs_z_distance": 0.03040708944990611,
+        "gripper_object_distance": 0.3565483404089193,
+        "gripper_qpos": [
+          0.04000191265782521,
+          -0.03994046682347379
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 220,
+      "continuation_seed": 197,
+      "success": false,
+      "source_job": "ic01-e220-p5-r2-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.223547123594693,
+          -0.535064237047077,
+          0.9682743106197556
+        ],
+        "object_quaternion_wxyz": [
+          0.9738234240878576,
+          0.0001649779095807981,
+          -2.2219543388086987e-05,
+          0.22730576540506026
+        ],
+        "gripper_site_position": [
+          4.160236908801876,
+          -0.8279378795485911,
+          1.1759090906982546
+        ],
+        "target_site_position": [
+          4.305196043534598,
+          -0.4185202424731407,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.142299152487296,
+        "target_abs_z_distance": 0.03040708944990622,
+        "gripper_object_distance": 0.3645481527418072,
+        "gripper_qpos": [
+          0.04000201487315454,
+          -0.039972486549653366
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 221,
+      "continuation_seed": 195,
+      "success": false,
+      "source_job": "ic01-e221-p5-r0-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.502908337728824,
+          -0.512984317138479,
+          0.9649228382502875
+        ],
+        "object_quaternion_wxyz": [
+          0.8389315022655675,
+          3.853654238795355e-05,
+          -3.5740560116408126e-06,
+          0.5442370191457031
+        ],
+        "gripper_site_position": [
+          4.30365685827974,
+          -0.7217071482881783,
+          1.1521943202780114
+        ],
+        "target_site_position": [
+          4.449723586195313,
+          -0.3804980508643029,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.14276284021745012,
+        "target_abs_z_distance": 0.03375856181937431,
+        "gripper_object_distance": 0.34400142483230334,
+        "gripper_qpos": [
+          0.04000366013245531,
+          -0.03990543007837463
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 221,
+      "continuation_seed": 196,
+      "success": false,
+      "source_job": "ic01-e221-p5-r1-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.502908337728256,
+          -0.5129843171390237,
+          0.9649228382502875
+        ],
+        "object_quaternion_wxyz": [
+          0.8389315022655873,
+          3.853654238778651e-05,
+          -3.5740560116224117e-06,
+          0.5442370191456731
+        ],
+        "gripper_site_position": [
+          4.311721984552125,
+          -0.6442245680774036,
+          1.171839041583974
+        ],
+        "target_site_position": [
+          4.449723586195313,
+          -0.3804980508643029,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.14276284021774382,
+        "target_abs_z_distance": 0.03375856181937431,
+        "gripper_object_distance": 0.310790186957672,
+        "gripper_qpos": [
+          0.03989177884737782,
+          -0.04000478586135381
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    },
+    {
+      "commands_checked": 600,
+      "first_success": null,
+      "origin": 221,
+      "continuation_seed": 197,
+      "success": false,
+      "source_job": "ic01-e221-p5-r2-sim",
+      "final_task_facts": {
+        "episode_action_index": 600,
+        "object_position": [
+          4.502908337726496,
+          -0.5129843171743469,
+          0.9649228382502875
+        ],
+        "object_quaternion_wxyz": [
+          0.8389315022673259,
+          3.853654238855301e-05,
+          -3.5740560118706033e-06,
+          0.5442370191429915
+        ],
+        "gripper_site_position": [
+          4.322983277139602,
+          -0.6279975745178953,
+          1.1830299321329563
+        ],
+        "target_site_position": [
+          4.449723586195313,
+          -0.3804980508643029,
+          0.9986814000696618
+        ],
+        "target_xy_distance": 0.14276284024986885,
+        "target_abs_z_distance": 0.03375856181937431,
+        "gripper_object_distance": 0.30524053006426627,
+        "gripper_qpos": [
+          0.040001586493727814,
+          -0.039931612559912504
+        ],
+        "both_finger_contact_proxy": false,
+        "counter_contact": true,
+        "coffee_machine_contact": false,
+        "native_success": false
+      }
+    }
+  ],
+  "source_hashes_verified": 139,
+  "input_hashes_verified": 241,
+  "prior_results_sha256_unchanged": {
+    "outputs/coffee_plan_comparison_2026-11-09/grasp-01/result.json": "d9b7ea946bd20f748a0a07e598e4baf94a06bad5425536e4afd303b36d4bd4a6",
+    "outputs/coffee_qualification_2026-11-09/coffee-01/result.json": "fae31be9b028c1c62fb88c96a30bf7287ad8b8d18d2da8d2da30bd882be25588",
+    "outputs/coffee_sampling_2026-11-11/sampling-01/result.json": "dcc8cd64d004fd05c10bea10815447dfedbc6369a9babb16143d38efe92b070e",
+    "outputs/comparison_bank_2026-11-05/b0-01/result.json": "016ee9152997a991a2c193632c082ceeb318f3d9b08b2da5a68711109a5b1db0",
+    "outputs/comparison_bank_2026-11-05/b1-01/result.json": "5673c961f5f37a8d99df4dd401a052318b71c8a44aee20490efe205716793b09",
+    "outputs/comparison_bank_2026-11-05/b2-01/result.json": "aa20ef580217aec42c33e73a2b81df927210098a567c1de0aabe9e3da3c183b1",
+    "outputs/comparison_bank_2026-11-05/b3-01/result.json": "d80dbcf8da94f8ae0a0cb026183366e0c4cec28289cc38cf0ccf743829840aab",
+    "outputs/contact_decisions_2026-11-08/contact-02/result.json": "6261586fe1dc30deb13adb3f9a0119ffd0c1174a7e512d1d6976ffb6f66fdc4b",
+    "outputs/fixed_action_forecast_2026-11-11/analysis.json": "5f0cd56010e7e7fd6dcb3b7f27de656912fa33087e14401629189013c5f8b073",
+    "outputs/grasp_approaches_2026-11-12/grasp-01/result.json": "f45e0884a664ef087204e59c40d40ce01fb5ea9f67244b1bc2ace3a46daeac14",
+    "outputs/independent_cases_2026-11-11/indep-01/result.json": "99427ed4d15cf559691ca4827f1b358fcdf1760be65fdb0677f28a0c0062e6ce",
+    "outputs/recovery_calibration_2026-11-12/result02.json": "b28bc18ed9b5605a99c3ebc11932f80c62b9ac8bbd05418ea3b947c8c9b71255",
+    "outputs/replanning_control_2026-11-09/replan-01/result.json": "4057570551e5dc440a3431b221368f14f7499a916473ed28370e744e7b6fe932",
+    "outputs/targeted_grasp_2026-11-12/result.json": "cd6236b2040b039995111d98d8ed1ff30849e55b77a6851156bde12ac9725e7b"
+  },
+  "preserved_failure_hashes_verified": 30,
+  "new_weights": 0,
+  "training": false,
+  "visual_judge_calls": 0,
+  "forecast_quality_comparison": false,
+  "scope": "Four development starts; outcome effect of privileged supplied grasp sequences under unchanged legal-input policy continuation."
+}

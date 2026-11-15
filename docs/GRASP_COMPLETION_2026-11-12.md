@@ -69,3 +69,23 @@ failed-slot retry, grasp correction, seed sweep or automatic second campaign.
 Stop on integrity/resource/shared-machine faults; preserve partial evidence.
 Audit all commands and every policy input/output relation, inspect final actual
 pictures, report utility/limits, synchronize project entrypoints and close.
+
+## Completed allocation, 15 November 2026
+
+All36 new slots complete without invalids, retries or replacements. Equal-time
+original+hold3/12 matches the12 cached ordinary-original outcomes3/12; rim and
+handle each0/12. All24 targeted grasps reproduce contact/lift at192, so later
+continuation is the unresolved stage.22 never enter the placement region; two
+enter briefly without simultaneous hand withdrawal.221 handle seed197 ends
+with withdrawn hand and XY42.196mm,2.196mm outside the frozen40mm limit:
+retain that near miss and nativefalse separately. No threshold was relaxed.
+
+Source10f4e2a,885 queries,10999.95 coordinator seconds; all49 jobs succeeded
+and terminal, used GPUs1/2 idle. Independent27020 source-array commands and
+27068 native predicates recomputed from positions,108 admissions and all
+139 source/241 input/14 earlier-result/30 preserved-failure hashes pass.
+[Completed report](../diagnostics/grasp_completion_2026-11-12/README.md),
+[frozen execution snapshot](../diagnostics/grasp_completion_2026-11-12/evidence/protocol.json).
+The allocation is closed. No more calls, tuning, replacements or automatic
+campaign are allocated. This posthoc completion note does not change the frozen
+execution source or establish prediction-quality/selection improvement.

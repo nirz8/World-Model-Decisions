@@ -1,0 +1,92 @@
+{
+  "actual_final_cases_inspected": 48,
+  "final_sheets": [
+    "e218-all-final.png",
+    "e219-all-final.png",
+    "e220-all-final.png",
+    "e221-all-final.png"
+  ],
+  "continuation_sheets_inspected": [
+    "e218-continuation.png",
+    "e219-continuation.png",
+    "e220-continuation.png",
+    "e221-continuation.png"
+  ],
+  "scope": "Assistant engineering inspection of actual frames, not human labels, learned-judge qualification or predicted future judgments.",
+  "observations": [
+    "No apparent missing/black/color/orientation processing fault across the inspected actual views. Some wrist views are physically occluded by the mug/robot/fixtures; side views and native positions provide context.",
+    "Original and timing-held219 positives show mug at dispenser with withdrawn hand. Targeted219 failures leave it away from the goal or still near the hand.",
+    "218/221 rim repeat0 views show loss of the initially lifted mug and withdrawal away from it. Other targeted trajectories vary; contact-proxy loss alone is not labelled release or a drop.",
+    "220 rim repeat0 retains the mug near the robot and briefly enters the native placement region at404 but does not achieve withdrawal while in region.",
+    "221 handle repeat2 ends with visibly withdrawn hand and mug close to dispenser. It is a near miss under the frozen position rule, not evidence the mug remains held."
+  ],
+  "near_miss_221_handle197": {
+    "final_xy_distance_m": 0.04219574132621892,
+    "threshold_m": 0.04,
+    "excess_mm": 2.195741326218921,
+    "final_hand_distance_m": 0.5585987019366448,
+    "native_success": false,
+    "brief_region_entry_action": 432
+  },
+  "admissions": 108,
+  "physics_nonimage_proprio_all_exact": true,
+  "image_differences_within_unchanged_allowance": [
+    {
+      "changed_channels": 4,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 2,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 1,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 1,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    },
+    {
+      "changed_channels": 1,
+      "max_abs": 1,
+      "proprio_exact": true,
+      "views_distinct": true
+    }
+  ],
+  "initial_targeted_holds": 24,
+  "new_task_outcomes_from_native_predicate_not_picture_ratings": true,
+  "cpu_checks": {
+    "unit_tests_before_launch": 128,
+    "candidate_contract": 13,
+    "worker_fixture_commands": 600,
+    "worker_fixture_physics_model_calls": 0
+  },
+  "read_only_monitor_notes": "Two long read-only SSH monitor sessions ended143; fresh SSH confirmed detached coordinator unaffected. No experiment job failed or was retried."
+}

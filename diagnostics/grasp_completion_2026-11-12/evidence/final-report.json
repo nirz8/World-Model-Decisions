@@ -1,0 +1,3099 @@
+{
+  "status": "completed",
+  "source_commit": "10f4e2af84f269f62f587c6c14b055b87e7dd9cc",
+  "rows": [
+    {
+      "origin": 218,
+      "plan": "base_hold",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e218-base_hold-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -0.010184154486462926,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11695128356716784,
+        "minimum_target_abs_z_distance_m": 0.01869828572379373,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.019152820602956182,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.923863697628498,
+            -0.522993196781029,
+            0.9682742806576029
+          ],
+          "object_quaternion_wxyz": [
+            0.8670439226801998,
+            0.0001650017728139441,
+            2.6648783241500797e-05,
+            0.49823168125641004
+          ],
+          "gripper_site_position": [
+            4.827910957223117,
+            -0.6955080079687254,
+            1.4335848344372415
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.1377257664709669,
+          "target_abs_z_distance": 0.03040711941205887,
+          "gripper_object_distance": 0.5054524704946479,
+          "gripper_qpos": [
+            0.039872036256291384,
+            -0.040011140492457305
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "base_hold",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e218-base_hold-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -0.010184154486462926,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": 555,
+        "first_coffee_machine_contact": 555,
+        "minimum_target_xy_distance_m": 0.01338667797373237,
+        "minimum_target_abs_z_distance_m": 0.0006509016681820468,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 33.24164060053307,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.922312610379232,
+            -0.3982203716933035,
+            1.049356018221519
+          ],
+          "object_quaternion_wxyz": [
+            0.8418219328885878,
+            0.2837844480048471,
+            -0.03582339833395783,
+            0.45773235029885334
+          ],
+          "gripper_site_position": [
+            4.970841384814096,
+            -0.39517354725297227,
+            1.0271570516271131
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.018765179161168804,
+          "target_abs_z_distance": 0.05067461815185714,
+          "gripper_object_distance": 0.05345202713816985,
+          "gripper_qpos": [
+            0.03880694347775407,
+            -0.03871605856239222
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "base_hold",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e218-base_hold-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -0.010184154486462926,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.10813548966006342,
+        "minimum_target_abs_z_distance_m": 0.0002184424872555546,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 7.7830402710549285,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.923226791582545,
+            -0.5292459138440186,
+            1.09831514655298
+          ],
+          "object_quaternion_wxyz": [
+            0.845369582740543,
+            -0.009746007546194932,
+            0.06716420689248662,
+            0.5298530487092554
+          ],
+          "gripper_site_position": [
+            4.954291879321777,
+            -0.5444494120197065,
+            1.1008068789162768
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14386898590829336,
+          "target_abs_z_distance": 0.09963374648331813,
+          "gripper_object_distance": 0.03467556435293613,
+          "gripper_qpos": [
+            0.005408531133453188,
+            -0.005173245319376849
+          ],
+          "both_finger_contact_proxy": true,
+          "counter_contact": false,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "body_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e218-body_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.047205508304899446,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 201,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11772375552218797,
+        "minimum_target_abs_z_distance_m": 0.014917388421150424,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.01950594782970476,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.9573621728850386,
+            -0.49302689499030555,
+            0.9682741033526708
+          ],
+          "object_quaternion_wxyz": [
+            0.7715101458740575,
+            0.00016170585923587285,
+            5.3165554144308995e-05,
+            0.6362169958732864
+          ],
+          "gripper_site_position": [
+            3.9993962089989257,
+            -1.026501490766954,
+            0.9587130527305464
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.11772375633901894,
+          "target_abs_z_distance": 0.03040729671699094,
+          "gripper_object_distance": 1.0965333309992482,
+          "gripper_qpos": [
+            0.039486575011175404,
+            -0.040022683015621015
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "body_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e218-body_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.047205508304899446,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 202,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11668291071891412,
+        "minimum_target_abs_z_distance_m": 0.016186322311088297,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.019498352717676286,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.959669587428029,
+            -0.4907680463256518,
+            0.9682741062743119
+          ],
+          "object_quaternion_wxyz": [
+            0.7704198984292289,
+            0.00016156541249575448,
+            5.33799437432253e-05,
+            0.6375367841556256
+          ],
+          "gripper_site_position": [
+            4.496713954882194,
+            -1.3717863960251966,
+            1.6410281273164562
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.11668291096850045,
+          "target_abs_z_distance": 0.0304072937953499,
+          "gripper_object_distance": 1.2012989732125792,
+          "gripper_qpos": [
+            0.03997922399295617,
+            -0.04000156581103041
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "body_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e218-body_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.047205508304899446,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 201,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11721954456524208,
+        "minimum_target_abs_z_distance_m": 0.015814172992875797,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.019499514937745984,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.96216989981366,
+            -0.4901425523550871,
+            0.9682741054492533
+          ],
+          "object_quaternion_wxyz": [
+            0.78103279078667,
+            0.00016243266660575522,
+            5.071371959426691e-05,
+            0.6244899925216844
+          ],
+          "gripper_site_position": [
+            4.749222216836181,
+            -1.1808967751865393,
+            1.7092257434805656
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.11725855960987935,
+          "target_abs_z_distance": 0.030407294620408476,
+          "gripper_object_distance": 1.0351316060995557,
+          "gripper_qpos": [
+            0.039849815030806125,
+            -0.04001002432316593
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "handle_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e218-handle_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.043640714256279356,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 201,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.1136204821267054,
+        "minimum_target_abs_z_distance_m": 0.000185506779265876,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.01960334121021638,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.959970024418731,
+            -0.6013026238757437,
+            0.9682740545931253
+          ],
+          "object_quaternion_wxyz": [
+            0.7946344992573485,
+            0.0001644878289447186,
+            4.700197912612422e-05,
+            0.607088118253513
+          ],
+          "gripper_site_position": [
+            4.977691579091603,
+            -0.4992876062001422,
+            1.053239954113599
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.2213185107529103,
+          "target_abs_z_distance": 0.03040734547653645,
+          "gripper_object_distance": 0.13394148503245784,
+          "gripper_qpos": [
+            0.03910365871885713,
+            -0.03868906490449936
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "handle_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e218-handle_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.043640714256279356,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 202,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 279,
+        "minimum_target_xy_distance_m": 0.09983908785121011,
+        "minimum_target_abs_z_distance_m": 0.0004206428015259833,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.7290178485289183,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.991506424070914,
+            -0.4411971216479041,
+            0.9683390438258815
+          ],
+          "object_quaternion_wxyz": [
+            0.884545281753219,
+            0.005001879898498676,
+            0.003931180458400059,
+            0.46641094706899994
+          ],
+          "gripper_site_position": [
+            5.022970512084575,
+            -0.4807853779118459,
+            1.0911614142933044
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.10007046928859126,
+          "target_abs_z_distance": 0.030342356243780233,
+          "gripper_object_distance": 0.13282527453684329,
+          "gripper_qpos": [
+            0.0009396178531420734,
+            -6.0079466600662044e-05
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "handle_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e218-handle_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.043640714256279356,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 201,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11462195927124119,
+        "minimum_target_abs_z_distance_m": 9.907914442108812e-05,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 4.641439479994306,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            5.0003483229723225,
+            -0.48759553125279426,
+            0.9706052788010623
+          ],
+          "object_quaternion_wxyz": [
+            0.9246958266548871,
+            -0.035193474084183086,
+            -0.020027797077094688,
+            0.37854713695015696
+          ],
+          "gripper_site_position": [
+            5.0027494531233305,
+            -0.5632190105707476,
+            0.9807166601548357
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.13721324798650963,
+          "target_abs_z_distance": 0.028076121268599485,
+          "gripper_object_distance": 0.07633423925759947,
+          "gripper_qpos": [
+            0.0006463383317787878,
+            -0.00035331615524413846
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "base_hold",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e219-base_hold-r0-sim",
+      "success": true,
+      "actions": 329,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.048211346077842276,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 255,
+        "first_entered_native_placement_region": 253,
+        "first_coffee_machine_contact": 254,
+        "minimum_target_xy_distance_m": 0.010345742190832532,
+        "minimum_target_abs_z_distance_m": 0.012376852387278259,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 9.054323636328514,
+        "final_task_facts": {
+          "episode_action_index": 329,
+          "object_position": [
+            4.721599112464014,
+            -0.3978263953599957,
+            1.0442257616657846
+          ],
+          "object_quaternion_wxyz": [
+            0.690422039410655,
+            0.0643487255812872,
+            -0.045710534812651187,
+            0.7190877526555687
+          ],
+          "gripper_site_position": [
+            4.781261852747591,
+            -0.5533356659057926,
+            1.233691108889537
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.01637933387879035,
+          "target_abs_z_distance": 0.04554436159612285,
+          "gripper_object_distance": 0.2522694860708455,
+          "gripper_qpos": [
+            0.039704387087798915,
+            -0.039672497239134914
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": true
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "base_hold",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e219-base_hold-r1-sim",
+      "success": true,
+      "actions": 330,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.048211346077842276,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 267,
+        "first_entered_native_placement_region": 253,
+        "first_coffee_machine_contact": 266,
+        "minimum_target_xy_distance_m": 0.010050523093830397,
+        "minimum_target_abs_z_distance_m": 0.012376852387278259,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 9.980305355894366,
+        "final_task_facts": {
+          "episode_action_index": 330,
+          "object_position": [
+            4.724108657895745,
+            -0.39875674420709933,
+            1.0444937365552405
+          ],
+          "object_quaternion_wxyz": [
+            0.7158083147079551,
+            0.07037097550186636,
+            -0.05112957845434978,
+            0.6928579570221833
+          ],
+          "gripper_site_position": [
+            4.7795880809488445,
+            -0.5621046545931874,
+            1.242443394152931
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.018162167218757238,
+          "target_abs_z_distance": 0.0458123364855787,
+          "gripper_object_distance": 0.26257298633494097,
+          "gripper_qpos": [
+            0.03971750520227541,
+            -0.03968814017949263
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": true
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "base_hold",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e219-base_hold-r2-sim",
+      "success": true,
+      "actions": 327,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.048211346077842276,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 255,
+        "first_entered_native_placement_region": 252,
+        "first_coffee_machine_contact": 253,
+        "minimum_target_xy_distance_m": 0.009965303155601268,
+        "minimum_target_abs_z_distance_m": 0.012376852387278259,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 2.2184724865624346,
+        "final_task_facts": {
+          "episode_action_index": 327,
+          "object_position": [
+            4.725018112469749,
+            -0.402486645156008,
+            1.0419067263468471
+          ],
+          "object_quaternion_wxyz": [
+            0.7427495152855695,
+            0.014253912367405346,
+            -0.013098930050300371,
+            0.669289475157657
+          ],
+          "gripper_site_position": [
+            4.787891742185293,
+            -0.5672554112270363,
+            1.2217504237434236
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.017835337620415892,
+          "target_abs_z_distance": 0.04322532627718534,
+          "gripper_object_distance": 0.2518840905643863,
+          "gripper_qpos": [
+            0.03971914412892402,
+            -0.039696682655477426
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": true
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "body_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e219-body_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.05768142875723481,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 220,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.10369611988493242,
+        "minimum_target_abs_z_distance_m": 0.006064542392001937,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.4665557229731433,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.642732608155562,
+            -0.49724115501978106,
+            0.9627590259903533
+          ],
+          "object_quaternion_wxyz": [
+            0.8186535527356679,
+            -0.0007073180767330199,
+            -0.004009544996379307,
+            0.5742732658267564
+          ],
+          "gripper_site_position": [
+            4.644041550019752,
+            -0.49017303307730453,
+            1.0741665207969247
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.11167896723588903,
+          "target_abs_z_distance": 0.03592237407930843,
+          "gripper_object_distance": 0.11163915789575699,
+          "gripper_qpos": [
+            0.03793364275190477,
+            -0.03986143971516974
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "body_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e219-body_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.05768142875723481,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 206,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.12593174559532147,
+        "minimum_target_abs_z_distance_m": 0.010810718387062379,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.4665551196166149,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.644131842813948,
+            -0.5151952530234997,
+            0.9627590263550176
+          ],
+          "object_quaternion_wxyz": [
+            0.8302682938006564,
+            -0.000789469757902021,
+            -0.0039941763314460515,
+            0.5573490680016263
+          ],
+          "gripper_site_position": [
+            4.751966933249331,
+            -0.6232838484913195,
+            1.1180368543944152
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.126012948877805,
+          "target_abs_z_distance": 0.03592237371464413,
+          "gripper_object_distance": 0.21776766307247233,
+          "gripper_qpos": [
+            0.039486127950319104,
+            -0.04001744741989474
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "body_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e219-body_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.05768142875723481,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 221,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.0844116342509368,
+        "minimum_target_abs_z_distance_m": 0.001681318483526928,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 1.53524806967895,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.7080658802032795,
+            -0.49074466361965097,
+            1.0556707612609657
+          ],
+          "object_quaternion_wxyz": [
+            0.8701359251886254,
+            -0.01027576702185401,
+            0.00859608455924845,
+            0.49262966581246265
+          ],
+          "gripper_site_position": [
+            4.7405728678596555,
+            -0.5091979011165471,
+            1.0694502451948023
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.0844116342509368,
+          "target_abs_z_distance": 0.05698936119130393,
+          "gripper_object_distance": 0.03983842865991942,
+          "gripper_qpos": [
+            0.005749275729043344,
+            -0.006060233117267304
+          ],
+          "both_finger_contact_proxy": true,
+          "counter_contact": false,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "handle_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e219-handle_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.04510066386431799,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 224,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.08504665929132411,
+        "minimum_target_abs_z_distance_m": 5.09296553606875e-05,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.4665551196166149,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.619896338986402,
+            -0.45683667592604715,
+            0.9627590263550176
+          ],
+          "object_quaternion_wxyz": [
+            0.8900914588984616,
+            -0.0012540476563045,
+            -0.0038735089442315787,
+            0.45576377443687033
+          ],
+          "gripper_site_position": [
+            4.702104994991323,
+            -0.4518731786608573,
+            1.0307560258633546
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.10120723622705777,
+          "target_abs_z_distance": 0.03592237371464413,
+          "gripper_object_distance": 0.10680117681642733,
+          "gripper_qpos": [
+            0.0002570346870675832,
+            -0.0007425622952588196
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "handle_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e219-handle_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.04510066386431799,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 223,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.0862858982961256,
+        "minimum_target_abs_z_distance_m": 1.7837757269045795e-05,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.4665551196166149,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.642774294055515,
+            -0.4642674676568966,
+            0.9627590263550175
+          ],
+          "object_quaternion_wxyz": [
+            0.8658668519822902,
+            -0.0010562628276998911,
+            -0.003932049834901031,
+            0.5002579513922917
+          ],
+          "gripper_site_position": [
+            4.68922238384642,
+            -0.8830430806004956,
+            1.3167908088939897
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.0869423989589419,
+          "target_abs_z_distance": 0.03592237371464424,
+          "gripper_object_distance": 0.550335299693953,
+          "gripper_qpos": [
+            0.03950865482713924,
+            -0.040020696563164135
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "handle_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e219-handle_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.04510066386431799,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 222,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.08889345693146374,
+        "minimum_target_abs_z_distance_m": 8.666251037570127e-06,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.4665551196166149,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.633302541967089,
+            -0.46455744856608816,
+            0.9627590263550199
+          ],
+          "object_quaternion_wxyz": [
+            0.8933415502658941,
+            -0.0012818327234524654,
+            -0.0038644031795883006,
+            0.4493598756692272
+          ],
+          "gripper_site_position": [
+            4.7159021210151,
+            -0.4652770796213292,
+            1.0222897193134222
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.09439521216782912,
+          "target_abs_z_distance": 0.03592237371464191,
+          "gripper_object_distance": 0.1018190145889849,
+          "gripper_qpos": [
+            0.0003016802668621841,
+            -0.0006979543184987211
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "base_hold",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e220-base_hold-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -3.226574118997405e-09,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.1422991511940485,
+        "minimum_target_abs_z_distance_m": 0.0304070894378925,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.01907576707226952,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.22354712294835,
+            -0.5350642369779649,
+            0.9682743106197557
+          ],
+          "object_quaternion_wxyz": [
+            0.9738234241229515,
+            0.00016497790957230389,
+            -2.221954342977822e-05,
+            0.2273057652547132
+          ],
+          "gripper_site_position": [
+            4.283365948405636,
+            -0.5446794786893501,
+            0.9698822602106575
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.1422991528015535,
+          "target_abs_z_distance": 0.03040708944990611,
+          "gripper_object_distance": 0.060608004868535625,
+          "gripper_qpos": [
+            0.038198055201025545,
+            -0.03831482937834229
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "base_hold",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e220-base_hold-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -3.226574118997405e-09,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.1422991511940485,
+        "minimum_target_abs_z_distance_m": 0.030407089449831615,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.01907576707226952,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.223547123005007,
+            -0.5350642370311174,
+            0.9682743106197557
+          ],
+          "object_quaternion_wxyz": [
+            0.9738234241403139,
+            0.00016497790957161393,
+            -2.22195434407029e-05,
+            0.22730576518032758
+          ],
+          "gripper_site_position": [
+            4.293092432234896,
+            -0.5686144656886543,
+            1.0190180873450738
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14229915281257693,
+          "target_abs_z_distance": 0.03040708944990611,
+          "gripper_object_distance": 0.09239642176622843,
+          "gripper_qpos": [
+            0.0009592409931092396,
+            -0.0010559922351220273
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "base_hold",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e220-base_hold-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -3.226574118997405e-09,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.1422991511940485,
+        "minimum_target_abs_z_distance_m": 0.03040708944990511,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.019075767053163356,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.223547123006962,
+            -0.5350642370455467,
+            0.9682743106197462
+          ],
+          "object_quaternion_wxyz": [
+            0.9738234241471704,
+            0.00016497790946766938,
+            -2.2219543309209788e-05,
+            0.22730576515095177
+          ],
+          "gripper_site_position": [
+            4.349420185621318,
+            -0.3888510878773331,
+            1.0093713737673082
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.142299152823273,
+          "target_abs_z_distance": 0.030407089449915548,
+          "gripper_object_distance": 0.19725942684941203,
+          "gripper_qpos": [
+            0.024102201674924488,
+            -0.023887615522088814
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "body_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e220-body_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.059116686120162076,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 393,
+        "first_entered_native_placement_region": 404,
+        "first_coffee_machine_contact": 383,
+        "minimum_target_xy_distance_m": 0.03881340428584796,
+        "minimum_target_abs_z_distance_m": 0.0008216989162552757,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 88.1419782382924,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.280437037772003,
+            -0.49171772697862853,
+            1.058353912915955
+          ],
+          "object_quaternion_wxyz": [
+            0.7184761433853897,
+            0.5165784194245149,
+            0.46576311537239634,
+            -0.0018677070235925777
+          ],
+          "gripper_site_position": [
+            4.335507964966598,
+            -0.4845614849663511,
+            1.0729617555213213
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.07727147018326568,
+          "target_abs_z_distance": 0.05967251284629316,
+          "gripper_object_distance": 0.05742306058887651,
+          "gripper_qpos": [
+            0.004062347004685974,
+            -0.004182598650487939
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "body_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e220-body_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.059116686120162076,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 383,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 375,
+        "minimum_target_xy_distance_m": 0.07160625148682744,
+        "minimum_target_abs_z_distance_m": 0.01177511040413437,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 85.49972014478948,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.382718103041769,
+            -0.4969191594437865,
+            0.9831256641998403
+          ],
+          "object_quaternion_wxyz": [
+            0.721791663764769,
+            -0.13866081175663816,
+            0.664485663314559,
+            -0.1350880329714226
+          ],
+          "gripper_site_position": [
+            4.432311018551479,
+            -0.5091016682516005,
+            0.9991219900834508
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.11025452322877077,
+          "target_abs_z_distance": 0.015555735869821508,
+          "gripper_object_distance": 0.053514047047297814,
+          "gripper_qpos": [
+            0.002089574002765473,
+            -0.009776207577220567
+          ],
+          "both_finger_contact_proxy": true,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "body_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e220-body_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.059116686120162076,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 381,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 379,
+        "minimum_target_xy_distance_m": 0.04305140486508553,
+        "minimum_target_abs_z_distance_m": 0.009135570318146602,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 85.72230839533448,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.335948566808404,
+            -0.540140215514182,
+            0.9502758515054475
+          ],
+          "object_quaternion_wxyz": [
+            0.7206528682784823,
+            0.4285794048751023,
+            0.5282276617369559,
+            -0.1339950541430869
+          ],
+          "gripper_site_position": [
+            4.367917406836108,
+            -0.5473069573495537,
+            1.0461844900421229
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.12544774023556426,
+          "target_abs_z_distance": 0.04840554856421431,
+          "gripper_object_distance": 0.10135006594576283,
+          "gripper_qpos": [
+            0.00047029325703454777,
+            -0.0005292910638268807
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "handle_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e220-handle_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.051495586769207846,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 233,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 217,
+        "minimum_target_xy_distance_m": 0.08055232617696208,
+        "minimum_target_abs_z_distance_m": 0.000217160560578189,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.019727973933929995,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.223906914967343,
+            -0.42557658490262656,
+            0.9682755586407509
+          ],
+          "object_quaternion_wxyz": [
+            0.9904691039406609,
+            0.00015987897438804612,
+            -6.38549272670173e-05,
+            0.1377349792182281
+          ],
+          "gripper_site_position": [
+            3.866783336026971,
+            -1.390448273947129,
+            1.3806498569929022
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.08159481841211368,
+          "target_abs_z_distance": 0.030405841428910896,
+          "gripper_object_distance": 1.108407501281095,
+          "gripper_qpos": [
+            0.03941306317156945,
+            -0.04002555175144581
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "handle_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e220-handle_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.051495586769207846,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 232,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 217,
+        "minimum_target_xy_distance_m": 0.0802965503692467,
+        "minimum_target_abs_z_distance_m": 0.00031720847242244776,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.01847728883465129,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.224878323198675,
+            -0.42989655504295693,
+            0.9682759318472149
+          ],
+          "object_quaternion_wxyz": [
+            0.9842615739036922,
+            0.00015074471582642834,
+            -5.723551513726768e-05,
+            0.17671765089189906
+          ],
+          "gripper_site_position": [
+            4.267689093100842,
+            -1.2323055185406975,
+            1.41716144828145
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.08111939772733527,
+          "target_abs_z_distance": 0.03040546822244683,
+          "gripper_object_distance": 0.9204298526153769,
+          "gripper_qpos": [
+            0.04000400619881437,
+            -0.03992142976624873
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "handle_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e220-handle_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.051495586769207846,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 222,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 217,
+        "minimum_target_xy_distance_m": 0.08365799050147746,
+        "minimum_target_abs_z_distance_m": 0.001062156319548424,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.01908468960830262,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.224024345694615,
+            -0.4562557843315022,
+            0.9682743093386614
+          ],
+          "object_quaternion_wxyz": [
+            0.9837832501095304,
+            0.00016378510459182273,
+            -3.0195826229412207e-05,
+            0.17936133659900308
+          ],
+          "gripper_site_position": [
+            3.9305064314908553,
+            -1.4899497734737417,
+            1.3775728149963056
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.08951433209028366,
+          "target_abs_z_distance": 0.03040709073100034,
+          "gripper_object_distance": 1.1498701213097513,
+          "gripper_qpos": [
+            0.03925239857571633,
+            -0.040029475069733846
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "base_hold",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e221-base_hold-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": 2.1239894299807105e-05,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14276281241768946,
+        "minimum_target_abs_z_distance_m": 0.03375854048956306,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.004434913872748123,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.502908337728038,
+            -0.512984317138926,
+            0.9649228382502875
+          ],
+          "object_quaternion_wxyz": [
+            0.8389315022655337,
+            3.853654238772836e-05,
+            -3.5740560116383156e-06,
+            0.5442370191457556
+          ],
+          "gripper_site_position": [
+            4.3112790641578105,
+            -0.719692665666015,
+            1.2174869666428398
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14276284021757207,
+          "target_abs_z_distance": 0.03375856181937431,
+          "gripper_object_distance": 0.37846896674699676,
+          "gripper_qpos": [
+            0.04000250438010968,
+            -0.03993509459999161
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "base_hold",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e221-base_hold-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": 2.1239894299807105e-05,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14276281241784575,
+        "minimum_target_abs_z_distance_m": 0.03375854048956306,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.004434913872748123,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.502908337728708,
+            -0.5129843171388269,
+            0.9649228382502875
+          ],
+          "object_quaternion_wxyz": [
+            0.8389315022655913,
+            3.853654238800329e-05,
+            -3.5740560116643174e-06,
+            0.5442370191456659
+          ],
+          "gripper_site_position": [
+            4.313588682555704,
+            -0.6408435149213512,
+            1.1889375998857337
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14276284021772956,
+          "target_abs_z_distance": 0.03375856181937431,
+          "gripper_object_distance": 0.3199570591860752,
+          "gripper_qpos": [
+            0.039962344615982706,
+            -0.04000328597621811
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "base_hold",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e221-base_hold-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": 2.1239894299807105e-05,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 192,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14276281241881222,
+        "minimum_target_abs_z_distance_m": 0.03375854048956306,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.004434913872748123,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.502908337729098,
+            -0.5129843171397108,
+            0.9649228382502875
+          ],
+          "object_quaternion_wxyz": [
+            0.8389315022656831,
+            3.853654238800154e-05,
+            -3.5740560115731038e-06,
+            0.5442370191455239
+          ],
+          "gripper_site_position": [
+            4.391852121652212,
+            -0.6866186804630308,
+            1.21110222767974
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14276284021869515,
+          "target_abs_z_distance": 0.03375856181937431,
+          "gripper_object_distance": 0.32107112457502107,
+          "gripper_qpos": [
+            0.04000500133147621,
+            -0.039868631854434525
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "body_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e221-body_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.059619228374380606,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 218,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 224,
+        "minimum_target_xy_distance_m": 0.09741882146130669,
+        "minimum_target_abs_z_distance_m": 0.008388562116309783,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 2.467204170205248,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.5015853407493225,
+            -0.4678376955279523,
+            0.9654161014193738
+          ],
+          "object_quaternion_wxyz": [
+            0.8837711539788663,
+            0.020892974625026508,
+            0.005193350360289429,
+            0.4674238548878472
+          ],
+          "gripper_site_position": [
+            4.218873941951817,
+            -1.26597866617774,
+            1.5193012546896967
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.10157684340140148,
+          "target_abs_z_distance": 0.03326529865028793,
+          "gripper_object_distance": 1.011802108642355,
+          "gripper_qpos": [
+            0.03957884304239818,
+            -0.04001668186818896
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "body_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e221-body_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.059619228374380606,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 217,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 213,
+        "minimum_target_xy_distance_m": 0.09070874791211445,
+        "minimum_target_abs_z_distance_m": 0.010412153250467848,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 2.686167326937047,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.515305696225128,
+            -0.45701008351213096,
+            0.9655464634205816
+          ],
+          "object_quaternion_wxyz": [
+            0.827498593364277,
+            0.02308802186009635,
+            0.004041530329705882,
+            0.5609783304721531
+          ],
+          "gripper_site_position": [
+            4.152871750276797,
+            -1.3071547377908783,
+            1.5077578408172865
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.10077253740908294,
+          "target_abs_z_distance": 0.03313493664908018,
+          "gripper_object_distance": 1.0714931059754143,
+          "gripper_qpos": [
+            0.03964112584143145,
+            -0.04001455353986966
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "body_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e221-body_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.059619228374380606,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 217,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 218,
+        "minimum_target_xy_distance_m": 0.09687333425793,
+        "minimum_target_abs_z_distance_m": 0.0056516371553538836,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 2.850692407576406,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.492891677977393,
+            -0.4707124299997182,
+            0.9657231601620698
+          ],
+          "object_quaternion_wxyz": [
+            0.868405523127658,
+            0.02398995543466131,
+            -0.006574095309697468,
+            0.4952303612567403
+          ],
+          "gripper_site_position": [
+            4.268955745856389,
+            -1.2897425277694567,
+            1.511836229494188
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.1000105911936055,
+          "target_abs_z_distance": 0.032958239907591946,
+          "gripper_object_distance": 1.009552914533437,
+          "gripper_qpos": [
+            0.039559388715872786,
+            -0.0400176273775074
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "handle_target",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": false,
+      "source_job": "gc01-e221-handle_target-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.05695200777318288,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 208,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 213,
+        "minimum_target_xy_distance_m": 0.0505889927233538,
+        "minimum_target_abs_z_distance_m": 0.00046144463091590815,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 85.79183672954943,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.546271740946626,
+            -0.36231897239588773,
+            0.951900635676639
+          ],
+          "object_quaternion_wxyz": [
+            0.6425744546958677,
+            0.00276453643675215,
+            0.6806630682533323,
+            0.35183549426764305
+          ],
+          "gripper_site_position": [
+            4.532634710644879,
+            -0.4731883280060982,
+            1.0003917029271234
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.09824472036625777,
+          "target_abs_z_distance": 0.04678076439302281,
+          "gripper_object_distance": 0.12177588518243293,
+          "gripper_qpos": [
+            0.03968067134556501,
+            -0.0400105401270764
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "handle_target",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": false,
+      "source_job": "gc01-e221-handle_target-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.05695200777318288,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 208,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 348,
+        "minimum_target_xy_distance_m": 0.04490438708022001,
+        "minimum_target_abs_z_distance_m": 0.0004260530305006949,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 35.52327559956934,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.508592731560509,
+            -0.38733543674567633,
+            1.0516909599442188
+          ],
+          "object_quaternion_wxyz": [
+            0.725463321426427,
+            0.2212863448271821,
+            -0.20998233063350977,
+            0.6169625139987696
+          ],
+          "gripper_site_position": [
+            4.526029295168582,
+            -0.578168977281402,
+            1.1310000730315983
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.059264881014976956,
+          "target_abs_z_distance": 0.05300955987455702,
+          "gripper_object_distance": 0.207391922124671,
+          "gripper_qpos": [
+            0.03965736353677069,
+            -0.04000952825233659
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "handle_target",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": false,
+      "source_job": "gc01-e221-handle_target-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 192,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.05695200777318288,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 207,
+        "first_entered_native_placement_region": 432,
+        "first_coffee_machine_contact": 418,
+        "minimum_target_xy_distance_m": 0.038409201748189285,
+        "minimum_target_abs_z_distance_m": 0.00046564704082929786,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 9.364296699920656,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.491870684438928,
+            -0.38252356208674737,
+            1.0459120772430437
+          ],
+          "object_quaternion_wxyz": [
+            0.9016334958729835,
+            0.07684046153027824,
+            -0.027543982328314787,
+            0.4247280443168008
+          ],
+          "gripper_site_position": [
+            4.4465126154987376,
+            -0.7813536638250227,
+            1.4343830611462929
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.04219574132621892,
+          "target_abs_z_distance": 0.04723067717338192,
+          "gripper_object_distance": 0.5585987019366448,
+          "gripper_qpos": [
+            0.039904072592844064,
+            -0.0400029261000906
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "original",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": true,
+      "source_job": "ic01-e218-p5-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -0.010184154373336196,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": 590,
+        "minimum_target_xy_distance_m": 0.047811017710137,
+        "minimum_target_abs_z_distance_m": 0.0029681586475938104,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 41.716666323992534,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.954344986467466,
+            -0.39806788207544735,
+            1.066339884516413
+          ],
+          "object_quaternion_wxyz": [
+            0.8317465425397979,
+            0.3269745509290223,
+            -0.14094438455729544,
+            0.4259342818788141
+          ],
+          "gripper_site_position": [
+            4.9828626316653875,
+            -0.39775471225347514,
+            1.026963240295614
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.04793171592375002,
+          "target_abs_z_distance": 0.06765848444675115,
+          "gripper_object_distance": 0.048619690178602765,
+          "gripper_qpos": [
+            0.006907557416650019,
+            -0.009863229751885621
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "original",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": true,
+      "source_job": "ic01-e218-p5-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -0.010184154373336196,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11022369179838525,
+        "minimum_target_abs_z_distance_m": 0.016177186051389403,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.019037690513922786,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.933285626251563,
+            -0.5139867742470282,
+            0.96827433506657
+          ],
+          "object_quaternion_wxyz": [
+            0.7969889369699023,
+            0.00015926243465180608,
+            4.729036099284538e-05,
+            0.6039938797261799
+          ],
+          "gripper_site_position": [
+            4.786956872438648,
+            -0.62562259891212,
+            1.1700978832233841
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.1302875032406145,
+          "target_abs_z_distance": 0.03040706500309176,
+          "gripper_object_distance": 0.27314356322582745,
+          "gripper_qpos": [
+            0.03997493619186746,
+            -0.040001861054587716
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 218,
+      "plan": "original",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": true,
+      "source_job": "ic01-e218-p5-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -0.010184154373336196,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.11297124206409569,
+        "minimum_target_abs_z_distance_m": 0.017559423851017164,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.019033838084022345,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.934160391553124,
+            -0.5144854492989599,
+            0.9682743366753712
+          ],
+          "object_quaternion_wxyz": [
+            0.7936631776212523,
+            0.00015898061127166444,
+            4.8113378247066635e-05,
+            0.6083574055589401
+          ],
+          "gripper_site_position": [
+            5.0120824429154816,
+            -0.7209515890753524,
+            1.192444204208741
+          ],
+          "target_site_position": [
+            4.9079070510461476,
+            -0.38619490666064304,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.1309492314532965,
+          "target_abs_z_distance": 0.030407063394290557,
+          "gripper_object_distance": 0.31456675360344644,
+          "gripper_qpos": [
+            0.04000529165932422,
+            -0.03989606553219604
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "original",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": true,
+      "source_job": "ic01-e219-p5-r0-sim",
+      "success": true,
+      "actions": 279,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.045872906902222677,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 205,
+        "first_entered_native_placement_region": 192,
+        "first_coffee_machine_contact": 205,
+        "minimum_target_xy_distance_m": 0.004105274175537261,
+        "minimum_target_abs_z_distance_m": 0.010038413211658659,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 11.396565227506944,
+        "final_task_facts": {
+          "episode_action_index": 279,
+          "object_position": [
+            4.719773948679723,
+            -0.39964675249216397,
+            1.0448388671050461
+          ],
+          "object_quaternion_wxyz": [
+            0.7450721615500933,
+            0.08061837816687742,
+            -0.0579583133094882,
+            0.6595521094675787
+          ],
+          "gripper_site_position": [
+            4.779609473355139,
+            -0.5682306065558256,
+            1.2359339518866812
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.013887452868500676,
+          "target_abs_z_distance": 0.04615746703538437,
+          "gripper_object_distance": 0.2617596937877192,
+          "gripper_qpos": [
+            0.03961854364686908,
+            -0.03978877553894151
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": true
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "original",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": true,
+      "source_job": "ic01-e219-p5-r1-sim",
+      "success": true,
+      "actions": 276,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.045872906902222677,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 225,
+        "first_entered_native_placement_region": 191,
+        "first_coffee_machine_contact": 204,
+        "minimum_target_xy_distance_m": 0.005170284599078641,
+        "minimum_target_abs_z_distance_m": 0.010038413211658659,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 10.259002944226117,
+        "final_task_facts": {
+          "episode_action_index": 276,
+          "object_position": [
+            4.7225296806648505,
+            -0.39998588811149294,
+            1.0445340200078561
+          ],
+          "object_quaternion_wxyz": [
+            0.7482481492570241,
+            0.07125673230439278,
+            -0.05400107015096999,
+            0.6573667695109697
+          ],
+          "gripper_site_position": [
+            4.784192233959977,
+            -0.5719897621444412,
+            1.2267455270051193
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.01622083741132589,
+          "target_abs_z_distance": 0.04585261993819434,
+          "gripper_object_distance": 0.25804774062841607,
+          "gripper_qpos": [
+            0.039586519806019224,
+            -0.039769119830156185
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": true
+        }
+      }
+    },
+    {
+      "origin": 219,
+      "plan": "original",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": true,
+      "source_job": "ic01-e219-p5-r2-sim",
+      "success": true,
+      "actions": 279,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": true,
+        "handoff_mug_height_delta_from96_m": 0.045872906902222677,
+        "handoff_last8_both_finger_contacts": 8,
+        "handoff_counter_contact": false,
+        "first_no_both_finger_contact_after_handoff": 225,
+        "first_entered_native_placement_region": 191,
+        "first_coffee_machine_contact": 203,
+        "minimum_target_xy_distance_m": 0.004307918404131123,
+        "minimum_target_abs_z_distance_m": 0.010038413211658659,
+        "final_in_native_placement_region": true,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 10.581063282263683,
+        "final_task_facts": {
+          "episode_action_index": 279,
+          "object_position": [
+            4.718536288712588,
+            -0.40017084307205936,
+            1.0445974846596364
+          ],
+          "object_quaternion_wxyz": [
+            0.7534364594486147,
+            0.07409502514108827,
+            -0.05488060508681875,
+            0.6510234619490934
+          ],
+          "gripper_site_position": [
+            4.783103385661035,
+            -0.572040610472087,
+            1.2322294622387546
+          ],
+          "target_site_position": [
+            4.707602750824797,
+            -0.4063342998715145,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.012551113514845074,
+          "target_abs_z_distance": 0.04591608458997465,
+          "gripper_object_distance": 0.2625145442918172,
+          "gripper_qpos": [
+            0.03962590880073977,
+            -0.039807690304732794
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": false,
+          "coffee_machine_contact": true,
+          "native_success": true
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "original",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": true,
+      "source_job": "ic01-e220-p5-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -6.329752277878242e-10,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.1422991511672966,
+        "minimum_target_abs_z_distance_m": 0.030407089449886793,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": false,
+        "final_tilt_degrees_quality_only": 0.01907576707226952,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.223547122948329,
+            -0.5350642369958267,
+            0.9682743106197557
+          ],
+          "object_quaternion_wxyz": [
+            0.9738234241305141,
+            0.0001649779095717369,
+            -2.2219543435115154e-05,
+            0.22730576522231055
+          ],
+          "gripper_site_position": [
+            4.165169523956737,
+            -0.7209979553787775,
+            1.105130339113062
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14229915281619468,
+          "target_abs_z_distance": 0.03040708944990611,
+          "gripper_object_distance": 0.2381362304033013,
+          "gripper_qpos": [
+            0.03994376824460127,
+            -0.040000343623312735
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "original",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": true,
+      "source_job": "ic01-e220-p5-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -6.329752277878242e-10,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.1422991511672966,
+        "minimum_target_abs_z_distance_m": 0.03040708944909931,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.01907576707226952,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.2235471230375845,
+            -0.5350642370475555,
+            0.9682743106197557
+          ],
+          "object_quaternion_wxyz": [
+            0.9738234241455209,
+            0.00016497790957122613,
+            -2.2219543443608103e-05,
+            0.2273057651580189
+          ],
+          "gripper_site_position": [
+            4.1454454726384,
+            -0.8249220057114043,
+            1.1606523894086158
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.1422991528073474,
+          "target_abs_z_distance": 0.03040708944990611,
+          "gripper_object_distance": 0.3565483404089193,
+          "gripper_qpos": [
+            0.04000191265782521,
+            -0.03994046682347379
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 220,
+      "plan": "original",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": true,
+      "source_job": "ic01-e220-p5-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": -6.329752277878242e-10,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14229915083643407,
+        "minimum_target_abs_z_distance_m": 0.03040708927745306,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.01907576707226952,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.223547123594693,
+            -0.535064237047077,
+            0.9682743106197556
+          ],
+          "object_quaternion_wxyz": [
+            0.9738234240878576,
+            0.0001649779095807981,
+            -2.2219543388086987e-05,
+            0.22730576540506026
+          ],
+          "gripper_site_position": [
+            4.160236908801876,
+            -0.8279378795485911,
+            1.1759090906982546
+          ],
+          "target_site_position": [
+            4.305196043534598,
+            -0.4185202424731407,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.142299152487296,
+          "target_abs_z_distance": 0.03040708944990622,
+          "gripper_object_distance": 0.3645481527418072,
+          "gripper_qpos": [
+            0.04000201487315454,
+            -0.039972486549653366
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "original",
+      "repeat": 0,
+      "continuation_seed": 195,
+      "cached": true,
+      "source_job": "ic01-e221-p5-r0-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": 2.05525629995984e-05,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14276281241756758,
+        "minimum_target_abs_z_distance_m": 0.03375854048956306,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.004434913872748123,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.502908337728824,
+            -0.512984317138479,
+            0.9649228382502875
+          ],
+          "object_quaternion_wxyz": [
+            0.8389315022655675,
+            3.853654238795355e-05,
+            -3.5740560116408126e-06,
+            0.5442370191457031
+          ],
+          "gripper_site_position": [
+            4.30365685827974,
+            -0.7217071482881783,
+            1.1521943202780114
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14276284021745012,
+          "target_abs_z_distance": 0.03375856181937431,
+          "gripper_object_distance": 0.34400142483230334,
+          "gripper_qpos": [
+            0.04000366013245531,
+            -0.03990543007837463
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "original",
+      "repeat": 1,
+      "continuation_seed": 196,
+      "cached": true,
+      "source_job": "ic01-e221-p5-r1-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": 2.05525629995984e-05,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14276281241786057,
+        "minimum_target_abs_z_distance_m": 0.03375854048956306,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.004434913872748123,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.502908337728256,
+            -0.5129843171390237,
+            0.9649228382502875
+          ],
+          "object_quaternion_wxyz": [
+            0.8389315022655873,
+            3.853654238778651e-05,
+            -3.5740560116224117e-06,
+            0.5442370191456731
+          ],
+          "gripper_site_position": [
+            4.311721984552125,
+            -0.6442245680774036,
+            1.171839041583974
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14276284021774382,
+          "target_abs_z_distance": 0.03375856181937431,
+          "gripper_object_distance": 0.310790186957672,
+          "gripper_qpos": [
+            0.03989177884737782,
+            -0.04000478586135381
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    },
+    {
+      "origin": 221,
+      "plan": "original",
+      "repeat": 2,
+      "continuation_seed": 197,
+      "cached": true,
+      "source_job": "ic01-e221-p5-r2-sim",
+      "success": false,
+      "actions": 600,
+      "diagnostic": {
+        "handoff": 128,
+        "handoff_both_finger_contact": false,
+        "handoff_mug_height_delta_from96_m": 2.05525629995984e-05,
+        "handoff_last8_both_finger_contacts": 0,
+        "handoff_counter_contact": true,
+        "first_no_both_finger_contact_after_handoff": 128,
+        "first_entered_native_placement_region": null,
+        "first_coffee_machine_contact": null,
+        "minimum_target_xy_distance_m": 0.14276281244998448,
+        "minimum_target_abs_z_distance_m": 0.03375854048956317,
+        "final_in_native_placement_region": false,
+        "final_gripper_withdrawn_gt25cm": true,
+        "final_tilt_degrees_quality_only": 0.004434913872748123,
+        "final_task_facts": {
+          "episode_action_index": 600,
+          "object_position": [
+            4.502908337726496,
+            -0.5129843171743469,
+            0.9649228382502875
+          ],
+          "object_quaternion_wxyz": [
+            0.8389315022673259,
+            3.853654238855301e-05,
+            -3.5740560118706033e-06,
+            0.5442370191429915
+          ],
+          "gripper_site_position": [
+            4.322983277139602,
+            -0.6279975745178953,
+            1.1830299321329563
+          ],
+          "target_site_position": [
+            4.449723586195313,
+            -0.3804980508643029,
+            0.9986814000696618
+          ],
+          "target_xy_distance": 0.14276284024986885,
+          "target_abs_z_distance": 0.03375856181937431,
+          "gripper_object_distance": 0.30524053006426627,
+          "gripper_qpos": [
+            0.040001586493727814,
+            -0.039931612559912504
+          ],
+          "both_finger_contact_proxy": false,
+          "counter_contact": true,
+          "coffee_machine_contact": false,
+          "native_success": false
+        }
+      }
+    }
+  ],
+  "summary": {
+    "baseline_trials_reused": 12,
+    "complete": true,
+    "contrasts": [
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "body_target",
+        "reference": "original",
+        "ties": 9,
+        "wins": 0
+      },
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "body_target",
+        "reference": "base_hold",
+        "ties": 9,
+        "wins": 0
+      },
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "handle_target",
+        "reference": "original",
+        "ties": 9,
+        "wins": 0
+      },
+      {
+        "losses": 3,
+        "origin_clustered_paired_difference": {
+          "interval95": [
+            -0.75,
+            0.0
+          ],
+          "mean_difference": -0.25,
+          "scope": "conditional descriptive bootstrap over this small fixed set of origins",
+          "states": 4
+        },
+        "plan": "handle_target",
+        "reference": "base_hold",
+        "ties": 9,
+        "wins": 0
+      }
+    ],
+    "fixed_plan_successes": {
+      "base_hold": 3,
+      "body_target": 0,
+      "handle_target": 0,
+      "original": 3
+    },
+    "new_failures": 33,
+    "new_successes": 3,
+    "new_trials": 36,
+    "new_unknown": 0,
+    "origins": {
+      "218": {
+        "means": {
+          "base_hold": 0.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 0.0
+        },
+        "outcomes": {
+          "base_hold": [
+            false,
+            false,
+            false
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "219": {
+        "means": {
+          "base_hold": 1.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 1.0
+        },
+        "outcomes": {
+          "base_hold": [
+            true,
+            true,
+            true
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "220": {
+        "means": {
+          "base_hold": 0.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 0.0
+        },
+        "outcomes": {
+          "base_hold": [
+            false,
+            false,
+            false
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "221": {
+        "means": {
+          "base_hold": 0.0,
+          "body_target": 0.0,
+          "handle_target": 0.0,
+          "original": 0.0
+        },
+        "outcomes": {
+          "base_hold": [
+            false,
+            false,
+            false
+          ],
+          "body_target": [
+            false,
+            false,
+            false
+          ],
+          "handle_target": [
+            false,
+            false,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    }
+  },
+  "observed_bank_best_mean": 0.25,
+  "utility_informative_origins": [
+    219
+  ],
+  "all_source_commands_recomputed": 27020,
+  "native_frames_from_positions_recomputed": 27068,
+  "maximum_task_distance_recompute_error": 0.0,
+  "new_script_arrays_recomputed": 36,
+  "all48_final_views_prepared": true,
+  "prediction_improvement_effect": null,
+  "scope": "Native completion effect of supplied privileged grasps; descriptive diagnostics keep native utility unchanged."
+}
