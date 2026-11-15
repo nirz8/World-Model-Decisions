@@ -32,6 +32,8 @@ def main():
  p.add_argument('--recovery-replay',type=Path)
  p.add_argument('--targeted-input',type=Path)
  p.add_argument('--targeted-replay',type=Path)
+ p.add_argument('--placement-input',type=Path)
+ p.add_argument('--placement-replay',type=Path)
  p.add_argument('--pilot-root',type=Path)
  p.add_argument('--pilot-role',choices=['model','simulator'])
  p.add_argument('--pilot-phase',choices=['competence','branches'])
@@ -163,6 +165,22 @@ def main():
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
   assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
   cmd+=['--bind',f'{candidate}:/candidate:ro']
+ if a.placement_input:
+  incoming=a.placement_input.resolve(strict=True)
+  assert incoming==ROOT/'outputs/placement_repair_2026-11-15/input'
+  assert str(program)=='diagnostics/placement_repair_2026-11-15/worker.py'
+  assert a.image=='sim' and a.gpu==1 and a.timeout==240 and a.kitchen and a.readonly_xml and a.context_cleanup
+  assert not any([a.models,a.reference,a.recovery_input,a.recovery_replay,a.targeted_input,a.targeted_replay,
+   a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,
+   a.independent_root,a.approach_root,a.completion_root,a.input_bundle,a.candidate_bundle,a.observation_peer])
+  cmd+=['--bind',f'{incoming}:/calibration:ro']
+  if a.placement_replay:
+   replay=a.placement_replay.resolve(strict=True)
+   assert replay.parent==ROOT/'outputs/placement_repair_2026-11-15/recorded'
+   assert {p.name for p in replay.iterdir()}=={'manifest.json','commands.npz'}
+   cmd+=['--bind',f'{replay}:/recorded:ro']
+ elif a.placement_replay:
+  p.error('Placement replay requires the frozen placement input root')
  if a.recovery_input or a.targeted_input:
   assert not (a.recovery_input and a.targeted_input)
   assert not (a.targeted_input and a.recovery_replay) and not (a.recovery_input and a.targeted_replay)

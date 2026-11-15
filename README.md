@@ -1,5 +1,7 @@
 # World Model Decisions
 
+Active: [bounded post-pickup diagnosis and placement repair](docs/PLACEMENT_REPAIR_2026-11-15.md), authorized15November. Sixteen simulator jobs on existing states; native outcome and all prior evidence preserved.
+
 **What makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?**
 
 This is the dedicated investigation project separated from [Robot Research Directions](/home/nir-sassy/SAIL/Robot-Research-Directions/README.md) on 2 November 2026. We are qualifying a research problem and its first experiments; no new algorithm or publication claim is established.
