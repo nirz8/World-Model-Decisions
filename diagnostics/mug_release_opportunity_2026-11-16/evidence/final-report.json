@@ -1,0 +1,1049 @@
+{
+  "schema": "wmd.mug-release-audit.v1",
+  "cohort": "opportunity",
+  "primary_branches": 24,
+  "technical_repeats": 2,
+  "origin_clusters": 4,
+  "states": 8,
+  "native_successes": 0,
+  "native_failures": 24,
+  "unknown": 0,
+  "invalid": 0,
+  "fixed_plan_successes_out_of8": {
+    "here": 0,
+    "lower15": 0,
+    "inward30": 0
+  },
+  "best_fixed_plan": "here",
+  "best_fixed_successes": 0,
+  "uniform_success_rate": 0.0,
+  "actual_branch_ceiling_successes": 0,
+  "native_ceiling_gain_above_best_fixed": 0,
+  "headroom_origin_count": 0,
+  "prospective_headroom_screen_pass": false,
+  "leave_one_origin_out_best_fixed": [
+    {
+      "held_origin": 218,
+      "plan": "here",
+      "successes": 0
+    },
+    {
+      "held_origin": 219,
+      "plan": "here",
+      "successes": 0
+    },
+    {
+      "held_origin": 220,
+      "plan": "here",
+      "successes": 0
+    },
+    {
+      "held_origin": 221,
+      "plan": "here",
+      "successes": 0
+    }
+  ],
+  "actual_future_geometry_oracles": [
+    {
+      "action_index": 416,
+      "eligible_states": 8,
+      "successes": 0,
+      "choices": [
+        {
+          "origin": 218,
+          "grasp": "body_target",
+          "plan": "here",
+          "success": false
+        },
+        {
+          "origin": 218,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 219,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 219,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 220,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 220,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 221,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 221,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        }
+      ],
+      "privileged_analyst_only": true
+    },
+    {
+      "action_index": 448,
+      "eligible_states": 8,
+      "successes": 0,
+      "choices": [
+        {
+          "origin": 218,
+          "grasp": "body_target",
+          "plan": "here",
+          "success": false
+        },
+        {
+          "origin": 218,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 219,
+          "grasp": "body_target",
+          "plan": "here",
+          "success": false
+        },
+        {
+          "origin": 219,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 220,
+          "grasp": "body_target",
+          "plan": "lower15",
+          "success": false
+        },
+        {
+          "origin": 220,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 221,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 221,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": false
+        }
+      ],
+      "privileged_analyst_only": true
+    }
+  ],
+  "cases": [
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    }
+  ],
+  "rows": [
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e218-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.87773124221712,
+      "xy_mm": 23.898511452583143,
+      "z_mm": 48.35337529039374,
+      "hand_mm": 102.46824388425301,
+      "tilt_deg": 1.1130351850135296,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.2076530256470586e-05,
+      "withdraw_outward_mm": 79.74447544696287,
+      "withdraw_rise_mm": 12.347572834966236,
+      "adjust_hand_distance_mm": 0.7400627233617764,
+      "actual_future_geometry_scores": {
+        "416": -1.0809941562903245,
+        "448": -1.0809943268740363
+      },
+      "episode_sha256": "31050caa9b596177c45e4bb64c9f508ea905c99003c0c87595d5d74ab43ebb0b",
+      "steps_sha256": "fe0e908b577bc1c99eac54994358439a4a22b9a06210307f7afc036fca68c786",
+      "task_sha256": "a85e7151a34124db45cbde3d3871cc0da27ea7266d9d0ec63c67e12ea5c9356d"
+    },
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e218-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.02300917636603,
+      "xy_mm": 24.468276939902506,
+      "z_mm": 48.34836256914965,
+      "hand_mm": 101.78117388425981,
+      "tilt_deg": 1.0675575222033655,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.0487540290522542e-05,
+      "withdraw_outward_mm": 79.45423413055363,
+      "withdraw_rise_mm": 13.767884214495707,
+      "adjust_hand_distance_mm": 1.8765595765063194,
+      "actual_future_geometry_scores": {
+        "416": -1.0951892525368154,
+        "448": -1.0951891495955755
+      },
+      "episode_sha256": "4c337c18c66f049fa280cc414ea531d6c90c4fd47e241d879c3fe53292a59365",
+      "steps_sha256": "f1ac21ac747e074a84d8b25e28a120fb21a0b86434c843b1b86e8cac1cf6a38d",
+      "task_sha256": "cb74cc9ff624f4c2c6b0fba47d693703ef156c5e18ebc53c79d4219bb3895959"
+    },
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e218-body_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.680739804171026,
+      "xy_mm": 25.274077634427695,
+      "z_mm": 48.36160610595708,
+      "hand_mm": 100.96797479835575,
+      "tilt_deg": 1.1874586033993517,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.5434031070461747e-05,
+      "withdraw_outward_mm": 79.63113380983026,
+      "withdraw_rise_mm": 13.101536420267346,
+      "adjust_hand_distance_mm": 1.0615135334520276,
+      "actual_future_geometry_scores": {
+        "416": -1.115463957354979,
+        "448": -1.1154643084827291
+      },
+      "episode_sha256": "84e11cbb2a3655317374d2e1adeb929679441443ba3ee6abbe43e88b722868cd",
+      "steps_sha256": "4f2461e51875171c61f9b25a6abdf81e958a43f0980acfe1e718702fbe45aa2b",
+      "task_sha256": "69e812aff0f4fc550184a65ad2a6d59f1a43058602ff79b4508862a2cbe6286f"
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e218-handle_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.04168055951595,
+      "xy_mm": 38.85335836954712,
+      "z_mm": 48.049992676813645,
+      "hand_mm": 118.59431199867113,
+      "tilt_deg": 0.7325932847312705,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0004705553717168946,
+      "withdraw_outward_mm": 78.37106943752536,
+      "withdraw_rise_mm": 14.75957153567653,
+      "adjust_hand_distance_mm": 0.20008908526193442,
+      "actual_future_geometry_scores": {
+        "416": -1.4515268194839235,
+        "448": -1.45158007170756
+      },
+      "episode_sha256": "4d86db5e31f3d00c1c7fe0bc940ab62c06c41975475af4c3ff43fe13c4be8c2f",
+      "steps_sha256": "d4ab30cecbec8ce2d08f51f701fa76bd42637e455fbc77f3ff3ffe252c89f853",
+      "task_sha256": "5e8c66e5ba2b6f126f42961971f21a6fd7a7f8e169d0003b730e5ddaac57b0f9"
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e218-handle_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.5543786752969,
+      "xy_mm": 37.675493982274915,
+      "z_mm": 48.05813121614189,
+      "hand_mm": 119.09329258300814,
+      "tilt_deg": 0.7276651388282697,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0005088362401921379,
+      "withdraw_outward_mm": 78.38890781994186,
+      "withdraw_rise_mm": 14.76181813624966,
+      "adjust_hand_distance_mm": 1.9549135910489628,
+      "actual_future_geometry_scores": {
+        "416": -1.4516801590732205,
+        "448": -1.4220393859148301
+      },
+      "episode_sha256": "8c814e14ef07b868cb5aed4c4a62b9a3870a2c6edc8d0476f56154e2ffadd59c",
+      "steps_sha256": "4433ea080df469dd3728d434b5603ce00c7e1991910577c1c49ea8241bb9adc2",
+      "task_sha256": "2e8d976ba8e63ca8fd6f0e65c32220840ba7fa8fab06ebd06ff19e8138687106"
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e218-handle_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.16227225307375,
+      "xy_mm": 35.24410746464958,
+      "z_mm": 48.15500680164541,
+      "hand_mm": 120.16921035665393,
+      "tilt_deg": 0.3686871731752263,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.00021979244461149482,
+      "withdraw_outward_mm": 78.52015569172387,
+      "withdraw_rise_mm": 14.749902576837615,
+      "adjust_hand_distance_mm": 2.1511972122332517,
+      "actual_future_geometry_scores": {
+        "416": -1.4420906947920915,
+        "448": -1.3622194984492748
+      },
+      "episode_sha256": "487715c372ea09a5f7bca6bf19bbd3aff1488fed8597ff58c46e75882ee4f33e",
+      "steps_sha256": "dc8bdd63b31592f947f59c5d8f97b5b044de2dc6651843a50d974800f1b62e82",
+      "task_sha256": "c43cfd18081b75f6d2a2acd94acc73e0d6fe020191e85051aff1831b52e3f1fb"
+    },
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 1,
+      "job": "mr01-e218-body_target-here-r1",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 61.97862032055855,
+      "xy_mm": 23.898511452583143,
+      "z_mm": 48.35337529039374,
+      "hand_mm": 102.46824388425301,
+      "tilt_deg": 1.1130351850135296,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.2076530256470586e-05,
+      "withdraw_outward_mm": 79.74447544696287,
+      "withdraw_rise_mm": 12.347572834966236,
+      "adjust_hand_distance_mm": 0.7400627233617764,
+      "actual_future_geometry_scores": {
+        "416": -1.0809941562903245,
+        "448": -1.0809943268740363
+      },
+      "episode_sha256": "211203669f3b4b8dea79878a41df8cfd4359aa5037bbb46d7daa74a57fe0ae7e",
+      "steps_sha256": "fe0e908b577bc1c99eac54994358439a4a22b9a06210307f7afc036fca68c786",
+      "task_sha256": "a85e7151a34124db45cbde3d3871cc0da27ea7266d9d0ec63c67e12ea5c9356d"
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e219-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.238511125557125,
+      "xy_mm": 98.5451199052993,
+      "z_mm": 47.584006483338825,
+      "hand_mm": 166.6573245081361,
+      "tilt_deg": 78.07364467731828,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.000352511036876259,
+      "withdraw_outward_mm": 78.7371188668894,
+      "withdraw_rise_mm": 13.952628596540562,
+      "adjust_hand_distance_mm": 0.2548552605289959,
+      "actual_future_geometry_scores": {
+        "416": -2.096531164774883,
+        "448": -2.9394617044614324
+      },
+      "episode_sha256": "5624af6df59a87f5c97495bd59d648cfad73c7fad0dcff62d2c779df341447eb",
+      "steps_sha256": "c061aa098e9a46889b9e0ecf9d550d636a8bf5358362948d69524d9e586dc3ad",
+      "task_sha256": "d9cb287f97524bf07088cdddd07df97dad16b054c500d71e9cb3cc5c299ff8cb"
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e219-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.08830223791301,
+      "xy_mm": 101.3449237914828,
+      "z_mm": 47.584012786465514,
+      "hand_mm": 162.7701872031186,
+      "tilt_deg": 78.07384083568455,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0003089588538558145,
+      "withdraw_outward_mm": 78.73554156745607,
+      "withdraw_rise_mm": 13.970226178280809,
+      "adjust_hand_distance_mm": 2.5851403321789643,
+      "actual_future_geometry_scores": {
+        "416": -2.097961933477273,
+        "448": -3.009483565556109
+      },
+      "episode_sha256": "6c63536b50466e6727d67d94ae2fd4659dca324f1ef640d642493ea320576ab9",
+      "steps_sha256": "0ab0fbc57a4822a2e99983af37a4c03c995850da1f020ca2c8397bbfb3d94191",
+      "task_sha256": "d4259a49ae46c94ff2db862d04251d6c6fa468b2727b1c6aeeb18841f5e0671c"
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e219-body_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.52558962441981,
+      "xy_mm": 101.52932818906109,
+      "z_mm": 47.583903435456264,
+      "hand_mm": 163.35912152147552,
+      "tilt_deg": 78.07090812320845,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0004668328113654329,
+      "withdraw_outward_mm": 78.76326924450827,
+      "withdraw_rise_mm": 13.96611480145582,
+      "adjust_hand_distance_mm": 0.9470700811000554,
+      "actual_future_geometry_scores": {
+        "416": -2.08813801376673,
+        "448": -3.0140727776359526
+      },
+      "episode_sha256": "d20ded756392a4db87274dc43a8371c592a0e1a32417a4f7f04a40e83a83243a",
+      "steps_sha256": "13b3edd608a0f5e68eb98a00f19da9903fa460866153253e8286d6a540f0f5e3",
+      "task_sha256": "817642bb30ca21f8bb59b9f011cd132997507c998acd58af0f3df8c11c8e7d96"
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e219-handle_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.01646869350225,
+      "xy_mm": 40.183570011202875,
+      "z_mm": 42.31455379995275,
+      "hand_mm": 85.50907881502256,
+      "tilt_deg": 1.0476278968114143,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.008089262791874885,
+      "withdraw_outward_mm": 78.6657212093558,
+      "withdraw_rise_mm": 14.616734586192948,
+      "adjust_hand_distance_mm": 0.10292020818694163,
+      "actual_future_geometry_scores": {
+        "416": -1.0064550241244752,
+        "448": -1.0075364853799937
+      },
+      "episode_sha256": "451e6a4fedf313d0d30ee85ad7e3c99234ab1f26b8c989db37a148467837de12",
+      "steps_sha256": "bd735319f9a560dcdd8b0cf63fd299588620d09102d070c7544a8089526aab63",
+      "task_sha256": "0c46efd6ef79d589b3f9e852c4ddded20bdbc276b8d2793fd16c952d67ffe9c4"
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e219-handle_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.31414164509624,
+      "xy_mm": 32.84749978154373,
+      "z_mm": 42.73367903329684,
+      "hand_mm": 91.6582416043922,
+      "tilt_deg": 0.38764522055081935,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0016551934096104065,
+      "withdraw_outward_mm": 78.67142782339381,
+      "withdraw_rise_mm": 14.618140891547116,
+      "adjust_hand_distance_mm": 2.008523883762831,
+      "actual_future_geometry_scores": {
+        "416": -0.9882439090465986,
+        "448": -0.9777097089087815
+      },
+      "episode_sha256": "c2072419b0ed5714c5f25cde00368965c9bc2f83f0b018c89a180fec1bb7336a",
+      "steps_sha256": "680e453fdb9bd038f446d786c91b6ceb78fe42376b9e47d4c1c414b510421062",
+      "task_sha256": "6ecc782e72d2486101727c3a1cfbb92e44ab12c37261479a99009fa974c669d2"
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e219-handle_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.201858329586685,
+      "xy_mm": 28.671023012210874,
+      "z_mm": 42.744441574120714,
+      "hand_mm": 92.4615367338872,
+      "tilt_deg": 0.44031282414292033,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0029509256261077282,
+      "withdraw_outward_mm": 78.81928168709345,
+      "withdraw_rise_mm": 14.435192741459879,
+      "adjust_hand_distance_mm": 5.066654345501443,
+      "actual_future_geometry_scores": {
+        "416": -0.8973807932435577,
+        "448": -0.8776425044017848
+      },
+      "episode_sha256": "64201e9cdf3844a1cbc1ed5dc324cf44987a673a2fc8ae3c5addae097b9fd942",
+      "steps_sha256": "f64197816c024e5d6d708969fa9195ddec54c226057f5af82d3a0f2f54c55188",
+      "task_sha256": "8159b8d6858136d7cdcccb1e248b542a1da5e0640bb50464839637e17b10b423"
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e220-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.43843132350594,
+      "xy_mm": 131.50523729376417,
+      "z_mm": 48.45956310770805,
+      "hand_mm": 174.42433069944067,
+      "tilt_deg": 86.24150294229449,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0014094146374917964,
+      "withdraw_outward_mm": 78.38876232877737,
+      "withdraw_rise_mm": 14.176417745635828,
+      "adjust_hand_distance_mm": 0.12915969021936416,
+      "actual_future_geometry_scores": {
+        "416": -2.4287838035210165,
+        "448": -3.7722929656169586
+      },
+      "episode_sha256": "2aa77494a96e49a796d67d365d6fbe569fb7cb509590adeaab875c428cf527b1",
+      "steps_sha256": "023ba56ddeeb76831fdf18792fe0b379d136f0115db6fef9c6f87591aae364bf",
+      "task_sha256": "c3b41b22605b5b916012a782bfb2012874607eb24b6eb3996cee47d2434489ca"
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e220-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.47486741095781,
+      "xy_mm": 127.10457339439773,
+      "z_mm": 48.45561184261737,
+      "hand_mm": 170.50943297210966,
+      "tilt_deg": 86.24297214185538,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.001816418727112166,
+      "withdraw_outward_mm": 78.48499652223241,
+      "withdraw_rise_mm": 14.01578381835411,
+      "adjust_hand_distance_mm": 2.8319771254175774,
+      "actual_future_geometry_scores": {
+        "416": -2.440808417745108,
+        "448": -2.4598309268048384
+      },
+      "episode_sha256": "482be214289186884fca03ea75d2f387f6cf4a4c54afc1127412b89ba323d59f",
+      "steps_sha256": "0000cf471396f1d2c88dabf332e06013f4fbf2f8d1bcb6dc06686e4afd391375",
+      "task_sha256": "e362e3ff3af47b435a1315ced1001352b04b909094dafd374aa3427a0c4c9ff5"
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e220-body_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.78499159310013,
+      "xy_mm": 115.17518864136197,
+      "z_mm": 48.44045103414341,
+      "hand_mm": 177.17375467255275,
+      "tilt_deg": 86.2394535891402,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.009337170238478723,
+      "withdraw_outward_mm": 78.45655971502609,
+      "withdraw_rise_mm": 14.148398287727293,
+      "adjust_hand_distance_mm": 1.4140508722598688,
+      "actual_future_geometry_scores": {
+        "416": -2.4274301131563014,
+        "448": -3.3507952610983534
+      },
+      "episode_sha256": "13cc297ff7502f90184defd43068cb27c55bd67beac9259b1e38e1a9bd76b5c0",
+      "steps_sha256": "5f90b2af7ff66eb930b689deeb18c98869d4493a1ed12a44e8395091157bf2cd",
+      "task_sha256": "5ba0e94aee5b0ef8ab0702ef6e7207b4e291e396f0734cc662ec9a3acf8506f8"
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e220-handle_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.34876076318324,
+      "xy_mm": 15.40382592068123,
+      "z_mm": 52.29872893233911,
+      "hand_mm": 112.3807652746843,
+      "tilt_deg": 14.5903665678349,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0055415745338932496,
+      "withdraw_outward_mm": 78.26997514853487,
+      "withdraw_rise_mm": 14.629945163881608,
+      "adjust_hand_distance_mm": 0.8901629341304816,
+      "actual_future_geometry_scores": {
+        "416": -0.8999946296668854,
+        "448": -0.9032592085598851
+      },
+      "episode_sha256": "07373103b4338984b20b0d862b7ea0b394fa62051773df83922552192a399dc2",
+      "steps_sha256": "9885cff44a86ff28cfc31dc1ca81c48e25a490c33e829c99666d7208c910fa65",
+      "task_sha256": "efd30fe9fbb39c7861175fa649b0186bee2f2facf47ed813901a9b0f50b1ff3d"
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e220-handle_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.0968709634617,
+      "xy_mm": 15.270512520501217,
+      "z_mm": 52.2980744860686,
+      "hand_mm": 112.34264623116614,
+      "tilt_deg": 14.582799166086414,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.006254268757995076,
+      "withdraw_outward_mm": 78.27461509390318,
+      "withdraw_rise_mm": 14.623359558846971,
+      "adjust_hand_distance_mm": 0.7793561007203016,
+      "actual_future_geometry_scores": {
+        "416": -0.8966128922446988,
+        "448": -0.8999074304364768
+      },
+      "episode_sha256": "2f4a26e46219351703585ff5c442d01d20ff92c6a2e4da3a0547b7a3e27953fe",
+      "steps_sha256": "0c0e5cbc542a7bca862735bd43dd688cf349770c9d2ae8c9d2e7d4f3c513f2ac",
+      "task_sha256": "d56238f636c05697789d2aff119750d901eb08b4cd80175907df867ff0118a4f"
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e220-handle_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.3879147702828,
+      "xy_mm": 4.0098159562535365,
+      "z_mm": 49.13366036670874,
+      "hand_mm": 119.67021695781186,
+      "tilt_deg": 3.8068705030607997,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0014110752086518045,
+      "withdraw_outward_mm": 78.1845833243079,
+      "withdraw_rise_mm": 14.693560710264064,
+      "adjust_hand_distance_mm": 4.5988223945662945,
+      "actual_future_geometry_scores": {
+        "416": -0.5901342690846806,
+        "448": -0.591461504893132
+      },
+      "episode_sha256": "f1132d0fd9891e23620b0ae1f58806301692d371bb8b4cca4a1fc6140c1fe733",
+      "steps_sha256": "6517e141f9263535db764676385a6b934a5949e05bb0cdf36b34b091261b6687",
+      "task_sha256": "141b22eba7f1ce3410babc7db828732a6236987a16b5ce65b01654d03ffb6873"
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e221-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.94887490849942,
+      "xy_mm": 108.36976009212829,
+      "z_mm": 44.03759217209646,
+      "hand_mm": 157.5271632392845,
+      "tilt_deg": 82.51312384830696,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0009787243357011661,
+      "withdraw_outward_mm": 79.61469273165383,
+      "withdraw_rise_mm": 13.70047568616739,
+      "adjust_hand_distance_mm": 0.4972605793165921,
+      "actual_future_geometry_scores": {
+        "416": -1.718112168242102,
+        "448": -1.7800052766484469
+      },
+      "episode_sha256": "6bd25b3447ef5031fbd5299bf43e00464365b3e19014764f63424113db8cac03",
+      "steps_sha256": "3ea2c01e2d9a645efa0f993b516bf9f5bd293b7b86f049f65a01941bc14b0b96",
+      "task_sha256": "f531cc6bceecd48b3d04df76bd1bfddf3248935434b2b605221055c37fea253a"
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e221-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.772111599333584,
+      "xy_mm": 43.804713752886215,
+      "z_mm": 44.88687251042278,
+      "hand_mm": 85.59796959993972,
+      "tilt_deg": 7.2656365395407665,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0029405303708032807,
+      "withdraw_outward_mm": 79.65316286910112,
+      "withdraw_rise_mm": 13.611369083004865,
+      "adjust_hand_distance_mm": 1.6361099937241412,
+      "actual_future_geometry_scores": {
+        "416": -1.5389226926347344,
+        "448": -1.542670733678774
+      },
+      "episode_sha256": "b88d94ec14e41f6bd8d23a1cd5b592c9f1c0d30d96ed285d1426745f824799d6",
+      "steps_sha256": "ba7339e4768fcd25474e353d8a221f2a575d89ba47a32d777700f18a19cc6ca7",
+      "task_sha256": "b2c30bc9b200caff4059c4c79c0c51cf4fd3b8e6c613a5c66e9ac798c72268c9"
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e221-body_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.87698211427778,
+      "xy_mm": 30.90084235050472,
+      "z_mm": 44.90938757079243,
+      "hand_mm": 93.7472320711982,
+      "tilt_deg": 0.040580000514223315,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 3.443588745399419e-06,
+      "withdraw_outward_mm": 79.7167447186636,
+      "withdraw_rise_mm": 13.604059229764598,
+      "adjust_hand_distance_mm": 1.3055581033695849,
+      "actual_future_geometry_scores": {
+        "416": -1.2216130538569505,
+        "448": -1.2216133568586853
+      },
+      "episode_sha256": "6066cf6178b124d3142bc5c57f2311eae851386bb47b1ce265be4871221b3d7a",
+      "steps_sha256": "603f21e24411fa013dd2d424174469926a2cba1319e96b9e9bbbf2059211cf90",
+      "task_sha256": "8aec029e275dc60579ea03fdd711a40f71ca5dbc07ed4b33298c8889b0599285"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr01-e221-handle_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.24875939358026,
+      "xy_mm": 19.84067222285882,
+      "z_mm": 44.92275762489051,
+      "hand_mm": 124.75516972368565,
+      "tilt_deg": 0.00488265684020669,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 9.24904179474735e-05,
+      "withdraw_outward_mm": 78.24093929045306,
+      "withdraw_rise_mm": 14.113562393706092,
+      "adjust_hand_distance_mm": 0.03628763246743093,
+      "actual_future_geometry_scores": {
+        "416": -0.9452438909341685,
+        "448": -0.9452452498784445
+      },
+      "episode_sha256": "b082bcfa9a62a8b5cd001f6a4ab934c8689c9ebc705f6111e2870cdfb2ed65d5",
+      "steps_sha256": "e37a4d561595376f3c298d35afd41e20409fd96e7a8e036283765bc14b22107a",
+      "task_sha256": "f1d95e602f2fc1c583a68ace87890e96f12fccd6cda8734e288632fe264535ac"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr01-e221-handle_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.4299032362178,
+      "xy_mm": 18.481200569128653,
+      "z_mm": 44.922728089665796,
+      "hand_mm": 125.59144942573738,
+      "tilt_deg": 0.004982811644047994,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 6.264481368032641e-05,
+      "withdraw_outward_mm": 78.23693369647448,
+      "withdraw_rise_mm": 14.098636380225127,
+      "adjust_hand_distance_mm": 2.7462449211039677,
+      "actual_future_geometry_scores": {
+        "416": -0.9112573009572672,
+        "448": -0.9112565157947524
+      },
+      "episode_sha256": "361352e550fd95da6551ad9f354ca2c65b80d240083b7f555fdeb0e5e525405d",
+      "steps_sha256": "9eb265a62dc1f4c8525bdf6d81ff3b223bc4276a1b0c3266d1100f3c30acaf67",
+      "task_sha256": "ea6b9d9ed05cf14d89e5aca28d5be842397b04d8c6ee0d59b63659b6e8e5d4b1"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr01-e221-handle_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.371721918694675,
+      "xy_mm": 17.940678686816295,
+      "z_mm": 44.92275674536073,
+      "hand_mm": 125.43793703885775,
+      "tilt_deg": 0.004911774851468237,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 4.869208269492596e-05,
+      "withdraw_outward_mm": 78.29972097223138,
+      "withdraw_rise_mm": 14.11053992510869,
+      "adjust_hand_distance_mm": 2.272069129700216,
+      "actual_future_geometry_scores": {
+        "416": -0.8977441378528628,
+        "448": -0.8977447022567613
+      },
+      "episode_sha256": "dc3b16e04bde50becf90ba11b8272d92a796a4b0abfd322ec097f02410dc924e",
+      "steps_sha256": "74ccf4024fb378bde24d9e22f17c7459674ba4753e730785f3e25edf3977c6fe",
+      "task_sha256": "dc5b7a0862b6d3e7ce8afa1ce04ceca3e7904a763acd57e31680a5cb7f9eab45"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 1,
+      "job": "mr01-e221-handle_target-lower15-r1",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 61.01778418198228,
+      "xy_mm": 18.481200569128653,
+      "z_mm": 44.922728089665796,
+      "hand_mm": 125.59144942573738,
+      "tilt_deg": 0.004982811644047994,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 6.264481368032641e-05,
+      "withdraw_outward_mm": 78.23693369647448,
+      "withdraw_rise_mm": 14.098636380225127,
+      "adjust_hand_distance_mm": 2.7462449211039677,
+      "actual_future_geometry_scores": {
+        "416": -0.9112573009572672,
+        "448": -0.9112565157947524
+      },
+      "episode_sha256": "2a465d5ca17084d40e034f701911a7d90d40900edd4219bfaa4420f3b56b1e5b",
+      "steps_sha256": "9eb265a62dc1f4c8525bdf6d81ff3b223bc4276a1b0c3266d1100f3c30acaf67",
+      "task_sha256": "ea6b9d9ed05cf14d89e5aca28d5be842397b04d8c6ee0d59b63659b6e8e5d4b1"
+    }
+  ],
+  "repeat_checks": [
+    {
+      "job": "mr01-e218-body_target-here-r1",
+      "original": "mr01-e218-body_target-here-r0",
+      "all_commands_and_task_rows_exact": true
+    },
+    {
+      "job": "mr01-e221-handle_target-lower15-r1",
+      "original": "mr01-e221-handle_target-lower15-r0",
+      "all_commands_and_task_rows_exact": true
+    }
+  ],
+  "audited_commands": 15600,
+  "independent_admissions": 104,
+  "gripper_transition_checks": 5616,
+  "legal_observation_checks": 780,
+  "terminal_jobs": 27,
+  "simulation_job_seconds": 1643.9012778643519,
+  "prior_evidence_hashes_unchanged": 20,
+  "source_files_locked": 56,
+  "input_files_locked": 241,
+  "closing_gpus": "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n",
+  "closing_compute_apps": "",
+  "freeze_sha256": "3529b182ac955bbfce3cace07c00c18d8cfa576695b2d01a19c5c94f5247606f",
+  "closing_sha256": "b0d5d735311e2f7d071a8152e9b820f5e3420165a1613fdadb8dc7e4dbd139c1",
+  "model_calls": 0,
+  "new_origins": 0,
+  "training": false,
+  "new_weights": 0
+}

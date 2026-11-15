@@ -1,0 +1,11 @@
+# Mug release continuation opportunity screen 16 November 2026
+
+Completed physics-only development screen: **0/24 primary native successes**, two exact repeats also fail,0 unknown/invalid. All26 simulator jobs succeeded operationally. The common literal withdrawal is inadequate: achieved outward hand motion is78.18–79.74mm rather than its320mm nominal command sum, and rise12.35–14.76mm rather than48mm. Native task success requires hand-object distance above250mm. Several mugs remain well placed, so these zeros do not establish that the release alternatives all fail physically.
+
+Every candidate opens on the same16-command schedule after16 held commands. Alternatives request no displacement,15mm downward or30mm inward. Actual hand adjustment distance through400 ranges0.04–5.07mm; requested movement must not be reported as attained movement. Twenty-four branches are eight related states from four origins, not24 independent episodes. Two replays are technical controls.
+
+The allocation is closed and preserved. A separately frozen [common robot-pose continuation cohort](../mug_release_servo_2026-11-16/README.md) retains these release arrays and changes only the shared withdrawal. It does not replace or erase this cohort. No predictor, scorer, image judge, Cosmos generation, download or training ran.
+
+Independent audit: **15,600 commands**,104 restored-reference admissions,780 legal observation bundles,5,616 gripper-accumulator transitions and two exact entire command/task-path repeats. All sources/input hashes and20 previous diagnostic results are unchanged. All27 owned jobs terminal/succeeded; selected GPUs1/2 idle at closing. Simulator-job time1643.90s; coordinator932.91s. GPU0 excluded. Read-only follower completed. Raw data remain in ignored outputs.
+
+See [frozen protocol](../../configs/mug-release-opportunity-2026-11-16.json), [independent report](evidence/final-report.json), [worker](worker.py), [CPU fixture](check_worker_cpu.py) and [study design](../../docs/MUG_RELEASE_PREDICTOR_STUDY_2026-11-16.md). All152 workspace unit tests and the600-command fake-worker recording check pass. This screen qualifies neither a native comparison continuation nor a genuinely better predictor.

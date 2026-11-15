@@ -1,5 +1,11 @@
 # World Model Decisions
 
+**Completed mug-release feasibility,16 November2026:** [Report](diagnostics/mug_release_servo_2026-11-16/README.md), [concrete study](docs/MUG_RELEASE_PREDICTOR_STUDY_2026-11-16.md). Preserved literal-tail cohort0/24 primary success exposes inadequate withdrawal; separate common robot-pose continuation yields16/24, with fixed here/lower/inward5/8,5/8,6/8 and measured ceiling6/8. Actual32/64-step physical future readouts also6/8. No native headroom beyond fixed inward; do not train on this bank to claim prediction benefit. Two cohorts closed,52 simulator executions total: four exact replays,29,282 audited commands/208 admissions,20 prior hashes unchanged,55 owned jobs terminal (one preserved calibration-gate coordinator failure), GPUs1/2 idle. No predictor/Cosmos/judge calls, weights or training. Preserve early-success calibration amendment and cross-runtime arithmetic audit note. Next is only a prospective24-branch fresh varied release opportunity check; the84-branch matched P0/P1/direct/geometry learning pilot remains unrun. Old open/hold comparison stays paused; no automatic new states, training or third cohort.
+
+Completed15November: [saved-plan representation screen](diagnostics/action_encoding_2026-11-15/README.md). Removing action-copy differences gives a small8.6% effect-error improvement, below the20% screen; one tied-utility choice changes and cached success remains6/12.146 calls audited; zero new task trials. All jobs terminal. New task trials remain paused.
+
+Paused by user for research-value reassessment: [same-state release/future comparison with identical follow-up commands](docs/RELEASE_COMPARISON_2026-11-15.md), authorized15November. All predictions and initial scores will be sealed before new task outcomes.
+
 Completed 15 November: [post-pickup diagnosis and working reference plans](diagnostics/placement_repair_2026-11-15/README.md). Four of eight origin/grasp cells complete; three provide upright, steady references. All runs are terminal; prediction-quality/selection gains remain untested.
 
 **What makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?**

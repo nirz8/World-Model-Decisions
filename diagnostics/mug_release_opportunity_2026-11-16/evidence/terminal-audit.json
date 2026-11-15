@@ -1,0 +1,247 @@
+{
+  "jobs": {
+    "mr01-e218-handle_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:14:20.458721+00:00",
+      "elapsed_seconds": 64.40396924223751
+    },
+    "mr01-e220-body_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:21:01.267020+00:00",
+      "elapsed_seconds": 65.11251719668508
+    },
+    "mr01-e219-body_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:10:58.043199+00:00",
+      "elapsed_seconds": 63.529535392299294
+    },
+    "mr01-e220-body_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:18:46.821439+00:00",
+      "elapsed_seconds": 64.70920397248119
+    },
+    "mr01-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:25:25.212248+00:00",
+      "elapsed_seconds": 933.1167627871037
+    },
+    "mr01-e220-body_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:19:53.868465+00:00",
+      "elapsed_seconds": 64.78717195708305
+    },
+    "mr01-e219-handle_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:14:17.291328+00:00",
+      "elapsed_seconds": 64.37375439703465
+    },
+    "mr01-e218-body_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:13:13.780603+00:00",
+      "elapsed_seconds": 65.16107220575213
+    },
+    "mr01-e219-body_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:12:04.660871+00:00",
+      "elapsed_seconds": 64.42392821144313
+    },
+    "mr01-e221-handle_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:24:20.595801+00:00",
+      "elapsed_seconds": 64.63897391129285
+    },
+    "mr01-e218-body_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:10:58.729185+00:00",
+      "elapsed_seconds": 64.2155769104138
+    },
+    "mr01-e220-handle_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:22:09.222404+00:00",
+      "elapsed_seconds": 65.67350427340716
+    },
+    "mr01-e219-handle_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:15:24.110286+00:00",
+      "elapsed_seconds": 64.61725473962724
+    },
+    "mr01-e219-body_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:13:10.712257+00:00",
+      "elapsed_seconds": 63.81757448613644
+    },
+    "mr01-e218-body_target-here-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:17:39.662751+00:00",
+      "elapsed_seconds": 63.20233142748475
+    },
+    "mr01-e221-body_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:18:46.276151+00:00",
+      "elapsed_seconds": 64.22279641311616
+    },
+    "mr01-e221-handle_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:23:13.771733+00:00",
+      "elapsed_seconds": 64.82217574398965
+    },
+    "mr01-e221-body_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:20:58.962384+00:00",
+      "elapsed_seconds": 64.178985866718
+    },
+    "mr01-e218-body_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:12:06.282260+00:00",
+      "elapsed_seconds": 65.30730270501226
+    },
+    "mr01-e221-body_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:19:52.531463+00:00",
+      "elapsed_seconds": 64.0233360780403
+    },
+    "mr01-e220-handle_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:24:24.896570+00:00",
+      "elapsed_seconds": 65.72722580470145
+    },
+    "mr01-e218-handle_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:15:27.613847+00:00",
+      "elapsed_seconds": 64.85749798361212
+    },
+    "mr01-e219-handle_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:16:30.773134+00:00",
+      "elapsed_seconds": 64.47247575968504
+    },
+    "mr01-e220-handle_target-lower15-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:23:16.915989+00:00",
+      "elapsed_seconds": 65.40873072575778
+    },
+    "mr01-e221-handle_target-here-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:22:06.753519+00:00",
+      "elapsed_seconds": 65.53347480017692
+    },
+    "mr01-e221-handle_target-lower15-r1": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:25:25.068718+00:00",
+      "elapsed_seconds": 62.30053956247866
+    },
+    "mr01-e218-handle_target-inward30-r0": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T23:16:34.302499+00:00",
+      "elapsed_seconds": 64.41322383191437
+    }
+  },
+  "coordinator": {
+    "status": "completed",
+    "origins": [
+      {
+        "origin": 218,
+        "exit_code": 0
+      },
+      {
+        "origin": 219,
+        "exit_code": 0
+      },
+      {
+        "origin": 220,
+        "exit_code": 0
+      },
+      {
+        "origin": 221,
+        "exit_code": 0
+      }
+    ],
+    "seconds": 932.9054197091609,
+    "model_calls": 0
+  },
+  "gpus": "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n",
+  "compute_apps": "",
+  "source_hashes_pass": true,
+  "input_hashes_pass": true
+}

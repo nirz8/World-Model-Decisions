@@ -1,0 +1,7 @@
+{
+  "schema": "wmd.mug-release-audit-numerics.v1",
+  "preserved_initial_audit_failure": "Host re-execution of scipy/NumPy pose command differed from simulator-container output by1.23734573e-17 on the first compared command. Exact floating equality assertion failed; no trial/source/input altered.",
+  "controller_recomputation_gate": "Absolute1e-12 normalized-command tolerance, rtol0, only for cross-runtime arithmetic recomputation. Exact frozen prefix/decision/literal-tail checks and exact same-runtime technical repeats stay exact. Physics admission remains1e-10 unchanged.",
+  "physical_scale": "1e-12*0.05m =5e-14m per translation command, below the unchanged1e-10 physics admission scale. Independently record the maximum actual discrepancy across all recomputed controller commands.",
+  "new_physics_or_model_execution": 0
+}

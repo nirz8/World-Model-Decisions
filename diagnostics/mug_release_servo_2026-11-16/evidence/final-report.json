@@ -1,0 +1,1089 @@
+{
+  "schema": "wmd.mug-release-audit.v1",
+  "cohort": "servo",
+  "primary_branches": 24,
+  "technical_repeats": 2,
+  "origin_clusters": 4,
+  "states": 8,
+  "native_successes": 16,
+  "native_failures": 8,
+  "unknown": 0,
+  "invalid": 0,
+  "fixed_plan_successes_out_of8": {
+    "here": 5,
+    "lower15": 5,
+    "inward30": 6
+  },
+  "best_fixed_plan": "inward30",
+  "best_fixed_successes": 6,
+  "uniform_success_rate": 0.6666666666666666,
+  "actual_branch_ceiling_successes": 6,
+  "native_ceiling_gain_above_best_fixed": 0,
+  "headroom_origin_count": 0,
+  "prospective_headroom_screen_pass": false,
+  "leave_one_origin_out_best_fixed": [
+    {
+      "held_origin": 218,
+      "plan": "inward30",
+      "successes": 2
+    },
+    {
+      "held_origin": 219,
+      "plan": "inward30",
+      "successes": 1
+    },
+    {
+      "held_origin": 220,
+      "plan": "inward30",
+      "successes": 1
+    },
+    {
+      "held_origin": 221,
+      "plan": "here",
+      "successes": 1
+    }
+  ],
+  "actual_future_geometry_oracles": [
+    {
+      "action_index": 416,
+      "eligible_states": 8,
+      "successes": 6,
+      "choices": [
+        {
+          "origin": 218,
+          "grasp": "body_target",
+          "plan": "here",
+          "success": true
+        },
+        {
+          "origin": 218,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 219,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 219,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 220,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 220,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 221,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 221,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        }
+      ],
+      "privileged_analyst_only": true
+    },
+    {
+      "action_index": 448,
+      "eligible_states": 8,
+      "successes": 6,
+      "choices": [
+        {
+          "origin": 218,
+          "grasp": "body_target",
+          "plan": "here",
+          "success": true
+        },
+        {
+          "origin": 218,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 219,
+          "grasp": "body_target",
+          "plan": "here",
+          "success": false
+        },
+        {
+          "origin": 219,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 220,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": false
+        },
+        {
+          "origin": 220,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 221,
+          "grasp": "body_target",
+          "plan": "inward30",
+          "success": true
+        },
+        {
+          "origin": 221,
+          "grasp": "handle_target",
+          "plan": "inward30",
+          "success": true
+        }
+      ],
+      "privileged_analyst_only": true
+    }
+  ],
+  "cases": [
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      },
+      "ceiling": true,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      }
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      },
+      "ceiling": true,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      }
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      },
+      "ceiling": true,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      }
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      },
+      "ceiling": false,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": false
+      }
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      },
+      "ceiling": true,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": true
+      }
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "outcomes": {
+        "here": false,
+        "lower15": false,
+        "inward30": true
+      },
+      "ceiling": true,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": false,
+        "lower15": false,
+        "inward30": true
+      }
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "outcomes": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      },
+      "ceiling": true,
+      "gain_over_best_fixed": 0,
+      "usable": {
+        "here": true,
+        "lower15": true,
+        "inward30": true
+      }
+    }
+  ],
+  "rows": [
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e218-body_target-here-r0",
+      "success": true,
+      "usable": true,
+      "commands": 500,
+      "seconds": 59.748190050944686,
+      "xy_mm": 23.898453545008568,
+      "z_mm": 48.35337450842392,
+      "hand_mm": 250.2805545756258,
+      "tilt_deg": 1.1130280743537897,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.2076364400378313e-05,
+      "withdraw_outward_mm": 245.37001375591967,
+      "withdraw_rise_mm": 45.13405333938692,
+      "adjust_hand_distance_mm": 0.7400627233617764,
+      "actual_future_geometry_scores": {
+        "416": -1.0809941562903245,
+        "448": -1.0809943268740363
+      },
+      "episode_sha256": "acd4f921f6b43c7ba08c59b8959a957daee7999057a54cbd7c20b011284007c4",
+      "steps_sha256": "71eef7dff7f408a615074ea449f648cdbcbb9b05dbaf1c2872c8cd3288b73491",
+      "task_sha256": "e88d5549b7a6ad5f65e10e44dc7d758051e736657a5482d92c8355cd156db60f"
+    },
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e218-body_target-lower15-r0",
+      "success": true,
+      "usable": true,
+      "commands": 501,
+      "seconds": 59.214219998568296,
+      "xy_mm": 24.468240714890594,
+      "z_mm": 48.34836197275383,
+      "hand_mm": 251.2719297205049,
+      "tilt_deg": 1.0675521237164747,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.0487224296523484e-05,
+      "withdraw_outward_mm": 248.9865823135528,
+      "withdraw_rise_mm": 45.11259538608026,
+      "adjust_hand_distance_mm": 1.8765595765063194,
+      "actual_future_geometry_scores": {
+        "416": -1.0951892525368154,
+        "448": -1.0951891495955746
+      },
+      "episode_sha256": "d6e3962aa7aa43b73323e2e69565b7eaeaa847abe669cb10704a12d5a6079057",
+      "steps_sha256": "00863afcde67609eb597938250a232c8e01f7492ca91a434e4101c8f3149280c",
+      "task_sha256": "85041cc1d6086e476f4df401fd51f47ede3c25b3e5411dd30009dbcbfe78d2cb"
+    },
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e218-body_target-inward30-r0",
+      "success": true,
+      "usable": true,
+      "commands": 501,
+      "seconds": 59.298264522105455,
+      "xy_mm": 25.27398186475862,
+      "z_mm": 48.361604959423765,
+      "hand_mm": 251.7211908112299,
+      "tilt_deg": 1.1874481521844658,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.5433531406371333e-05,
+      "withdraw_outward_mm": 248.88836227920427,
+      "withdraw_rise_mm": 45.11135782478814,
+      "adjust_hand_distance_mm": 1.0615135334520276,
+      "actual_future_geometry_scores": {
+        "416": -1.115463957354979,
+        "448": -1.1154643084827307
+      },
+      "episode_sha256": "ffdfa4d28a9fe1da7a4268228002828853369d35d42e122d5440e1be4a2d4919",
+      "steps_sha256": "8d023bb064e76a462370ac79f29fc6466883367b214df59b5925143ac44bcf69",
+      "task_sha256": "f6d77c5d57bc23e0482278d295917732d05bbaa7e80e59bc10c5c80d24af971f"
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e218-handle_target-here-r0",
+      "success": true,
+      "usable": true,
+      "commands": 486,
+      "seconds": 58.69672195892781,
+      "xy_mm": 38.845620738804435,
+      "z_mm": 48.0502981516846,
+      "hand_mm": 251.59955961085856,
+      "tilt_deg": 0.7315312325908601,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.00047507588218955496,
+      "withdraw_outward_mm": 190.5364011792506,
+      "withdraw_rise_mm": 45.07892244918877,
+      "adjust_hand_distance_mm": 0.20008908526193442,
+      "actual_future_geometry_scores": {
+        "416": -1.4515268194839235,
+        "448": -1.4515801565458073
+      },
+      "episode_sha256": "e585e5f13e2b26a59d3aa2eb5ab67afd829146731003dbadc90723bc851769f4",
+      "steps_sha256": "edc461a7ecde6fb4b60b40c665629913c5e2ae2987238a3dd15de421fdb92e70",
+      "task_sha256": "d8ce6e4a89a540ebb51367c84aad2d2cd191fdb6d9b0d750763db2f0f3e412cc"
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e218-handle_target-lower15-r0",
+      "success": true,
+      "usable": true,
+      "commands": 486,
+      "seconds": 58.65956979710609,
+      "xy_mm": 37.62067312685586,
+      "z_mm": 48.059887293737226,
+      "hand_mm": 252.0691238924792,
+      "tilt_deg": 0.7226123719046701,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.000867905974050148,
+      "withdraw_outward_mm": 190.65124684251788,
+      "withdraw_rise_mm": 45.07940635824803,
+      "adjust_hand_distance_mm": 1.9549135910489628,
+      "actual_future_geometry_scores": {
+        "416": -1.4516801590732205,
+        "448": -1.4210872019077323
+      },
+      "episode_sha256": "6fdbc7f270083b9f9901d005ce5d22bbdfc57875e7312a7d20df9aadfd4a9ba0",
+      "steps_sha256": "df5ecaab130819ada5161199229d426f448d482107dd447ddddfdd02ff41127d",
+      "task_sha256": "6c3486c97ca931ad719b68d65499d3865e79c3d6d453d2425c505aef68f2f488"
+    },
+    {
+      "origin": 218,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e218-handle_target-inward30-r0",
+      "success": true,
+      "usable": true,
+      "commands": 486,
+      "seconds": 58.993162816390395,
+      "xy_mm": 35.236786326174226,
+      "z_mm": 48.15555873279198,
+      "hand_mm": 253.00645787976816,
+      "tilt_deg": 0.36687056002897406,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0022085645476670815,
+      "withdraw_outward_mm": 190.7314201795744,
+      "withdraw_rise_mm": 45.073134659176176,
+      "adjust_hand_distance_mm": 2.1511972122332517,
+      "actual_future_geometry_scores": {
+        "416": -1.4420906947920915,
+        "448": -1.3620644566596125
+      },
+      "episode_sha256": "94f297bfc90b06411eea9d605f555dc2dbd3983f7da59d4c8a49882735b5780d",
+      "steps_sha256": "52b7ff451a018260f0730327b36169f034124411d9dec60587c4ef946bda6bb1",
+      "task_sha256": "7cb547afd124c9ccb706948f36d02867820821a9fa251c96eae232e027a082fd"
+    },
+    {
+      "origin": 218,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 1,
+      "job": "mr02-e218-body_target-here-r1",
+      "success": true,
+      "usable": true,
+      "commands": 500,
+      "seconds": 59.03856216277927,
+      "xy_mm": 23.898453545008568,
+      "z_mm": 48.35337450842392,
+      "hand_mm": 250.2805545756258,
+      "tilt_deg": 1.1130280743537897,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.2076364400378313e-05,
+      "withdraw_outward_mm": 245.37001375591967,
+      "withdraw_rise_mm": 45.13405333938692,
+      "adjust_hand_distance_mm": 0.7400627233617764,
+      "actual_future_geometry_scores": {
+        "416": -1.0809941562903245,
+        "448": -1.0809943268740363
+      },
+      "episode_sha256": "4c286c54dc983c05ce35978e375d5f9f6bc2a948a1ac2c81c42c152fd705fc05",
+      "steps_sha256": "71eef7dff7f408a615074ea449f648cdbcbb9b05dbaf1c2872c8cd3288b73491",
+      "task_sha256": "e88d5549b7a6ad5f65e10e44dc7d758051e736657a5482d92c8355cd156db60f"
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e219-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.85955469030887,
+      "xy_mm": 98.96076874187919,
+      "z_mm": 47.58403481392725,
+      "hand_mm": 339.7984406638461,
+      "tilt_deg": 78.07433133560272,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0003863640831703965,
+      "withdraw_outward_mm": 339.96187490561323,
+      "withdraw_rise_mm": 45.162734828215314,
+      "adjust_hand_distance_mm": 0.2548552605289959,
+      "actual_future_geometry_scores": {
+        "416": -2.096531164774883,
+        "448": -2.94984974633599
+      },
+      "episode_sha256": "9e794a277d9fc0e19f945f68a1f8683fc8f4e852b4b276f1c06562115acacec2",
+      "steps_sha256": "790fbc702c51594de1c9cbfe3ca98d51c58753385425bb798350575a76ec45c2",
+      "task_sha256": "66f4233c26aaadbff6e167ee007b10216307686e6e6c2aa7311a8019e889028d"
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e219-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.70148909185082,
+      "xy_mm": 104.53724730615367,
+      "z_mm": 47.583883138069496,
+      "hand_mm": 332.77047412072244,
+      "tilt_deg": 78.07028835708475,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0005022336369400553,
+      "withdraw_outward_mm": 339.96582261034604,
+      "withdraw_rise_mm": 45.17400435377894,
+      "adjust_hand_distance_mm": 2.5851403321789643,
+      "actual_future_geometry_scores": {
+        "416": -2.097961933477273,
+        "448": -3.089269219432304
+      },
+      "episode_sha256": "b15e2f2c06f30fd433b1a17b6bc4906451862dba80d5d2e5db9177de2305d690",
+      "steps_sha256": "1ef09a69006897858576cbc53a0be1fcf338fa6a9a31e72742aebfaac7601840",
+      "task_sha256": "477f3f49fee72a98f3d1c5951c21cb491708ee0fc135072753fc29c35b8bd123"
+    },
+    {
+      "origin": 219,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e219-body_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.51650316640735,
+      "xy_mm": 105.6597417161589,
+      "z_mm": 47.58389057976953,
+      "hand_mm": 332.1460028747,
+      "tilt_deg": 78.07064355781314,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0002697739563331823,
+      "withdraw_outward_mm": 339.96716290942476,
+      "withdraw_rise_mm": 45.171477784235805,
+      "adjust_hand_distance_mm": 0.9470700811000554,
+      "actual_future_geometry_scores": {
+        "416": -2.08813801376673,
+        "448": -3.117334922431893
+      },
+      "episode_sha256": "66c4c5c109bcac47f585edccc733ad7a87969bf3d304ecaf716a01ca3bc4857a",
+      "steps_sha256": "7186ee1f18c28b304c0a9ecf6510e35e99e0fa0e9af1b7ed20ebeee43253b65a",
+      "task_sha256": "a4c06f7336c7c42a07ea0e56312d1e480f9a2d17f67db7b3e5af29d9f6256bcc"
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e219-handle_target-here-r0",
+      "success": true,
+      "usable": true,
+      "commands": 502,
+      "seconds": 58.97016155719757,
+      "xy_mm": 23.198074744836852,
+      "z_mm": 42.758969925258626,
+      "hand_mm": 250.53241084537802,
+      "tilt_deg": 0.4706506973931727,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 1.564917399204253e-05,
+      "withdraw_outward_mm": 238.90508306568222,
+      "withdraw_rise_mm": 45.1169934334783,
+      "adjust_hand_distance_mm": 0.10292020818694163,
+      "actual_future_geometry_scores": {
+        "416": -1.0064550241244752,
+        "448": -1.0075394633363766
+      },
+      "episode_sha256": "e0029d715c1a54eb805cf616a7dcd30eddfaf8d8d526e0680b1821bd7d9e2f28",
+      "steps_sha256": "7937d3da19d32f81fce16360757aa4755275111cdbd6706bf26a7f13b55bcf56",
+      "task_sha256": "f492bdac685bd300e509d05dca76fc58235c32099f995a5f337146c3d0836391"
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e219-handle_target-lower15-r0",
+      "success": true,
+      "usable": true,
+      "commands": 502,
+      "seconds": 59.4926162045449,
+      "xy_mm": 22.004040413729367,
+      "z_mm": 42.75902656671748,
+      "hand_mm": 251.078861589232,
+      "tilt_deg": 0.46655449093774154,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0,
+      "withdraw_outward_mm": 238.8266518033002,
+      "withdraw_rise_mm": 45.12541461712405,
+      "adjust_hand_distance_mm": 2.008523883762831,
+      "actual_future_geometry_scores": {
+        "416": -0.9882439090465986,
+        "448": -0.9776912760102516
+      },
+      "episode_sha256": "0f7dfc2e80686254bd36759d3739deeb645c65188d0cfbb46e7de41da8499ebd",
+      "steps_sha256": "5075cb36b4361d2a28909be8e5a01ff85e3fd830322f96063de3279551b71f2c",
+      "task_sha256": "20efd52aee940c91d197bca3c56ce72e0dea9a23726c8e79ad58f18a5195b081"
+    },
+    {
+      "origin": 219,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e219-handle_target-inward30-r0",
+      "success": true,
+      "usable": true,
+      "commands": 502,
+      "seconds": 58.486579020507634,
+      "xy_mm": 18.003983482267945,
+      "z_mm": 42.75902656671748,
+      "hand_mm": 251.28056576527163,
+      "tilt_deg": 0.46655449093774154,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0,
+      "withdraw_outward_mm": 238.68553310047298,
+      "withdraw_rise_mm": 45.14381852276483,
+      "adjust_hand_distance_mm": 5.066654345501443,
+      "actual_future_geometry_scores": {
+        "416": -0.8973807932435577,
+        "448": -0.8776898527239738
+      },
+      "episode_sha256": "397b2d18ccc88b881cb353fe398e91f761f761208ac82533219be571921872cb",
+      "steps_sha256": "a71ef235af11a6196cb4beb0499359bb5734cce2bfa326eea1e5b41849884285",
+      "task_sha256": "586d8772084e1805d48e6513e8acc48c090ee776ac1d8596200c2ed235805afd"
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e220-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.16366756800562,
+      "xy_mm": 108.89405946988349,
+      "z_mm": 48.45942169834838,
+      "hand_mm": 352.3908145067505,
+      "tilt_deg": 86.24362135141946,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.002575964273283616,
+      "withdraw_outward_mm": 340.0114069152751,
+      "withdraw_rise_mm": 45.18472707716148,
+      "adjust_hand_distance_mm": 0.12915969021936416,
+      "actual_future_geometry_scores": {
+        "416": -2.4287838035210165,
+        "448": -3.3894057348518456
+      },
+      "episode_sha256": "454b2fb757e71c24b2082e6309cdfa235a82aa677c68812d88db697eee632b65",
+      "steps_sha256": "a1c31c64f9d95df3fc3ad32cd1c2af3e5c3dbaabd089683221d245f37f79c4f5",
+      "task_sha256": "ecbf8231a7577cbdfde0db8741a184d362d0f862a38eee8822990863e269a9f4"
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e220-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 64.60286797489971,
+      "xy_mm": 126.66897949673628,
+      "z_mm": 48.44096330400627,
+      "hand_mm": 335.14549120459293,
+      "tilt_deg": 86.22870888886268,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0023101004580891073,
+      "withdraw_outward_mm": 340.0079379468538,
+      "withdraw_rise_mm": 45.19442395061102,
+      "adjust_hand_distance_mm": 2.8319771254175774,
+      "actual_future_geometry_scores": {
+        "416": -2.440808417745108,
+        "448": -3.4479599952535414
+      },
+      "episode_sha256": "056be30097508e4844c9873eb8b4ea186cea81775078fe863c98769208abd2cf",
+      "steps_sha256": "dc389d15eee7fa7adde0d47de215305c3ce06c89b016bd5c3ad576677b93e2e0",
+      "task_sha256": "566afeba2203328a00cafedb95926b8e6ec947243f52974d298eb783aeb023ce"
+    },
+    {
+      "origin": 220,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e220-body_target-inward30-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.492303733713925,
+      "xy_mm": 105.55041593242622,
+      "z_mm": 48.459321347826936,
+      "hand_mm": 353.8390664837998,
+      "tilt_deg": 86.24279010366813,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0034612294960965065,
+      "withdraw_outward_mm": 340.01142594273546,
+      "withdraw_rise_mm": 45.18907357581292,
+      "adjust_hand_distance_mm": 1.4140508722598688,
+      "actual_future_geometry_scores": {
+        "416": -2.4274301131563014,
+        "448": -3.3654325687724844
+      },
+      "episode_sha256": "00441139e78f9e49553a2ad4f0fc9375d9a967aca4d67d0f03e43bcc1132bfe1",
+      "steps_sha256": "263e4241ffd99db03ceaabfce4c0a54e11594636b199a10804dd131b4b5ed69f",
+      "task_sha256": "1f88ce8c6afbadd6dc5c919ec1e7d652c8b104d0c583e2b94fca6e7de4ae1dee"
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e220-handle_target-here-r0",
+      "success": true,
+      "usable": false,
+      "commands": 491,
+      "seconds": 59.2195230666548,
+      "xy_mm": 15.36363015519279,
+      "z_mm": 52.189542416119174,
+      "hand_mm": 252.25660201331263,
+      "tilt_deg": 15.174598482252161,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.014091986188614177,
+      "withdraw_outward_mm": 223.93992616309848,
+      "withdraw_rise_mm": 44.54549830801513,
+      "adjust_hand_distance_mm": 0.8901629341304816,
+      "actual_future_geometry_scores": {
+        "416": -0.8999946296668854,
+        "448": -0.9039158483834541
+      },
+      "episode_sha256": "2c3b1b45ed062a43bab524ad0d939aecb46009a1150dabcd3dc82f456965afb1",
+      "steps_sha256": "fcaac90cf9969854ce4e7ed80e7441956f9d31803bf8570c9af13e51659eae42",
+      "task_sha256": "800efbe7bc3a23257a123cb6a982690a9b0dff1ada06ce0fb6f3464ed3c30b3c"
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e220-handle_target-lower15-r0",
+      "success": true,
+      "usable": false,
+      "commands": 491,
+      "seconds": 58.996128673665226,
+      "xy_mm": 15.230844039249497,
+      "z_mm": 52.19025165097002,
+      "hand_mm": 252.18098178800574,
+      "tilt_deg": 15.157687156763485,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.014204828762232861,
+      "withdraw_outward_mm": 223.93214086984358,
+      "withdraw_rise_mm": 44.547458265363545,
+      "adjust_hand_distance_mm": 0.7793561007203016,
+      "actual_future_geometry_scores": {
+        "416": -0.8966128922446988,
+        "448": -0.9005738706681561
+      },
+      "episode_sha256": "f984f0ca0df0ccf047c77a00a076a743578bd240680d200ca0e8c35478279e35",
+      "steps_sha256": "050f5d7db97c65e72953cfe9684b985217e59742812d0b42dad5c5b39b3272cd",
+      "task_sha256": "4d46cf1b78d5eb1359a5273d0c7f1136b6a383e13d8ccf82cedfc178f988899f"
+    },
+    {
+      "origin": 220,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e220-handle_target-inward30-r0",
+      "success": true,
+      "usable": true,
+      "commands": 490,
+      "seconds": 59.11968172900379,
+      "xy_mm": 4.010014118270223,
+      "z_mm": 49.14926455541835,
+      "hand_mm": 254.5112187480546,
+      "tilt_deg": 3.883676260803856,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.0010135822836711687,
+      "withdraw_outward_mm": 218.46140746284092,
+      "withdraw_rise_mm": 44.63632342209656,
+      "adjust_hand_distance_mm": 4.5988223945662945,
+      "actual_future_geometry_scores": {
+        "416": -0.5901342690846806,
+        "448": -0.5915494135012944
+      },
+      "episode_sha256": "a37355c190dc7cf70294aeb37c28674fe8d517d8ee5a453ee4ea4f888c95be8b",
+      "steps_sha256": "35ea99b91cb1e0d97ef0de157d119e696b7d093c428ac4524b372a266ac5e43d",
+      "task_sha256": "9e132c289c4f263ee3a9a1d700b4e81dd3040b7dfc57f1174d0e0119a3c07d8b"
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e221-body_target-here-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 63.68257441185415,
+      "xy_mm": 106.97293086565227,
+      "z_mm": 47.87157127278052,
+      "hand_mm": 313.3101873298431,
+      "tilt_deg": 81.68815158835149,
+      "machine_contact": false,
+      "counter_contact": true,
+      "last8_span_mm": 0.0019452115592096895,
+      "withdraw_outward_mm": 339.8814078896767,
+      "withdraw_rise_mm": 45.136238371696,
+      "adjust_hand_distance_mm": 0.4972605793165921,
+      "actual_future_geometry_scores": {
+        "416": -1.718112168242102,
+        "448": -3.1529949308092
+      },
+      "episode_sha256": "7e04d5816eb9338c2e3f783e2b87cfeb1f6e45424c85241e638a85f8d4ccab46",
+      "steps_sha256": "ef5f81ce3144e0fc4b78881557707a2a7b90b504b5f54db8b378a035f3cfbeda",
+      "task_sha256": "96bae0ce594d12bb097e9dbf290a0ec39744a84ca54cefd3c8836d64e74dde7a"
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e221-body_target-lower15-r0",
+      "success": false,
+      "usable": false,
+      "commands": 600,
+      "seconds": 62.56518290936947,
+      "xy_mm": 43.80395980286724,
+      "z_mm": 44.88699432710508,
+      "hand_mm": 317.1468992536593,
+      "tilt_deg": 7.265658347141221,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.002980930766871744,
+      "withdraw_outward_mm": 339.8824347859778,
+      "withdraw_rise_mm": 45.13439657391216,
+      "adjust_hand_distance_mm": 1.6361099937241412,
+      "actual_future_geometry_scores": {
+        "416": -1.5389226926347344,
+        "448": -1.5426504492447968
+      },
+      "episode_sha256": "fd4eb989b792b34c17e533fb356fc41657c056e43ab745772b71e86c8b0dfa4d",
+      "steps_sha256": "b2a3557520713506c41a467a614976d45fd37b4b2a95525669b6c00374e5cd7d",
+      "task_sha256": "0e0c7a8df946b174748786f43ca1a208e5a3b5e0788a08876ae3f0196e002334"
+    },
+    {
+      "origin": 221,
+      "grasp": "body_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e221-body_target-inward30-r0",
+      "success": true,
+      "usable": true,
+      "commands": 504,
+      "seconds": 58.76829220633954,
+      "xy_mm": 30.900802482082952,
+      "z_mm": 44.90938760306773,
+      "hand_mm": 251.62149249838467,
+      "tilt_deg": 0.040579850946884974,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 3.443575085966241e-06,
+      "withdraw_outward_mm": 260.6667497812367,
+      "withdraw_rise_mm": 45.0901991588526,
+      "adjust_hand_distance_mm": 1.3055581033695849,
+      "actual_future_geometry_scores": {
+        "416": -1.2216130538569505,
+        "448": -1.2216133568586853
+      },
+      "episode_sha256": "254d085ae96a60cdea5f364ccdf389c02043bc0d2cbb7f99fa815912ae2aaa9d",
+      "steps_sha256": "35de73ac27c2eece9dfa8324e2d5f9fbc2f0486957f0558cb18dbe6f876a3b60",
+      "task_sha256": "2602089cf72c1caf21f94939d10606ddd00d4389e9c0aadd3524b8dfad706905"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "here",
+      "repeat": 0,
+      "job": "mr02-e221-handle_target-here-r0",
+      "success": true,
+      "usable": true,
+      "commands": 485,
+      "seconds": 58.47907914966345,
+      "xy_mm": 19.840764185545538,
+      "z_mm": 44.92275459800466,
+      "hand_mm": 251.96324862244157,
+      "tilt_deg": 0.004914915496229096,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 7.548555491108159e-05,
+      "withdraw_outward_mm": 182.9487213730468,
+      "withdraw_rise_mm": 45.22186272440387,
+      "adjust_hand_distance_mm": 0.03628763246743093,
+      "actual_future_geometry_scores": {
+        "416": -0.9452438909341685,
+        "448": -0.9452464207934699
+      },
+      "episode_sha256": "23f4454c90552dc61c72bff050152bf772b816c4ab03640c1eb701434aa64ff8",
+      "steps_sha256": "82faf4623287a29d7180a5417e61d19aa8d2328e98c99b9aa4b277c25aea8acf",
+      "task_sha256": "b55121c38a311b7c7a1121e4f7a1d8be49bfe0312f623e9f82c28867eed5fb0a"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 0,
+      "job": "mr02-e221-handle_target-lower15-r0",
+      "success": true,
+      "usable": true,
+      "commands": 485,
+      "seconds": 58.04645536467433,
+      "xy_mm": 18.480886368426507,
+      "z_mm": 44.922722401117724,
+      "hand_mm": 252.74286961692616,
+      "tilt_deg": 0.005018916786658691,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 8.821619471014305e-05,
+      "withdraw_outward_mm": 182.91970458427514,
+      "withdraw_rise_mm": 45.22136453733672,
+      "adjust_hand_distance_mm": 2.7462449211039677,
+      "actual_future_geometry_scores": {
+        "416": -0.9112573009572672,
+        "448": -0.9112490720268711
+      },
+      "episode_sha256": "85ef144cbd295db754ac5a93716710f545140bbff196f9bc2eb0a8c5efedda3d",
+      "steps_sha256": "2ceb97e516a3d0f5f182fee08c1f2854a63af3147325469ca25fef3a307c4a0b",
+      "task_sha256": "6cf3538ee0909dc4c6cc7099d1bbc633e8a0acabcc4a89834098f7b6f294acf2"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "inward30",
+      "repeat": 0,
+      "job": "mr02-e221-handle_target-inward30-r0",
+      "success": true,
+      "usable": true,
+      "commands": 485,
+      "seconds": 58.51488292310387,
+      "xy_mm": 17.940669605657302,
+      "z_mm": 44.92276596471556,
+      "hand_mm": 252.59003334658786,
+      "tilt_deg": 0.004889672139626685,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 0.00012964173850988942,
+      "withdraw_outward_mm": 183.04449379659354,
+      "withdraw_rise_mm": 45.21897695557131,
+      "adjust_hand_distance_mm": 2.272069129700216,
+      "actual_future_geometry_scores": {
+        "416": -0.8977441378528628,
+        "448": -0.8977455254898526
+      },
+      "episode_sha256": "e8c473b8ffca36ebe2e5e3b657f7f067ffb638cf9dc4522496d46c62e76a4d14",
+      "steps_sha256": "26148794e47dc1056fdac396ad1794f59c4d718fd2ad9e55bb7576d6a1d4adfd",
+      "task_sha256": "442b1b4663fe17496b154ce9193d532589b6dd443f6472a9cd16b7fc648971b9"
+    },
+    {
+      "origin": 221,
+      "grasp": "handle_target",
+      "plan": "lower15",
+      "repeat": 1,
+      "job": "mr02-e221-handle_target-lower15-r1",
+      "success": true,
+      "usable": true,
+      "commands": 485,
+      "seconds": 59.14607793465257,
+      "xy_mm": 18.480886368426507,
+      "z_mm": 44.922722401117724,
+      "hand_mm": 252.74286961692616,
+      "tilt_deg": 0.005018916786658691,
+      "machine_contact": true,
+      "counter_contact": false,
+      "last8_span_mm": 8.821619471014305e-05,
+      "withdraw_outward_mm": 182.91970458427514,
+      "withdraw_rise_mm": 45.22136453733672,
+      "adjust_hand_distance_mm": 2.7462449211039677,
+      "actual_future_geometry_scores": {
+        "416": -0.9112573009572672,
+        "448": -0.9112490720268711
+      },
+      "episode_sha256": "ef09cbfa0205fdba8bd2f7ace196e3e0d40db90efd976a032430bab9d577d65f",
+      "steps_sha256": "2ceb97e516a3d0f5f182fee08c1f2854a63af3147325469ca25fef3a307c4a0b",
+      "task_sha256": "6cf3538ee0909dc4c6cc7099d1bbc633e8a0acabcc4a89834098f7b6f294acf2"
+    }
+  ],
+  "repeat_checks": [
+    {
+      "job": "mr02-e218-body_target-here-r1",
+      "original": "mr02-e218-body_target-here-r0",
+      "all_commands_and_task_rows_exact": true
+    },
+    {
+      "job": "mr02-e221-handle_target-lower15-r1",
+      "original": "mr02-e221-handle_target-lower15-r0",
+      "all_commands_and_task_rows_exact": true
+    }
+  ],
+  "audited_commands": 13682,
+  "independent_admissions": 104,
+  "controller_recomputation_max_abs": 5.442694905877232e-17,
+  "gripper_transition_checks": 3698,
+  "legal_observation_checks": 662,
+  "terminal_jobs": 28,
+  "simulation_job_seconds": 1568.4723126832396,
+  "prior_evidence_hashes_unchanged": 20,
+  "source_files_locked": 57,
+  "input_files_locked": 233,
+  "closing_gpus": "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n",
+  "closing_compute_apps": "",
+  "freeze_sha256": "7b618f7d2003376333837018da0b463b9aca4b75942c804351818dd4e99b04c1",
+  "closing_sha256": "1c4f0177906d05a6e1c8dc09d6aa88506ac1eae13232cbf4888317a02a10b500",
+  "model_calls": 0,
+  "new_origins": 0,
+  "training": false,
+  "new_weights": 0,
+  "calibration_checks": [
+    {
+      "calibration": {
+        "origin": 218,
+        "slot": 0
+      },
+      "exit_code": 0,
+      "outward_m": 0.24537001375591966,
+      "rise_m": 0.045134053339386915,
+      "final_robot_target_error_m": 0.10360506972086228,
+      "pass": true
+    },
+    {
+      "calibration": {
+        "origin": 221,
+        "slot": 3
+      },
+      "exit_code": 0,
+      "outward_m": 0.1829487213730468,
+      "rise_m": 0.04522186272440387,
+      "final_robot_target_error_m": 0.17104308093839474,
+      "pass": false
+    }
+  ],
+  "amendment": {
+    "schema": "wmd.mug-release-servo-amendment.v1",
+    "coordinator_sha256": "cf1fb0a817ac14152f83be5edb8bef3c293b82dc751fde55e5984173a80650e4",
+    "reason": "Both calibration branches natively succeed before600 and pass outward>=180mm/rise>=25mm. Early task termination right-censors remaining target convergence. The failed <=150mm full-target check is preserved, not regraded.",
+    "prospective_change": "Permit only the24 unrun simulator slots under unchanged frozen commands and controller. No calibration reruns or third cohort. No new state, plan, model, training or replacement.",
+    "primary_commands_unchanged": true,
+    "calibration_success_is_censoring_not_new_utility": true,
+    "initial_freeze_sha256": "7b618f7d2003376333837018da0b463b9aca4b75942c804351818dd4e99b04c1",
+    "initial_closing_sha256": "2543f07a65ed41702e906237d0e1d5d4e5489fbb8d2fad7f82e515caf5de8f23",
+    "maximum_simulator_jobs": 26,
+    "remaining_simulator_jobs": 24,
+    "new_coordinator_jobs": 1,
+    "total_owned_jobs_expected": 28
+  },
+  "initial_coordinator_failure_preserved": true
+}
