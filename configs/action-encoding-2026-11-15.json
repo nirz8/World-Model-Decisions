@@ -1,0 +1,70 @@
+{
+  "schema": "wmd.action-encoding-screen.v1",
+  "origins": [
+    210,
+    211,
+    212,
+    213
+  ],
+  "plans": [
+    5,
+    20
+  ],
+  "representations": [
+    "raw",
+    "command_only",
+    "permuted"
+  ],
+  "future_seeds": [
+    305,
+    306,
+    307
+  ],
+  "value_seeds": [
+    405,
+    406,
+    407
+  ],
+  "future_steps": 20,
+  "value_steps": 20,
+  "decision_action_index": 96,
+  "forecast_action_index": 128,
+  "duplicate_origins": [
+    210,
+    211
+  ],
+  "gpu_by_origin": {
+    "210": 2,
+    "211": 3,
+    "212": 2,
+    "213": 3
+  },
+  "preflight_gpu": 2,
+  "preflight_timeout_seconds": 300,
+  "origin_timeout_seconds": 1200,
+  "coordinator_timeout_seconds": 5400,
+  "maximum_gpu_job_seconds": 5100,
+  "maximum_generation_calls": 146,
+  "future_calls": 72,
+  "value_calls": 72,
+  "duplicate_calls": 2,
+  "maximum_output_bytes": 1073741824,
+  "installed_cosmos_utils_sha256": "9cc1e4d7c8060b0d7a0479803de91123858150f652ef31c6e7c0e038ce75f003",
+  "command_equality": "bit-identical native CUDA normalized decode and physical command arrays; no tolerance relaxation",
+  "maximum_rounding_correction": 2e-05,
+  "score_action_representation": "command_only for every condition",
+  "primary_metric": "mean paired-seed end-effector action-effect error in metres, equally averaged over four origins",
+  "material_improvement_fraction": 0.2,
+  "minimum_origins_improved": 3,
+  "maximum_absolute_eef_error_increase_fraction": 0.05,
+  "selection": "maximum mean native value over three matched future/value samples; ties choose plan5",
+  "new_simulator_trials": 0,
+  "new_states": 0,
+  "new_weights": 0,
+  "training": false,
+  "visual_judge_calls": 0,
+  "automatic_retries": false,
+  "scope": "Existing development bank; one utility-informative origin and existing averaged baseline already at bank ceiling. No new task trials authorized.",
+  "permutation": "Coordinate-wise reversal only where native decode is bit-identical; identity on other coordinates; exact original per-coordinate multisets.",
+  "maximum_preflight_attempts": 2
+}

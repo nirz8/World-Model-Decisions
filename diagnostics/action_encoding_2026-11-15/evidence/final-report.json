@@ -1,0 +1,302 @@
+{
+  "status": "completed",
+  "generation_calls": 146,
+  "forecasts": 72,
+  "scores": 72,
+  "new_simulator_trials": 0,
+  "summary": {
+    "raw": {
+      "rgb_mae": 0.049521332332122664,
+      "normalized_proprio_mae": 0.04901064214350534,
+      "eef_position_error_m": 0.04095820804681882,
+      "eef_effect_error_m": 0.001310187955398781,
+      "predicted_effect_size_m": 0.0010427006275861381,
+      "actual_effect_size_m": 0.0012481092200977647,
+      "rgb_effect_mae": 0.011385611102079722
+    },
+    "command_only": {
+      "rgb_mae": 0.04952678662610877,
+      "normalized_proprio_mae": 0.04898196449479669,
+      "eef_position_error_m": 0.040908891418168954,
+      "eef_effect_error_m": 0.0011977025537044579,
+      "predicted_effect_size_m": 0.00108092620092847,
+      "actual_effect_size_m": 0.0012481092200977647,
+      "rgb_effect_mae": 0.01140879311794162
+    },
+    "permuted": {
+      "rgb_mae": 0.04952278509783543,
+      "normalized_proprio_mae": 0.049057372386263794,
+      "eef_position_error_m": 0.040955073631549745,
+      "eef_effect_error_m": 0.0012432965647113615,
+      "predicted_effect_size_m": 0.0009884853855830708,
+      "actual_effect_size_m": 0.0012481092200977647,
+      "rgb_effect_mae": 0.011439598987743245
+    }
+  },
+  "primary_gate": {
+    "effect_error_reduction_fraction": 0.0858544006841262,
+    "origins_improved": 3,
+    "absolute_eef_error_increase_fraction": -0.0012040719309178716,
+    "material_screen_pass": false,
+    "interpretation": "Preregistered practical development screen, not a population significance test or choice-gain validation."
+  },
+  "effect_error_by_origin": [
+    {
+      "origin": 210,
+      "raw": 0.0007686485714923054,
+      "command_only": 0.001156578265332897,
+      "permuted": 0.0010836648845156235,
+      "command_only_improves": false
+    },
+    {
+      "origin": 211,
+      "raw": 0.0022088585473822113,
+      "command_only": 0.0019436005759096943,
+      "permuted": 0.002220194329020538,
+      "command_only_improves": true
+    },
+    {
+      "origin": 212,
+      "raw": 0.0014560391414759472,
+      "command_only": 0.0009161231647207962,
+      "permuted": 0.001075850937738239,
+      "command_only_improves": true
+    },
+    {
+      "origin": 213,
+      "raw": 0.0008072055612446597,
+      "command_only": 0.000774508208854444,
+      "permuted": 0.0005934761075710455,
+      "command_only_improves": true
+    }
+  ],
+  "choices": {
+    "raw": [
+      {
+        "origin": 210,
+        "mean_values": {
+          "5": 0.22754489382108053,
+          "20": 0.22765982151031494
+        },
+        "selected": 20,
+        "saved_successes": [
+          1,
+          1,
+          1
+        ],
+        "native_success_mean": 1.0
+      },
+      {
+        "origin": 211,
+        "mean_values": {
+          "5": 0.2902360260486603,
+          "20": 0.28999831279118854
+        },
+        "selected": 5,
+        "saved_successes": [
+          0,
+          0,
+          0
+        ],
+        "native_success_mean": 0.0
+      },
+      {
+        "origin": 212,
+        "mean_values": {
+          "5": 0.2299409011999766,
+          "20": 0.2299411396185557
+        },
+        "selected": 20,
+        "saved_successes": [
+          1,
+          1,
+          1
+        ],
+        "native_success_mean": 1.0
+      },
+      {
+        "origin": 213,
+        "mean_values": {
+          "5": 0.24749160806337991,
+          "20": 0.2476552128791809
+        },
+        "selected": 20,
+        "saved_successes": [
+          0,
+          0,
+          0
+        ],
+        "native_success_mean": 0.0
+      }
+    ],
+    "command_only": [
+      {
+        "origin": 210,
+        "mean_values": {
+          "5": 0.22751213113466898,
+          "20": 0.2277474304040273
+        },
+        "selected": 20,
+        "saved_successes": [
+          1,
+          1,
+          1
+        ],
+        "native_success_mean": 1.0
+      },
+      {
+        "origin": 211,
+        "mean_values": {
+          "5": 0.29020986954371136,
+          "20": 0.29007062315940857
+        },
+        "selected": 5,
+        "saved_successes": [
+          0,
+          0,
+          0
+        ],
+        "native_success_mean": 0.0
+      },
+      {
+        "origin": 212,
+        "mean_values": {
+          "5": 0.23002968231836954,
+          "20": 0.23002717892328897
+        },
+        "selected": 5,
+        "saved_successes": [
+          1,
+          1,
+          1
+        ],
+        "native_success_mean": 1.0
+      },
+      {
+        "origin": 213,
+        "mean_values": {
+          "5": 0.24744843443234762,
+          "20": 0.2475473384062449
+        },
+        "selected": 20,
+        "saved_successes": [
+          0,
+          0,
+          0
+        ],
+        "native_success_mean": 0.0
+      }
+    ],
+    "permuted": [
+      {
+        "origin": 210,
+        "mean_values": {
+          "5": 0.2274692952632904,
+          "20": 0.22766644755999246
+        },
+        "selected": 20,
+        "saved_successes": [
+          1,
+          1,
+          1
+        ],
+        "native_success_mean": 1.0
+      },
+      {
+        "origin": 211,
+        "mean_values": {
+          "5": 0.2901418407758077,
+          "20": 0.28996644417444867
+        },
+        "selected": 5,
+        "saved_successes": [
+          0,
+          0,
+          0
+        ],
+        "native_success_mean": 0.0
+      },
+      {
+        "origin": 212,
+        "mean_values": {
+          "5": 0.22999016443888345,
+          "20": 0.22991395990053812
+        },
+        "selected": 5,
+        "saved_successes": [
+          1,
+          1,
+          1
+        ],
+        "native_success_mean": 1.0
+      },
+      {
+        "origin": 213,
+        "mean_values": {
+          "5": 0.24741137027740479,
+          "20": 0.24751407901446024
+        },
+        "selected": 20,
+        "saved_successes": [
+          0,
+          0,
+          0
+        ],
+        "native_success_mean": 0.0
+      }
+    ]
+  },
+  "chosen_saved_successes": {
+    "raw": 6,
+    "command_only": 6,
+    "permuted": 6
+  },
+  "scope": "Four previously inspected origins and eight saved plans; only210 distinguishes utility; no fresh task trials, training, judge, or validated control/generalization gain.",
+  "scheduler_result": {
+    "status": "stopped",
+    "stages": [
+      {
+        "stage": "preflight02_reused",
+        "exit_code": 0
+      },
+      {
+        "stage": "e210-02",
+        "exit_code": 0
+      },
+      {
+        "stage": "e211-02",
+        "exit_code": 0
+      },
+      {
+        "stage": "e212",
+        "exit_code": 1
+      },
+      {
+        "stage": "e213",
+        "exit_code": 0
+      }
+    ],
+    "seconds": 1644.6765802856535,
+    "new_simulator_trials": 0
+  },
+  "unlaunched_slot_resume_used": true,
+  "conclusion": "Small action-effect improvement (8.59%,0.1125mm), below predeclared20% practical threshold; absolute hand-position error essentially unchanged. One choice changes at212 where both plans have3/3 saved successes; all three methods retain6/12, already the bank ceiling. Do not promote this correction or launch new trials on this evidence. Sensitivity is not itself a model bug or a general negative result about world models.",
+  "sampling_diagnostics": {
+    "same_seed_eef_representation_distance_mm": {
+      "command_only": 0.5178252898240042,
+      "permuted": 0.5536055398801542
+    },
+    "within_plan_different_seed_eef_distance_mm": {
+      "raw": 7.7051792845472775,
+      "command_only": 7.685893861688058,
+      "permuted": 7.694697674232259
+    },
+    "interpretation": "Descriptive magnitudes; absolute sampling distances are not confidence intervals for paired action-effect errors."
+  },
+  "archived_format_control": {
+    "rows": 24,
+    "all_other_context_and_future_identical": true,
+    "mean_absolute_native_score_delta": 8.583317200342815e-05,
+    "status": "Secondary descriptive reuse of archived V20 readouts; not a new acceptance gate or new inference."
+  }
+}

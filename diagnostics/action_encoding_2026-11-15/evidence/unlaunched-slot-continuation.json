@@ -1,0 +1,9 @@
+{
+  "reason": "First host GPU-admission assertion declined e212 before output directory, GPU job, weight load or model request. GPU2 now freshly idle; execute only the unlaunched original slot with unchanged source04/config/seeds.",
+  "previous_e212_model_calls": 0,
+  "gpu_before_resume": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+  "source_snapshot": "source04",
+  "maximum_generation_calls_unchanged": 146,
+  "new_task_trials": 0,
+  "no_replacement": true
+}

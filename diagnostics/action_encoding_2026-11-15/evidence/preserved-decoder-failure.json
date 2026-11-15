@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error": "ValueError('Cannot preserve exact command decode for permuted: 1.0013580322265625e-05')",
+  "cases": [],
+  "generation_calls": 0,
+  "new_simulator_trials": 0
+}

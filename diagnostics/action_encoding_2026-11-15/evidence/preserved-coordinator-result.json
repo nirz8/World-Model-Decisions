@@ -1,0 +1,27 @@
+{
+  "status": "stopped",
+  "stages": [
+    {
+      "stage": "preflight02_reused",
+      "exit_code": 0
+    },
+    {
+      "stage": "e210-02",
+      "exit_code": 0
+    },
+    {
+      "stage": "e211-02",
+      "exit_code": 0
+    },
+    {
+      "stage": "e212",
+      "exit_code": 1
+    },
+    {
+      "stage": "e213",
+      "exit_code": 0
+    }
+  ],
+  "seconds": 1644.6765802856535,
+  "new_simulator_trials": 0
+}

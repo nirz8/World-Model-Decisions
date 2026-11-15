@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "source_snapshot": "source04",
+  "source_manifest_files": 57,
+  "legal_input_files": 33,
+  "tensor_calls_checked": 146,
+  "future_calls": 72,
+  "common_action_format_value_calls": 72,
+  "exact_duplicate_calls": 2,
+  "cache_context_replays": 8,
+  "new_proposal_generations": 0,
+  "new_task_trials": 0,
+  "native_command_admissions": 24,
+  "independent_cpu_command_checks": 24,
+  "exact_permutation_multisets": 8,
+  "raw_forecasts_equal_archived_latents": "24/24",
+  "exact_repeats": "2/2",
+  "prior_result_hashes_unchanged": {
+    "diagnostics/roboreward_2026-11-10/evidence/final-report.json": true,
+    "diagnostics/gemma_judge_2026-11-10/evidence/final-report.json": true,
+    "diagnostics/independent_cases_2026-11-11/evidence/final-report.json": true,
+    "diagnostics/independent_cases_2026-11-11/evidence/terminal-audit.json": true,
+    "diagnostics/recovery_calibration_2026-11-12/evidence/final-report.json": true,
+    "diagnostics/recovery_calibration_2026-11-12/evidence/terminal-audit.json": true,
+    "diagnostics/fixed_action_forecast_2026-11-11/evidence/final-report.json": true,
+    "diagnostics/fixed_action_forecast_2026-11-11/evidence/terminal-audit.json": true,
+    "diagnostics/coffee_plan_comparison_2026-11-09/evidence/completed-comparison.json": true,
+    "diagnostics/targeted_grasp_2026-11-12/evidence/final-report.json": true,
+    "diagnostics/targeted_grasp_2026-11-12/evidence/terminal-audit.json": true,
+    "diagnostics/grasp_approaches_2026-11-12/evidence/final-report.json": true,
+    "diagnostics/grasp_approaches_2026-11-12/evidence/terminal-audit.json": true,
+    "diagnostics/coffee_sampling_2026-11-11/evidence/final-report.json": true,
+    "diagnostics/roboreward_motion_2026-11-10/evidence/final-report.json": true,
+    "diagnostics/grasp_completion_2026-11-12/evidence/final-report.json": true,
+    "diagnostics/grasp_completion_2026-11-12/evidence/terminal-audit.json": true,
+    "diagnostics/gemma_presentation_2026-11-10/evidence/final-report.json": true
+  },
+  "model_worker_jobs_all_succeeded": true,
+  "owned_remote_jobs": 12,
+  "all_owned_jobs_terminal": true,
+  "gpu_job_seconds": 3268.8296383665875,
+  "gpu_job_seconds_cap": 5100,
+  "all_new_denoising_seconds": 2847.0554984193295,
+  "model_raw_mirror_bytes": 120905755,
+  "used_gpus_at_close": "2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0\n",
+  "no_process_on_used_gpu_uuids": true,
+  "unit_tests": "148 passed after final implementation",
+  "jobs": {
+    "ae01-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-15T19:44:50.011827+00:00",
+      "elapsed_seconds": 12.792459229938686
+    },
+    "ae01-preflight": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-15T19:44:49.901490+00:00",
+      "elapsed_seconds": 4.373167647980154
+    },
+    "ae02-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-15T19:49:09.883283+00:00",
+      "elapsed_seconds": 25.676443678326905
+    },
+    "ae02-preflight02": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T19:48:56.910355+00:00",
+      "elapsed_seconds": 4.423110820353031
+    },
+    "ae02-e210": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-15T19:49:09.696155+00:00",
+      "elapsed_seconds": 4.124772494658828
+    },
+    "ae02-e211": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-15T19:49:09.696155+00:00",
+      "elapsed_seconds": 4.124716651625931
+    },
+    "ae03-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-15T20:19:49.251481+00:00",
+      "elapsed_seconds": 1644.7695496603847
+    },
+    "ae03-e210-02": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T20:06:20.264293+00:00",
+      "elapsed_seconds": 827.1350186821073
+    },
+    "ae03-e211-02": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T20:06:15.749599+00:00",
+      "elapsed_seconds": 822.6420068982989
+    },
+    "ae03-e212": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T20:26:39.330669+00:00",
+      "elapsed_seconds": 801.5157198281959
+    },
+    "ae03-e213": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T20:19:49.124401+00:00",
+      "elapsed_seconds": 800.4911253433675
+    },
+    "ae03-resume-e212": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-15T20:26:39.479075+00:00",
+      "elapsed_seconds": 809.835825770162
+    }
+  },
+  "setup_evidence": "Host NumPy import, failed full-permutation admission and missing asset-lock startup preserved before any denoising.212 first host admission created no job/request; only that unlaunched slot later executed under identical source04. Initial coordinator retains stopped status."
+}
