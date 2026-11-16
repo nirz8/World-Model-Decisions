@@ -1,0 +1,8 @@
+{
+  "schema": "wmd.release-analysis-type-correction.v1",
+  "preserved_report_sha256": "a65dd73cde3ff8a6fec185b73947f56d0a83e0ae68f395e337e3595e586eaf81",
+  "source_before_sha256": "4099648b786a5ff51cee745874254f6418414e8ff8f718306faa60050f2bfe8b",
+  "source_after_sha256": "ae0f4c840ebead906981b59e47ce4b2e9a3a13ac047e63952f6300624fa45aaf",
+  "reason": "Static geometric scores were finite numpy.float64 values. A Python-exact-type whitelist incorrectly reported zero eligible geometry rows. Accept finite numbers.Real excluding bool, preserving every score and ranking rule.",
+  "scope": "CPU summary only; no commands, physics checks, thresholds, outcomes, model calls or source/input freezes changed. Initial ungraded geometry summary retained. Learning stays blocked by independent holding, motion and headroom failures."
+}

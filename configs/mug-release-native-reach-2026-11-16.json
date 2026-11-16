@@ -1,0 +1,129 @@
+{
+  "schema": "wmd.mug-release-native-reach.v1",
+  "cases": [
+    {
+      "origin": 222,
+      "grasp": "body_target",
+      "radial_offset_m": -0.02,
+      "height_offset_m": 0.0,
+      "gpu": 1
+    },
+    {
+      "origin": 223,
+      "grasp": "handle_target",
+      "radial_offset_m": 0.02,
+      "height_offset_m": 0.01,
+      "gpu": 1
+    },
+    {
+      "origin": 224,
+      "grasp": "body_target",
+      "radial_offset_m": 0.02,
+      "height_offset_m": 0.0,
+      "gpu": 1
+    },
+    {
+      "origin": 225,
+      "grasp": "handle_target",
+      "radial_offset_m": -0.02,
+      "height_offset_m": 0.01,
+      "gpu": 1
+    },
+    {
+      "origin": 226,
+      "grasp": "body_target",
+      "radial_offset_m": -0.02,
+      "height_offset_m": 0.01,
+      "gpu": 1
+    },
+    {
+      "origin": 227,
+      "grasp": "handle_target",
+      "radial_offset_m": 0.02,
+      "height_offset_m": 0.0,
+      "gpu": 1
+    },
+    {
+      "origin": 228,
+      "grasp": "body_target",
+      "radial_offset_m": 0.02,
+      "height_offset_m": 0.01,
+      "gpu": 1
+    },
+    {
+      "origin": 229,
+      "grasp": "handle_target",
+      "radial_offset_m": -0.02,
+      "height_offset_m": 0.0,
+      "gpu": 1
+    }
+  ],
+  "plans": [
+    "here",
+    "lower15",
+    "inward30"
+  ],
+  "prefix_commands": 384,
+  "archived_reach_commands": 96,
+  "grasp_commands": 96,
+  "carry_commands": 192,
+  "decision_commands": 32,
+  "held_commands": 16,
+  "open_commands": 16,
+  "forecast_commands": 64,
+  "max_episode_actions": 600,
+  "command_cap": 0.3,
+  "withdraw_lift_m": 0.045,
+  "withdraw_outward_m": 0.34,
+  "withdraw_lift_commands": 32,
+  "control_hz": 20,
+  "simulator_jobs_maximum": 34,
+  "prefix_jobs": 8,
+  "primary_branch_jobs": 24,
+  "repeat_controls": [
+    {
+      "origin": 222,
+      "plan": "here"
+    },
+    {
+      "origin": 229,
+      "plan": "lower15"
+    }
+  ],
+  "per_job_timeout_seconds": 240,
+  "coordinator_timeout_seconds": 13000,
+  "window_started_utc": "2026-11-15T23:59:40+00:00",
+  "hard_stop_utc": "2026-11-16T05:59:40+00:00",
+  "no_new_jobs_after_utc": "2026-11-16T05:49:40+00:00",
+  "reference_storage_maximum_bytes": 1073741824,
+  "output_storage_maximum_bytes": 2147483648,
+  "development_start_rgb_max_abs": 1,
+  "development_start_rgb_max_changed_channels": 300,
+  "physics_max_abs_tolerance": 1e-10,
+  "minimum_held_origins": 6,
+  "minimum_headroom_origins": 2,
+  "minimum_rescues_above_best_fixed": 2,
+  "motion_position_tolerance_m": 0.003,
+  "motion_rotation_tolerance_deg": 3.0,
+  "minimum_attained_moving_decisions": 12,
+  "held_precondition": "At192 mug lift relative108>=20mm with>=4/8 last grasp contacts; at384>=4/8 last both-finger contacts. Preparation failures retained; no replacements.",
+  "initialization": "Same eight222\u2013229 seeds/conditions as mr03. Frozen native Cosmos5-denoise/seed195/16-command feedback for96 commands, then unchanged geometry grasp96+carry192. One bounded reach-initialization correction; mr03 preserved.",
+  "candidate": "Pose-servo target frozen384 hand position plus0/-15mmZ/-30mm inward. Fixed384 orientation and same16held+16open schedule,cap0.3.",
+  "geometry_reference": "Analyst-only current full mug/target pose plus requested Cartesian candidate displacement, frozen geometric score. Privileged diagnostic, not a qualified legal visual baseline.",
+  "geometry_gate": "If privileged static geometry matches measured ceiling, stop the local dynamics-learning slice under accurate current-state access; image-only geometry/perception remains unqualified.",
+  "utility": "Unchanged first native CoffeeSetupMug success by600 including prefix; quality tilt/contact/span separate.",
+  "training_gate": "At least6 held origins;>=12/16 moving decisions within3mm/3deg by400; measured ceiling exceeds best fixed by>=2 successes in>=2 origins; actual64 future score achieves>=2 gain over best fixed; static geometry below measured ceiling. Otherwise stop this formulation.",
+  "model_calls": 48,
+  "visual_judge_calls": 0,
+  "new_weights": 0,
+  "training": false,
+  "retries_or_replacements": 0,
+  "scope": "One preparation correction of eight prefixes,48 native reach queries,24 branches+2 fixed replays. No additional seeds or parameter/model/prompt sweep. Gate thresholds unchanged; no automatic second preparation repair.",
+  "pause_semantics": "Remote tmux coordinator checks PAUSE file between jobs. Active bounded job finishes and saves; terminal slots never rerun. Resume only unrun slots with a new coordinator job ID.",
+  "model_jobs_maximum": 8,
+  "model_queries_per_origin": 6,
+  "model_job_timeout_seconds": 600,
+  "prefix_job_timeout_seconds": 720,
+  "model_gpu": 2,
+  "installed_cosmos_utils_sha256": "9cc1e4d7c8060b0d7a0479803de91123858150f652ef31c6e7c0e038ce75f003"
+}

@@ -1,5 +1,7 @@
 # Mug release predictor study and experiment contract
 
+**Active16November six-hour continuation:** The user authorizes executing the staged study until05:59:40UTC with tmux persistence. The fresh varied qualification failed and is preserved; [one native-reach preparation correction](MUG_RELEASE_NATIVE_REACH_2026-11-16.md) is active under unchanged research gates. Local predictor/scorer training remains conditional; policy training remains excluded. See CURRENT_STATE/CONTINUE_HERE before resuming.
+
 **Completed feasibility result:** [the audited servo cohort](../diagnostics/mug_release_servo_2026-11-16/README.md) gives5/8 here,5/8 lower,6/8 inward; the measured ceiling and both actual-future readouts also give6/8. A fixed correction exhausts this bank. Do not start learning on it to claim prediction benefit. The next step below is a fresh varied opportunity check; no model training or new-state collection has run.
 
 The decision is **which short motion to execute immediately before opening the mug grasp**. Every candidate opens the hand on the same schedule and then uses the same robot-proprioceptive withdrawal policy. The research question is whether a verified improvement in forecasting the mug's motion changes that choice enough to improve native task completion, beyond simple geometry and a direct outcome predictor.
