@@ -1,5 +1,7 @@
 # Fresh varied mug release qualification 16 November 2026
 
+**Status: completed and closed.** See [study conclusion](MUG_RELEASE_STUDY_CONCLUSION_2026-11-16.md). No automatic relaunch, new cases or training. Frozen protocol text below remains historical; gates and prior outcomes are preserved.
+
 The user authorizes continuing the suggested study for at most six hours, with tmux persistence. Window:15November23:59:40 to16November05:59:40UTC (01:59–07:59 local). No new job starts after05:49:40UTC. This source freeze allocates eight new scripted preparations and24 release branches plus two fixed exact-command replays. Predictor/scorer training is conditional on an independently audited pass and a separate data/source freeze; policy training, physical actuation, downloads, task/state replacement and old closed allocations remain excluded.
 
 ## Fixed design and main objections

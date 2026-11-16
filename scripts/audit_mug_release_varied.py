@@ -5,7 +5,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src'))
 from wmd.assets import sha256_file
-from wmd.coffee_qualification import native_predicate,validate_trace
+from wmd.coffee_qualification import native_predicate,validate_trace,INSTRUCTION
 from wmd.comparison import admit_start
 from wmd.observation_bundle import IMAGES,KEYS,read_bundle
 from wmd.targeted_grasp import pose_command,world_grasp,phase
@@ -21,9 +21,10 @@ def state(p):
     with gzip.open(p/'initial-private-state.json.gz','rt') as f:s=json.load(f)
     return s,read(p/'initial-physics.json')
 def audit(cohort):
-    native=cohort=='native_reach';name='mug_release_'+cohort+'_2026-11-16';base=ROOT/'outputs'/name;mirror=base/'mirror';cfg=read(base/'input/protocol.json');freeze=read(base/'freeze.json');closing=read(mirror/'closing.json');tag='mr04' if native else 'mr03'
+    native=cohort in ('native_reach','replication');name='mug_release_'+cohort+'_2026-11-16';base=ROOT/'outputs'/name;mirror=base/'mirror';cfg=read(base/'input/protocol.json');freeze=read(base/'freeze.json');closing=read(mirror/'closing.json');tag={'native_reach':'mr04','replication':'mr05','varied':'mr03'}[cohort];origins=tuple(c['origin'] for c in cfg['cases'])
     assert closing['coordinator']['status']=='completed';assert all(x['state']=='succeeded' for x in closing['jobs'].values())
     assert closing['source_hashes_pass'] and closing['input_hashes_pass']
+    if native:assert closing['prefix_hashes_pass']
     assert all(sha256_file(base/'source'/n)==h for n,h in freeze['source_sha256'].items());assert all(sha256_file(base/'input'/n)==h for n,h in freeze['input_sha256'].items())
     assert all(sha256_file(ROOT/n)==h for n,h in freeze['prior_evidence_sha256'].items())
     prefixes={};allrows=[];checks={'commands':0,'admissions':0,'observations':0,'gripper_transitions':0,'controller_max_abs':0.,'prefixes':0,'model_receipts':0};paths={}
@@ -47,7 +48,7 @@ def audit(cohort):
             obs,m=read_bundle(folder/x['folder']);assert m==x['manifest'];assert m['provenance']['seed']==ep['origin'];checks['observations']+=1
         for x in ep['references'].values():
             for leaf,item in x['files'].items():assert sha256_file(folder/x['folder']/leaf)==item['sha256']
-        assert ep['reference_storage_bytes']<=cfg['reference_storage_maximum_bytes']//34
+        assert ep['reference_storage_bytes']<=cfg['reference_storage_maximum_bytes']//cfg['simulator_jobs_maximum']
         provenance=read(folder/'provenance.json');assert provenance['gpu']==next(c['gpu'] for c in cfg['cases'] if c['origin']==ep['origin'])
         before=provenance['gpu_before'].split(',');assert int(before[1])<=512 and int(before[2])==0
     for case in cfg['cases']:
@@ -55,8 +56,11 @@ def audit(cohort):
         assert ep['stage']=='prefix' and ep['held_precondition']==held_precondition(t)
         if native:
             expected=[]
-            for receipt in ep['prefix_queries']:
+            for index,receipt in enumerate(ep['prefix_queries']):
                 exchange=mirror/'exchange'/f'e{origin}';obs,m=read_bundle(exchange/'observations'/receipt['observation']);arrays,cm=read_candidate(exchange/'candidates'/receipt['candidate'],m['digest'])
+                assert m['instruction']==INSTRUCTION and m['provenance']['seed']==origin and m['provenance']['boundary']==('initial' if index==0 else f'after{16*index}')
+                np.testing.assert_allclose(obs['robot0_eef_pos'],t[16*index]['gripper_site_position'],rtol=0,atol=1e-12)
+                assert cm['runtime_profile']['precision']=='bfloat16' and cm['runtime_profile']['execution_profile']=='torch-reference'
                 assert cm['digest']==receipt['manifest']['digest'] and cm['seed']==195 and receipt['denoising_steps']==5
                 expected.extend(arrays['actions'][:16]);checks['model_receipts']+=1
             np.testing.assert_array_equal([s['actual_action'][:7] for s in a[:min(96,len(a))]],np.array(expected)[:min(96,len(a))])
@@ -114,12 +118,18 @@ def audit(cohort):
             allrows.append(row)
             if repeat:
                 original=job.rsplit('-r',1)[0]+'-r0';assert paths[original]==paths[job]
-    primary=[r for r in allrows if not r['repeat']];panel=summarize(primary,ORIGINS,cfg)
+    model_results=[read(x) for x in (mirror/'artifacts').glob('*/model-result.json')]
+    model_queries=sum(x['queries'] for x in model_results)
+    if native:
+        assert len(model_results)==8 and model_queries<=48 and model_queries==checks['model_receipts']
+        assert all(x['status']=='completed' and x['queries']<=6 for x in model_results)
+        assert sum(x['episode']['model_calls'] for x in prefixes.values())==model_queries
+    primary=[r for r in allrows if not r['repeat']];panel=summarize(primary,origins,cfg)
     prep=[{'origin':o,'prefix_available':x['episode'].get('prefix_available'),'held_precondition':x['episode']['held_precondition'],'preclose_position_error_mm':x['preclose_position_error_mm'],'prefix_seconds':x['episode']['seconds']} for o,x in prefixes.items()]
     report={'schema':'wmd.varied-release-audit.v1','cohort':cohort,'prefixes':prep,'primary_branches':len(primary),'technical_replays':len(allrows)-len(primary),'known_primary_successes':sum(r['success'] for r in primary),'known_primary_failures':sum(not r['success'] for r in primary),'unavailable_primary_slots':24-len(primary),'unknown_attempted_outcomes':0,'invalid_attempts':0,'panel':panel,'rows':allrows,'checks':checks,
-      'prior_hashes_unchanged':len(freeze['prior_evidence_sha256']),'source_hashes':len(freeze['source_sha256']),'input_hashes':len(freeze['input_sha256']),'terminal_jobs':len(closing['jobs']),'simulator_job_seconds':sum(x['episode']['seconds'] for x in prefixes.values())+sum(r['seconds'] for r in allrows),'closing_gpus':closing['gpus'],'closing_compute_apps':closing['compute_apps'],'freeze_sha256':sha256_file(base/'freeze.json'),'learning_gate_pass':panel['learning_gate_pass'],
+      'prior_hashes_unchanged':len(freeze['prior_evidence_sha256']),'source_hashes':len(freeze['source_sha256']),'input_hashes':len(freeze['input_sha256']),'terminal_jobs':len(closing['jobs']),'model_queries':model_queries,'model_jobs':len(model_results),'model_gpu_job_seconds':sum(x['elapsed_seconds'] for n,x in closing['jobs'].items() if n.endswith('-model')),'simulator_job_seconds':sum(x['episode']['seconds'] for x in prefixes.values())+sum(r['seconds'] for r in allrows),'closing_gpus':closing['gpus'],'closing_compute_apps':closing['compute_apps'],'freeze_sha256':sha256_file(base/'freeze.json'),'learning_gate_pass':panel['learning_gate_pass'],
       'audit_limits':['Controller recomputation uses1e-12 normalized-command arithmetic tolerance; frozen reach/prefix/replay arrays stay exact.','Grasp local mesh geometry and carry target height are source-recorded and pinned, not recompiled in this CPU audit. Online physics positions and native predicates are independently checked.','Static current-geometry and actual-future scores use private physical state and are analyst-only, not deployed visual baselines.']}
     dest=ROOT/'diagnostics'/name/'evidence';dest.mkdir(parents=True,exist_ok=True);(dest/'final-report.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k not in ('rows','prefixes','panel')},indent=2));print(json.dumps(panel,indent=2))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--cohort',choices=('varied','native_reach'),default='varied');audit(p.parse_args().cohort)
+    p=argparse.ArgumentParser();p.add_argument('--cohort',choices=('varied','native_reach','replication'),default='varied');audit(p.parse_args().cohort)

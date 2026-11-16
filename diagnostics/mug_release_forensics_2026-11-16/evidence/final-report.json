@@ -1,0 +1,165 @@
+{
+  "schema": "wmd.release-forensics-audit.v1",
+  "new_independent_outcomes": 0,
+  "model_calls": 0,
+  "source_files": 62,
+  "reference_hashes": 188,
+  "cases": [
+    {
+      "origin": 226,
+      "original_native_success": false,
+      "seconds": 52.507021128199995,
+      "commands": 416,
+      "admissions": 6,
+      "trace_boundaries_exact": 41,
+      "min_arm_joint_limit_margin_rad": 0.5876912043478333,
+      "arm_joint_limits_active": false,
+      "checkpoints": [
+        {
+          "index": 384,
+          "robot_machine_normal_n": 75.11914160466057,
+          "mug_machine_normal_n": 0.9541360771258339,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.6090709421873965,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 3.836512710384989
+        },
+        {
+          "index": 392,
+          "robot_machine_normal_n": 47.41906667166335,
+          "mug_machine_normal_n": 4.2123494231196315,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.5912425908822572,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 5.327477357697784
+        },
+        {
+          "index": 400,
+          "robot_machine_normal_n": 53.24315613960213,
+          "mug_machine_normal_n": 2.710765904524534,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.5882390444762482,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 5.636632136462437
+        },
+        {
+          "index": 408,
+          "robot_machine_normal_n": 56.392896625796695,
+          "mug_machine_normal_n": 0,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.5876912043478333,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 60.608807656882746
+        },
+        {
+          "index": 416,
+          "robot_machine_normal_n": 56.42368031726866,
+          "mug_machine_normal_n": 0,
+          "mug_counter_normal_n": 0.15870197967607982,
+          "minimum_arm_limit_margin_rad": 0.5878625846938923,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 90.02544844329498
+        }
+      ],
+      "source_trace_sha256": "db00f47ddcef254d5b3fad0a5f3297dd289957f1a8df19b4b6a73f4103255f15",
+      "mechanics_sha256": "330d39e68391f1f0d6da23387b94c0d7c9f9e03be0beab1ce049443ea08e75d8"
+    },
+    {
+      "origin": 234,
+      "original_native_success": true,
+      "seconds": 52.208535517565906,
+      "commands": 416,
+      "admissions": 6,
+      "trace_boundaries_exact": 41,
+      "min_arm_joint_limit_margin_rad": 0.45298816742752734,
+      "arm_joint_limits_active": false,
+      "checkpoints": [
+        {
+          "index": 384,
+          "robot_machine_normal_n": 70.67311782324121,
+          "mug_machine_normal_n": 0,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.47063787480492625,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 2.659981294553473
+        },
+        {
+          "index": 392,
+          "robot_machine_normal_n": 43.18888514406469,
+          "mug_machine_normal_n": 0,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.45852359751075333,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 4.5699256897931315
+        },
+        {
+          "index": 400,
+          "robot_machine_normal_n": 48.12418832899682,
+          "mug_machine_normal_n": 0,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.4529901967905712,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 5.2940576528948196
+        },
+        {
+          "index": 408,
+          "robot_machine_normal_n": 48.02217694893794,
+          "mug_machine_normal_n": 0.17394910488779167,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.4535903682354636,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 0.09180804444236085
+        },
+        {
+          "index": 416,
+          "robot_machine_normal_n": 47.95761884860296,
+          "mug_machine_normal_n": 0.30813421408498753,
+          "mug_counter_normal_n": 0,
+          "minimum_arm_limit_margin_rad": 0.4545785481350393,
+          "active_joint_limits": [],
+          "mug_tilt_deg": 1.5201932762473414
+        }
+      ],
+      "source_trace_sha256": "7e2cd5e240c60ccd774614e5f21b08fd180c1b0576e9a1529a312e52a6fbcbf2",
+      "mechanics_sha256": "898175e0d2269f7278d54bd2aaea832dec80ac71b355cfe91343aeaf198441c4"
+    }
+  ],
+  "admissions_recomputed": 12,
+  "commands_replayed": 832,
+  "control_rgb_addendum": {
+    "private_cache_images_persisted": true,
+    "independent_rgb_admissions_checked": 2,
+    "note": "Earlier control audit stated only recorded RGB deltas were available; private obs_cache plus legal hashes permit this stronger independent check. No new rendering or simulator calls."
+  },
+  "closing": {
+    "jobs": {
+      "mr06-e226-mechanics": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-16T02:47:40.642804+00:00",
+        "elapsed_seconds": 53.852546870708466
+      },
+      "mr06-coordinator-01": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-16T02:48:37.915909+00:00",
+        "elapsed_seconds": 114.86091079656035
+      },
+      "mr06-e234-mechanics": {
+        "schema_version": "wmd.job-result.v1",
+        "state": "succeeded",
+        "exit_code": 0,
+        "error": null,
+        "finished_at": "2026-11-16T02:48:37.817334+00:00",
+        "elapsed_seconds": 53.530466416850686
+      }
+    },
+    "gpus": "1, GPU-92d551c7-aa89-00a7-b15b-f191609fd6d0, 0, 0\n2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n",
+    "compute_apps": ""
+  },
+  "force_limit": "Contact forces are source-recorded MuJoCo telemetry at20Hz command boundaries, not independently recomputed force solutions or interval peaks. Replays are observational; no contact-ablation causal test."
+}

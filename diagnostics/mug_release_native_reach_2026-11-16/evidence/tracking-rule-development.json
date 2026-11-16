@@ -1,0 +1,72 @@
+{
+  "schema": "wmd.release-tracking-rule-development.v1",
+  "scope": "Exploratory on old8 only; freeze before fresh replication. Input is only issued past actions plus legal observed hand positions, never object or contact truth.",
+  "rule": "last16 translation-command norm median>=0.1 AND legal hand span over368/376/384<=2mm -> lower15; otherwise inward30",
+  "rows": [
+    {
+      "origin": 222,
+      "median_translation_command_norm": 0.4252616248270348,
+      "legal_hand_span_m": 0.00013284512949413333,
+      "blocked": true,
+      "plan": "lower15",
+      "success": true
+    },
+    {
+      "origin": 223,
+      "median_translation_command_norm": 0.37930676828526677,
+      "legal_hand_span_m": 0.00016996289279379629,
+      "blocked": true,
+      "plan": "lower15",
+      "success": false
+    },
+    {
+      "origin": 224,
+      "median_translation_command_norm": 0.010147735283552648,
+      "legal_hand_span_m": 3.186059176828413e-05,
+      "blocked": false,
+      "plan": "inward30",
+      "success": true
+    },
+    {
+      "origin": 225,
+      "median_translation_command_norm": 0.3360152862811857,
+      "legal_hand_span_m": 0.000309268468213708,
+      "blocked": true,
+      "plan": "lower15",
+      "success": true
+    },
+    {
+      "origin": 226,
+      "median_translation_command_norm": 0.42687400761070793,
+      "legal_hand_span_m": 0.00016623372823389382,
+      "blocked": true,
+      "plan": "lower15",
+      "success": true
+    },
+    {
+      "origin": 227,
+      "median_translation_command_norm": 0.35928969776190794,
+      "legal_hand_span_m": 0.00019678830486788562,
+      "blocked": true,
+      "plan": "lower15",
+      "success": false
+    },
+    {
+      "origin": 228,
+      "median_translation_command_norm": 0.011062907173296454,
+      "legal_hand_span_m": 8.094124511985463e-05,
+      "blocked": false,
+      "plan": "inward30",
+      "success": true
+    },
+    {
+      "origin": 229,
+      "median_translation_command_norm": 0.5196152422706632,
+      "legal_hand_span_m": 0.0002498324424164503,
+      "blocked": true,
+      "plan": "lower15",
+      "success": false
+    }
+  ],
+  "successes": 5
+}

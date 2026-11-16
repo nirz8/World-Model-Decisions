@@ -1,5 +1,7 @@
 # State matched native reach correction 16 November 2026
 
+**Status: completed and closed.** See [study conclusion](MUG_RELEASE_STUDY_CONCLUSION_2026-11-16.md). No automatic relaunch, new cases or training. Frozen protocol text below remains historical; gates and prior outcomes are preserved.
+
 The first varied block is preserved:34 simulator executions,4/8 nominal held starts,7/16 attained moving targets,5/24 native branch successes; fixed inward and the measured ceiling both3/8. No training gate passes. Fingers close14–114mm from their target in failed preparations, so the copied96-command reach is not an adequate cross-scene initializer. This is an initialization diagnosis, not a predictor failure.
 
 Within the same six-hour authorization, make **one bounded preparation correction** on the same eight seeds222–229 and unchanged grasp/offset assignments. Replace only the copied first96 commands with the installed frozen Cosmos BF16 Torch-reference policy, six5-denoising queries with seed195 and16-command feedback per seed. Keep the same96 geometry grasp,192 privileged carry,384 handoff,32 release actions, common withdrawal,600-action native utility and every research gate. This creates a separate cohort with different starts; never replace mr03 outcomes or call the cohort difference a predictor improvement.

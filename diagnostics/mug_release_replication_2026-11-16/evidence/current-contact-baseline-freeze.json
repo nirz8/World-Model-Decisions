@@ -1,0 +1,11 @@
+{
+  "schema": "wmd.current-contact-baseline-freeze.v1",
+  "origin_of_rule": "Exploratory mr04 development analysis;5/8 matches that bank ceiling. No mr05 release outcomes inspected.",
+  "rule": "At384, if current coffee_machine_contact is true choose lower15. Otherwise choose the maximum frozen static geometry score, tie here/lower15/inward30.",
+  "inputs": "Privileged current mug/target positions and current any-mug/coffee-machine contact boolean. No future state or outcome label. Not a qualified legal visual baseline.",
+  "interpretation": "Confirmatory on fresh replication only if timestamp guard proves no release artifact existed. If it explains the future benefit, prioritize current-contact recognition and retain a legal contact/history baseline before claiming learned dynamics value.",
+  "scientific_gates_or_physical_branches_changed": false,
+  "new_model_or_simulator_calls": 0,
+  "frozen_utc": "2026-11-16T01:45:48.925189+00:00",
+  "fresh_release_artifacts_at_freeze": 0
+}

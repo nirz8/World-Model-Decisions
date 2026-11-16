@@ -1,0 +1,265 @@
+{
+  "schema": "wmd.future-hand-geometry-diagnostic.v1",
+  "purpose": "Post-outcome mechanism diagnostic only, not a preregistered selector or gate. Mug rigid-following displacement uses true future hand pose, not mug future.",
+  "conditions": {
+    "400": {
+      "successes": 5,
+      "choices": [
+        {
+          "origin": 222,
+          "plan": "lower15",
+          "success": true,
+          "scores": {
+            "here": -1.295453736260313,
+            "lower15": -1.1473901514802383,
+            "inward30": -1.149748333371244
+          }
+        },
+        {
+          "origin": 223,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.324311988935694,
+            "lower15": -2.1743403922562208,
+            "inward30": -2.1965612409764343
+          }
+        },
+        {
+          "origin": 224,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.3594053136769944,
+            "lower15": -1.2826139748266252,
+            "inward30": -1.1750381977029574
+          }
+        },
+        {
+          "origin": 225,
+          "plan": "lower15",
+          "success": true,
+          "scores": {
+            "here": -1.1065249072528034,
+            "lower15": -0.97131478485214,
+            "inward30": -1.1418606815653292
+          }
+        },
+        {
+          "origin": 226,
+          "plan": "lower15",
+          "success": true,
+          "scores": {
+            "here": -1.635879795874781,
+            "lower15": -1.4895461033922954,
+            "inward30": -1.4933708300047495
+          }
+        },
+        {
+          "origin": 227,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.4573154423788592,
+            "lower15": -2.3076507080091604,
+            "inward30": -2.3413854694847673
+          }
+        },
+        {
+          "origin": 228,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.4564504762734651,
+            "lower15": -1.3146755114396242,
+            "inward30": -1.0935430809191384
+          }
+        },
+        {
+          "origin": 229,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.833812214209995,
+            "lower15": -2.683987736129059,
+            "inward30": -2.734453519175601
+          }
+        }
+      ],
+      "privileged_future_hand_only": true
+    },
+    "416": {
+      "successes": 4,
+      "choices": [
+        {
+          "origin": 222,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.2953771159323277,
+            "lower15": -1.1448798817412587,
+            "inward30": -1.1399042031185234
+          }
+        },
+        {
+          "origin": 223,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.3243343418317286,
+            "lower15": -2.1737577306728584,
+            "inward30": -2.1948978630611804
+          }
+        },
+        {
+          "origin": 224,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.3594897316801888,
+            "lower15": -1.215123241406068,
+            "inward30": -1.1720412579136243
+          }
+        },
+        {
+          "origin": 225,
+          "plan": "lower15",
+          "success": true,
+          "scores": {
+            "here": -1.1051859752089292,
+            "lower15": -0.9560882620757429,
+            "inward30": -1.1429226182878736
+          }
+        },
+        {
+          "origin": 226,
+          "plan": "inward30",
+          "success": false,
+          "scores": {
+            "here": -1.6346767244625866,
+            "lower15": -1.4843539136901414,
+            "inward30": -1.4826915844640816
+          }
+        },
+        {
+          "origin": 227,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.457158636943944,
+            "lower15": -2.3050241638742257,
+            "inward30": -2.338535347433185
+          }
+        },
+        {
+          "origin": 228,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.4566347573835339,
+            "lower15": -1.3057139170984549,
+            "inward30": -1.0878100551988643
+          }
+        },
+        {
+          "origin": 229,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.8337431709718244,
+            "lower15": -2.679376196541833,
+            "inward30": -2.7350357771441
+          }
+        }
+      ],
+      "privileged_future_hand_only": true
+    },
+    "448": {
+      "successes": 4,
+      "choices": [
+        {
+          "origin": 222,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.5953132999913664,
+            "lower15": -1.5819660681160672,
+            "inward30": -1.4759097700576795
+          }
+        },
+        {
+          "origin": 223,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.7755530172600498,
+            "lower15": -2.624984453277737,
+            "inward30": -2.647355329198107
+          }
+        },
+        {
+          "origin": 224,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.8090572348153187,
+            "lower15": -1.6643480101703814,
+            "inward30": -1.6226875104426899
+          }
+        },
+        {
+          "origin": 225,
+          "plan": "lower15",
+          "success": true,
+          "scores": {
+            "here": -1.5562991769668795,
+            "lower15": -1.4078575217519194,
+            "inward30": -1.6026438995498637
+          }
+        },
+        {
+          "origin": 226,
+          "plan": "inward30",
+          "success": false,
+          "scores": {
+            "here": -2.1049353437048173,
+            "lower15": -1.942717596538433,
+            "inward30": -1.9350352291804958
+          }
+        },
+        {
+          "origin": 227,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -2.9073446710572464,
+            "lower15": -2.754618653054624,
+            "inward30": -2.7905605421290613
+          }
+        },
+        {
+          "origin": 228,
+          "plan": "inward30",
+          "success": true,
+          "scores": {
+            "here": -1.9053462676132866,
+            "lower15": -1.7541106199871646,
+            "inward30": -1.5365662096474817
+          }
+        },
+        {
+          "origin": 229,
+          "plan": "lower15",
+          "success": false,
+          "scores": {
+            "here": -3.285310132809187,
+            "lower15": -3.1307434275030475,
+            "inward30": -3.187517678222869
+          }
+        }
+      ],
+      "privileged_future_hand_only": true
+    }
+  },
+  "new_model_or_simulator_calls": 0
+}

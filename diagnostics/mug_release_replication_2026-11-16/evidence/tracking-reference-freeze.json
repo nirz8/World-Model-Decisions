@@ -1,0 +1,25 @@
+{
+  "schema": "wmd.release-tracking-reference.v1",
+  "rule": "Compute median Euclidean norm of the last16 issued translation commands (steps369..384). Compute maximum pairwise hand-position distance from legal observations368,376,384. If median>=0.1 and span<=0.002m choose lower15; otherwise inward30.",
+  "thresholds": {
+    "median_command_norm_minimum": 0.1,
+    "hand_span_maximum_m": 0.002
+  },
+  "development": "Exploratory on mr04 old8;5/8 successes equals that bank ceiling. No fresh mr05 branch outcome used. Thresholds frozen once, no fresh-data tuning.",
+  "input_whitelist": [
+    "past issued7D commands369..384",
+    "legal robot0_eef_pos at368/376/384",
+    "candidate IDs"
+  ],
+  "excluded_inputs": [
+    "current or future mug/target physics",
+    "contact flags",
+    "future robot states",
+    "outcome labels",
+    "origin ID as a feature"
+  ],
+  "scope": "A legal reactive-history selector in this scripted-preparation experiment; not a vision-only end-to-end policy qualification. All learned comparators must receive the same causally available action/proprio history.",
+  "interpretation": "Compare on all fresh states and the predecision held subset, including ties/failures. If it captures the bank ceiling, this bank cannot establish added utility from a learned future selector. Original grades and physical gates unchanged.",
+  "frozen_utc": "2026-11-16T01:52:20.789663+00:00",
+  "fresh_release_artifacts_at_freeze": 0
+}

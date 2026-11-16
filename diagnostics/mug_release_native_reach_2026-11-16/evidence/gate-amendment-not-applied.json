@@ -1,0 +1,10 @@
+{
+  "schema": "wmd.release-gate-amendment-not-applied.v1",
+  "checked_at_utc": "2026-11-16T00:53:47+00:00",
+  "proposal": "Separate free-space controller convergence from contact-blocked motion in the technical motion gate.",
+  "result": "Not applied. Guard found a release artifact already existed before writing any hold flag or amendment.",
+  "scientific_and_technical_gates_changed": false,
+  "new_control_experiments": 0,
+  "source_or_input_changes": 0,
+  "interpretation": "Grade original motion criterion as frozen; any refined criterion belongs to a prospective future protocol, not this cohort."
+}
