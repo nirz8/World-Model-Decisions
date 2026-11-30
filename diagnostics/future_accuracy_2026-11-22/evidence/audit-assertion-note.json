@@ -1,0 +1,11 @@
+{
+  "kind": "CPU audit assertion correction; no experimental source or result change",
+  "before_sha256": "fabc08d10a79ae65044adf5b57ed576077035afae82b1f9d161b5038b790d121",
+  "after_sha256": "1488c10e0b434a731516f94e1da9d9ccf5f461f4b43551384ac987c1322a9fb0",
+  "original_assertion": "Actual full latent identical across future/value repeats",
+  "correction": "Actual conditional frames0:10 identical across repeats; slot10 must equal its own archived recipient, already checked separately",
+  "evidence": "All16 cross-repeat comparisons differ only in slot10; all0:10 conditional frames exact",
+  "protocol": "Preserve recipient value placeholder, fixed matched seeds; no cross-seed placeholder equality required",
+  "model_reruns": 0,
+  "new_calls": 0
+}

@@ -1,0 +1,37 @@
+{
+  "32": {
+    "successes": 12,
+    "fixes": 0,
+    "breaks": 0
+  },
+  "64": {
+    "successes": 12,
+    "fixes": 0,
+    "breaks": 0
+  },
+  "96": {
+    "successes": 12,
+    "fixes": 0,
+    "breaks": 0
+  },
+  "116": {
+    "successes": 12,
+    "fixes": 0,
+    "breaks": 0
+  },
+  "128": {
+    "successes": 13,
+    "fixes": 1,
+    "breaks": 0
+  },
+  "144": {
+    "successes": 13,
+    "fixes": 1,
+    "breaks": 0
+  },
+  "166": {
+    "successes": 13,
+    "fixes": 1,
+    "breaks": 0
+  }
+}

@@ -1,0 +1,5 @@
+# Follow-up at 6101 after the six planned runs
+
+The wrist-guided correction put the pads within 10 mm of the camera target at the end of command 20. The two finger joints together were still 53.0 mm from zero, and no finger touched the handle. The original pulling motion began at command 21.
+
+Test the timing explanation on this development start. For both wrist-guided and fixed-offset re-seating, give the fingers 12 extra stationary close commands. In one arm insert them immediately before the pull. In the control put them after the full pull. Each pair uses the same 172 commands in a different order, including exactly the same moving pull. Save both the native grade through the original 160 commands and through all 172. Reconstruct the original decision-state hash and verify the matched start and command sequence against the six-run study. Record first handle contact, bilateral contact, whether contact lasts into the pull, and native opening. Those outcomes distinguish failure to grip from failure after the grip. This is a separate, outcome-informed development check at one start.

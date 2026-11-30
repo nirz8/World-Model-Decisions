@@ -1,0 +1,1088 @@
+{
+  "n": 24,
+  "attainable": 15,
+  "completions": {
+    "original_direct": {
+      "exact": 9,
+      "recorded": 9,
+      "calibrated": 9,
+      "raw_mean_of_seeds": 9,
+      "raw_action_difference_removed": 9,
+      "raw_with_true_shared_mean": 10,
+      "raw_with_true_action_difference": 9,
+      "calibrated_with_exact_opening": 9,
+      "calibrated_with_exact_grip": 9,
+      "calibrated_with_exact_fridge": 9,
+      "recorded_with_exact_opening": 9,
+      "recorded_with_exact_grip": 9,
+      "recorded_with_exact_fridge": 9
+    },
+    "depth_direct": {
+      "exact": 15,
+      "recorded": 15,
+      "calibrated": 15,
+      "raw_mean_of_seeds": 14,
+      "raw_action_difference_removed": 14,
+      "raw_with_true_shared_mean": 15,
+      "raw_with_true_action_difference": 15,
+      "calibrated_with_exact_opening": 15,
+      "calibrated_with_exact_grip": 15,
+      "calibrated_with_exact_fridge": 15,
+      "recorded_with_exact_opening": 15,
+      "recorded_with_exact_grip": 15,
+      "recorded_with_exact_fridge": 15
+    }
+  },
+  "sole_winners": [
+    {
+      "seed": 6900,
+      "half": "uniform",
+      "winner": "continue",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.857022459215849,
+          0.7977134063538396,
+          0.11682677370643402
+        ],
+        [
+          0.8363422442232097,
+          0.1676492503510506,
+          0.04702344996507794
+        ]
+      ],
+      "exact": [
+        [
+          0.8826664736522519,
+          0.0,
+          0.0
+        ],
+        [
+          0.854506475304214,
+          0.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.81174097152905,
+          0.7731832953975514,
+          0.3492744231016867
+        ],
+        [
+          0.8253327497794278,
+          0.6378037224664633,
+          0.031052252896915628
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "continue",
+          "recorded": "continue",
+          "calibrated": "continue",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "continue",
+          "calibrated_with_exact_opening": "continue",
+          "calibrated_with_exact_grip": "continue",
+          "calibrated_with_exact_fridge": "continue",
+          "recorded_with_exact_opening": "continue",
+          "recorded_with_exact_grip": "continue",
+          "recorded_with_exact_fridge": "continue"
+        }
+      }
+    },
+    {
+      "seed": 6902,
+      "half": "uniform",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "steer",
+      "measured": [
+        [
+          0.8369192645014422,
+          0.7967634396204913,
+          0.6488796510426259
+        ],
+        [
+          0.8762355832065485,
+          0.6593833447353472,
+          0.0763884435816595
+        ]
+      ],
+      "exact": [
+        [
+          0.8431943963646856,
+          1.0,
+          1.0
+        ],
+        [
+          0.8962160789687872,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8118153482830753,
+          0.8149465966709517,
+          0.389468516740258
+        ],
+        [
+          0.8238830357912937,
+          0.6876483774621376,
+          0.029474540324242557
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6904,
+      "half": "uniform",
+      "winner": "continue",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8645724431159701,
+          0.8781351175967683,
+          0.06239310548557429
+        ],
+        [
+          0.8560641407617745,
+          0.20648893893689058,
+          0.014549549224383798
+        ]
+      ],
+      "exact": [
+        [
+          0.8844108884593532,
+          1.0,
+          0.0
+        ],
+        [
+          0.8679073350287323,
+          0.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8150858070024507,
+          0.782963087949999,
+          0.41565714243271557
+        ],
+        [
+          0.8283268113529513,
+          0.6488626119100853,
+          0.08890057225189996
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "continue",
+          "recorded": "continue",
+          "calibrated": "continue",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "continue",
+          "calibrated_with_exact_opening": "continue",
+          "calibrated_with_exact_grip": "continue",
+          "calibrated_with_exact_fridge": "continue",
+          "recorded_with_exact_opening": "continue",
+          "recorded_with_exact_grip": "continue",
+          "recorded_with_exact_fridge": "continue"
+        }
+      }
+    },
+    {
+      "seed": 6905,
+      "half": "uniform",
+      "winner": "continue",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8672408390447854,
+          0.8913008714968542,
+          -0.00023769555696202815
+        ],
+        [
+          0.8456592857725285,
+          0.06446049783056673,
+          0.04281803268884189
+        ]
+      ],
+      "exact": [
+        [
+          0.8836244691897086,
+          1.0,
+          0.0
+        ],
+        [
+          0.8570522882589348,
+          0.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8098103498687906,
+          0.8051458211126145,
+          0.39123982196777773
+        ],
+        [
+          0.8236341132993509,
+          0.6644200130546931,
+          0.07085968621515397
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "continue",
+          "recorded": "continue",
+          "calibrated": "continue",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "continue",
+          "calibrated_with_exact_opening": "continue",
+          "calibrated_with_exact_grip": "continue",
+          "calibrated_with_exact_fridge": "continue",
+          "recorded_with_exact_opening": "continue",
+          "recorded_with_exact_grip": "continue",
+          "recorded_with_exact_fridge": "continue"
+        }
+      }
+    },
+    {
+      "seed": 6906,
+      "half": "uniform",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "steer",
+      "measured": [
+        [
+          0.8510323245929896,
+          0.7489126571949482,
+          0.4351086413000572
+        ],
+        [
+          0.8788808944998048,
+          0.5100921719899242,
+          0.0809176050882826
+        ]
+      ],
+      "exact": [
+        [
+          0.8429841442382349,
+          1.0,
+          1.0
+        ],
+        [
+          0.8971193262397906,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8163665741701758,
+          0.8298280365729627,
+          0.44887982084868894
+        ],
+        [
+          0.829120803645292,
+          0.7001306777619417,
+          0.09210661452494409
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6907,
+      "half": "uniform",
+      "winner": "continue",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8432588552563037,
+          0.7041493219449211,
+          0.1273374977759109
+        ],
+        [
+          0.8586070839002636,
+          0.26821552432004814,
+          -0.03631896138718521
+        ]
+      ],
+      "exact": [
+        [
+          0.8846145673527368,
+          1.0,
+          0.0
+        ],
+        [
+          0.8804606504335263,
+          0.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8122912478613067,
+          0.7522092530184679,
+          0.4004456206569684
+        ],
+        [
+          0.8253607720223296,
+          0.6200765717640896,
+          0.06746629146490475
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "continue",
+          "recorded": "continue",
+          "calibrated": "continue",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "continue",
+          "calibrated_with_exact_opening": "continue",
+          "calibrated_with_exact_grip": "continue",
+          "calibrated_with_exact_fridge": "continue",
+          "recorded_with_exact_opening": "continue",
+          "recorded_with_exact_grip": "continue",
+          "recorded_with_exact_fridge": "continue"
+        }
+      }
+    },
+    {
+      "seed": 6908,
+      "half": "uniform",
+      "winner": "continue",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8432248493164087,
+          0.7291961325186841,
+          0.22791261445117098
+        ],
+        [
+          0.8715212654431914,
+          0.5318539887549698,
+          -0.01602512030770807
+        ]
+      ],
+      "exact": [
+        [
+          0.8844825450123379,
+          1.0,
+          0.0
+        ],
+        [
+          0.8875180103184497,
+          0.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8164042031140137,
+          0.7647421847328593,
+          0.3880505184991133
+        ],
+        [
+          0.8291385327222678,
+          0.6360423453896971,
+          0.05059289909768079
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "continue",
+          "recorded": "continue",
+          "calibrated": "continue",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "continue",
+          "calibrated_with_exact_opening": "continue",
+          "calibrated_with_exact_grip": "continue",
+          "calibrated_with_exact_fridge": "continue",
+          "recorded_with_exact_opening": "continue",
+          "recorded_with_exact_grip": "continue",
+          "recorded_with_exact_fridge": "continue"
+        }
+      }
+    },
+    {
+      "seed": 6909,
+      "half": "uniform",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8536338013287295,
+          0.7566520948630511,
+          0.43268838376802404
+        ],
+        [
+          0.8797298501796569,
+          0.5067802726485177,
+          0.0897632660312882
+        ]
+      ],
+      "exact": [
+        [
+          0.8418662318662848,
+          1.0,
+          1.0
+        ],
+        [
+          0.8997029046367815,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8138874159965518,
+          0.8073157576271651,
+          0.43379604336679245
+        ],
+        [
+          0.8266270897599901,
+          0.6746110042489152,
+          0.08890811408784978
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6910,
+      "half": "uniform",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "steer",
+      "measured": [
+        [
+          0.8304508665368889,
+          0.8558780569847696,
+          0.8145888906836631
+        ],
+        [
+          0.8749733313235608,
+          0.8039602751123986,
+          0.03801527642084855
+        ]
+      ],
+      "exact": [
+        [
+          0.841927737466198,
+          1.0,
+          1.0
+        ],
+        [
+          0.8989143564027469,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8142782618562538,
+          0.8140934214190828,
+          0.3859527652513439
+        ],
+        [
+          0.826700724047855,
+          0.6885984377833504,
+          0.03970935786665346
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6911,
+      "half": "uniform",
+      "winner": "continue",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8567210543324274,
+          0.8642736318787878,
+          0.11609538100677602
+        ],
+        [
+          0.8658857093631123,
+          0.4024782900186248,
+          0.017812156226233375
+        ]
+      ],
+      "exact": [
+        [
+          0.8844158652839605,
+          1.0,
+          0.0
+        ],
+        [
+          0.8780830280691446,
+          0.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.814388632709651,
+          0.7966042981352596,
+          0.42630381198646183
+        ],
+        [
+          0.8275195262222012,
+          0.6659886124957944,
+          0.09786863468208613
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "continue",
+          "recorded": "continue",
+          "calibrated": "continue",
+          "raw_mean_of_seeds": "continue",
+          "raw_action_difference_removed": "continue",
+          "raw_with_true_shared_mean": "continue",
+          "raw_with_true_action_difference": "continue",
+          "calibrated_with_exact_opening": "continue",
+          "calibrated_with_exact_grip": "continue",
+          "calibrated_with_exact_fridge": "continue",
+          "recorded_with_exact_opening": "continue",
+          "recorded_with_exact_grip": "continue",
+          "recorded_with_exact_fridge": "continue"
+        }
+      }
+    },
+    {
+      "seed": 6913,
+      "half": "boundary",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8395336495872255,
+          0.7380988915997413,
+          0.6965903938652587
+        ],
+        [
+          0.8789214848171475,
+          0.6137584797539969,
+          0.02271063478175299
+        ]
+      ],
+      "exact": [
+        [
+          0.8417545159643567,
+          1.0,
+          1.0
+        ],
+        [
+          0.8995784711153881,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8204375183373973,
+          0.7830358649938155,
+          0.3899428413230906
+        ],
+        [
+          0.8329967774833648,
+          0.6539722043301043,
+          0.044744785897201295
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6915,
+      "half": "boundary",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8310666772303973,
+          0.7506227612070012,
+          0.6156887052505186
+        ],
+        [
+          0.8684140649915323,
+          0.6044040949661684,
+          0.057254759658225164
+        ]
+      ],
+      "exact": [
+        [
+          0.841892084096197,
+          1.0,
+          1.0
+        ],
+        [
+          0.8994639647289959,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8137909135232184,
+          0.8227076364094205,
+          0.3939365636209523
+        ],
+        [
+          0.8265564194676407,
+          0.6909292904039276,
+          0.050515367401476025
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6921,
+      "half": "boundary",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8418250439699456,
+          0.680988111758114,
+          0.4877397407455021
+        ],
+        [
+          0.8776853070469743,
+          0.44069683952081035,
+          0.08204763979421296
+        ]
+      ],
+      "exact": [
+        [
+          0.8417986241879983,
+          1.0,
+          1.0
+        ],
+        [
+          0.8997904319964026,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8162178888026654,
+          0.8321524446460755,
+          0.38354158616698275
+        ],
+        [
+          0.8290393562060645,
+          0.6989833427056295,
+          0.03912441447018755
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    },
+    {
+      "seed": 6923,
+      "half": "boundary",
+      "winner": "steer",
+      "direct": "steer",
+      "depth_direct": "continue",
+      "measured": [
+        [
+          0.8483282741478765,
+          0.7517029249005565,
+          0.4299443633009838
+        ],
+        [
+          0.8748555928935634,
+          0.5395679581723862,
+          0.08907213841330246
+        ]
+      ],
+      "exact": [
+        [
+          0.8415012154228134,
+          1.0,
+          1.0
+        ],
+        [
+          0.8994247606553538,
+          1.0,
+          0.0
+        ]
+      ],
+      "calibrated": [
+        [
+          0.8132741628584456,
+          0.8155289825472225,
+          0.4360086156183598
+        ],
+        [
+          0.8260117575500561,
+          0.6830352157421259,
+          0.08999082250455595
+        ]
+      ],
+      "choices": {
+        "original_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        },
+        "depth_direct": {
+          "exact": "steer",
+          "recorded": "steer",
+          "calibrated": "steer",
+          "raw_mean_of_seeds": "steer",
+          "raw_action_difference_removed": "steer",
+          "raw_with_true_shared_mean": "steer",
+          "raw_with_true_action_difference": "steer",
+          "calibrated_with_exact_opening": "steer",
+          "calibrated_with_exact_grip": "steer",
+          "calibrated_with_exact_fridge": "steer",
+          "recorded_with_exact_opening": "steer",
+          "recorded_with_exact_grip": "steer",
+          "recorded_with_exact_fridge": "steer"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "rows": [
+    {
+      "origin": 218,
+      "means": {
+        "native_prediction": {
+          "base": 0.3176051278909047,
+          "late4": 0.3070290187994639,
+          "side_minus": 0.30765560269355774,
+          "side_plus": 0.30628977219263714
+        },
+        "reencoded_prediction": {
+          "base": 0.3191385368506114,
+          "late4": 0.30807480216026306,
+          "side_minus": 0.3088550368944804,
+          "side_plus": 0.3072947859764099
+        },
+        "actual_endpoint_oracle": {
+          "base": 0.31625638405481976,
+          "late4": 0.30438606937726337,
+          "side_minus": 0.30474528670310974,
+          "side_plus": 0.305386741956075
+        }
+      },
+      "choices": {
+        "native_prediction": "base",
+        "reencoded_prediction": "base",
+        "actual_endpoint_oracle": "base"
+      },
+      "actual_minus_reencoded": {
+        "base": -0.002882152795791626,
+        "late4": -0.003688732782999693,
+        "side_minus": -0.004109750191370665,
+        "side_plus": -0.001908044020334898
+      }
+    },
+    {
+      "origin": 219,
+      "means": {
+        "native_prediction": {
+          "base": 0.2054100235303243,
+          "late4": 0.19911932945251465,
+          "side_minus": 0.19902419050534567,
+          "side_plus": 0.19948394099871317
+        },
+        "reencoded_prediction": {
+          "base": 0.20577376087506613,
+          "late4": 0.1994734009106954,
+          "side_minus": 0.19930604100227356,
+          "side_plus": 0.19978497425715128
+        },
+        "actual_endpoint_oracle": {
+          "base": 0.20721356074015299,
+          "late4": 0.20155886809031168,
+          "side_minus": 0.20175922910372415,
+          "side_plus": 0.20193771521250406
+        }
+      },
+      "choices": {
+        "native_prediction": "base",
+        "reencoded_prediction": "base",
+        "actual_endpoint_oracle": "base"
+      },
+      "actual_minus_reencoded": {
+        "base": 0.0014397998650868549,
+        "late4": 0.002085467179616274,
+        "side_minus": 0.002453188101450593,
+        "side_plus": 0.002152740955352783
+      }
+    },
+    {
+      "origin": 220,
+      "means": {
+        "native_prediction": {
+          "base": 0.2575624982515971,
+          "late4": 0.24935853481292725,
+          "side_minus": 0.24940712253252664,
+          "side_plus": 0.24947409828503928
+        },
+        "reencoded_prediction": {
+          "base": 0.25830387075742084,
+          "late4": 0.25018922487894696,
+          "side_minus": 0.25025015076001483,
+          "side_plus": 0.25026936332384747
+        },
+        "actual_endpoint_oracle": {
+          "base": 0.2567870219548543,
+          "late4": 0.24898516138394675,
+          "side_minus": 0.24887960155804953,
+          "side_plus": 0.25014930963516235
+        }
+      },
+      "choices": {
+        "native_prediction": "base",
+        "reencoded_prediction": "base",
+        "actual_endpoint_oracle": "base"
+      },
+      "actual_minus_reencoded": {
+        "base": -0.0015168488025665283,
+        "late4": -0.0012040634950002127,
+        "side_minus": -0.0013705492019653043,
+        "side_plus": -0.00012005368868511779
+      }
+    },
+    {
+      "origin": 221,
+      "means": {
+        "native_prediction": {
+          "base": 0.24172852436701456,
+          "late4": 0.23217336336771646,
+          "side_minus": 0.23205425341924033,
+          "side_plus": 0.2330563167730967
+        },
+        "reencoded_prediction": {
+          "base": 0.2405207951863607,
+          "late4": 0.23164641857147217,
+          "side_minus": 0.23126725355784097,
+          "side_plus": 0.2326016624768575
+        },
+        "actual_endpoint_oracle": {
+          "base": 0.23920498291651407,
+          "late4": 0.22642511129379272,
+          "side_minus": 0.22126774986584982,
+          "side_plus": 0.23237443963686624
+        }
+      },
+      "choices": {
+        "native_prediction": "base",
+        "reencoded_prediction": "base",
+        "actual_endpoint_oracle": "base"
+      },
+      "actual_minus_reencoded": {
+        "base": -0.0013158122698466168,
+        "late4": -0.005221307277679443,
+        "side_minus": -0.009999503691991152,
+        "side_plus": -0.00022722283999127013
+      }
+    }
+  ],
+  "source": "diagnostics/grasp_approaches_2026-11-12/evidence/final-report.json",
+  "new_model_calls": 0
+}

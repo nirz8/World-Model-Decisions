@@ -1,0 +1,281 @@
+{
+  "n": 16,
+  "only_continue": 3,
+  "only_steer": 3,
+  "both": 9,
+  "neither": 1,
+  "records": [
+    {
+      "seed": 6600,
+      "fixture": "right",
+      "sha": "f9ce0207beb243980294430698cea5a55ff0b386f24fba86bc201c0a52db7aec",
+      "opening_at_choice": 0.5488458703079251,
+      "worst_camera_mae": 9.964923469387755e-05,
+      "continue": {
+        "first": 49,
+        "peak": 1.0304757276964334,
+        "opening32": 0.7801085187359845
+      },
+      "steer": {
+        "first": 48,
+        "peak": 1.031304231301314,
+        "opening32": 0.7901303957190292
+      }
+    },
+    {
+      "seed": 6601,
+      "fixture": "right",
+      "sha": "5c9c231e3aada69b0acedd0fb72a6db74f3b13bc6269f7d90fc94491a13b0686",
+      "opening_at_choice": 0.5453374142770496,
+      "worst_camera_mae": 0.00013950892857142856,
+      "continue": {
+        "first": 49,
+        "peak": 1.0314215700321416,
+        "opening32": 0.7769239886470848
+      },
+      "steer": {
+        "first": 48,
+        "peak": 1.0314359540614269,
+        "opening32": 0.7866468988723482
+      }
+    },
+    {
+      "seed": 6602,
+      "fixture": "left",
+      "sha": "03d412643a87236188e7a28ea201712eb8c409c5d9846979d32b1cb378d87658",
+      "opening_at_choice": 0.4259914417720428,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 69,
+        "peak": 0.9522253171875805,
+        "opening32": 0.6406693057692908
+      },
+      "steer": {
+        "first": 72,
+        "peak": 0.9555781009999563,
+        "opening32": 0.6284189794620811
+      }
+    },
+    {
+      "seed": 6603,
+      "fixture": "left",
+      "sha": "0531b8b27ca5e322e19168921c6c2e80d943c23fb1a7bbd3ae4c9dd4e877b547",
+      "opening_at_choice": 0.39969053032013346,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 76,
+        "peak": 0.9284638316393925,
+        "opening32": 0.5951072605343342
+      },
+      "steer": {
+        "first": null,
+        "peak": 0.8907084878190696,
+        "opening32": 0.5789743952121447
+      }
+    },
+    {
+      "seed": 6604,
+      "fixture": "left",
+      "sha": "73dd66e16c6e5121fe60fed4f161c1c56b40708b6f05e026fb8d567b2c7105f8",
+      "opening_at_choice": 0.40765205466838633,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 73,
+        "peak": 0.9467251119270238,
+        "opening32": 0.6104652442747143
+      },
+      "steer": {
+        "first": 78,
+        "peak": 0.9132290858463293,
+        "opening32": 0.5964050383497776
+      }
+    },
+    {
+      "seed": 6605,
+      "fixture": "right",
+      "sha": "468585a51f0fe44d03aaa31ec39d308cf5e19759a3080b30705f9547613557df",
+      "opening_at_choice": 0.6500684720586343,
+      "worst_camera_mae": 0.00039195365646258504,
+      "continue": {
+        "first": null,
+        "peak": 0.8437925104009499,
+        "opening32": 0.8437667359399449
+      },
+      "steer": {
+        "first": 35,
+        "peak": 1.0306775540816457,
+        "opening32": 0.8896544120278997
+      }
+    },
+    {
+      "seed": 6606,
+      "fixture": "right",
+      "sha": "5d26b5e7e291cbdc8c70ae7ef20f6594de9daa45335942db244e24f8c10f753c",
+      "opening_at_choice": 0.545898861959678,
+      "worst_camera_mae": 0.00014615221088435374,
+      "continue": {
+        "first": 49,
+        "peak": 1.0309028882927556,
+        "opening32": 0.7764595729634819
+      },
+      "steer": {
+        "first": 48,
+        "peak": 1.0312960668125315,
+        "opening32": 0.7877592708352584
+      }
+    },
+    {
+      "seed": 6607,
+      "fixture": "left",
+      "sha": "2ec4b5720a89365c5f849d3420ffa01db403ae59993010fe035b2b1262da799e",
+      "opening_at_choice": 0.4189649719735453,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 70,
+        "peak": 0.9518027384758221,
+        "opening32": 0.6293969287360504
+      },
+      "steer": {
+        "first": 74,
+        "peak": 0.9398326695311856,
+        "opening32": 0.6160695061868251
+      }
+    },
+    {
+      "seed": 6608,
+      "fixture": "right",
+      "sha": "9697f723896bc08e9a9dadbbdcc723f91437c03d2e5fffdb865855127ee901d5",
+      "opening_at_choice": 0.5816285525827015,
+      "worst_camera_mae": 0.00011957908163265306,
+      "continue": {
+        "first": null,
+        "peak": 0.8427478008225359,
+        "opening32": 0.8133278994731032
+      },
+      "steer": {
+        "first": 60,
+        "peak": 1.031965701525704,
+        "opening32": 0.7491918566082078
+      }
+    },
+    {
+      "seed": 6609,
+      "fixture": "right",
+      "sha": "85e08dc1a3b5cbcd79974ca3333ca868677cbd8a2fc0bdcc300862a0bd5fbc2c",
+      "opening_at_choice": 0.6636797847857803,
+      "worst_camera_mae": 7.971938775510203e-05,
+      "continue": {
+        "first": null,
+        "peak": 0.845960783027115,
+        "opening32": 0.8457915682237709
+      },
+      "steer": {
+        "first": 42,
+        "peak": 1.0327399220806457,
+        "opening32": 0.8487696747884008
+      }
+    },
+    {
+      "seed": 6610,
+      "fixture": "left",
+      "sha": "eff12f41f29ed98ac5167708ce153c57c7a56d5fe3801f96a18858bf47f47eab",
+      "opening_at_choice": 0.3950197765152378,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 77,
+        "peak": 0.9186241734380218,
+        "opening32": 0.5872320059636154
+      },
+      "steer": {
+        "first": null,
+        "peak": 0.8796555516845719,
+        "opening32": 0.5706056453633986
+      }
+    },
+    {
+      "seed": 6611,
+      "fixture": "left",
+      "sha": "793c6aa5ea8eb4df3ecb00d96db56a18ff13e1ab1d0abfb3a840661a02446935",
+      "opening_at_choice": 0.3988951309140168,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 77,
+        "peak": 0.9243909143120822,
+        "opening32": 0.5920893139598111
+      },
+      "steer": {
+        "first": null,
+        "peak": 0.8838321204898145,
+        "opening32": 0.5739997100687665
+      }
+    },
+    {
+      "seed": 6612,
+      "fixture": "left",
+      "sha": "b123a72562b3fb432d8e2f7c1c4f5e79d016cb196a4fdcc33d2f11771b1728fe",
+      "opening_at_choice": 0.40921329721940053,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 73,
+        "peak": 0.947809380308277,
+        "opening32": 0.6131058798778933
+      },
+      "steer": {
+        "first": 78,
+        "peak": 0.9170989492214342,
+        "opening32": 0.5984149382221308
+      }
+    },
+    {
+      "seed": 6613,
+      "fixture": "left",
+      "sha": "1ee69ef6121e32a3004d6ae6f5777177dd259333d8d8020a0c869d5a9219c29c",
+      "opening_at_choice": 0.40743569271728125,
+      "worst_camera_mae": 0.0,
+      "continue": {
+        "first": 74,
+        "peak": 0.944036281886693,
+        "opening32": 0.6086959381581278
+      },
+      "steer": {
+        "first": 79,
+        "peak": 0.9082240919313653,
+        "opening32": 0.5918246094576075
+      }
+    },
+    {
+      "seed": 6614,
+      "fixture": "right",
+      "sha": "f8c97884c2c9cc3056c5cdbf0aedd4c2d407d5de9cb55896bc00e0191f3e7339",
+      "opening_at_choice": 0.547053030439347,
+      "worst_camera_mae": 6.64328231292517e-06,
+      "continue": {
+        "first": 49,
+        "peak": 1.031790030162419,
+        "opening32": 0.7759013563162107
+      },
+      "steer": {
+        "first": 49,
+        "peak": 1.0317656727823012,
+        "opening32": 0.7877922344492391
+      }
+    },
+    {
+      "seed": 6615,
+      "fixture": "right",
+      "sha": "099a13769d8ee7261d3aac137afab17f28f3dc6a3cce4c5184bc4eccc1e69422",
+      "opening_at_choice": 0.6457936008401477,
+      "worst_camera_mae": 0.00013950892857142856,
+      "continue": {
+        "first": null,
+        "peak": 0.8753866022776292,
+        "opening32": 0.872493132620391
+      },
+      "steer": {
+        "first": null,
+        "peak": 0.8518058041023252,
+        "opening32": 0.8518058041023252
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "finished_at": "2026-11-16T12:00:29.758854+00:00",
+  "status": "completed",
+  "jobs": {
+    "fs01-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "failed",
+      "exit_code": 1,
+      "error": null,
+      "finished_at": "2026-11-16T11:54:42.752325+00:00",
+      "elapsed_seconds": 1071.144455390051
+    },
+    "fs01-unlaunched-e212": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-16T11:59:35.704176+00:00",
+      "elapsed_seconds": 525.4699548967183
+    },
+    "fs01-e210": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-16T11:45:59.668428+00:00",
+      "elapsed_seconds": 539.3531860150397
+    },
+    "fs01-e211": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-16T11:45:56.168769+00:00",
+      "elapsed_seconds": 535.8534642774612
+    },
+    "fs01-e212": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-16T11:59:35.595742+00:00",
+      "elapsed_seconds": 516.9699952621013
+    },
+    "fs01-e213": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-16T11:54:42.658674+00:00",
+      "elapsed_seconds": 514.3797092456371
+    }
+  },
+  "source_hashes_pass": true,
+  "input_hashes_pass": true,
+  "generation_calls": 98,
+  "new_simulator_trials": 0,
+  "new_forecasts": 0,
+  "gpu_snapshot": "2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0\n",
+  "compute_apps": "",
+  "original_coordinator": {
+    "status": "stopped",
+    "stages": [
+      {
+        "origin": 210,
+        "exit_code": 0
+      },
+      {
+        "origin": 211,
+        "exit_code": 0
+      },
+      {
+        "origin": 212,
+        "exit_code": 1
+      },
+      {
+        "origin": 213,
+        "exit_code": 0
+      }
+    ],
+    "seconds": 1071.0471226852387,
+    "new_simulator_trials": 0
+  },
+  "unlaunched_admission": {
+    "status": "original_slot_never_launched",
+    "prior_error": "GPU idle admission assertion before output/job/request creation",
+    "new_model_calls_before_resume": 0,
+    "fresh_quiet_snapshots": [
+      {
+        "gpu": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+        "apps": "GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 3188771\n"
+      },
+      {
+        "gpu": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+        "apps": "GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 3188771\n"
+      },
+      {
+        "gpu": "GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0",
+        "apps": "GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 3188771\n"
+      }
+    ],
+    "unchanged_source": "source01",
+    "unchanged_slot": "e212",
+    "resume_scope": "Only original unlaunched slot, same98-call allocation. No failed model call or experimental case is repeated."
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "n": 16,
+  "attainable": 15,
+  "sole_winner": 6,
+  "unreadable": 0,
+  "clear_gap_starts": 3,
+  "actual_mean_absolute_gap_points": 1.8667098262485269,
+  "physical": {
+    "one": {
+      "mean_gap_error_points": 1.8555018490573678,
+      "mean_absolute_predicted_gap_points": 0.02338771212903601,
+      "correct_gap_direction": 2,
+      "opening_mae_points": 3.69875287435317,
+      "grip_correct": 29,
+      "fridge_correct": 30
+    },
+    "five": {
+      "mean_gap_error_points": 1.8589168403346297,
+      "mean_absolute_predicted_gap_points": 0.024672874496528552,
+      "correct_gap_direction": 2,
+      "opening_mae_points": 3.711327472274448,
+      "grip_correct": 29,
+      "fridge_correct": 30
+    },
+    "corrected": {
+      "mean_gap_error_points": 1.0050094415775375,
+      "mean_absolute_predicted_gap_points": 1.1738512482554018,
+      "correct_gap_direction": 2,
+      "opening_mae_points": 1.7696474960880666,
+      "grip_correct": 29,
+      "fridge_correct": 31
+    },
+    "no_generated": {
+      "mean_gap_error_points": 1.0028927169417667,
+      "mean_absolute_predicted_gap_points": 1.1701612578750527,
+      "correct_gap_direction": 2,
+      "opening_mae_points": 2.0254962424140266,
+      "grip_correct": 29,
+      "fridge_correct": 30
+    },
+    "exchanged": {
+      "mean_gap_error_points": 1.8745028121624243,
+      "mean_absolute_predicted_gap_points": 0.024672874496528552,
+      "correct_gap_direction": 1,
+      "opening_mae_points": 3.708332917628136,
+      "grip_correct": 29,
+      "fridge_correct": 30
+    },
+    "corrected_exchanged": {
+      "mean_gap_error_points": 0.9922328489390487,
+      "mean_absolute_predicted_gap_points": 1.1619937461165144,
+      "correct_gap_direction": 2,
+      "opening_mae_points": 1.773402293658369,
+      "grip_correct": 29,
+      "fridge_correct": 31
+    }
+  },
+  "comparisons": {
+    "five_vs_one": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "gap_error_reduction_points": -0.0034149912772618585,
+      "gap_error_reduction_95": [
+        -0.006986185373847216,
+        0.0005020925262119538
+      ],
+      "starts_with_less_gap_error": 4
+    },
+    "five_vs_direct": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0
+    },
+    "five_vs_current": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 1
+    },
+    "five_vs_exchanged": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "gap_error_reduction_points": 0.015585971827794531,
+      "gap_error_reduction_95": [
+        -0.015117548918199135,
+        0.04395963857321796
+      ],
+      "starts_with_less_gap_error": 10
+    },
+    "corrected_vs_five": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 1,
+      "gap_error_reduction_points": 0.8539073987570922,
+      "gap_error_reduction_95": [
+        0.4610651394475488,
+        1.1701978323133564
+      ],
+      "starts_with_less_gap_error": 14
+    },
+    "corrected_vs_direct": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 1
+    },
+    "corrected_vs_no_generated": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "gap_error_reduction_points": -0.002116724635770756,
+      "gap_error_reduction_95": [
+        -0.01027471987774935,
+        0.006316810945432655
+      ],
+      "starts_with_less_gap_error": 8
+    },
+    "corrected_vs_corrected_exchanged": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "gap_error_reduction_points": -0.012776592638488737,
+      "gap_error_reduction_95": [
+        -0.04239011340542772,
+        0.017467365773803745
+      ],
+      "starts_with_less_gap_error": 7
+    }
+  },
+  "completions": {
+    "direct": 15,
+    "current": 15,
+    "one": 15,
+    "five": 15,
+    "corrected": 15,
+    "no_generated": 15,
+    "exchanged": 15,
+    "corrected_exchanged": 15
+  },
+  "per_origin": [
+    {
+      "seed": 6600,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.7801085187359845,
+          1.0,
+          0.0
+        ],
+        [
+          0.7901303957190292,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6601,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.7769239886470848,
+          1.0,
+          0.0
+        ],
+        [
+          0.7866468988723482,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6602,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.6406693057692908,
+          1.0,
+          0.0
+        ],
+        [
+          0.6284189794620811,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6603,
+      "outcomes": [
+        1,
+        0
+      ],
+      "true_properties": [
+        [
+          0.5951072605343342,
+          1.0,
+          0.0
+        ],
+        [
+          0.5789743952121447,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6604,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.6104652442747143,
+          1.0,
+          0.0
+        ],
+        [
+          0.5964050383497776,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6605,
+      "outcomes": [
+        0,
+        1
+      ],
+      "true_properties": [
+        [
+          0.8437667359399449,
+          1.0,
+          1.0
+        ],
+        [
+          0.8896544120278997,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6606,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.7764595729634819,
+          1.0,
+          0.0
+        ],
+        [
+          0.7877592708352584,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6607,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.6293969287360504,
+          1.0,
+          0.0
+        ],
+        [
+          0.6160695061868251,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6608,
+      "outcomes": [
+        0,
+        1
+      ],
+      "true_properties": [
+        [
+          0.8133278994731032,
+          1.0,
+          0.0
+        ],
+        [
+          0.7491918566082078,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6609,
+      "outcomes": [
+        0,
+        1
+      ],
+      "true_properties": [
+        [
+          0.8457915682237709,
+          1.0,
+          1.0
+        ],
+        [
+          0.8487696747884008,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6610,
+      "outcomes": [
+        1,
+        0
+      ],
+      "true_properties": [
+        [
+          0.5872320059636154,
+          1.0,
+          0.0
+        ],
+        [
+          0.5706056453633986,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6611,
+      "outcomes": [
+        1,
+        0
+      ],
+      "true_properties": [
+        [
+          0.5920893139598111,
+          1.0,
+          0.0
+        ],
+        [
+          0.5739997100687665,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6612,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.6131058798778933,
+          1.0,
+          0.0
+        ],
+        [
+          0.5984149382221308,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6613,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.6086959381581278,
+          1.0,
+          0.0
+        ],
+        [
+          0.5918246094576075,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6614,
+      "outcomes": [
+        1,
+        1
+      ],
+      "true_properties": [
+        [
+          0.7759013563162107,
+          1.0,
+          0.0
+        ],
+        [
+          0.7877922344492391,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 6615,
+      "outcomes": [
+        0,
+        0
+      ],
+      "true_properties": [
+        [
+          0.872493132620391,
+          0.0,
+          0.0
+        ],
+        [
+          0.8518058041023252,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

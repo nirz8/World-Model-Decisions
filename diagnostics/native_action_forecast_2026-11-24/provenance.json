@@ -1,0 +1,20 @@
+{
+  "initial": "6cb6f0cdd638329cfc2ed1b6e965bee4604b468ffae1ad77b706e60f28e85f87",
+  "endpoint": "55bdd69ce123bb419af5cf088e5b17cc0e63ecd8f21a8b89960768a20c354dae",
+  "original_candidate": "89294ecefc4ecfdc6636e68c11cbf988b250a4a6cdd966883380b81fef89a930",
+  "executed_candidate": "6baff04e76a8b086d37482e50105f1d801efc1a97787b10cd1781432286d4c88",
+  "matched_commands": 32,
+  "actual_displacement_mm": [
+    22.822137067754156,
+    -81.40283070589848,
+    79.14078643218781
+  ],
+  "command_log_sha256": "b06244bbaf1e792da37610e7412bafad9fe8c5a1e57a5839114e63cb49156c6b",
+  "canonical_sha256": "91b442af8ecd2ece913b0481975075a099001da12fa8637cab25547578daa80c",
+  "legal_input_files": {
+    "commands.npy": "d2d4a2854f6627c214e2e1124e4f461c53cab6610233c1b6aa1caebdabab3030",
+    "initial.npz": "c9dfbc9246182d1a7a9506e3761fd32e9561e4e4c59fd15e764f84644e7e7407",
+    "instruction.txt": "dfd522cbfeeffec1dae793bcd2eaa59905bebb01d1f6d71e2fbeb8439805cd9b",
+    "replay-check.json": "1f823eb575d1b2b59645039462a9493aef11de2d5b16578b18cc696c5c1daf9f"
+  }
+}

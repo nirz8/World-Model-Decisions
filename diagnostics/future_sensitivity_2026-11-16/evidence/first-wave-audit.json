@@ -1,0 +1,11 @@
+{
+  "origins": [
+    210,
+    211
+  ],
+  "calls": 50,
+  "input_reconstruction_exact": true,
+  "own_outputs_exact": true,
+  "value_readouts_within_1e_6": true,
+  "selection_note": "At210, own seedwise choices20/20/20; whole swap5/20/20; image swap5/20/5. Mean remains20. At211, proprio swap changes one seedwise choice, but all mean choices stay5. Partial results only, no general efficacy claim."
+}

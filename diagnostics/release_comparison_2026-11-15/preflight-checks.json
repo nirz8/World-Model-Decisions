@@ -1,0 +1,15 @@
+{
+  "unit_tests_passed": 144,
+  "release_specific_unit_tests": 6,
+  "cpu_worker_auditor_fixture": {
+    "physics_steps": 0,
+    "model_calls": 0,
+    "open_success_command": 507,
+    "hold_failure_command": 600,
+    "exact_open_replay_command": 507,
+    "replay_endpoint_checks": 2
+  },
+  "runtime_action_injection_preflight": "must pass on DGX before any model load",
+  "real_model_execution_so_far": 0,
+  "new_simulator_trials_so_far": 0
+}

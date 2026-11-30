@@ -1,0 +1,242 @@
+[
+  {
+    "ids": [
+      4800,
+      4801
+    ],
+    "actual": 18.817793993149508,
+    "estimates": {
+      "both": -0.7177581151815673,
+      "symmetric": -0.7090564063528575,
+      "side": 13.311702287727769
+    },
+    "choices": {
+      "symmetric": [
+        "wide",
+        "wide"
+      ],
+      "side": [
+        "tight",
+        "wide"
+      ],
+      "direct_binary": [
+        "tight",
+        "wide"
+      ],
+      "direct_margin": [
+        "tight",
+        "wide"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4802,
+      4803
+    ],
+    "actual": -1.0452914383796834,
+    "estimates": {
+      "both": -0.06026545157807561,
+      "symmetric": -0.06488142673318009,
+      "side": -0.2918785599160145
+    },
+    "choices": {
+      "symmetric": [
+        "tight",
+        "tight"
+      ],
+      "side": [
+        "tight",
+        "tight"
+      ],
+      "direct_binary": [
+        "wide",
+        "tight"
+      ],
+      "direct_margin": [
+        "tight",
+        "tight"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4804,
+      4805
+    ],
+    "actual": 17.598203298238495,
+    "estimates": {
+      "both": -0.31280329846728705,
+      "symmetric": -0.283051576706157,
+      "side": 13.804210178171772
+    },
+    "choices": {
+      "symmetric": [
+        "wide",
+        "wide"
+      ],
+      "side": [
+        "tight",
+        "wide"
+      ],
+      "direct_binary": [
+        "tight",
+        "wide"
+      ],
+      "direct_margin": [
+        "tight",
+        "wide"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4806,
+      4807
+    ],
+    "actual": -1.0671783171993243,
+    "estimates": {
+      "both": -0.6125421458966542,
+      "symmetric": -0.6202159075796629,
+      "side": -2.044799678040988
+    },
+    "choices": {
+      "symmetric": [
+        "tight",
+        "tight"
+      ],
+      "side": [
+        "tight",
+        "tight"
+      ],
+      "direct_binary": [
+        "tight",
+        "tight"
+      ],
+      "direct_margin": [
+        "tight",
+        "tight"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4808,
+      4809
+    ],
+    "actual": 16.1854267269492,
+    "estimates": {
+      "both": -0.16401000787671194,
+      "symmetric": -0.15585125379213594,
+      "side": 17.022422779922664
+    },
+    "choices": {
+      "symmetric": [
+        "wide",
+        "wide"
+      ],
+      "side": [
+        "tight",
+        "wide"
+      ],
+      "direct_binary": [
+        "tight",
+        "wide"
+      ],
+      "direct_margin": [
+        "tight",
+        "wide"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4810,
+      4811
+    ],
+    "actual": -1.4908866604423643,
+    "estimates": {
+      "both": 0.26623194023284213,
+      "symmetric": 0.17184057298852906,
+      "side": -0.5375588234283697
+    },
+    "choices": {
+      "symmetric": [
+        "tight",
+        "tight"
+      ],
+      "side": [
+        "tight",
+        "tight"
+      ],
+      "direct_binary": [
+        "wide",
+        "tight"
+      ],
+      "direct_margin": [
+        "tight",
+        "tight"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4812,
+      4813
+    ],
+    "actual": 15.365204669038457,
+    "estimates": {
+      "both": -0.04721695313101293,
+      "symmetric": 0.009921243844374317,
+      "side": 17.291797453354135
+    },
+    "choices": {
+      "symmetric": [
+        "wide",
+        "wide"
+      ],
+      "side": [
+        "tight",
+        "wide"
+      ],
+      "direct_binary": [
+        "wide",
+        "wide"
+      ],
+      "direct_margin": [
+        "tight",
+        "wide"
+      ]
+    }
+  },
+  {
+    "ids": [
+      4814,
+      4815
+    ],
+    "actual": -1.5424403773926927,
+    "estimates": {
+      "both": 0.023552964389196518,
+      "symmetric": -0.06340496458935263,
+      "side": -1.8376180098274233
+    },
+    "choices": {
+      "symmetric": [
+        "tight",
+        "tight"
+      ],
+      "side": [
+        "tight",
+        "tight"
+      ],
+      "direct_binary": [
+        "tight",
+        "wide"
+      ],
+      "direct_margin": [
+        "tight",
+        "tight"
+      ]
+    }
+  }
+]

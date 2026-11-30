@@ -1,0 +1,188 @@
+{
+  "n": 24,
+  "sole": 14,
+  "by_horizon": {
+    "8": {
+      "right": 8,
+      "wrong": 6,
+      "tied": 0
+    },
+    "16": {
+      "right": 8,
+      "wrong": 6,
+      "tied": 0
+    },
+    "24": {
+      "right": 8,
+      "wrong": 6,
+      "tied": 0
+    },
+    "32": {
+      "right": 13,
+      "wrong": 1,
+      "tied": 0
+    },
+    "40": {
+      "right": 14,
+      "wrong": 0,
+      "tied": 0
+    },
+    "48": {
+      "right": 14,
+      "wrong": 0,
+      "tied": 0
+    },
+    "64": {
+      "right": 14,
+      "wrong": 0,
+      "tied": 0
+    },
+    "82": {
+      "right": 14,
+      "wrong": 0,
+      "tied": 0
+    }
+  },
+  "records": [
+    {
+      "seed": 6900,
+      "fixture": "right",
+      "winner": "continue",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 2.815999834803795,
+      "opening_difference_in_favor_of_winner82_points": 4.897014693742552,
+      "last_reversal_followed_by_winner_ahead": 28,
+      "first_success": 35
+    },
+    {
+      "seed": 6902,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.302168260410156,
+      "opening_difference_in_favor_of_winner82_points": 19.070122282695866,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6904,
+      "fixture": "right",
+      "winner": "continue",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 1.6503553430620932,
+      "opening_difference_in_favor_of_winner82_points": 10.624910776942642,
+      "last_reversal_followed_by_winner_ahead": 30,
+      "first_success": 35
+    },
+    {
+      "seed": 6905,
+      "fixture": "right",
+      "winner": "continue",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 2.6572180930773848,
+      "opening_difference_in_favor_of_winner82_points": 6.410148483855482,
+      "last_reversal_followed_by_winner_ahead": 29,
+      "first_success": 35
+    },
+    {
+      "seed": 6906,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.4135182001555755,
+      "opening_difference_in_favor_of_winner82_points": 19.077861573541078,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6907,
+      "fixture": "right",
+      "winner": "continue",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 0.4153916919210521,
+      "opening_difference_in_favor_of_winner82_points": 14.883808619839932,
+      "last_reversal_followed_by_winner_ahead": 32,
+      "first_success": 35
+    },
+    {
+      "seed": 6908,
+      "fixture": "right",
+      "winner": "continue",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": -0.3035465306111762,
+      "opening_difference_in_favor_of_winner82_points": 13.374674442871981,
+      "last_reversal_followed_by_winner_ahead": 34,
+      "first_success": 35
+    },
+    {
+      "seed": 6909,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.783667277049664,
+      "opening_difference_in_favor_of_winner82_points": 19.546013545826668,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6910,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.698661893654888,
+      "opening_difference_in_favor_of_winner82_points": 19.506065093511747,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6911,
+      "fixture": "right",
+      "winner": "continue",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 0.6332837214815923,
+      "opening_difference_in_favor_of_winner82_points": 14.841885720195947,
+      "last_reversal_followed_by_winner_ahead": 32,
+      "first_success": 35
+    },
+    {
+      "seed": 6913,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.782395515103145,
+      "opening_difference_in_favor_of_winner82_points": 19.57316230372539,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6915,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.757188063279894,
+      "opening_difference_in_favor_of_winner82_points": 19.54657205094763,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6921,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.799180780840429,
+      "opening_difference_in_favor_of_winner82_points": 19.55700072234756,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    },
+    {
+      "seed": 6923,
+      "fixture": "right",
+      "winner": "steer",
+      "direct": "steer",
+      "opening_difference_in_favor_of_winner32_points": 5.79235452325404,
+      "opening_difference_in_favor_of_winner82_points": 19.57477110448019,
+      "last_reversal_followed_by_winner_ahead": 1,
+      "first_success": 33
+    }
+  ]
+}

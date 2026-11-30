@@ -1,0 +1,42 @@
+[
+  {
+    "origin": 210,
+    "real_future_hand_distance_mm": 0.5217087997807205,
+    "real_future_gripper_max_difference_mm": 1.4036414907927812,
+    "real_future_camera_pair_mae": {
+      "future_wrist_image": 0.03544316163965586,
+      "future_image": 0.002335908321661998,
+      "future_image2": 0.0020110387905162065
+    }
+  },
+  {
+    "origin": 211,
+    "real_future_hand_distance_mm": 2.859569555793523,
+    "real_future_gripper_max_difference_mm": 0.005052291875306441,
+    "real_future_camera_pair_mae": {
+      "future_wrist_image": 0.007935101123782847,
+      "future_image": 0.0032742263572095504,
+      "future_image2": 0.002644156620981726
+    }
+  },
+  {
+    "origin": 212,
+    "real_future_hand_distance_mm": 1.3389636895104735,
+    "real_future_gripper_max_difference_mm": 1.826583027011173,
+    "real_future_camera_pair_mae": {
+      "future_wrist_image": 0.059102390956382554,
+      "future_image": 0.0031126773626117114,
+      "future_image2": 0.0014255962801787382
+    }
+  },
+  {
+    "origin": 213,
+    "real_future_hand_distance_mm": 0.2721948353063416,
+    "real_future_gripper_max_difference_mm": 0.0010413278360306942,
+    "real_future_camera_pair_mae": {
+      "future_wrist_image": 0.003345114087301587,
+      "future_image": 0.0012892396541950115,
+      "future_image2": 0.0009721075930372149
+    }
+  }
+]

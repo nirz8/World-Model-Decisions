@@ -1,0 +1,411 @@
+{
+  "independent_native_resets": 1,
+  "controlled_initializations": 12,
+  "outcome_counts": {
+    "steer": 4,
+    "continue": 4,
+    "neither": 4
+  },
+  "crossed_height_pairs": [
+    {
+      "lateral_mm": 22.0,
+      "depth_mm": -1.0,
+      "low_winners": [
+        "steer"
+      ],
+      "high_winners": [
+        "steer"
+      ],
+      "same_grip_decision": true,
+      "opposite_sole_winners": false,
+      "height_changed_available_plans": false
+    },
+    {
+      "lateral_mm": 22.0,
+      "depth_mm": 3.0,
+      "low_winners": [
+        "continue"
+      ],
+      "high_winners": [
+        "continue"
+      ],
+      "same_grip_decision": true,
+      "opposite_sole_winners": false,
+      "height_changed_available_plans": false
+    },
+    {
+      "lateral_mm": 22.0,
+      "depth_mm": 7.0,
+      "low_winners": [],
+      "high_winners": [],
+      "same_grip_decision": true,
+      "opposite_sole_winners": false,
+      "height_changed_available_plans": false
+    },
+    {
+      "lateral_mm": 25.0,
+      "depth_mm": -1.0,
+      "low_winners": [
+        "steer"
+      ],
+      "high_winners": [
+        "steer"
+      ],
+      "same_grip_decision": true,
+      "opposite_sole_winners": false,
+      "height_changed_available_plans": false
+    },
+    {
+      "lateral_mm": 25.0,
+      "depth_mm": 3.0,
+      "low_winners": [
+        "continue"
+      ],
+      "high_winners": [
+        "continue"
+      ],
+      "same_grip_decision": true,
+      "opposite_sole_winners": false,
+      "height_changed_available_plans": false
+    },
+    {
+      "lateral_mm": 25.0,
+      "depth_mm": 7.0,
+      "low_winners": [],
+      "high_winners": [],
+      "same_grip_decision": true,
+      "opposite_sole_winners": false,
+      "height_changed_available_plans": false
+    }
+  ],
+  "records": [
+    {
+      "cell": 6800,
+      "lateral_mm": 22.0,
+      "depth_mm": -1.0,
+      "height_mm": -22.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6529664942205813,
+      "reset_image_error": 0.0,
+      "winners": [
+        "steer"
+      ],
+      "continue": {
+        "first_success": null,
+        "peak": 0.8432657878083334,
+        "opening32": 0.8432154975101476,
+        "fridge_first": 26,
+        "bilateral_at32": true,
+        "last_bilateral": 82
+      },
+      "steer": {
+        "first_success": 34,
+        "peak": 1.0311716462661056,
+        "opening32": 0.8948598842532589,
+        "fridge_first": 75,
+        "bilateral_at32": true,
+        "last_bilateral": 49
+      }
+    },
+    {
+      "cell": 6801,
+      "lateral_mm": 22.0,
+      "depth_mm": -1.0,
+      "height_mm": -9.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6524099948830253,
+      "reset_image_error": 0.00011957908163265306,
+      "winners": [
+        "steer"
+      ],
+      "continue": {
+        "first_success": null,
+        "peak": 0.843382984437178,
+        "opening32": 0.8433532442120142,
+        "fridge_first": 26,
+        "bilateral_at32": true,
+        "last_bilateral": 82
+      },
+      "steer": {
+        "first_success": 34,
+        "peak": 1.0311637059744285,
+        "opening32": 0.8946546596200755,
+        "fridge_first": null,
+        "bilateral_at32": true,
+        "last_bilateral": 49
+      }
+    },
+    {
+      "cell": 6802,
+      "lateral_mm": 22.0,
+      "depth_mm": 3.0,
+      "height_mm": -22.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6535772673736486,
+      "reset_image_error": 0.00013950892857142856,
+      "winners": [
+        "continue"
+      ],
+      "continue": {
+        "first_success": 35,
+        "peak": 1.0308833776489572,
+        "opening32": 0.884278565243291,
+        "fridge_first": 65,
+        "bilateral_at32": true,
+        "last_bilateral": 52
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8823497558780319,
+        "opening32": 0.8823493357293586,
+        "fridge_first": 70,
+        "bilateral_at32": false,
+        "last_bilateral": 29
+      }
+    },
+    {
+      "cell": 6803,
+      "lateral_mm": 22.0,
+      "depth_mm": 3.0,
+      "height_mm": -9.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6531697947224836,
+      "reset_image_error": 3.985969387755102e-05,
+      "winners": [
+        "continue"
+      ],
+      "continue": {
+        "first_success": 35,
+        "peak": 1.0306280577379427,
+        "opening32": 0.8834337029618392,
+        "fridge_first": 65,
+        "bilateral_at32": true,
+        "last_bilateral": 52
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8807044553052945,
+        "opening32": 0.8807044060391233,
+        "fridge_first": 70,
+        "bilateral_at32": false,
+        "last_bilateral": 29
+      }
+    },
+    {
+      "cell": 6804,
+      "lateral_mm": 22.0,
+      "depth_mm": 7.0,
+      "height_mm": -22.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6546107926958102,
+      "reset_image_error": 0.0,
+      "winners": [],
+      "continue": {
+        "first_success": null,
+        "peak": 0.8187316086512547,
+        "opening32": 0.8187316086512547,
+        "fridge_first": 68,
+        "bilateral_at32": false,
+        "last_bilateral": 21
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8321457311126819,
+        "opening32": 0.8321457311126819,
+        "fridge_first": 72,
+        "bilateral_at32": false,
+        "last_bilateral": 22
+      }
+    },
+    {
+      "cell": 6805,
+      "lateral_mm": 22.0,
+      "depth_mm": 7.0,
+      "height_mm": -9.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6540345833370649,
+      "reset_image_error": 5.978954081632653e-05,
+      "winners": [],
+      "continue": {
+        "first_success": null,
+        "peak": 0.8082267261574128,
+        "opening32": 0.8082267261574128,
+        "fridge_first": 68,
+        "bilateral_at32": false,
+        "last_bilateral": 19
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8273659684095772,
+        "opening32": 0.8273659684095772,
+        "fridge_first": 72,
+        "bilateral_at32": false,
+        "last_bilateral": 21
+      }
+    },
+    {
+      "cell": 6806,
+      "lateral_mm": 25.0,
+      "depth_mm": -1.0,
+      "height_mm": -22.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6545337515914463,
+      "reset_image_error": 3.985969387755102e-05,
+      "winners": [
+        "steer"
+      ],
+      "continue": {
+        "first_success": null,
+        "peak": 0.8432932707513907,
+        "opening32": 0.8432350472954826,
+        "fridge_first": 26,
+        "bilateral_at32": true,
+        "last_bilateral": 82
+      },
+      "steer": {
+        "first_success": 33,
+        "peak": 1.0309326674473316,
+        "opening32": 0.8964598383328152,
+        "fridge_first": 75,
+        "bilateral_at32": true,
+        "last_bilateral": 49
+      }
+    },
+    {
+      "cell": 6807,
+      "lateral_mm": 25.0,
+      "depth_mm": -1.0,
+      "height_mm": -9.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6539557261873886,
+      "reset_image_error": 3.985969387755102e-05,
+      "winners": [
+        "steer"
+      ],
+      "continue": {
+        "first_success": null,
+        "peak": 0.8434063602532806,
+        "opening32": 0.8433690438295354,
+        "fridge_first": 26,
+        "bilateral_at32": true,
+        "last_bilateral": 82
+      },
+      "steer": {
+        "first_success": 33,
+        "peak": 1.0308220930598677,
+        "opening32": 0.8962456192599845,
+        "fridge_first": 75,
+        "bilateral_at32": true,
+        "last_bilateral": 48
+      }
+    },
+    {
+      "cell": 6808,
+      "lateral_mm": 25.0,
+      "depth_mm": 3.0,
+      "height_mm": -22.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6552203686840693,
+      "reset_image_error": 0.0001793686224489796,
+      "winners": [
+        "continue"
+      ],
+      "continue": {
+        "first_success": 35,
+        "peak": 1.030689331287389,
+        "opening32": 0.8856016196052794,
+        "fridge_first": 65,
+        "bilateral_at32": true,
+        "last_bilateral": 51
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8799198781630306,
+        "opening32": 0.8799198774094144,
+        "fridge_first": 70,
+        "bilateral_at32": false,
+        "last_bilateral": 28
+      }
+    },
+    {
+      "cell": 6809,
+      "lateral_mm": 25.0,
+      "depth_mm": 3.0,
+      "height_mm": -9.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6548097504965664,
+      "reset_image_error": 0.00011957908163265306,
+      "winners": [
+        "continue"
+      ],
+      "continue": {
+        "first_success": 35,
+        "peak": 1.0308452273172393,
+        "opening32": 0.8847271069166016,
+        "fridge_first": 65,
+        "bilateral_at32": true,
+        "last_bilateral": 51
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8784472565863527,
+        "opening32": 0.8784472564747764,
+        "fridge_first": 70,
+        "bilateral_at32": false,
+        "last_bilateral": 28
+      }
+    },
+    {
+      "cell": 6810,
+      "lateral_mm": 25.0,
+      "depth_mm": 7.0,
+      "height_mm": -22.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6562779302698988,
+      "reset_image_error": 0.00011957908163265306,
+      "winners": [],
+      "continue": {
+        "first_success": null,
+        "peak": 0.813251521182183,
+        "opening32": 0.813251521182183,
+        "fridge_first": 69,
+        "bilateral_at32": false,
+        "last_bilateral": 19
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8288026761858193,
+        "opening32": 0.8288026761858193,
+        "fridge_first": 72,
+        "bilateral_at32": false,
+        "last_bilateral": 21
+      }
+    },
+    {
+      "cell": 6811,
+      "lateral_mm": 25.0,
+      "depth_mm": 7.0,
+      "height_mm": -9.0,
+      "initial_grip_plan": "keep",
+      "opening_before": 0.6556873162259343,
+      "reset_image_error": 0.00011957908163265306,
+      "winners": [],
+      "continue": {
+        "first_success": null,
+        "peak": 0.8018020169339305,
+        "opening32": 0.8018020169339305,
+        "fridge_first": 69,
+        "bilateral_at32": false,
+        "last_bilateral": 18
+      },
+      "steer": {
+        "first_success": null,
+        "peak": 0.8234979488257269,
+        "opening32": 0.8234979488257269,
+        "fridge_first": 72,
+        "bilateral_at32": false,
+        "last_bilateral": 19
+      }
+    }
+  ]
+}

@@ -1,0 +1,3959 @@
+{
+  "sources": {
+    "diagnostics/shifted_finish_2026-11-26/protocol.md": "d4c5daf1ed1675ad875a7dae21fe2ae533df0fd5179ec521bc59ca1f7f516c78",
+    "diagnostics/shifted_finish_2026-11-26/development.py": "556dcb3dd848c6b478dd6c057bc41fafbf17163c9d9454c392dad0ca8128e0f9",
+    "diagnostics/side_contact_push_2026-11-25/model.py": "f988d6880ff71d8df360e3be55552aa51e10a022920e270a0f0ad4f9a31b3052",
+    "diagnostics/near39_push_2026-11-25/results.json": "910f4d9a2473772bbe16e7417b264ad8a93dbf4e0071eb8dfcd07afcabc2475c",
+    "outputs/near39_push_2026-11-25/sealed-choices.json": "250433796cfc1d3bc44cfc4bc26c52d4d72cf24952c3936f6a070f9c23deba47",
+    "outputs/near39_push_2026-11-25/rollouts/results/4800-tight-0/result.json": "32f5a13e0a786d30995d88af5bae3bb30daf38c04b2e2379bdc92215ef8c99d0",
+    "outputs/near39_push_2026-11-25/rollouts/results/4800-wide-0/result.json": "900f4b00a3685132df6b7646405bbee30ca52c73d032f6cb6643f9980049df7c",
+    "outputs/near39_push_2026-11-25/rollouts/results/4801-tight-0/result.json": "830c3a68d75c9e6be6a1403eadcef618b33ecd6dae4260c58b8ee2551490ea11",
+    "outputs/near39_push_2026-11-25/rollouts/results/4801-wide-0/result.json": "1d59a2bc9d6376c70cddf866d030fa0e0e8732c82edd5ba770ffc9df5e1e0d55",
+    "outputs/near39_push_2026-11-25/rollouts/results/4802-tight-0/result.json": "542a3f6a64aa7eb739fbc5e2b99b0935fd68826ecf11c0cb58b530d63a76530e",
+    "outputs/near39_push_2026-11-25/rollouts/results/4802-wide-0/result.json": "f044f972e17694a2776178455ccc0941fadc16c63a9b40bfbf622a98aa3b27a6",
+    "outputs/near39_push_2026-11-25/rollouts/results/4803-tight-0/result.json": "9464a52acf9cee0c627cd77a134fbe6fb9dc76e4c297ffcc579be7154ed898dd",
+    "outputs/near39_push_2026-11-25/rollouts/results/4803-wide-0/result.json": "d376eae78b46aca85a99ecf58b1a4f6329bd9081eb825e8380661d3122ab3899",
+    "outputs/near39_push_2026-11-25/rollouts/results/4804-tight-0/result.json": "0ab0f536c7376e817df752290c353dbd6112bfabd0a19a7e477c78a251b4668e",
+    "outputs/near39_push_2026-11-25/rollouts/results/4804-wide-0/result.json": "f5c165340ec9bbc217843917fc9edc3f0a67f7cab9468377c529246d4ca7976e",
+    "outputs/near39_push_2026-11-25/rollouts/results/4805-tight-0/result.json": "521311c455099d27c4b5c8cc63fb24da1376c94fbbd97d657bb5e65389f65053",
+    "outputs/near39_push_2026-11-25/rollouts/results/4805-wide-0/result.json": "36272ea0ec222d74bf17d9b88445cc5031b804bcb50c0e960727b707c57c0e58",
+    "outputs/near39_push_2026-11-25/rollouts/results/4806-tight-0/result.json": "20b93b299e53b20036f8a2bd043e8cf21b7f6cf383263a26a2f8cbf2e9b35c51",
+    "outputs/near39_push_2026-11-25/rollouts/results/4806-wide-0/result.json": "576e6048b38881ba5ff99d5656a9c1b00236fe71b7fdf2359515b42a51c95c23",
+    "outputs/near39_push_2026-11-25/rollouts/results/4807-tight-0/result.json": "924551f0f31d88a6709270a99519a5d1719db37c17c334047b20af795445683d",
+    "outputs/near39_push_2026-11-25/rollouts/results/4807-wide-0/result.json": "5d32414533c26100396037d753bb2e8f35c03216e854e7a83cf09e14627cd18d",
+    "outputs/near39_push_2026-11-25/rollouts/results/4808-tight-0/result.json": "ed773c9ca7a443e9365263c5e459628a36f1db2b683f5a749b5b9996a474d7e5",
+    "outputs/near39_push_2026-11-25/rollouts/results/4808-wide-0/result.json": "b42e7319fc02eccd0d35717d30c962603a3e46d4a6f4747c8dc5417a2cd8d987",
+    "outputs/near39_push_2026-11-25/rollouts/results/4809-tight-0/result.json": "a06e4fe9729e6e8156a86ed3af68d900526b20a381e6fb67ee8ed02ab0b20157",
+    "outputs/near39_push_2026-11-25/rollouts/results/4809-wide-0/result.json": "f47e239ba243ba84a5cf556a8e309f9b1d878339a648824e72799c707b0e48cb",
+    "outputs/near39_push_2026-11-25/rollouts/results/4810-tight-0/result.json": "259868c0f77f2d8179a2e654cb8c9421d9aa9bfc74cd6304c18623863b8e6939",
+    "outputs/near39_push_2026-11-25/rollouts/results/4810-wide-0/result.json": "f1780dd14b0a9aba2f7586913a53868251778a236d67c9341a9984dbba5fc17e",
+    "outputs/near39_push_2026-11-25/rollouts/results/4811-tight-0/result.json": "b77941bc248a22c7d59cc57058895b4e4cde7976534aafb47b8ae2d9a5f9edfe",
+    "outputs/near39_push_2026-11-25/rollouts/results/4811-wide-0/result.json": "9a0830c2ff83cd23c4406c1ed087e1ce6f17d5c8d23d847dd59a546814377ad1",
+    "outputs/near39_push_2026-11-25/rollouts/results/4812-tight-0/result.json": "3f90a6b1c9959f5a6a04248d55c548ed318b22e3463a8db4cfbaf9365827c605",
+    "outputs/near39_push_2026-11-25/rollouts/results/4812-wide-0/result.json": "fb0f01b86ffb9babc614205ef389723992354f16d829a07d7e89e72a8b2f68b2",
+    "outputs/near39_push_2026-11-25/rollouts/results/4813-tight-0/result.json": "1d3265611eb777bf016817eb751bedebcfd9530fa45f52d3c4fcd89fc506de17",
+    "outputs/near39_push_2026-11-25/rollouts/results/4813-wide-0/result.json": "c826073d28f263f72936852750b887af081c073fd0fb0c7c46564b92c65f70eb",
+    "outputs/near39_push_2026-11-25/rollouts/results/4814-tight-0/result.json": "83a5d3e4bc2d0a4c9789b88a1fb9a35dc5b3129e01604a2443098b8a38daa70f",
+    "outputs/near39_push_2026-11-25/rollouts/results/4814-wide-0/result.json": "184062fdaaa3b7aee8e284f9914cd444a7fb9e6f052a4fcbdd3cf5bbe303ce50",
+    "outputs/near39_push_2026-11-25/rollouts/results/4815-tight-0/result.json": "829983e7a06a739cba70e3bcbc531b4c7990b983c7491e8e1d40373adb210388",
+    "outputs/near39_push_2026-11-25/rollouts/results/4815-wide-0/result.json": "baaeed343f9555d6ff35b2ebb6c903bf2cb7f19086ba925afca68d98f55f7484"
+  },
+  "selected": {
+    "centres": [
+      60,
+      70
+    ],
+    "half_width": 5,
+    "attainable": 15,
+    "state_only": 11,
+    "goal_only": 12,
+    "robust_origins": [
+      4802,
+      4806,
+      4810,
+      4814
+    ],
+    "reversal_origins": [
+      4802,
+      4806,
+      4810,
+      4814
+    ],
+    "robust_geometries": 4,
+    "eligible": true,
+    "qualifies_reversals": true
+  },
+  "grid": [
+    {
+      "centres": [
+        40,
+        50
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        50
+      ],
+      "half_width": 10,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        50
+      ],
+      "half_width": 15,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        55
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        55
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        55
+      ],
+      "half_width": 15,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        60
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        60
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        60
+      ],
+      "half_width": 15,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        65
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        65
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        65
+      ],
+      "half_width": 15,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        70
+      ],
+      "half_width": 5,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        70
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        70
+      ],
+      "half_width": 15,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        75
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        75
+      ],
+      "half_width": 10,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        75
+      ],
+      "half_width": 15,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 1,
+      "state_only": 1,
+      "goal_only": 1,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 1,
+      "state_only": 1,
+      "goal_only": 1,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 3,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        40,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        55
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        55
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        55
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        60
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        60
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        60
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        65
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        65
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        65
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 12,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        70
+      ],
+      "half_width": 5,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        70
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        70
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 12,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        75
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        75
+      ],
+      "half_width": 10,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        75
+      ],
+      "half_width": 15,
+      "attainable": 12,
+      "state_only": 11,
+      "goal_only": 12,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 11,
+      "state_only": 10,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 7,
+      "state_only": 6,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 1,
+      "state_only": 1,
+      "goal_only": 1,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 8,
+      "state_only": 7,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 1,
+      "state_only": 1,
+      "goal_only": 1,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 3,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        45,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        60
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        60
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        60
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 17,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        65
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        65
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        65
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 17,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        70
+      ],
+      "half_width": 5,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        70
+      ],
+      "half_width": 10,
+      "attainable": 12,
+      "state_only": 11,
+      "goal_only": 12,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        70
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 17,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        75
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        75
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 10,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        75
+      ],
+      "half_width": 15,
+      "attainable": 16,
+      "state_only": 15,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 11,
+      "goal_only": 14,
+      "robust_origins": [
+        4802,
+        4806,
+        4810,
+        4814
+      ],
+      "reversal_origins": [
+        4802,
+        4806,
+        4810,
+        4814
+      ],
+      "robust_geometries": 4,
+      "eligible": false,
+      "qualifies_reversals": true
+    },
+    {
+      "centres": [
+        50,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 11,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 0,
+      "state_only": 0,
+      "goal_only": 0,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 3,
+      "state_only": 2,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 12,
+      "state_only": 11,
+      "goal_only": 11,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 1,
+      "state_only": 1,
+      "goal_only": 1,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 3,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        50,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        65
+      ],
+      "half_width": 5,
+      "attainable": 12,
+      "state_only": 11,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        65
+      ],
+      "half_width": 10,
+      "attainable": 17,
+      "state_only": 17,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        65
+      ],
+      "half_width": 15,
+      "attainable": 22,
+      "state_only": 22,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        70
+      ],
+      "half_width": 5,
+      "attainable": 11,
+      "state_only": 10,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        70
+      ],
+      "half_width": 10,
+      "attainable": 16,
+      "state_only": 15,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [
+        4806
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        70
+      ],
+      "half_width": 15,
+      "attainable": 22,
+      "state_only": 22,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        75
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        75
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 11,
+      "goal_only": 14,
+      "robust_origins": [
+        4802,
+        4806,
+        4810,
+        4814
+      ],
+      "reversal_origins": [
+        4802,
+        4806,
+        4810,
+        4814
+      ],
+      "robust_geometries": 4,
+      "eligible": false,
+      "qualifies_reversals": true
+    },
+    {
+      "centres": [
+        55,
+        75
+      ],
+      "half_width": 15,
+      "attainable": 21,
+      "state_only": 21,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 20,
+      "state_only": 20,
+      "goal_only": 18,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 16,
+      "state_only": 11,
+      "goal_only": 14,
+      "robust_origins": [
+        4803,
+        4807,
+        4811,
+        4815
+      ],
+      "reversal_origins": [
+        4803,
+        4807,
+        4811,
+        4812,
+        4815
+      ],
+      "robust_geometries": 4,
+      "eligible": true,
+      "qualifies_reversals": true
+    },
+    {
+      "centres": [
+        55,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 7,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 14,
+      "goal_only": 15,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4811,
+        4812,
+        4815
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 2,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 5,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        55,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        70
+      ],
+      "half_width": 5,
+      "attainable": 15,
+      "state_only": 11,
+      "goal_only": 12,
+      "robust_origins": [
+        4802,
+        4806,
+        4810,
+        4814
+      ],
+      "reversal_origins": [
+        4802,
+        4806,
+        4810,
+        4814
+      ],
+      "robust_geometries": 4,
+      "eligible": true,
+      "qualifies_reversals": true
+    },
+    {
+      "centres": [
+        60,
+        70
+      ],
+      "half_width": 10,
+      "attainable": 21,
+      "state_only": 21,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        70
+      ],
+      "half_width": 15,
+      "attainable": 22,
+      "state_only": 22,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        75
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        75
+      ],
+      "half_width": 10,
+      "attainable": 20,
+      "state_only": 20,
+      "goal_only": 18,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        75
+      ],
+      "half_width": 15,
+      "attainable": 21,
+      "state_only": 21,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 11,
+      "goal_only": 13,
+      "robust_origins": [
+        4803,
+        4807,
+        4811,
+        4815
+      ],
+      "reversal_origins": [
+        4803,
+        4807,
+        4811,
+        4815
+      ],
+      "robust_geometries": 4,
+      "eligible": true,
+      "qualifies_reversals": true
+    },
+    {
+      "centres": [
+        60,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 20,
+      "state_only": 20,
+      "goal_only": 18,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 11,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [
+        4811,
+        4815
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 16,
+      "state_only": 13,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [
+        4811,
+        4812,
+        4815
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 12,
+      "state_only": 11,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 14,
+      "goal_only": 15,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4811,
+        4812,
+        4815
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 7,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        60,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        75
+      ],
+      "half_width": 5,
+      "attainable": 14,
+      "state_only": 10,
+      "goal_only": 11,
+      "robust_origins": [
+        4803,
+        4807,
+        4811,
+        4815
+      ],
+      "reversal_origins": [
+        4803,
+        4807,
+        4811,
+        4815
+      ],
+      "robust_geometries": 4,
+      "eligible": true,
+      "qualifies_reversals": true
+    },
+    {
+      "centres": [
+        65,
+        75
+      ],
+      "half_width": 10,
+      "attainable": 20,
+      "state_only": 20,
+      "goal_only": 18,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        75
+      ],
+      "half_width": 15,
+      "attainable": 21,
+      "state_only": 21,
+      "goal_only": 20,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 12,
+      "state_only": 10,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [
+        4811,
+        4815
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [
+        4811,
+        4815
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 20,
+      "state_only": 20,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 11,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [
+        4811,
+        4815
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 16,
+      "state_only": 15,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 12,
+      "state_only": 11,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 16,
+      "goal_only": 16,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 13,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        65,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        80
+      ],
+      "half_width": 5,
+      "attainable": 11,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [
+        4811,
+        4815
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        80
+      ],
+      "half_width": 10,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        80
+      ],
+      "half_width": 15,
+      "attainable": 20,
+      "state_only": 20,
+      "goal_only": 19,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 12,
+      "state_only": 12,
+      "goal_only": 12,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 16,
+      "state_only": 15,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 17,
+      "state_only": 16,
+      "goal_only": 16,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 12,
+      "state_only": 12,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        70,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [
+        4812
+      ],
+      "reversal_origins": [
+        4812
+      ],
+      "robust_geometries": 1,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        85
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        85
+      ],
+      "half_width": 10,
+      "attainable": 11,
+      "state_only": 11,
+      "goal_only": 11,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        85
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 15,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 16,
+      "state_only": 16,
+      "goal_only": 16,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 7,
+      "state_only": 7,
+      "goal_only": 7,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        75,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 14,
+      "state_only": 14,
+      "goal_only": 14,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        90
+      ],
+      "half_width": 5,
+      "attainable": 2,
+      "state_only": 2,
+      "goal_only": 2,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        90
+      ],
+      "half_width": 10,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        90
+      ],
+      "half_width": 15,
+      "attainable": 15,
+      "state_only": 15,
+      "goal_only": 15,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 3,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        80,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 13,
+      "state_only": 13,
+      "goal_only": 13,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        95
+      ],
+      "half_width": 5,
+      "attainable": 1,
+      "state_only": 1,
+      "goal_only": 1,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        95
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        95
+      ],
+      "half_width": 15,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 3,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 6,
+      "state_only": 6,
+      "goal_only": 6,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        85,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 9,
+      "state_only": 9,
+      "goal_only": 9,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        90,
+        100
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        90,
+        100
+      ],
+      "half_width": 10,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        90,
+        100
+      ],
+      "half_width": 15,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        90,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 3,
+      "state_only": 3,
+      "goal_only": 3,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        90,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 5,
+      "state_only": 5,
+      "goal_only": 5,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        90,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 10,
+      "state_only": 10,
+      "goal_only": 10,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        95,
+        105
+      ],
+      "half_width": 5,
+      "attainable": 4,
+      "state_only": 4,
+      "goal_only": 4,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        95,
+        105
+      ],
+      "half_width": 10,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    },
+    {
+      "centres": [
+        95,
+        105
+      ],
+      "half_width": 15,
+      "attainable": 8,
+      "state_only": 8,
+      "goal_only": 8,
+      "robust_origins": [],
+      "reversal_origins": [],
+      "robust_geometries": 0,
+      "eligible": false,
+      "qualifies_reversals": false
+    }
+  ],
+  "eligible_count": 4,
+  "weights": {
+    "components": [
+      [
+        4.656955455080698,
+        33.00713631151611,
+        61.118599187648904,
+        17.05237591505007,
+        32.002170037749245,
+        78.40605064181092
+      ],
+      [
+        6.656652589402378,
+        3.79583987144508,
+        1.1595990868116828,
+        4.273139795687441,
+        5.733899892478856,
+        -5.265846056061034
+      ],
+      [
+        3.004165838072529,
+        2.6160032688602435,
+        -1.5301973893723184,
+        4.198880715708663,
+        0.7524572444823866,
+        -0.1919685252303466
+      ],
+      [
+        -0.10110995025389985,
+        -6.64095855304477,
+        1.337696969712879,
+        -5.376929365749541,
+        4.950614016816428,
+        -7.570312363520934
+      ],
+      [
+        0.9519085463620093,
+        3.1512695982580077,
+        0.995055444783049,
+        5.43678616026861,
+        -7.260323733294102,
+        8.891552814295324
+      ],
+      [
+        0.22901357553749252,
+        1.6406982810520132,
+        -0.667144816320509,
+        -0.11608988256154326,
+        0.757208598563533,
+        -0.10648961797978619
+      ]
+    ],
+    "drift": [
+      [
+        -1.415029988830988,
+        4.961311295582806
+      ],
+      [
+        -0.3892688977903306,
+        -4.864116383178009
+      ],
+      [
+        -1.5089601943341961,
+        -0.1818326889971712
+      ],
+      [
+        3.247543057183585,
+        -3.3651278953961863
+      ],
+      [
+        0.7423106344933789,
+        4.908374099919497
+      ],
+      [
+        -0.6166830232605874,
+        -0.3175187936680148
+      ]
+    ],
+    "direct": {
+      "inner": [
+        [
+          -13.167977263198063
+        ],
+        [
+          3.4459109705933786
+        ],
+        [
+          -0.6219358402454168
+        ],
+        [
+          9.304364525153431
+        ],
+        [
+          -8.14183607628879
+        ],
+        [
+          -0.052444736137069924
+        ]
+      ],
+      "outer": [
+        [
+          -2.1654599687484626
+        ],
+        [
+          4.815116253392084
+        ],
+        [
+          1.288730479502802
+        ],
+        [
+          5.039464374449081
+        ],
+        [
+          -7.788095629489041
+        ],
+        [
+          0.45573265291653775
+        ]
+      ]
+    }
+  },
+  "goal_lookup": {
+    "inner": "tight",
+    "outer": "wide"
+  }
+}

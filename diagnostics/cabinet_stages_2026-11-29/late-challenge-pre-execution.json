@@ -1,0 +1,23 @@
+{
+  "remote_epoch": 1795963276,
+  "outcomes_present": 0,
+  "sha": {
+    "late-challenge-choices.json": "ae1fd686e84080726e78296fabc97ac64992a5b889664efd73c4f962b5d8f2b7",
+    "late-challenge-grid-choices.json": "bdf7b04ff3194e2c92225f771303e913712a7bed0f279bbe6a8da3b1c58dbb55",
+    "late-challenge-forecast-choices.json": "37e7fc7f22bd46955626cd3b1c85b48b18a5cf1ac2b71e685150b912f8648700",
+    "late-challenge-projection-choices.json": "ebd37b5329e1bfdd3b05d5f50fcc00b77075927fd41a34f8281d39a14aeb185b",
+    "late-challenge-augmented-grid-choices.json": "3d8c15a5d5137dfb29513e9cf7c5f3563400bffb57d6c8e45caf53f242fdfd0e",
+    "late-challenge.json": "0e297965a3fe56f70ee0e2dd0ab3afaf97c16ceadeb77746fe322c3eed6e37db",
+    "right-challenge.md": "13a354259bc03de828f89b22f4439a4a7be11127d876d55718a77c7a9fd261ea",
+    "right-contact-results.json": "0a7bd772e6b96b3df7f6d86bb489149d6b242a3873f74ecc5afcb99adcff6a2b",
+    "right_challenge.py": "6237ffbecb0365a70c5ea03df7cb35a75c436f97f2a53332113056b9f4abe445",
+    "right_grid_augment.py": "b93268aa6c0cd3e96df4caf5c6c68e1ecc01b400e078780f3fdfb393d970fba4",
+    "late-fit.npz": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "late_forecast_scores.py": "19721f0a27734c2f9411650f15c9ae5f80a36cdfcdeaa00233100fa7c70578bc",
+    "late_projection.py": "d46ffd589f3e55ebf96f0df9bc65d714aa69039882833b89930a7874b731207b",
+    "late_evaluate.py": "83ebb0c2c38aedf1c8437c8aba1a62d1816d6b62063f1cd78097cc4b4b433f5a",
+    "late_bank.py": "1fe031cd1cca87282f9e6dfd619918462bfa639c297e4c661e1221431101a823",
+    "late_predict.py": "e96fa56ad3a134fadfe881005af053d68bbae248c0ac7db7b0defe9e10fb6498",
+    "model_launch.py": "b0605194f08105d1b36b041fe21a90bd6f1115f50a766a5c98513d8affe97f90"
+  }
+}

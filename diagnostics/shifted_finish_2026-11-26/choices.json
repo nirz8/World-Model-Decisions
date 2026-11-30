@@ -1,0 +1,2710 @@
+{
+  "sources": {
+    "diagnostics/shifted_finish_2026-11-26/development.json": "5b35057624932e613fd319025436f17a16100d2423ec927e3d2ae267b9161992",
+    "outputs/side_contact_push_2026-11-25/sealed-choices.json": "129cd925558c0e4a85ab6170d3f6e8c40872405cb120e1b6ce4bf596ef797651",
+    "outputs/side_contact_push_2026-11-25/rollout-receipt.json": "8a8c0bf026f60c61cd9f14cf1588a6009a1169d4c85cddb81cc39c9e7ddabc11",
+    "diagnostics/shifted_finish_2026-11-26/study.py": "beb2bf8a8cca22f3da09c89a9e8f0dd2e9d00491856db77a2a5d98afaceb0181",
+    "diagnostics/shifted_finish_2026-11-26/protocol.md": "d4c5daf1ed1675ad875a7dae21fe2ae533df0fd5179ec521bc59ca1f7f516c78",
+    "diagnostics/paired_push_prediction_2026-11-25/evaluate.py": "a8b2255bf28b2658dd8ed9c4bbce499af7fccda1e4b9ccb3511332e6559bd4a9",
+    "outputs/same_side_push_2026-11-24/source/choice.py": "b0d9e46b360fe77c2ee483efe153f5f036ca8afa398590293b09888b696fc8ba"
+  },
+  "selected": {
+    "centres": [
+      60,
+      70
+    ],
+    "half_width": 5,
+    "attainable": 15,
+    "state_only": 11,
+    "goal_only": 12,
+    "robust_origins": [
+      4802,
+      4806,
+      4810,
+      4814
+    ],
+    "reversal_origins": [
+      4802,
+      4806,
+      4810,
+      4814
+    ],
+    "robust_geometries": 4,
+    "eligible": true,
+    "qualifies_reversals": true
+  },
+  "rows": [
+    {
+      "origin": 4900,
+      "sign": -1,
+      "post": [
+        0.08927770313297351,
+        -0.02186619369082304
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -21.860892314115176,
+              -21.789330441302635
+            ],
+            "raw_tail": [
+              -21.860892314115176,
+              -21.789330441302635
+            ],
+            "symmetric": [
+              -7.77245462134828,
+              -7.998879179935112
+            ],
+            "symmetric_tail": [
+              -7.77245462134828,
+              -24.53969631826872
+            ],
+            "side": [
+              -5.8089779366368015,
+              -15.899312600373841
+            ],
+            "side_tail": [
+              -5.8089779366368015,
+              -32.44012973870745
+            ],
+            "side_command": [
+              -5.663100228445555,
+              -15.98899064737742
+            ],
+            "side_command_tail": [
+              -5.663100228445555,
+              -32.52980778571103
+            ],
+            "direct_components": [
+              -2.161414048610086,
+              -33.086432758178915
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -31.908462259730754
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.733236857686492,
+              -26.574926450212278
+            ],
+            "raw_tail": [
+              -29.768898117329215,
+              -21.789330441302635
+            ],
+            "symmetric": [
+              -7.77245462134828,
+              2.0011208200648887
+            ],
+            "symmetric_tail": [
+              -7.794347396884206,
+              -14.539696318268719
+            ],
+            "side": [
+              -5.8089779366368015,
+              -5.899312600373842
+            ],
+            "side_tail": [
+              -5.8089779366368015,
+              -22.44012973870745
+            ],
+            "side_command": [
+              -5.663100228445555,
+              -5.98899064737742
+            ],
+            "side_command_tail": [
+              -5.663100228445555,
+              -22.52980778571103
+            ],
+            "direct_components": [
+              -4.716799924712731,
+              -23.086432758178915
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -18.54886867522092
+        }
+      },
+      "drift_mm": [
+        -3.0356612596427226,
+        16.54081713833361
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.266763142313515,
+          38.42507354978772
+        ],
+        "raw_tail": [
+          35.23110188267079,
+          54.96589068812133
+        ],
+        "symmetric": [
+          60.30588160758796,
+          72.99887917993512
+        ],
+        "symmetric_tail": [
+          57.27022034794524,
+          89.53969631826872
+        ],
+        "side": [
+          62.439649302234265,
+          80.89931260037385
+        ],
+        "side_tail": [
+          59.40398804259154,
+          97.44012973870745
+        ],
+        "side_command": [
+          62.70008280921915,
+          80.98899064737742
+        ],
+        "side_command_tail": [
+          59.664421549576424,
+          97.52980778571103
+        ],
+        "direct_components": [
+          60.28320007528727,
+          98.08643275817892
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4901,
+      "sign": 1,
+      "post": [
+        0.08942217226484597,
+        0.02192331362860026
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "raw_tail": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "symmetric": [
+              -7.3137974652275615,
+              -8.368483361201186
+            ],
+            "symmetric_tail": [
+              -7.3137974652275615,
+              -10.334120009323371
+            ],
+            "side": [
+              -9.181292777053033,
+              -2.6083642842098764
+            ],
+            "side_tail": [
+              -9.181292777053033,
+              -2.8743105250055607
+            ],
+            "side_command": [
+              -9.479220862220343,
+              -2.9302906577467724
+            ],
+            "side_command_tail": [
+              -9.479220862220343,
+              -2.9302906577467724
+            ],
+            "direct_components": [
+              -4.1632005729464545,
+              -3.1722162956846347
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "tight",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 0.44641925674366173
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.34780711124715,
+              -26.19391373995734
+            ],
+            "raw_tail": [
+              -23.074544612878622,
+              -24.22827709183515
+            ],
+            "symmetric": [
+              -7.3137974652275615,
+              1.6315166387988143
+            ],
+            "symmetric_tail": [
+              -7.3137974652275615,
+              -0.33412000932337094
+            ],
+            "side": [
+              -9.181292777053033,
+              -2.6083642842098764
+            ],
+            "side_tail": [
+              -9.181292777053033,
+              -2.6083642842098764
+            ],
+            "side_command": [
+              -9.479220862220343,
+              -2.9302906577467724
+            ],
+            "side_command_tail": [
+              -9.479220862220343,
+              -2.9302906577467724
+            ],
+            "direct_components": [
+              -4.1632005729464545,
+              0.5834827439934138
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "tight",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 3.8418951254086817
+        }
+      },
+      "drift_mm": [
+        3.2732624983685286,
+        1.9656366481221834
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.65219288875285,
+          38.80608626004266
+        ],
+        "raw_tail": [
+          41.92545538712138,
+          40.77172290816485
+        ],
+        "symmetric": [
+          60.7794361343452,
+          73.36848336120119
+        ],
+        "symmetric_tail": [
+          64.05269863271373,
+          75.33412000932337
+        ],
+        "side": [
+          58.718268669879684,
+          65.70085075473237
+        ],
+        "side_tail": [
+          61.991531168248216,
+          67.66648740285456
+        ],
+        "side_command": [
+          58.2747725294929,
+          65.29321471850953
+        ],
+        "side_command_tail": [
+          61.54803502786143,
+          67.25885136663172
+        ],
+        "direct_components": [
+          62.511423957208336,
+          68.17221629568463
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4902,
+      "sign": -1,
+      "post": [
+        0.08944611593675272,
+        -0.02103680391347621
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "raw_tail": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "symmetric": [
+              0.5791064718846854,
+              -8.062204730030032
+            ],
+            "symmetric_tail": [
+              3.8219743487396087,
+              -3.7873591558794146
+            ],
+            "side": [
+              -0.9963356817474013,
+              -7.214287293483068
+            ],
+            "side_tail": [
+              4.602583497628305,
+              -2.93944171933245
+            ],
+            "side_command": [
+              -1.5112419951262126,
+              -7.428253444884874
+            ],
+            "side_command_tail": [
+              4.087677184249493,
+              -3.153407870734256
+            ],
+            "direct_components": [
+              4.511326279927786,
+              -2.8832845359597457
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -7.295089832057344
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.190785245102052,
+              -25.942689030009802
+            ],
+            "raw_tail": [
+              -31.789704424477762,
+              -30.21753460416041
+            ],
+            "symmetric": [
+              -0.5791064718846854,
+              1.9377952699699676
+            ],
+            "symmetric_tail": [
+              -6.178025651260391,
+              3.7873591558794146
+            ],
+            "side": [
+              0.9963356817474013,
+              2.7857127065169323
+            ],
+            "side_tail": [
+              -4.602583497628305,
+              2.93944171933245
+            ],
+            "side_command": [
+              1.5112419951262126,
+              2.5717465551151264
+            ],
+            "side_command_tail": [
+              -4.087677184249493,
+              3.153407870734256
+            ],
+            "direct_components": [
+              -4.511326279927786,
+              2.8832845359597457
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 8.466115163784755
+        }
+      },
+      "drift_mm": [
+        -5.598919179375707,
+        -4.274845574150614
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.809214754897944,
+          39.0573109699902
+        ],
+        "raw_tail": [
+          33.21029557552224,
+          34.78246539583958
+        ],
+        "symmetric": [
+          64.42089352811531,
+          73.06220473003003
+        ],
+        "symmetric_tail": [
+          58.82197434873961,
+          68.78735915587941
+        ],
+        "side": [
+          65.9963356817474,
+          72.21428729348307
+        ],
+        "side_tail": [
+          60.39741650237169,
+          67.93944171933245
+        ],
+        "side_command": [
+          66.51124199512621,
+          72.42825344488487
+        ],
+        "side_command_tail": [
+          60.91232281575051,
+          68.15340787073426
+        ],
+        "direct_components": [
+          60.488673720072214,
+          67.88328453595975
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4903,
+      "sign": 1,
+      "post": [
+        0.08948867535358912,
+        0.02112013004519621
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "raw_tail": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "symmetric": [
+              0.7111317861969582,
+              -7.5169756459806365
+            ],
+            "symmetric_tail": [
+              -3.1341149223204923,
+              -9.533831024426163
+            ],
+            "side": [
+              2.2461694315354066,
+              -8.308808509732728
+            ],
+            "side_tail": [
+              -1.5990772769820438,
+              -10.325663888178255
+            ],
+            "side_command": [
+              1.9296069682659507,
+              -8.729493335417189
+            ],
+            "side_command_tail": [
+              -1.9156397402515069,
+              -10.746348713862716
+            ],
+            "direct_components": [
+              -1.950227666363702,
+              -10.94054520888946
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "tight",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -9.70825541410055
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.44565106761097,
+              -26.473074720150844
+            ],
+            "raw_tail": [
+              -22.624176616654022,
+              -24.45621934170532
+            ],
+            "symmetric": [
+              -0.7111317861969582,
+              2.4830243540193635
+            ],
+            "symmetric_tail": [
+              3.1341149223204923,
+              0.4661689755738365
+            ],
+            "side": [
+              -2.2461694315354066,
+              1.691191490267272
+            ],
+            "side_tail": [
+              1.5990772769820438,
+              -0.325663888178255
+            ],
+            "side_command": [
+              -1.9296069682659507,
+              1.2705066645828111
+            ],
+            "side_command_tail": [
+              1.9156397402515069,
+              -0.7463487138627158
+            ],
+            "direct_components": [
+              1.950227666363702,
+              -0.9405452088894606
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "tight",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "wide",
+            "side_tail": "tight",
+            "side_command": "wide",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -2.3959911079846337
+        }
+      },
+      "drift_mm": [
+        3.845246708517453,
+        2.016855378445523
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.554348932389026,
+          38.52692527984916
+        ],
+        "raw_tail": [
+          42.399595640906476,
+          40.54378065829468
+        ],
+        "symmetric": [
+          64.28886821380304,
+          72.51697564598065
+        ],
+        "symmetric_tail": [
+          68.13411492232049,
+          74.53383102442618
+        ],
+        "side": [
+          62.75383056846459,
+          73.30880850973273
+        ],
+        "side_tail": [
+          66.59907727698204,
+          75.32566388817825
+        ],
+        "side_command": [
+          63.07039303173405,
+          73.72949333541719
+        ],
+        "side_command_tail": [
+          66.9156397402515,
+          75.74634871386272
+        ],
+        "direct_components": [
+          66.9502276663637,
+          75.94054520888946
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4904,
+      "sign": -1,
+      "post": [
+        0.08951217739134028,
+        -0.01346721357119576
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -16.542216826135938,
+              -16.21941943697815
+            ],
+            "raw_tail": [
+              -20.861908040850597,
+              -14.63430991112466
+            ],
+            "symmetric": [
+              -0.38816598583750594,
+              -8.279184704709044
+            ],
+            "symmetric_tail": [
+              -0.38816598583750594,
+              -27.769716745643453
+            ],
+            "side": [
+              1.9418653826139358,
+              -17.102853852405
+            ],
+            "side_tail": [
+              1.9418653826139358,
+              -36.59338589333941
+            ],
+            "side_command": [
+              2.2033343438577333,
+              -17.366586057935223
+            ],
+            "side_command_tail": [
+              2.398684114408297,
+              -36.857118098869634
+            ],
+            "direct_components": [
+              1.2268731689912078,
+              -36.85472924793447
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -36.13761575382717
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.542216826135938,
+              -26.219419436978153
+            ],
+            "raw_tail": [
+              -30.861908040850597,
+              -14.63430991112466
+            ],
+            "symmetric": [
+              -5.157383651725155,
+              1.7208152952909568
+            ],
+            "symmetric_tail": [
+              -9.477074866439814,
+              -17.769716745643453
+            ],
+            "side": [
+              -2.753986338117123,
+              -7.1028538524050004
+            ],
+            "side_tail": [
+              -7.073677552831782,
+              -26.593385893339413
+            ],
+            "side_command": [
+              -2.2033343438577333,
+              -7.366586057935223
+            ],
+            "side_command_tail": [
+              -6.523025558572392,
+              -26.857118098869634
+            ],
+            "direct_components": [
+              -6.307510180573139,
+              -26.854729247934472
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -20.548391577086115
+        }
+      },
+      "drift_mm": [
+        -4.319691214714657,
+        19.490532040934415
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.45778317386406,
+          38.78058056302185
+        ],
+        "raw_tail": [
+          34.1380919591494,
+          58.27111260395627
+        ],
+        "symmetric": [
+          59.842616348274845,
+          73.27918470470905
+        ],
+        "symmetric_tail": [
+          55.522925133560186,
+          92.76971674564346
+        ],
+        "side": [
+          62.24601366188288,
+          82.102853852405
+        ],
+        "side_tail": [
+          57.92632244716822,
+          101.59338589333942
+        ],
+        "side_command": [
+          62.79666565614227,
+          82.36658605793522
+        ],
+        "side_command_tail": [
+          58.47697444142761,
+          101.85711809886963
+        ],
+        "direct_components": [
+          58.69248981942686,
+          101.85472924793447
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4905,
+      "sign": 1,
+      "post": [
+        0.08947949376925676,
+        0.013491306004939495
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -16.37553215258215,
+              -16.397492329537606
+            ],
+            "raw_tail": [
+              -16.83019204584176,
+              -15.297979481401185
+            ],
+            "symmetric": [
+              -0.0359226085268766,
+              -8.082581813345698
+            ],
+            "symmetric_tail": [
+              -0.0359226085268766,
+              -9.182094661482125
+            ],
+            "side": [
+              -2.354826368876414,
+              0.06928396067499894
+            ],
+            "side_tail": [
+              -2.354826368876414,
+              -1.0302288874614287
+            ],
+            "side_command": [
+              -2.477145542090432,
+              0.2235774138175941
+            ],
+            "side_command_tail": [
+              -2.477145542090432,
+              -0.8759354343188335
+            ],
+            "direct_components": [
+              -0.5213035142831175,
+              -1.758254526612518
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "tight",
+            "direct_margin": "wide",
+            "goal_lookup": "tight",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 0.4609721325129208
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.37553215258215,
+              -26.397492329537602
+            ],
+            "raw_tail": [
+              -26.83019204584176,
+              -25.297979481401185
+            ],
+            "symmetric": [
+              -4.850841437651435,
+              1.9174181866543023
+            ],
+            "symmetric_tail": [
+              -5.305501330911045,
+              0.8179053385178747
+            ],
+            "side": [
+              -7.2551929756694,
+              -0.06928396067499894
+            ],
+            "side_tail": [
+              -7.709852868929009,
+              1.0302288874614287
+            ],
+            "side_command": [
+              -7.39328172153138,
+              -0.2235774138175941
+            ],
+            "side_command_tail": [
+              -7.84794161479099,
+              0.8759354343188335
+            ],
+            "direct_components": [
+              -6.7879156134638805,
+              1.758254526612518
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 7.569491941596296
+        }
+      },
+      "drift_mm": [
+        -0.4546598932596123,
+        1.0995128481364236
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.62446784741785,
+          38.602507670462394
+        ],
+        "raw_tail": [
+          38.16980795415824,
+          39.702020518598815
+        ],
+        "symmetric": [
+          60.14915856234856,
+          73.0825818133457
+        ],
+        "symmetric_tail": [
+          59.69449866908895,
+          74.18209466148213
+        ],
+        "side": [
+          57.744807024330605,
+          64.93071603932499
+        ],
+        "side_tail": [
+          57.290147131070995,
+          66.03022888746142
+        ],
+        "side_command": [
+          57.60671827846861,
+          64.7764225861824
+        ],
+        "side_command_tail": [
+          57.152058385209,
+          65.87593543431883
+        ],
+        "direct_components": [
+          58.21208438653612,
+          66.75825452661252
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4906,
+      "sign": -1,
+      "post": [
+        0.08946982144728605,
+        -0.013623558148049601
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -16.26095396211795,
+              -15.752836578005644
+            ],
+            "raw_tail": [
+              -23.107880766183087,
+              -19.166696562851993
+            ],
+            "symmetric": [
+              0.9226775264457885,
+              -8.1404864447964
+            ],
+            "symmetric_tail": [
+              2.230395669489075,
+              -4.726626459950045
+            ],
+            "side": [
+              -0.8324564938736027,
+              -7.394292947016443
+            ],
+            "side_tail": [
+              3.9855296898084682,
+              -3.9804329621700894
+            ],
+            "side_command": [
+              -1.4308515585042727,
+              -7.468001096676588
+            ],
+            "side_command_tail": [
+              4.583924754439138,
+              -4.0541411118302335
+            ],
+            "direct_components": [
+              4.19656206936434,
+              -3.7119584521197737
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -8.92248059102882
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.26095396211795,
+              -25.752836578005645
+            ],
+            "raw_tail": [
+              -33.10788076618309,
+              -29.166696562851993
+            ],
+            "symmetric": [
+              -0.9226775264457885,
+              1.8595135552036008
+            ],
+            "symmetric_tail": [
+              -7.7696043305109255,
+              4.726626459950045
+            ],
+            "side": [
+              0.8324564938736027,
+              2.6057070529835564
+            ],
+            "side_tail": [
+              -6.014470310191531,
+              3.9804329621700894
+            ],
+            "side_command": [
+              1.4308515585042727,
+              2.5319989033234123
+            ],
+            "side_command_tail": [
+              -5.416075245560862,
+              4.0541411118302335
+            ],
+            "direct_components": [
+              -5.80343793063566,
+              3.7119584521197737
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 8.851862808685672
+        }
+      },
+      "drift_mm": [
+        -6.846926804065138,
+        -3.4138599848463493
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.73904603788205,
+          39.24716342199435
+        ],
+        "raw_tail": [
+          31.89211923381691,
+          35.833303437148004
+        ],
+        "symmetric": [
+          64.07732247355422,
+          73.1404864447964
+        ],
+        "symmetric_tail": [
+          57.230395669489084,
+          69.72662645995004
+        ],
+        "side": [
+          65.83245649387361,
+          72.39429294701644
+        ],
+        "side_tail": [
+          58.98552968980847,
+          68.98043296217008
+        ],
+        "side_command": [
+          66.43085155850427,
+          72.46800109667659
+        ],
+        "side_command_tail": [
+          59.58392475443914,
+          69.05414111183023
+        ],
+        "direct_components": [
+          59.19656206936434,
+          68.71195845211977
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4907,
+      "sign": 1,
+      "post": [
+        0.08948612095794078,
+        0.013554366780330635
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -16.0102719282243,
+              -15.946235753911893
+            ],
+            "raw_tail": [
+              -15.62131465800718,
+              -14.736890602289023
+            ],
+            "symmetric": [
+              0.6376631628159591,
+              -7.94105444594688
+            ],
+            "symmetric_tail": [
+              0.24870589259883977,
+              -9.15039959756975
+            ],
+            "side": [
+              2.464814432393181,
+              -8.74553711817866
+            ],
+            "side_tail": [
+              2.0758571621760615,
+              -9.95488226980153
+            ],
+            "side_command": [
+              1.9241672856347378,
+              -9.079724999027405
+            ],
+            "side_command_tail": [
+              1.5352100154176185,
+              -10.289070150650275
+            ],
+            "direct_components": [
+              1.8278027648543969,
+              -10.045310974723535
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -10.253650100051685
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -26.0102719282243,
+              -25.946235753911893
+            ],
+            "raw_tail": [
+              -25.62131465800718,
+              -24.736890602289023
+            ],
+            "symmetric": [
+              -0.6376631628159591,
+              2.05894555405312
+            ],
+            "symmetric_tail": [
+              -0.24870589259883977,
+              0.8496004024302503
+            ],
+            "side": [
+              -2.464814432393181,
+              1.2544628818213397
+            ],
+            "side_tail": [
+              -2.0758571621760615,
+              0.045117730198469985
+            ],
+            "side_command": [
+              -1.9241672856347378,
+              0.9202750009725946
+            ],
+            "side_command_tail": [
+              -1.5352100154176185,
+              -0.2890701506502751
+            ],
+            "direct_components": [
+              -1.8278027648543969,
+              -0.045310974723534514
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 0.748088469946114
+        }
+      },
+      "drift_mm": [
+        0.3889572702171211,
+        1.2093451516228666
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          38.9897280717757,
+          39.0537642460881
+        ],
+        "raw_tail": [
+          39.37868534199282,
+          40.26310939771097
+        ],
+        "symmetric": [
+          64.36233683718405,
+          72.94105444594688
+        ],
+        "symmetric_tail": [
+          64.75129410740116,
+          74.15039959756974
+        ],
+        "side": [
+          62.53518556760682,
+          73.74553711817866
+        ],
+        "side_tail": [
+          62.924142837823936,
+          74.95488226980153
+        ],
+        "side_command": [
+          63.075832714365255,
+          74.0797249990274
+        ],
+        "side_command_tail": [
+          63.464789984582374,
+          75.28907015065028
+        ],
+        "direct_components": [
+          63.1721972351456,
+          75.04531097472353
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4908,
+      "sign": -1,
+      "post": [
+        0.08949574435570573,
+        -0.022204222707158067
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "raw_tail": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.257265383121921,
+              -9.410085602460123
+            ],
+            "symmetric_tail": [
+              -7.257265383121921,
+              -27.428858597619307
+            ],
+            "side": [
+              -5.1702876057558536,
+              -17.89770605339275
+            ],
+            "side_tail": [
+              -5.1702876057558536,
+              -35.91647904855193
+            ],
+            "side_command": [
+              -5.326737880345312,
+              -17.81425584694449
+            ],
+            "side_command_tail": [
+              -5.326737880345312,
+              -35.83302884210367
+            ],
+            "direct_components": [
+              -2.50255617310178,
+              -35.17600320094668
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -33.735621082746974
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -25.137262545381635,
+              -25.20612584624024
+            ],
+            "raw_tail": [
+              -28.16771904191314,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.257265383121921,
+              0.5899143975398763
+            ],
+            "symmetric_tail": [
+              -7.257265383121921,
+              -17.428858597619307
+            ],
+            "side": [
+              -5.1702876057558536,
+              -7.897706053392748
+            ],
+            "side_tail": [
+              -5.1702876057558536,
+              -25.91647904855193
+            ],
+            "side_command": [
+              -5.326737880345312,
+              -7.814255846944491
+            ],
+            "side_command_tail": [
+              -5.326737880345312,
+              -25.833028842103673
+            ],
+            "direct_components": [
+              -4.898986733944177,
+              -25.17600320094668
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -20.27072700564654
+        }
+      },
+      "drift_mm": [
+        -3.0304564965315066,
+        18.018772995159182
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          39.86273745461836,
+          39.79387415375976
+        ],
+        "raw_tail": [
+          36.832280958086855,
+          57.81264714891894
+        ],
+        "symmetric": [
+          61.64286049511528,
+          74.41008560246013
+        ],
+        "symmetric_tail": [
+          58.61240399858377,
+          92.42885859761931
+        ],
+        "side": [
+          63.83671706771336,
+          82.89770605339275
+        ],
+        "side_tail": [
+          60.80626057118185,
+          100.91647904855193
+        ],
+        "side_command": [
+          63.68830999172416,
+          82.81425584694449
+        ],
+        "side_command_tail": [
+          60.657853495192654,
+          100.83302884210367
+        ],
+        "direct_components": [
+          60.10101326605582,
+          100.17600320094668
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4909,
+      "sign": 1,
+      "post": [
+        0.08948318631086385,
+        0.022106359195350596
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -21.816519624677227,
+              -21.853569970112858
+            ],
+            "raw_tail": [
+              -21.816519624677227,
+              -21.853569970112858
+            ],
+            "symmetric": [
+              -7.151729648526522,
+              -9.789570441615226
+            ],
+            "symmetric_tail": [
+              -7.151729648526522,
+              -11.546684081085871
+            ],
+            "side": [
+              -9.21625840044552,
+              -2.7675160610759306
+            ],
+            "side_tail": [
+              -9.21625840044552,
+              -3.1116938742637217
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -2.4797285799859243
+            ],
+            "side_command_tail": [
+              -8.923602087323975,
+              -3.257290121880743
+            ],
+            "direct_components": [
+              -4.8375766749385845,
+              -2.1246423629681175
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "tight",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "tight",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 1.3842891264315214
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -24.993897957134973,
+              -24.83899199413896
+            ],
+            "raw_tail": [
+              -22.650497056379937,
+              -23.081878354668316
+            ],
+            "symmetric": [
+              -7.151729648526522,
+              0.2104295583847744
+            ],
+            "symmetric_tail": [
+              -7.151729648526522,
+              -1.5466840810858713
+            ],
+            "side": [
+              -9.21625840044552,
+              -2.7675160610759306
+            ],
+            "side_tail": [
+              -9.21625840044552,
+              -2.7675160610759306
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -2.4797285799859243
+            ],
+            "side_command_tail": [
+              -8.923602087323975,
+              -2.4797285799859243
+            ],
+            "direct_components": [
+              -4.8375766749385845,
+              -0.29425940447594906
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "tight",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 5.293063240280938
+        }
+      },
+      "drift_mm": [
+        2.3434009007550336,
+        1.7571136394706448
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          40.006102042865024,
+          40.16100800586104
+        ],
+        "raw_tail": [
+          42.34950294362006,
+          41.91812164533169
+        ],
+        "symmetric": [
+          61.67812215237967,
+          74.78957044161523
+        ],
+        "symmetric_tail": [
+          64.0215230531347,
+          76.54668408108587
+        ],
+        "side": [
+          59.487784068960366,
+          66.22954149130685
+        ],
+        "side_tail": [
+          61.8311849697154,
+          67.98665513077749
+        ],
+        "side_command": [
+          59.764873129593774,
+          66.5001764824101
+        ],
+        "side_command_tail": [
+          62.10827403034881,
+          68.25729012188074
+        ],
+        "direct_components": [
+          61.09127133826084,
+          67.12464236296812
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4910,
+      "sign": -1,
+      "post": [
+        0.08957269104707297,
+        -0.023129683225745497
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -22.62102604438643,
+              -22.887799153456623
+            ],
+            "raw_tail": [
+              -22.62102604438643,
+              -22.887799153456623
+            ],
+            "symmetric": [
+              -0.6359000007846779,
+              -9.030440707907625
+            ],
+            "symmetric_tail": [
+              4.779809725695908,
+              -5.389111404592323
+            ],
+            "side": [
+              -2.2161680903741208,
+              -8.468985796418119
+            ],
+            "side_tail": [
+              3.199541636106465,
+              -4.827656493102817
+            ],
+            "side_command": [
+              -2.8749314636806957,
+              -9.210484366061465
+            ],
+            "side_command_tail": [
+              2.54077826279989,
+              -5.569155062746162
+            ],
+            "direct_components": [
+              4.4178529374434135,
+              -3.835182558340364
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "tight",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -7.996848160209238
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -24.889977394125868,
+              -25.025644679397555
+            ],
+            "raw_tail": [
+              -30.30568712060645,
+              -28.666973982712857
+            ],
+            "symmetric": [
+              0.6359000007846779,
+              0.9695592920923749
+            ],
+            "symmetric_tail": [
+              -4.779809725695908,
+              4.610888595407677
+            ],
+            "side": [
+              2.2161680903741208,
+              1.5310142035818803
+            ],
+            "side_tail": [
+              -3.199541636106465,
+              4.827656493102817
+            ],
+            "side_command": [
+              2.8749314636806957,
+              0.7895156339385352
+            ],
+            "side_command_tail": [
+              -2.54077826279989,
+              4.430844937253838
+            ],
+            "direct_components": [
+              -4.4178529374434135,
+              3.835182558340364
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "tight",
+            "side_tail": "wide",
+            "side_command": "tight",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 7.527141703566612
+        }
+      },
+      "drift_mm": [
+        -5.415709726480587,
+        -3.6413293033153034
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          40.11002260587413,
+          39.97435532060245
+        ],
+        "raw_tail": [
+          34.69431287939354,
+          36.333026017287146
+        ],
+        "symmetric": [
+          65.63590000078467,
+          74.03044070790763
+        ],
+        "symmetric_tail": [
+          60.22019027430409,
+          70.38911140459233
+        ],
+        "side": [
+          67.21616809037413,
+          73.46898579641812
+        ],
+        "side_tail": [
+          61.80045836389354,
+          69.82765649310282
+        ],
+        "side_command": [
+          67.8749314636807,
+          74.21048436606146
+        ],
+        "side_command_tail": [
+          62.45922173720011,
+          70.56915506274616
+        ],
+        "direct_components": [
+          60.58214706255659,
+          68.83518255834036
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4911,
+      "sign": 1,
+      "post": [
+        0.08958045960768027,
+        0.02324073000311974
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -22.823468144167222,
+              -23.065615086742568
+            ],
+            "raw_tail": [
+              -22.823468144167222,
+              -23.065615086742568
+            ],
+            "symmetric": [
+              -0.7021668256500249,
+              -8.899212885776791
+            ],
+            "symmetric_tail": [
+              -5.19508871212453,
+              -11.069351625589562
+            ],
+            "side": [
+              0.7895159043790466,
+              -9.48705992129122
+            ],
+            "side_tail": [
+              -3.703405982095456,
+              -11.65719866110399
+            ],
+            "side_command": [
+              1.39250131303843,
+              -9.118968920507285
+            ],
+            "side_command_tail": [
+              -3.100420573436068,
+              -11.289107660320056
+            ],
+            "direct_components": [
+              -2.5673271391970616,
+              -10.92673587435587
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "tight",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -9.361945529047466
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -25.021428949254542,
+              -25.134403581219832
+            ],
+            "raw_tail": [
+              -22.823468144167222,
+              -23.090200003135436
+            ],
+            "symmetric": [
+              0.7021668256500249,
+              1.100787114223209
+            ],
+            "symmetric_tail": [
+              4.652986122397603,
+              -1.0693516255895616
+            ],
+            "side": [
+              -0.7895159043790466,
+              0.5129400787087803
+            ],
+            "side_tail": [
+              3.703405982095456,
+              -1.6571986611039904
+            ],
+            "side_command": [
+              -1.39250131303843,
+              0.8810310794927148
+            ],
+            "side_command_tail": [
+              3.100420573436068,
+              -1.289107660320056
+            ],
+            "direct_components": [
+              2.5673271391970616,
+              -0.9267358743558702
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "tight",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "wide",
+            "side_tail": "tight",
+            "side_command": "wide",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -2.8489274181124298
+        }
+      },
+      "drift_mm": [
+        4.492921886474501,
+        2.1701387398127654
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          39.97857105074546,
+          39.865596418780164
+        ],
+        "raw_tail": [
+          44.471492937219956,
+          42.03573515859293
+        ],
+        "symmetric": [
+          65.70216682565002,
+          73.89921288577678
+        ],
+        "symmetric_tail": [
+          70.19508871212453,
+          76.06935162558955
+        ],
+        "side": [
+          64.21048409562096,
+          74.48705992129122
+        ],
+        "side_tail": [
+          68.70340598209546,
+          76.65719866110399
+        ],
+        "side_command": [
+          63.60749868696157,
+          74.11896892050729
+        ],
+        "side_command_tail": [
+          68.10042057343607,
+          76.28910766032006
+        ],
+        "direct_components": [
+          67.56732713919706,
+          75.92673587435587
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4912,
+      "sign": -1,
+      "post": [
+        0.08923503804554443,
+        -0.014821452141059687
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -15.008572013188662,
+              -15.0579304688207
+            ],
+            "raw_tail": [
+              -19.44080978756471,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              0.41327805608326723,
+              -9.408444427499655
+            ],
+            "symmetric_tail": [
+              0.41327805608326723,
+              -26.824073398559474
+            ],
+            "side": [
+              0.9173990412186134,
+              -17.387543320482575
+            ],
+            "side_tail": [
+              2.6505444837537837,
+              -34.80317229154239
+            ],
+            "side_command": [
+              1.1824541685258154,
+              -17.200642781246387
+            ],
+            "side_command_tail": [
+              2.412320285066643,
+              -34.616271752306204
+            ],
+            "direct_components": [
+              2.0366347603652497,
+              -33.8884896820158
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -33.619824976383754
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -25.008572013188665,
+              -25.0579304688207
+            ],
+            "raw_tail": [
+              -29.440809787564707,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              -3.2486088613509403,
+              0.5915555725003449
+            ],
+            "symmetric_tail": [
+              -7.680846635726989,
+              -16.824073398559474
+            ],
+            "side": [
+              -0.9173990412186134,
+              -7.387543320482574
+            ],
+            "side_tail": [
+              -5.349636815594661,
+              -24.803172291542392
+            ],
+            "side_command": [
+              -1.1824541685258154,
+              -7.200642781246387
+            ],
+            "side_command_tail": [
+              -5.614691942901864,
+              -24.616271752306204
+            ],
+            "direct_components": [
+              -6.1515045426252755,
+              -23.888489682015802
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -18.01424386197832
+        }
+      },
+      "drift_mm": [
+        -4.43223777437605,
+        17.415628971059817
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          39.99142798681134,
+          39.9420695311793
+        ],
+        "raw_tail": [
+          35.55919021243529,
+          57.35769850223912
+        ],
+        "symmetric": [
+          61.75139113864906,
+          74.40844442749965
+        ],
+        "symmetric_tail": [
+          57.31915336427301,
+          91.82407339855946
+        ],
+        "side": [
+          64.08260095878138,
+          82.38754332048258
+        ],
+        "side_tail": [
+          59.650363184405336,
+          99.8031722915424
+        ],
+        "side_command": [
+          63.817545831474185,
+          82.20064278124639
+        ],
+        "side_command_tail": [
+          59.385308057098136,
+          99.6162717523062
+        ],
+        "direct_components": [
+          58.848495457374725,
+          98.8884896820158
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4913,
+      "sign": 1,
+      "post": [
+        0.08926422641981654,
+        0.014867728806474745
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -15.12275745434547,
+              -14.847784893058497
+            ],
+            "raw_tail": [
+              -15.552164071866644,
+              -13.746782314408373
+            ],
+            "symmetric": [
+              0.39017787088261335,
+              -9.623973959581201
+            ],
+            "symmetric_tail": [
+              0.39017787088261335,
+              -10.724976538231326
+            ],
+            "side": [
+              -1.8791002996953363,
+              -1.9248138477293442
+            ],
+            "side_tail": [
+              -1.8791002996953363,
+              -3.025816426379469
+            ],
+            "side_command": [
+              -1.8926156721198357,
+              -1.667461343615571
+            ],
+            "side_command_tail": [
+              -1.8926156721198357,
+              -2.7684639222656955
+            ],
+            "direct_components": [
+              0.3759147988922868,
+              -2.1725692141483535
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "wide",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -0.08327359625166743
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -25.12275745434547,
+              -24.8477848930585
+            ],
+            "raw_tail": [
+              -25.552164071866645,
+              -23.746782314408375
+            ],
+            "symmetric": [
+              -3.3929381708426027,
+              0.3760260404187979
+            ],
+            "symmetric_tail": [
+              -3.8223447883637767,
+              -0.7249765382313266
+            ],
+            "side": [
+              -5.769587836608601,
+              1.9248138477293442
+            ],
+            "side_tail": [
+              -6.198994454129775,
+              3.025816426379469
+            ],
+            "side_command": [
+              -5.708731030593036,
+              1.667461343615571
+            ],
+            "side_command_tail": [
+              -6.13813764811421,
+              2.7684639222656955
+            ],
+            "direct_components": [
+              -6.556238139281071,
+              2.1725692141483535
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "wide",
+            "side_tail": "wide",
+            "side_command": "wide",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 7.24055909074766
+        }
+      },
+      "drift_mm": [
+        -0.4294066175211717,
+        1.1010025786501227
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          39.87724254565453,
+          40.152215106941505
+        ],
+        "raw_tail": [
+          39.44783592813336,
+          41.25321768559163
+        ],
+        "symmetric": [
+          61.607061829157395,
+          74.62397395958119
+        ],
+        "symmetric_tail": [
+          61.17765521163622,
+          75.72497653823132
+        ],
+        "side": [
+          59.2304121633914,
+          66.92481384772934
+        ],
+        "side_tail": [
+          58.801005545870225,
+          68.02581642637946
+        ],
+        "side_command": [
+          59.291268969406964,
+          66.66746134361557
+        ],
+        "side_command_tail": [
+          58.86186235188579,
+          67.7684639222657
+        ],
+        "direct_components": [
+          58.44376186071893,
+          67.17256921414835
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4914,
+      "sign": -1,
+      "post": [
+        0.08938378003833455,
+        -0.01586055118480754
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -14.842221284849705,
+              -14.932276294120411
+            ],
+            "raw_tail": [
+              -21.328704977672256,
+              -17.68050324151533
+            ],
+            "symmetric": [
+              -0.4136541638604143,
+              -9.01768299317438
+            ],
+            "symmetric_tail": [
+              3.9271704710378614,
+              -6.269456045779464
+            ],
+            "side": [
+              -2.15443528861123,
+              -8.60473932839229
+            ],
+            "side_tail": [
+              4.332048404211323,
+              -5.856512380997373
+            ],
+            "side_command": [
+              -1.9703426122316898,
+              -8.488932135701106
+            ],
+            "side_command_tail": [
+              4.516141080590863,
+              -5.74070518830618
+            ],
+            "direct_components": [
+              4.4539856667155036,
+              -4.764282667981718
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -9.584238589363586
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -24.842221284849703,
+              -24.932276294120413
+            ],
+            "raw_tail": [
+              -31.32870497767226,
+              -27.68050324151533
+            ],
+            "symmetric": [
+              0.4136541638604143,
+              0.9823170068256198
+            ],
+            "symmetric_tail": [
+              -6.072829528962139,
+              3.7305439542205363
+            ],
+            "side": [
+              2.15443528861123,
+              1.395260671607711
+            ],
+            "side_tail": [
+              -4.332048404211323,
+              4.143487619002627
+            ],
+            "side_command": [
+              1.9703426122316898,
+              1.5110678642988944
+            ],
+            "side_command_tail": [
+              -4.516141080590863,
+              4.25929481169382
+            ],
+            "direct_components": [
+              -5.5460143332844964,
+              4.764282667981718
+            ]
+          },
+          "choices": {
+            "raw": "tight",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "wide",
+            "side": "tight",
+            "side_tail": "wide",
+            "side_command": "tight",
+            "side_command_tail": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 7.6788452757093175
+        }
+      },
+      "drift_mm": [
+        -6.486483692822554,
+        -2.748226947394919
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          40.15777871515029,
+          40.06772370587959
+        ],
+        "raw_tail": [
+          33.67129502232774,
+          37.31949675848467
+        ],
+        "symmetric": [
+          65.41365416386041,
+          74.01768299317439
+        ],
+        "symmetric_tail": [
+          58.92717047103786,
+          71.26945604577946
+        ],
+        "side": [
+          67.15443528861123,
+          73.60473932839228
+        ],
+        "side_tail": [
+          60.66795159578867,
+          70.85651238099737
+        ],
+        "side_command": [
+          66.97034261223169,
+          73.4889321357011
+        ],
+        "side_command_tail": [
+          60.48385891940914,
+          70.74070518830618
+        ],
+        "direct_components": [
+          59.453985666715504,
+          69.76428266798172
+        ]
+      },
+      "readable": 6
+    },
+    {
+      "origin": 4915,
+      "sign": 1,
+      "post": [
+        0.08937293460462678,
+        0.015885163616609937
+      ],
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "raw": [
+              -14.910438761836211,
+              -14.567757840570073
+            ],
+            "raw_tail": [
+              -14.039270453808676,
+              -13.74505380407082
+            ],
+            "symmetric": [
+              -0.3699854771748316,
+              -9.380490529736855
+            ],
+            "symmetric_tail": [
+              -1.5336905241477392,
+              -10.774979644567575
+            ],
+            "side": [
+              1.4156626477314613,
+              -9.757528318022656
+            ],
+            "side_tail": [
+              0.2519576007585537,
+              -11.152017432853375
+            ],
+            "side_command": [
+              1.6355208695215069,
+              -9.10966594685506
+            ],
+            "side_command_tail": [
+              0.4718158225485922,
+              -10.504155061685779
+            ],
+            "direct_components": [
+              1.1723037491898438,
+              -9.863595112778128
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "tight",
+            "symmetric_tail": "tight",
+            "side": "tight",
+            "side_tail": "tight",
+            "side_command": "tight",
+            "side_command_tail": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "goal_lookup": "tight",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": -9.617295849823611
+        },
+        "outer": {
+          "scores_mm": {
+            "raw": [
+              -24.910438761836208,
+              -24.56775784057007
+            ],
+            "raw_tail": [
+              -23.746733714863296,
+              -23.17326872573935
+            ],
+            "symmetric": [
+              0.3699854771748316,
+              0.6195094702631442
+            ],
+            "symmetric_tail": [
+              1.5336905241477392,
+              -0.7749796445675751
+            ],
+            "side": [
+              -1.4156626477314613,
+              0.24247168197734462
+            ],
+            "side_tail": [
+              -0.2519576007585537,
+              -1.1520174328533745
+            ],
+            "side_command": [
+              -1.6355208695215069,
+              0.8903340531449402
+            ],
+            "side_command_tail": [
+              -0.4718158225485922,
+              -0.5041550616857791
+            ],
+            "direct_components": [
+              -1.1723037491898438,
+              0.13640488722187172
+            ]
+          },
+          "choices": {
+            "raw": "wide",
+            "raw_tail": "wide",
+            "symmetric": "wide",
+            "symmetric_tail": "tight",
+            "side": "wide",
+            "side_tail": "tight",
+            "side_command": "wide",
+            "side_command_tail": "tight",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "goal_lookup": "wide",
+            "original": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          },
+          "direct_margin_difference_mm": 0.3302376702114716
+        }
+      },
+      "drift_mm": [
+        1.1637050469729115,
+        1.3944891148307192
+      ],
+      "predicted_y_mm": {
+        "raw": [
+          40.08956123816379,
+          40.432242159429926
+        ],
+        "raw_tail": [
+          41.253266285136704,
+          41.826731274260645
+        ],
+        "symmetric": [
+          65.36998547717484,
+          74.38049052973686
+        ],
+        "symmetric_tail": [
+          66.53369052414774,
+          75.77497964456758
+        ],
+        "side": [
+          63.58433735226854,
+          74.75752831802266
+        ],
+        "side_tail": [
+          64.74804239924146,
+          76.15201743285338
+        ],
+        "side_command": [
+          63.36447913047849,
+          74.10966594685506
+        ],
+        "side_command_tail": [
+          64.52818417745141,
+          75.50415506168578
+        ],
+        "direct_components": [
+          63.827696250810156,
+          74.86359511277813
+        ]
+      },
+      "readable": 6
+    }
+  ]
+}

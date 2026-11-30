@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "origin": 210,
+      "repeat": 0,
+      "current_equal": true,
+      "different_future_coordinates": 50132,
+      "future_image_latent_mae": 0.004640419036149979,
+      "future_proprio_latent_mae": 0.0023941216059029102,
+      "action_latent_mae": 0.001492381445132196
+    },
+    {
+      "origin": 210,
+      "repeat": 1,
+      "current_equal": true,
+      "different_future_coordinates": 50138,
+      "future_image_latent_mae": 0.005159060005098581,
+      "future_proprio_latent_mae": 0.002440194133669138,
+      "action_latent_mae": 0.001492381445132196
+    },
+    {
+      "origin": 210,
+      "repeat": 2,
+      "current_equal": true,
+      "different_future_coordinates": 50125,
+      "future_image_latent_mae": 0.005239645019173622,
+      "future_proprio_latent_mae": 0.0024262487422674894,
+      "action_latent_mae": 0.001492381445132196
+    },
+    {
+      "origin": 211,
+      "repeat": 0,
+      "current_equal": true,
+      "different_future_coordinates": 50147,
+      "future_image_latent_mae": 0.009073887951672077,
+      "future_proprio_latent_mae": 0.0025483169592916965,
+      "action_latent_mae": 0.0023575767409056425
+    },
+    {
+      "origin": 211,
+      "repeat": 1,
+      "current_equal": true,
+      "different_future_coordinates": 50147,
+      "future_image_latent_mae": 0.007842645980417728,
+      "future_proprio_latent_mae": 0.003287584288045764,
+      "action_latent_mae": 0.0023575767409056425
+    },
+    {
+      "origin": 211,
+      "repeat": 2,
+      "current_equal": true,
+      "different_future_coordinates": 50131,
+      "future_image_latent_mae": 0.00885071326047182,
+      "future_proprio_latent_mae": 0.0027958727441728115,
+      "action_latent_mae": 0.0023575767409056425
+    },
+    {
+      "origin": 212,
+      "repeat": 0,
+      "current_equal": true,
+      "different_future_coordinates": 50140,
+      "future_image_latent_mae": 0.005357529502362013,
+      "future_proprio_latent_mae": 0.0024762253742665052,
+      "action_latent_mae": 0.002673962851986289
+    },
+    {
+      "origin": 212,
+      "repeat": 1,
+      "current_equal": true,
+      "different_future_coordinates": 50133,
+      "future_image_latent_mae": 0.005530729424208403,
+      "future_proprio_latent_mae": 0.002496888395398855,
+      "action_latent_mae": 0.002673962851986289
+    },
+    {
+      "origin": 212,
+      "repeat": 2,
+      "current_equal": true,
+      "different_future_coordinates": 50135,
+      "future_image_latent_mae": 0.005514109507203102,
+      "future_proprio_latent_mae": 0.002462968463078141,
+      "action_latent_mae": 0.002673962851986289
+    },
+    {
+      "origin": 213,
+      "repeat": 0,
+      "current_equal": true,
+      "different_future_coordinates": 50126,
+      "future_image_latent_mae": 0.006615447346121073,
+      "future_proprio_latent_mae": 0.0023471249733120203,
+      "action_latent_mae": 0.0019839529413729906
+    },
+    {
+      "origin": 213,
+      "repeat": 1,
+      "current_equal": true,
+      "different_future_coordinates": 50135,
+      "future_image_latent_mae": 0.0056395684368908405,
+      "future_proprio_latent_mae": 0.00250026467256248,
+      "action_latent_mae": 0.0019839529413729906
+    },
+    {
+      "origin": 213,
+      "repeat": 2,
+      "current_equal": true,
+      "different_future_coordinates": 50140,
+      "future_image_latent_mae": 0.006494943983852863,
+      "future_proprio_latent_mae": 0.002479708520695567,
+      "action_latent_mae": 0.0019839529413729906
+    }
+  ],
+  "scope": "within this checkpoint only; latent distances are descriptive, not semantic fidelity metrics"
+}

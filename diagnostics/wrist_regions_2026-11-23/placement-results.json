@@ -1,0 +1,356 @@
+{
+  "trajectories": {
+    "218": {
+      "rim": {
+        "completed": true,
+        "source_job": "pr02-e218-body_target-r0",
+        "trace_sha256": "d9330d90ff744c68e01ed63a617269af80b33f1cf2f0f076648fbbace536e50d",
+        "command_sha256": "c7db1cfd8fe6b03475b37a991ef3ea75b7f6b0aae3278435f4815b8130e28106",
+        "first_release_phase_gripper_command": -1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.03174573210710911,
+            "abs_z_m": 0.07293656745983212,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 5.643688194269089e-05
+          },
+          "416": {
+            "flag": true,
+            "xy_m": 0.025935545806304184,
+            "abs_z_m": 0.04837367200557874,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": false,
+            "position_span_m": 2.1006897194066707e-08
+          }
+        }
+      },
+      "handle": {
+        "completed": false,
+        "source_job": "pr02-e218-handle_target-r0",
+        "trace_sha256": "75d7cc64789beccc16fe5400356a0efc3889192dd7ab35097fa1cfc6c7b78c1d",
+        "command_sha256": "11d2eff9841608680364247260dc462f0f8eabf65d454147aa287dfa152e5086",
+        "first_release_phase_gripper_command": 1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.04059484136897989,
+            "abs_z_m": 0.04979866042297165,
+            "machine_contact": false,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 4.057036665564367e-05
+          },
+          "416": {
+            "flag": false,
+            "xy_m": 0.04049059220698615,
+            "abs_z_m": 0.049700564099849576,
+            "machine_contact": false,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 3.958341658657992e-05
+          }
+        }
+      }
+    },
+    "219": {
+      "rim": {
+        "completed": false,
+        "source_job": "pr02-e219-body_target-r0",
+        "trace_sha256": "737c91486228cc851b06ae3f6b797b0b95a5b756708cb1434ef56d78ebb276b8",
+        "command_sha256": "398486b94c44ed4f66048fe65b952ac02ef2c92c5de0f072cad1689a01c88f3d",
+        "first_release_phase_gripper_command": 1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.035550393809808546,
+            "abs_z_m": 0.0651318861347443,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 0.00016979965539258473
+          },
+          "416": {
+            "flag": false,
+            "xy_m": 0.03520476627463394,
+            "abs_z_m": 0.06430528744612785,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 0.00026354106475015
+          }
+        }
+      },
+      "handle": {
+        "completed": true,
+        "source_job": "pr02-e219-handle_target-r0",
+        "trace_sha256": "508f77c4ec37c27e4b1a44c5d0ee2f9249a5ffd737617c3824315a396a3d9ea0",
+        "command_sha256": "a2c5574b244d15037ca158aee4fd7efcbf9623c2da628795a3d43e68c49fc0be",
+        "first_release_phase_gripper_command": -1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.02572051006526788,
+            "abs_z_m": 0.04528660569725185,
+            "machine_contact": false,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 3.2534653392741175e-05
+          },
+          "416": {
+            "flag": true,
+            "xy_m": 0.024119331450035773,
+            "abs_z_m": 0.04275902909771512,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": false,
+            "position_span_m": 0.00017869524308574534
+          }
+        }
+      }
+    },
+    "220": {
+      "rim": {
+        "completed": false,
+        "source_job": "pr02-e220-body_target-r0",
+        "trace_sha256": "585df4ea6a34854d81d91cfee6065cf1c6a949826fb7f36281d86d50348e7947",
+        "command_sha256": "c6953021d37f92c40b14cfdd77edf54483997b215070424cdf2860e8e2fde224",
+        "first_release_phase_gripper_command": 1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.06926985032358175,
+            "abs_z_m": 0.06258070792330583,
+            "machine_contact": false,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 0.00023259549086231834
+          },
+          "416": {
+            "flag": false,
+            "xy_m": 0.06915221728178603,
+            "abs_z_m": 0.0618384340027851,
+            "machine_contact": false,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 0.00022299494140553557
+          }
+        }
+      },
+      "handle": {
+        "completed": true,
+        "source_job": "pr02-e220-handle_target-r0",
+        "trace_sha256": "93c79e7ce2045aaf1ed35067c75c09716aa0462f02adf0a562bb3340f159700a",
+        "command_sha256": "6dab88da382dfa03506333c04d315e106ed51f7778a533b5a861c43059a4c7d5",
+        "first_release_phase_gripper_command": -1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.015275810726306162,
+            "abs_z_m": 0.0516340350286153,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 0.0002844158308281152
+          },
+          "416": {
+            "flag": true,
+            "xy_m": 0.01521009026074477,
+            "abs_z_m": 0.05209396947315126,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": false,
+            "position_span_m": 3.997749371607792e-05
+          }
+        }
+      }
+    },
+    "221": {
+      "rim": {
+        "completed": false,
+        "source_job": "pr02-e221-body_target-r0",
+        "trace_sha256": "fcd41ca997b28277749e5a5c95fe69b760ecd923713c64ded90f61c00f98da73",
+        "command_sha256": "7ce26816fddd243bc2c17b2c87f6fb0e16e6e98443fb687e40c0cfa803e0ede1",
+        "first_release_phase_gripper_command": 1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.03687249822999025,
+            "abs_z_m": 0.06747211040246315,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 8.600848370919358e-05
+          },
+          "416": {
+            "flag": false,
+            "xy_m": 0.03679707374928114,
+            "abs_z_m": 0.06711307134902622,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 9.169881417053575e-05
+          }
+        }
+      },
+      "handle": {
+        "completed": true,
+        "source_job": "pr02-e221-handle_target-r0",
+        "trace_sha256": "4f6f6feb817502240571b63b2419a8e34ff75e153efccf3d406ece1c928acf8b",
+        "command_sha256": "971b59e2ad5cd53b05ea90dc13134f2b083859ac315ff4286ff943a924775827",
+        "first_release_phase_gripper_command": -1.0,
+        "windows": {
+          "384": {
+            "flag": false,
+            "xy_m": 0.017575872056264718,
+            "abs_z_m": 0.05073677299420676,
+            "machine_contact": false,
+            "counter_contact": false,
+            "both_fingers": true,
+            "position_span_m": 1.9574489602643786e-05
+          },
+          "416": {
+            "flag": true,
+            "xy_m": 0.020083092485292945,
+            "abs_z_m": 0.04492279001925348,
+            "machine_contact": true,
+            "counter_contact": false,
+            "both_fingers": false,
+            "position_span_m": 7.145599111344954e-08
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "384": {
+      "origins": {
+        "218": {
+          "flags": {
+            "rim": false,
+            "handle": false
+          },
+          "tied": true,
+          "choice": "handle",
+          "completed": false
+        },
+        "219": {
+          "flags": {
+            "rim": false,
+            "handle": false
+          },
+          "tied": true,
+          "choice": "handle",
+          "completed": true
+        },
+        "220": {
+          "flags": {
+            "rim": false,
+            "handle": false
+          },
+          "tied": true,
+          "choice": "handle",
+          "completed": true
+        },
+        "221": {
+          "flags": {
+            "rim": false,
+            "handle": false
+          },
+          "tied": true,
+          "choice": "handle",
+          "completed": true
+        }
+      },
+      "ties": 4,
+      "completions": 3
+    },
+    "416": {
+      "origins": {
+        "218": {
+          "flags": {
+            "rim": true,
+            "handle": false
+          },
+          "tied": false,
+          "choice": "rim",
+          "completed": true
+        },
+        "219": {
+          "flags": {
+            "rim": false,
+            "handle": true
+          },
+          "tied": false,
+          "choice": "handle",
+          "completed": true
+        },
+        "220": {
+          "flags": {
+            "rim": false,
+            "handle": true
+          },
+          "tied": false,
+          "choice": "handle",
+          "completed": true
+        },
+        "221": {
+          "flags": {
+            "rim": false,
+            "handle": true
+          },
+          "tied": false,
+          "choice": "handle",
+          "completed": true
+        }
+      },
+      "ties": 0,
+      "completions": 4
+    },
+    "first_command_open": {
+      "origins": {
+        "218": {
+          "flags": {
+            "rim": true,
+            "handle": false
+          },
+          "tied": false,
+          "choice": "rim",
+          "completed": true
+        },
+        "219": {
+          "flags": {
+            "rim": false,
+            "handle": true
+          },
+          "tied": false,
+          "choice": "handle",
+          "completed": true
+        },
+        "220": {
+          "flags": {
+            "rim": false,
+            "handle": true
+          },
+          "tied": false,
+          "choice": "handle",
+          "completed": true
+        },
+        "221": {
+          "flags": {
+            "rim": false,
+            "handle": true
+          },
+          "tied": false,
+          "choice": "handle",
+          "completed": true
+        }
+      },
+      "ties": 0,
+      "completions": 4
+    }
+  }
+}

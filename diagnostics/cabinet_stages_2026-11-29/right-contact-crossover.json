@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 6820,
+    "fixture": "right",
+    "side_mm": 22.929,
+    "depth_mm": -0.893,
+    "height_mm": -9.098,
+    "lead_scale": 0.45,
+    "reset_seed": 6302,
+    "settings_from": 6302
+  },
+  {
+    "seed": 6821,
+    "fixture": "right",
+    "side_mm": 23.694,
+    "depth_mm": 3.195,
+    "height_mm": -22.012,
+    "lead_scale": 0.45,
+    "reset_seed": 6302,
+    "settings_from": 6313
+  },
+  {
+    "seed": 6822,
+    "fixture": "right",
+    "side_mm": 22.929,
+    "depth_mm": -0.893,
+    "height_mm": -9.098,
+    "lead_scale": 0.45,
+    "reset_seed": 6313,
+    "settings_from": 6302
+  },
+  {
+    "seed": 6823,
+    "fixture": "right",
+    "side_mm": 23.694,
+    "depth_mm": 3.195,
+    "height_mm": -22.012,
+    "lead_scale": 0.45,
+    "reset_seed": 6313,
+    "settings_from": 6313
+  }
+]

@@ -1,0 +1,3377 @@
+{
+  "source_hashes": {
+    "diagnostics/lane_goal_transfer_2026-11-26/protocol.md": "de2d9f69eecce14abedb267e891c3aa0a6af8e4ca3731df96ca99d8962bb553a",
+    "diagnostics/lane_goal_transfer_2026-11-26/study.py": "0ae54239e90a128712bd3ee6f054d35038833f15213d5ca8172a00e29c327435",
+    "diagnostics/side_contact_push_2026-11-25/model.py": "f988d6880ff71d8df360e3be55552aa51e10a022920e270a0f0ad4f9a31b3052",
+    "outputs/near39_push_2026-11-25/sealed-choices.json": "250433796cfc1d3bc44cfc4bc26c52d4d72cf24952c3936f6a070f9c23deba47",
+    "diagnostics/near39_push_2026-11-25/results.json": "910f4d9a2473772bbe16e7417b264ad8a93dbf4e0071eb8dfcd07afcabc2475c",
+    "outputs/side_contact_push_2026-11-25/sealed-choices.json": "129cd925558c0e4a85ab6170d3f6e8c40872405cb120e1b6ce4bf596ef797651",
+    "outputs/side_contact_push_2026-11-25/rollout-receipt.json": "8a8c0bf026f60c61cd9f14cf1588a6009a1169d4c85cddb81cc39c9e7ddabc11",
+    "outputs/same_side_push_2026-11-24/source/choice.py": "b0d9e46b360fe77c2ee483efe153f5f036ca8afa398590293b09888b696fc8ba"
+  },
+  "development": [
+    4800,
+    4801,
+    4802,
+    4803,
+    4804,
+    4805,
+    4806,
+    4807,
+    4808,
+    4809,
+    4810,
+    4811,
+    4812,
+    4813,
+    4814,
+    4815
+  ],
+  "widths_mm": [
+    55,
+    60,
+    65,
+    70,
+    75
+  ],
+  "weights": {
+    "components": [
+      [
+        4.656955455080698,
+        33.00713631151611,
+        61.118599187648904,
+        17.05237591505007,
+        32.002170037749245,
+        78.40605064181092
+      ],
+      [
+        6.656652589402378,
+        3.79583987144508,
+        1.1595990868116821,
+        4.273139795687441,
+        5.733899892478856,
+        -5.265846056061032
+      ],
+      [
+        3.004165838072529,
+        2.6160032688602435,
+        -1.5301973893723253,
+        4.198880715708663,
+        0.7524572444823866,
+        -0.19196852523034605
+      ],
+      [
+        -0.10110995025389985,
+        -6.64095855304477,
+        1.3376969697128789,
+        -5.376929365749541,
+        4.950614016816428,
+        -7.57031236352093
+      ],
+      [
+        0.9519085463620093,
+        3.1512695982580077,
+        0.9950554447830486,
+        5.43678616026861,
+        -7.260323733294102,
+        8.891552814295325
+      ],
+      [
+        0.22901357553749252,
+        1.6406982810520132,
+        -0.6671448163205076,
+        -0.11608988256154326,
+        0.757208598563533,
+        -0.10648961797978401
+      ]
+    ],
+    "margin": {
+      "55": [
+        [
+          -17.20944214633992
+        ],
+        [
+          6.383052417352364
+        ],
+        [
+          -1.2639185735177145
+        ],
+        [
+          8.951530089076432
+        ],
+        [
+          -7.920100907864115
+        ],
+        [
+          -0.5167829609670404
+        ]
+      ],
+      "60": [
+        [
+          -15.874997665780661
+        ],
+        [
+          5.51503811913749
+        ],
+        [
+          -0.527863395301
+        ],
+        [
+          9.205032975501936
+        ],
+        [
+          -8.046417540920501
+        ],
+        [
+          -0.14953579104015502
+        ]
+      ],
+      "65": [
+        [
+          -13.199242603235895
+        ],
+        [
+          3.416045206726835
+        ],
+        [
+          -0.6599761183892323
+        ],
+        [
+          9.333709131651615
+        ],
+        [
+          -8.111809466024075
+        ],
+        [
+          -0.014856354216007561
+        ]
+      ],
+      "70": [
+        [
+          -10.905338114683794
+        ],
+        [
+          1.95702256810045
+        ],
+        [
+          -0.437857188204987
+        ],
+        [
+          8.582914100156145
+        ],
+        [
+          -7.652722895848476
+        ],
+        [
+          0.6939021186206012
+        ]
+      ],
+      "75": [
+        [
+          -8.809243531392946
+        ],
+        [
+          1.2643545659399917
+        ],
+        [
+          -1.0043097969672539
+        ],
+        [
+          6.968131177299052
+        ],
+        [
+          -7.195553305463628
+        ],
+        [
+          1.6909598840633244
+        ]
+      ]
+    }
+  },
+  "rows": [
+    {
+      "origin": 4900,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          -2.161414048610086,
+          38.37378506447889,
+          60.283200075287276
+        ],
+        [
+          20.208127427395826,
+          15.998377594227497,
+          98.0864327581789
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -21.860892314115176,
+              -21.789330441302628
+            ],
+            "symmetric": [
+              -7.772454621348281,
+              -17.998879179935113
+            ],
+            "side": [
+              -7.439649302234265,
+              -25.899312600373843
+            ],
+            "side_command": [
+              -7.700082809219154,
+              -25.98899064737742
+            ],
+            "direct_components": [
+              -5.283200075287276,
+              -43.0864327581789
+            ]
+          },
+          "direct_margin_difference_mm": -37.775409338732004,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -21.860892314115176,
+              -21.789330441302628
+            ],
+            "symmetric": [
+              -7.772454621348281,
+              -12.99887917993511
+            ],
+            "side": [
+              -5.808977936636798,
+              -20.899312600373843
+            ],
+            "side_command": [
+              -5.663100228445551,
+              -20.98899064737742
+            ],
+            "direct_components": [
+              -2.161414048610086,
+              -38.0864327581789
+            ]
+          },
+          "direct_margin_difference_mm": -36.3378381485234,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -21.860892314115176,
+              -21.789330441302628
+            ],
+            "symmetric": [
+              -7.772454621348281,
+              -7.998879179935112
+            ],
+            "side": [
+              -5.808977936636798,
+              -15.899312600373841
+            ],
+            "side_command": [
+              -5.663100228445551,
+              -15.98899064737742
+            ],
+            "direct_components": [
+              -2.161414048610086,
+              -33.0864327581789
+            ]
+          },
+          "direct_margin_difference_mm": -31.861825207804564,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -21.860892314115176,
+              -21.789330441302628
+            ],
+            "symmetric": [
+              -7.772454621348281,
+              -2.9988791799351113
+            ],
+            "side": [
+              -5.808977936636798,
+              -10.899312600373841
+            ],
+            "side_command": [
+              -5.663100228445551,
+              -10.98899064737742
+            ],
+            "direct_components": [
+              -2.161414048610086,
+              -28.0864327581789
+            ]
+          },
+          "direct_margin_difference_mm": -26.822846592623108,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -21.860892314115176,
+              -21.789330441302628
+            ],
+            "symmetric": [
+              -7.772454621348281,
+              2.0011208200648887
+            ],
+            "side": [
+              -5.808977936636798,
+              -5.899312600373847
+            ],
+            "side_command": [
+              -5.663100228445551,
+              -5.98899064737743
+            ],
+            "direct_components": [
+              -2.161414048610086,
+              -23.0864327581789
+            ]
+          },
+          "direct_margin_difference_mm": -20.969971646004872,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4901,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          -4.1632005729464545,
+          17.347234482274544,
+          62.51142395720834
+        ],
+        [
+          0.5834827439934138,
+          36.95184114717332,
+          68.17221629568463
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "symmetric": [
+              -7.313797465227567,
+              -18.368483361201186
+            ],
+            "side": [
+              -9.18129277705303,
+              -10.700850754732372
+            ],
+            "side_command": [
+              -9.479220862220341,
+              -10.293214718509532
+            ],
+            "direct_components": [
+              -7.511423957208343,
+              -13.172216295684635
+            ]
+          },
+          "direct_margin_difference_mm": -5.582207996819918,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "symmetric": [
+              -7.313797465227567,
+              -13.368483361201186
+            ],
+            "side": [
+              -9.18129277705303,
+              -5.700850754732372
+            ],
+            "side_command": [
+              -9.479220862220341,
+              -5.293214718509532
+            ],
+            "direct_components": [
+              -4.1632005729464545,
+              -8.172216295684635
+            ]
+          },
+          "direct_margin_difference_mm": -4.0920908953062565,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "symmetric": [
+              -7.313797465227567,
+              -8.368483361201186
+            ],
+            "side": [
+              -9.18129277705303,
+              -2.6083642842098773
+            ],
+            "side_command": [
+              -9.479220862220341,
+              -2.930290657746769
+            ],
+            "direct_components": [
+              -4.1632005729464545,
+              -3.1722162956846347
+            ]
+          },
+          "direct_margin_difference_mm": 0.4447360644733906,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "symmetric": [
+              -7.313797465227567,
+              -3.3684833612011857
+            ],
+            "side": [
+              -9.18129277705303,
+              -2.6083642842098773
+            ],
+            "side_command": [
+              -9.479220862220341,
+              -2.930290657746769
+            ],
+            "direct_components": [
+              -4.1632005729464545,
+              0.5834827439934138
+            ]
+          },
+          "direct_margin_difference_mm": 2.0343250684530085,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -21.526785524270093,
+              -21.43640983612975
+            ],
+            "symmetric": [
+              -7.313797465227567,
+              1.6315166387988047
+            ],
+            "side": [
+              -9.18129277705303,
+              -2.6083642842098773
+            ],
+            "side_command": [
+              -9.479220862220341,
+              -2.930290657746769
+            ],
+            "direct_components": [
+              -4.1632005729464545,
+              0.5834827439934138
+            ]
+          },
+          "direct_margin_difference_mm": 2.355184237050477,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4902,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          10.470699025897439,
+          39.91254849229988,
+          60.48867372007222
+        ],
+        [
+          18.453726552680248,
+          43.70601054748942,
+          67.88328453595972
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "symmetric": [
+              -9.420893528115315,
+              -18.062204730030032
+            ],
+            "side": [
+              -10.996335681747402,
+              -17.214287293483068
+            ],
+            "side_command": [
+              -11.511241995126213,
+              -17.428253444884874
+            ],
+            "direct_components": [
+              -5.488673720072221,
+              -12.883284535959717
+            ]
+          },
+          "direct_margin_difference_mm": -7.401725160355139,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "symmetric": [
+              -4.4208935281153146,
+              -13.062204730030032
+            ],
+            "side": [
+              -5.996335681747401,
+              -12.214287293483068
+            ],
+            "side_command": [
+              -6.511241995126213,
+              -12.428253444884874
+            ],
+            "direct_components": [
+              -0.4886737200722209,
+              -7.883284535959717
+            ]
+          },
+          "direct_margin_difference_mm": -7.483593462845538,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "symmetric": [
+              0.5791064718846854,
+              -8.062204730030032
+            ],
+            "side": [
+              -0.9963356817474013,
+              -7.214287293483068
+            ],
+            "side_command": [
+              -1.5112419951262126,
+              -7.428253444884874
+            ],
+            "direct_components": [
+              4.511326279927779,
+              -2.8832845359597172
+            ]
+          },
+          "direct_margin_difference_mm": -7.388905936702375,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "symmetric": [
+              5.5791064718846854,
+              -3.0622047300300324
+            ],
+            "side": [
+              4.003664318252599,
+              -2.2142872934830677
+            ],
+            "side_command": [
+              3.4887580048737874,
+              -2.4282534448848736
+            ],
+            "direct_components": [
+              9.51132627992778,
+              2.1167154640402828
+            ]
+          },
+          "direct_margin_difference_mm": -6.52201849014335,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -22.217146839896746,
+              -21.55296866519929
+            ],
+            "symmetric": [
+              10.030569297356125,
+              1.9377952699699648
+            ],
+            "side": [
+              9.003664318252595,
+              2.785712706516931
+            ],
+            "side_command": [
+              8.48875800487378,
+              2.57174655511512
+            ],
+            "direct_components": [
+              10.470699025897439,
+              7.116715464040283
+            ]
+          },
+          "direct_margin_difference_mm": -3.384413138733294,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4903,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          12.478183226220073,
+          32.656659590464585,
+          66.95022766636372
+        ],
+        [
+          21.817142099953777,
+          33.80312102255017,
+          75.94054520888945
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "symmetric": [
+              -9.288868213803042,
+              -17.516975645980637
+            ],
+            "side": [
+              -7.753830568464593,
+              -18.308808509732728
+            ],
+            "side_command": [
+              -8.07039303173405,
+              -18.72949333541719
+            ],
+            "direct_components": [
+              -11.950227666363716,
+              -20.940545208889446
+            ]
+          },
+          "direct_margin_difference_mm": -9.043216394963125,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "symmetric": [
+              -4.288868213803042,
+              -12.516975645980637
+            ],
+            "side": [
+              -2.7538305684645934,
+              -13.308808509732728
+            ],
+            "side_command": [
+              -3.0703930317340493,
+              -13.729493335417189
+            ],
+            "direct_components": [
+              -6.950227666363716,
+              -15.940545208889446
+            ]
+          },
+          "direct_margin_difference_mm": -9.593667326412179,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "symmetric": [
+              0.7111317861969582,
+              -7.5169756459806365
+            ],
+            "side": [
+              2.2461694315354066,
+              -8.308808509732728
+            ],
+            "side_command": [
+              1.9296069682659507,
+              -8.729493335417189
+            ],
+            "direct_components": [
+              -1.9502276663637161,
+              -10.940545208889446
+            ]
+          },
+          "direct_margin_difference_mm": -9.709632569481116,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "symmetric": [
+              5.711131786196958,
+              -2.5169756459806365
+            ],
+            "side": [
+              7.246169431535407,
+              -3.308808509732728
+            ],
+            "side_command": [
+              6.929606968265951,
+              -3.729493335417189
+            ],
+            "direct_components": [
+              3.049772333636284,
+              -5.940545208889446
+            ]
+          },
+          "direct_margin_difference_mm": -10.18782947376571,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -22.41637496536821,
+              -22.5168539068052
+            ],
+            "symmetric": [
+              9.8018428221844,
+              2.4830243540193604
+            ],
+            "side": [
+              8.763536335046197,
+              1.69119149026727
+            ],
+            "side_command": [
+              9.218902143273585,
+              1.27050666458281
+            ],
+            "direct_components": [
+              8.049772333636284,
+              -0.9405452088894464
+            ]
+          },
+          "direct_margin_difference_mm": -10.335367837269057,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4904,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          1.2268731689912078,
+          39.94135316547852,
+          58.692489819426854
+        ],
+        [
+          28.255586079391723,
+          12.390718083210391,
+          101.85472924793446
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -14.997959600123588,
+              -14.634309911124658
+            ],
+            "symmetric": [
+              -4.842616348274845,
+              -18.279184704709042
+            ],
+            "side": [
+              -7.246013661882877,
+              -27.102853852405
+            ],
+            "side_command": [
+              -7.796665656142267,
+              -27.366586057935223
+            ],
+            "direct_components": [
+              -3.6924898194268536,
+              -46.85472924793446
+            ]
+          },
+          "direct_margin_difference_mm": -43.07471817455232,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -14.997959600123588,
+              -14.634309911124658
+            ],
+            "symmetric": [
+              -0.39118654001096614,
+              -13.279184704709044
+            ],
+            "side": [
+              -2.246013661882877,
+              -22.102853852405
+            ],
+            "side_command": [
+              -2.7966656561422667,
+              -22.366586057935223
+            ],
+            "direct_components": [
+              1.2268731689912078,
+              -41.85472924793446
+            ]
+          },
+          "direct_margin_difference_mm": -40.77142881344657,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -14.997959600123588,
+              -14.634309911124658
+            ],
+            "symmetric": [
+              -0.38816598583750356,
+              -8.279184704709044
+            ],
+            "side": [
+              1.9418653826139405,
+              -17.102853852405
+            ],
+            "side_command": [
+              2.2033343438577333,
+              -17.366586057935223
+            ],
+            "direct_components": [
+              1.2268731689912078,
+              -36.85472924793446
+            ]
+          },
+          "direct_margin_difference_mm": -36.20978867364577,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -14.997959600123588,
+              -14.634309911124658
+            ],
+            "symmetric": [
+              -0.38816598583750356,
+              -3.2791847047090434
+            ],
+            "side": [
+              1.9418653826139405,
+              -12.102853852405
+            ],
+            "side_command": [
+              2.3986841144083004,
+              -12.366586057935223
+            ],
+            "direct_components": [
+              1.2268731689912078,
+              -31.854729247934458
+            ]
+          },
+          "direct_margin_difference_mm": -31.510767655908058,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -14.997959600123588,
+              -14.634309911124658
+            ],
+            "symmetric": [
+              -0.38816598583750356,
+              1.7208152952909537
+            ],
+            "side": [
+              1.9418653826139405,
+              -7.102853852405005
+            ],
+            "side_command": [
+              2.3986841144083004,
+              -7.366586057935223
+            ],
+            "direct_components": [
+              1.2268731689912078,
+              -26.854729247934458
+            ]
+          },
+          "direct_margin_difference_mm": -28.138583487102277,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4905,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          -0.5213035142831175,
+          22.906552827457897,
+          58.21208438653611
+        ],
+        [
+          5.156994723731233,
+          39.917143343180335,
+          66.75825452661253
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -14.67027017702054,
+              -14.524586057911018
+            ],
+            "symmetric": [
+              -5.149158562348565,
+              -18.082581813345698
+            ],
+            "side": [
+              -2.810387546732518,
+              -9.930716039325
+            ],
+            "side_command": [
+              -2.6067182784686196,
+              -9.776422586182406
+            ],
+            "direct_components": [
+              -3.2120843865361124,
+              -11.758254526612532
+            ]
+          },
+          "direct_margin_difference_mm": -8.248772498964602,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -14.67027017702054,
+              -14.524586057911018
+            ],
+            "symmetric": [
+              -0.3063752123977473,
+              -13.082581813345698
+            ],
+            "side": [
+              -2.3548263688764175,
+              -4.930716039325001
+            ],
+            "side_command": [
+              -2.477145542090432,
+              -4.776422586182406
+            ],
+            "direct_components": [
+              -0.5213035142831175,
+              -6.758254526612532
+            ]
+          },
+          "direct_margin_difference_mm": -4.621722706229758,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -14.67027017702054,
+              -14.524586057911018
+            ],
+            "symmetric": [
+              -0.03592260852687545,
+              -8.082581813345698
+            ],
+            "side": [
+              -2.3548263688764175,
+              0.06928396067499894
+            ],
+            "side_command": [
+              -2.477145542090432,
+              0.2235774138175941
+            ],
+            "direct_components": [
+              -0.5213035142831175,
+              -1.7582545266125322
+            ]
+          },
+          "direct_margin_difference_mm": 0.4584750471560623,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "tight",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -14.67027017702054,
+              -14.524586057911018
+            ],
+            "symmetric": [
+              -0.03592260852687545,
+              -3.0825818133456977
+            ],
+            "side": [
+              -2.3548263688764175,
+              4.533625056283491
+            ],
+            "side_command": [
+              -2.477145542090432,
+              4.402645740352731
+            ],
+            "direct_components": [
+              -0.5213035142831175,
+              3.2417454733874678
+            ]
+          },
+          "direct_margin_difference_mm": 3.891127481001385,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -14.67027017702054,
+              -14.524586057911018
+            ],
+            "symmetric": [
+              -0.03592260852687545,
+              1.9174181866542979
+            ],
+            "side": [
+              -2.3548263688764175,
+              4.566923232134434
+            ],
+            "side_command": [
+              -2.477145542090432,
+              4.402645740352731
+            ],
+            "direct_components": [
+              -0.5213035142831175,
+              5.156994723731233
+            ]
+          },
+          "direct_margin_difference_mm": 5.00801020668666,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4906,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          14.204743864457825,
+          41.316662579031785,
+          59.19656206936433
+        ],
+        [
+          24.936861811498265,
+          42.82191831617361,
+          68.71195845211977
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -14.432783729884456,
+              -13.692172602247469
+            ],
+            "symmetric": [
+              -9.077322473554212,
+              -18.140486444796398
+            ],
+            "side": [
+              -10.832456493873602,
+              -17.394292947016442
+            ],
+            "side_command": [
+              -11.430851558504273,
+              -17.468001096676588
+            ],
+            "direct_components": [
+              -4.196562069364333,
+              -13.711958452119774
+            ]
+          },
+          "direct_margin_difference_mm": -9.476064170476485,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -14.432783729884456,
+              -13.692172602247469
+            ],
+            "symmetric": [
+              -4.0773224735542115,
+              -13.1404864447964
+            ],
+            "side": [
+              -5.832456493873603,
+              -12.394292947016444
+            ],
+            "side_command": [
+              -6.430851558504273,
+              -12.468001096676588
+            ],
+            "direct_components": [
+              0.8034379306356669,
+              -8.711958452119774
+            ]
+          },
+          "direct_margin_difference_mm": -8.960460026527214,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -14.432783729884456,
+              -13.692172602247469
+            ],
+            "symmetric": [
+              0.9226775264457885,
+              -8.1404864447964
+            ],
+            "side": [
+              -0.8324564938736027,
+              -7.394292947016443
+            ],
+            "side_command": [
+              -1.4308515585042727,
+              -7.468001096676588
+            ],
+            "direct_components": [
+              5.803437930635667,
+              -3.7119584521197737
+            ]
+          },
+          "direct_margin_difference_mm": -9.12450788055909,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -14.432783729884456,
+              -13.692172602247469
+            ],
+            "symmetric": [
+              5.9226775264457885,
+              -3.1404864447963994
+            ],
+            "side": [
+              4.167543506126397,
+              -2.3942929470164436
+            ],
+            "side_command": [
+              3.5691484414957273,
+              -2.4680010966765877
+            ],
+            "direct_components": [
+              10.803437930635667,
+              1.2880415478802263
+            ]
+          },
+          "direct_margin_difference_mm": -8.850464473789762,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -14.432783729884456,
+              -13.692172602247469
+            ],
+            "symmetric": [
+              10.922677526445787,
+              1.859513555203594
+            ],
+            "side": [
+              9.167543506126394,
+              2.605707052983556
+            ],
+            "side_command": [
+              8.569148441495727,
+              2.5319989033234096
+            ],
+            "direct_components": [
+              14.204743864457825,
+              6.288041547880226
+            ]
+          },
+          "direct_margin_difference_mm": -7.955927911338614,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4907,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          16.80157677828581,
+          38.70063418598721,
+          63.1721972351456
+        ],
+        [
+          27.26494037954997,
+          36.40406866329808,
+          75.04531097472356
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -13.682662926134126,
+              -13.617003211571268
+            ],
+            "symmetric": [
+              -9.36233683718404,
+              -17.94105444594688
+            ],
+            "side": [
+              -7.53518556760682,
+              -18.74553711817866
+            ],
+            "side_command": [
+              -8.075832714365262,
+              -19.079724999027405
+            ],
+            "direct_components": [
+              -8.172197235145603,
+              -20.045310974723563
+            ]
+          },
+          "direct_margin_difference_mm": -11.728532906934289,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -13.682662926134126,
+              -13.617003211571268
+            ],
+            "symmetric": [
+              -4.362336837184041,
+              -12.94105444594688
+            ],
+            "side": [
+              -2.535185567606819,
+              -13.74553711817866
+            ],
+            "side_command": [
+              -3.075832714365262,
+              -14.079724999027405
+            ],
+            "direct_components": [
+              -3.172197235145603,
+              -15.045310974723563
+            ]
+          },
+          "direct_margin_difference_mm": -10.392040499843029,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -13.682662926134126,
+              -13.617003211571268
+            ],
+            "symmetric": [
+              0.6376631628159591,
+              -7.94105444594688
+            ],
+            "side": [
+              2.464814432393181,
+              -8.74553711817866
+            ],
+            "side_command": [
+              1.9241672856347378,
+              -9.079724999027405
+            ],
+            "direct_components": [
+              1.8278027648543969,
+              -10.045310974723563
+            ]
+          },
+          "direct_margin_difference_mm": -10.255771871925807,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -13.682662926134126,
+              -13.617003211571268
+            ],
+            "symmetric": [
+              5.637663162815959,
+              -2.94105444594688
+            ],
+            "side": [
+              7.46481443239318,
+              -3.7455371181786603
+            ],
+            "side_command": [
+              6.924167285634738,
+              -4.079724999027405
+            ],
+            "direct_components": [
+              6.827802764854397,
+              -5.045310974723563
+            ]
+          },
+          "direct_margin_difference_mm": -9.123462545652265,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -13.682662926134126,
+              -13.617003211571268
+            ],
+            "symmetric": [
+              10.637663162815956,
+              2.0589455540531145
+            ],
+            "side": [
+              12.464814432393176,
+              1.254462881821336
+            ],
+            "side_command": [
+              11.924167285634738,
+              0.9202750009725946
+            ],
+            "direct_components": [
+              11.827802764854397,
+              -0.045310974723562936
+            ]
+          },
+          "direct_margin_difference_mm": -8.552040702327732,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4908,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          -2.50255617310178,
+          38.45617109601059,
+          60.101013266055816
+        ],
+        [
+          21.169703746035868,
+          14.06528096104416,
+          100.17600320094667
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.319321623846833,
+              -19.410085602460125
+            ],
+            "side": [
+              -8.836717067713368,
+              -27.89770605339275
+            ],
+            "side_command": [
+              -8.68830999172416,
+              -27.81425584694449
+            ],
+            "direct_components": [
+              -5.101013266055816,
+              -45.17600320094667
+            ]
+          },
+          "direct_margin_difference_mm": -40.03881022714053,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.257265383121925,
+              -14.410085602460123
+            ],
+            "side": [
+              -5.1702876057558536,
+              -22.89770605339275
+            ],
+            "side_command": [
+              -5.326737880345315,
+              -22.81425584694449
+            ],
+            "direct_components": [
+              -2.50255617310178,
+              -40.17600320094667
+            ]
+          },
+          "direct_margin_difference_mm": -38.42355116335138,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.257265383121925,
+              -9.410085602460123
+            ],
+            "side": [
+              -5.1702876057558536,
+              -17.89770605339275
+            ],
+            "side_command": [
+              -5.326737880345315,
+              -17.81425584694449
+            ],
+            "direct_components": [
+              -2.50255617310178,
+              -35.17600320094667
+            ]
+          },
+          "direct_margin_difference_mm": -33.69389892192076,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.257265383121925,
+              -4.410085602460124
+            ],
+            "side": [
+              -5.1702876057558536,
+              -12.897706053392747
+            ],
+            "side_command": [
+              -5.326737880345315,
+              -12.81425584694449
+            ],
+            "direct_components": [
+              -2.50255617310178,
+              -30.176003200946667
+            ]
+          },
+          "direct_margin_difference_mm": -28.458630731247297,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -22.060212664555408,
+              -22.034560557677235
+            ],
+            "symmetric": [
+              -7.257265383121925,
+              0.5899143975398721
+            ],
+            "side": [
+              -5.1702876057558536,
+              -7.897706053392753
+            ],
+            "side_command": [
+              -5.326737880345315,
+              -7.814255846944493
+            ],
+            "direct_components": [
+              -2.50255617310178,
+              -25.176003200946667
+            ]
+          },
+          "direct_margin_difference_mm": -22.720501190501206,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4909,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          -4.8375766749385845,
+          17.246620114510836,
+          61.091271338260846
+        ],
+        [
+          -0.29425940447594906,
+          37.9393629851526,
+          67.12464236296813
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -21.816519624677227,
+              -21.853569970112854
+            ],
+            "symmetric": [
+              -7.151729648526519,
+              -19.789570441615226
+            ],
+            "side": [
+              -9.216258400445527,
+              -11.229541491306833
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -11.500176482410097
+            ],
+            "direct_components": [
+              -6.091271338260846,
+              -12.124642362968132
+            ]
+          },
+          "direct_margin_difference_mm": -5.891197925830533,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -21.816519624677227,
+              -21.853569970112854
+            ],
+            "symmetric": [
+              -7.151729648526519,
+              -14.789570441615226
+            ],
+            "side": [
+              -9.216258400445527,
+              -6.229541491306833
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -6.500176482410097
+            ],
+            "direct_components": [
+              -4.8375766749385845,
+              -7.124642362968132
+            ]
+          },
+          "direct_margin_difference_mm": -3.710458216615803,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -21.816519624677227,
+              -21.853569970112854
+            ],
+            "symmetric": [
+              -7.151729648526519,
+              -9.789570441615226
+            ],
+            "side": [
+              -9.216258400445527,
+              -2.7675160610759346
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -2.4797285799859243
+            ],
+            "direct_components": [
+              -4.8375766749385845,
+              -2.1246423629681317
+            ]
+          },
+          "direct_margin_difference_mm": 1.3823862530209454,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -21.816519624677227,
+              -21.853569970112854
+            ],
+            "symmetric": [
+              -7.151729648526519,
+              -4.789570441615226
+            ],
+            "side": [
+              -9.216258400445527,
+              -2.7675160610759346
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -2.4797285799859243
+            ],
+            "direct_components": [
+              -4.8375766749385845,
+              -0.29425940447594906
+            ]
+          },
+          "direct_margin_difference_mm": 3.595951361320722,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "wide",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -21.816519624677227,
+              -21.853569970112854
+            ],
+            "symmetric": [
+              -7.151729648526519,
+              0.2104295583847741
+            ],
+            "side": [
+              -9.216258400445527,
+              -2.7675160610759346
+            ],
+            "side_command": [
+              -8.923602087323975,
+              -2.4797285799859243
+            ],
+            "direct_components": [
+              -4.8375766749385845,
+              -0.29425940447594906
+            ]
+          },
+          "direct_margin_difference_mm": 4.147227367573735,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "wide",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4910,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          9.7555453817965,
+          39.75168309603235,
+          60.58214706255659
+        ],
+        [
+          18.00906907343605,
+          42.84238753787555,
+          68.83518255834038
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -22.62102604438643,
+              -22.887799153456626
+            ],
+            "symmetric": [
+              -10.635900000784678,
+              -19.030440707907626
+            ],
+            "side": [
+              -12.21616809037412,
+              -18.46898579641812
+            ],
+            "side_command": [
+              -12.874931463680696,
+              -19.210484366061465
+            ],
+            "direct_components": [
+              -5.5821470625565865,
+              -13.835182558340378
+            ]
+          },
+          "direct_margin_difference_mm": -8.262582792769702,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -22.62102604438643,
+              -22.887799153456626
+            ],
+            "symmetric": [
+              -5.635900000784678,
+              -14.030440707907625
+            ],
+            "side": [
+              -7.216168090374121,
+              -13.468985796418119
+            ],
+            "side_command": [
+              -7.874931463680696,
+              -14.210484366061465
+            ],
+            "direct_components": [
+              -0.5821470625565865,
+              -8.835182558340378
+            ]
+          },
+          "direct_margin_difference_mm": -8.339743808077161,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -22.62102604438643,
+              -22.887799153456626
+            ],
+            "symmetric": [
+              -0.6359000007846779,
+              -9.030440707907625
+            ],
+            "side": [
+              -2.2161680903741208,
+              -8.468985796418119
+            ],
+            "side_command": [
+              -2.8749314636806957,
+              -9.210484366061465
+            ],
+            "direct_components": [
+              4.4178529374434135,
+              -3.835182558340378
+            ]
+          },
+          "direct_margin_difference_mm": -8.077531100395793,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -22.62102604438643,
+              -22.887799153456626
+            ],
+            "symmetric": [
+              4.364099999215322,
+              -4.030440707907625
+            ],
+            "side": [
+              2.7838319096258792,
+              -3.4689857964181194
+            ],
+            "side_command": [
+              2.1250685363193043,
+              -4.210484366061465
+            ],
+            "direct_components": [
+              9.417852937443413,
+              1.164817441659622
+            ]
+          },
+          "direct_margin_difference_mm": -7.024201138749155,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -22.62102604438643,
+              -22.887799153456626
+            ],
+            "symmetric": [
+              9.364099999215318,
+              0.969559292092372
+            ],
+            "side": [
+              7.7838319096258735,
+              1.5310142035818786
+            ],
+            "side_command": [
+              7.125068536319304,
+              0.7895156339385312
+            ],
+            "direct_components": [
+              9.7555453817965,
+              6.164817441659622
+            ]
+          },
+          "direct_margin_difference_mm": -3.6209628179742706,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4911,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          11.254455372806843,
+          31.13546380256789,
+          67.56732713919706
+        ],
+        [
+          20.268856816856864,
+          33.38049782629619,
+          75.92673587435587
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -22.823468144167226,
+              -23.065615086742568
+            ],
+            "symmetric": [
+              -10.702166825650025,
+              -18.89921288577679
+            ],
+            "side": [
+              -9.210484095620954,
+              -19.48705992129122
+            ],
+            "side_command": [
+              -8.60749868696157,
+              -19.118968920507285
+            ],
+            "direct_components": [
+              -12.567327139197062,
+              -20.92673587435587
+            ]
+          },
+          "direct_margin_difference_mm": -8.446959189432206,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -22.823468144167226,
+              -23.065615086742568
+            ],
+            "symmetric": [
+              -5.702166825650025,
+              -13.899212885776791
+            ],
+            "side": [
+              -4.210484095620953,
+              -14.48705992129122
+            ],
+            "side_command": [
+              -3.60749868696157,
+              -14.118968920507285
+            ],
+            "direct_components": [
+              -7.567327139197062,
+              -15.92673587435587
+            ]
+          },
+          "direct_margin_difference_mm": -9.309824549578803,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -22.823468144167226,
+              -23.065615086742568
+            ],
+            "symmetric": [
+              -0.7021668256500249,
+              -8.899212885776791
+            ],
+            "side": [
+              0.7895159043790466,
+              -9.48705992129122
+            ],
+            "side_command": [
+              1.39250131303843,
+              -9.118968920507285
+            ],
+            "direct_components": [
+              -2.5673271391970616,
+              -10.92673587435587
+            ]
+          },
+          "direct_margin_difference_mm": -9.363187506351888,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -22.823468144167226,
+              -23.065615086742568
+            ],
+            "symmetric": [
+              4.297833174349975,
+              -3.899212885776791
+            ],
+            "side": [
+              5.789515904379047,
+              -4.48705992129122
+            ],
+            "side_command": [
+              6.39250131303843,
+              -4.118968920507285
+            ],
+            "direct_components": [
+              2.4326728608029384,
+              -5.92673587435587
+            ]
+          },
+          "direct_margin_difference_mm": -10.10025863274619,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -22.823468144167226,
+              -23.065615086742568
+            ],
+            "symmetric": [
+              9.06209965977928,
+              1.100787114223209
+            ],
+            "side": [
+              8.570787380070554,
+              0.5129400787087803
+            ],
+            "side_command": [
+              7.937244968450298,
+              0.8810310794927084
+            ],
+            "direct_components": [
+              7.432672860802938,
+              -0.9267358743558702
+            ]
+          },
+          "direct_margin_difference_mm": -10.374197563348753,
+          "choices": {
+            "raw": "tight",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4912,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          2.0366347603652497,
+          39.939770492775295,
+          58.84849545737472
+        ],
+        [
+          27.40387865410364,
+          15.124954059527608,
+          98.88848968201579
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -14.184263092616767,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              -6.751391138649059,
+              -19.408444427499656
+            ],
+            "side": [
+              -9.082600958781386,
+              -27.387543320482575
+            ],
+            "side_command": [
+              -8.817545831474185,
+              -27.200642781246387
+            ],
+            "direct_components": [
+              -3.8484954573747174,
+              -43.88848968201579
+            ]
+          },
+          "direct_margin_difference_mm": -39.96070681632431,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -14.184263092616767,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              -1.7513911386490595,
+              -14.408444427499655
+            ],
+            "side": [
+              -4.082600958781387,
+              -22.387543320482575
+            ],
+            "side_command": [
+              -3.8175458314741846,
+              -22.200642781246387
+            ],
+            "direct_components": [
+              1.1515045426252826,
+              -38.88848968201579
+            ]
+          },
+          "direct_margin_difference_mm": -37.86532079759176,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -14.184263092616767,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              0.41327805608326956,
+              -9.408444427499655
+            ],
+            "side": [
+              0.9173990412186134,
+              -17.387543320482575
+            ],
+            "side_command": [
+              1.1824541685258154,
+              -17.200642781246387
+            ],
+            "direct_components": [
+              2.0366347603652497,
+              -33.88848968201579
+            ]
+          },
+          "direct_margin_difference_mm": -33.6939599317487,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -14.184263092616767,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              0.41327805608326956,
+              -4.4084444274996555
+            ],
+            "side": [
+              2.650544483753789,
+              -12.387543320482573
+            ],
+            "side_command": [
+              2.4123202850666465,
+              -12.200642781246387
+            ],
+            "direct_components": [
+              2.0366347603652497,
+              -28.888489682015788
+            ]
+          },
+          "direct_margin_difference_mm": -29.33000022928749,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -14.184263092616767,
+              -14.100293443055529
+            ],
+            "symmetric": [
+              0.41327805608326956,
+              0.5915555725003371
+            ],
+            "side": [
+              2.650544483753789,
+              -7.387543320482576
+            ],
+            "side_command": [
+              2.4123202850666465,
+              -7.200642781246394
+            ],
+            "direct_components": [
+              2.0366347603652497,
+              -23.888489682015788
+            ]
+          },
+          "direct_margin_difference_mm": -25.97979256480312,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "wide",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4913,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          0.3759147988922868,
+          23.735160631015503,
+          58.44376186071892
+        ],
+        [
+          6.301698676453787,
+          39.75267760413582,
+          67.17256921414835
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -13.702323018497372,
+              -13.66620176931236
+            ],
+            "symmetric": [
+              -6.607061829157398,
+              -19.623973959581203
+            ],
+            "side": [
+              -4.230412163391399,
+              -11.924813847729345
+            ],
+            "side_command": [
+              -4.291268969406964,
+              -11.667461343615571
+            ],
+            "direct_components": [
+              -3.443761860718922,
+              -12.172569214148353
+            ]
+          },
+          "direct_margin_difference_mm": -8.438139727389181,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -13.702323018497372,
+              -13.66620176931236
+            ],
+            "symmetric": [
+              -1.6070618291573975,
+              -14.623973959581201
+            ],
+            "side": [
+              -1.8791002996953374,
+              -6.924813847729344
+            ],
+            "side_command": [
+              -1.8926156721198393,
+              -6.667461343615571
+            ],
+            "direct_components": [
+              0.3759147988922868,
+              -7.1725692141483535
+            ]
+          },
+          "direct_margin_difference_mm": -4.917362059788426,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -13.702323018497372,
+              -13.66620176931236
+            ],
+            "symmetric": [
+              0.3901778708826111,
+              -9.623973959581201
+            ],
+            "side": [
+              -1.8791002996953374,
+              -1.9248138477293442
+            ],
+            "side_command": [
+              -1.8926156721198393,
+              -1.667461343615571
+            ],
+            "direct_components": [
+              0.3759147988922868,
+              -2.1725692141483535
+            ]
+          },
+          "direct_margin_difference_mm": -0.08575545851030039,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "wide",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -13.702323018497372,
+              -13.66620176931236
+            ],
+            "symmetric": [
+              0.3901778708826111,
+              -4.623973959581202
+            ],
+            "side": [
+              -1.8791002996953374,
+              3.0751861522706556
+            ],
+            "side_command": [
+              -1.8926156721198393,
+              3.332538656384429
+            ],
+            "direct_components": [
+              0.3759147988922868,
+              2.8274307858516465
+            ]
+          },
+          "direct_margin_difference_mm": 3.2387400629728047,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -13.702323018497372,
+              -13.66620176931236
+            ],
+            "symmetric": [
+              0.3901778708826111,
+              0.3760260404187936
+            ],
+            "side": [
+              -1.8791002996953374,
+              5.360743788497594
+            ],
+            "side_command": [
+              -1.8926156721198393,
+              5.112418112738419
+            ],
+            "direct_components": [
+              0.3759147988922868,
+              6.301698676453787
+            ]
+          },
+          "direct_margin_difference_mm": 4.331671637107026,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "wide",
+            "side_command": "wide",
+            "direct_components": "wide",
+            "direct_margin": "wide",
+            "original_side": "wide",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4914,
+      "side_sign": -1,
+      "direct_components_mm": [
+        [
+          12.925379504262065,
+          40.96558978754625,
+          59.4539856667155
+        ],
+        [
+          23.674533936042575,
+          41.88202089863245,
+          69.7642826679817
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -14.070038683550598,
+              -14.02150281458031
+            ],
+            "symmetric": [
+              -10.413654163860414,
+              -19.01768299317438
+            ],
+            "side": [
+              -12.15443528861123,
+              -18.604739328392288
+            ],
+            "side_command": [
+              -11.97034261223169,
+              -18.488932135701106
+            ],
+            "direct_components": [
+              -4.4539856667154964,
+              -14.764282667981703
+            ]
+          },
+          "direct_margin_difference_mm": -10.27910278896663,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -14.070038683550598,
+              -14.02150281458031
+            ],
+            "symmetric": [
+              -5.413654163860414,
+              -14.01768299317438
+            ],
+            "side": [
+              -7.1544352886112295,
+              -13.60473932839229
+            ],
+            "side_command": [
+              -6.97034261223169,
+              -13.488932135701106
+            ],
+            "direct_components": [
+              0.5460143332845036,
+              -9.764282667981703
+            ]
+          },
+          "direct_margin_difference_mm": -9.824864327338505,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -14.070038683550598,
+              -14.02150281458031
+            ],
+            "symmetric": [
+              -0.4136541638604143,
+              -9.01768299317438
+            ],
+            "side": [
+              -2.15443528861123,
+              -8.60473932839229
+            ],
+            "side_command": [
+              -1.9703426122316898,
+              -8.488932135701106
+            ],
+            "direct_components": [
+              5.5460143332845036,
+              -4.764282667981703
+            ]
+          },
+          "direct_margin_difference_mm": -9.758324484900813,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -14.070038683550598,
+              -14.02150281458031
+            ],
+            "symmetric": [
+              4.586345836139586,
+              -4.01768299317438
+            ],
+            "side": [
+              2.84556471138877,
+              -3.6047393283922893
+            ],
+            "side_command": [
+              3.02965738776831,
+              -3.4889321357011056
+            ],
+            "direct_components": [
+              10.546014333284504,
+              0.2357173320182966
+            ]
+          },
+          "direct_margin_difference_mm": -9.193449649423979,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -14.070038683550598,
+              -14.02150281458031
+            ],
+            "symmetric": [
+              9.586345836139584,
+              0.9823170068256152
+            ],
+            "side": [
+              7.845564711388767,
+              1.395260671607705
+            ],
+            "side_command": [
+              8.02965738776831,
+              1.5110678642988873
+            ],
+            "direct_components": [
+              12.925379504262065,
+              5.235717332018297
+            ]
+          },
+          "direct_margin_difference_mm": -7.727666702664147,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    },
+    {
+      "origin": 4915,
+      "side_sign": 1,
+      "direct_components_mm": [
+        [
+          14.961477861658418,
+          36.527407269083824,
+          63.827696250810156
+        ],
+        [
+          24.93301695578943,
+          35.95745714777175,
+          74.86359511277814
+        ]
+      ],
+      "readable": 6,
+      "goals": {
+        "55": {
+          "scores_mm": {
+            "raw": [
+              -14.039270453808676,
+              -13.745053804070816
+            ],
+            "symmetric": [
+              -10.369985477174831,
+              -19.380490529736857
+            ],
+            "side": [
+              -8.58433735226854,
+              -19.757528318022654
+            ],
+            "side_command": [
+              -8.364479130478493,
+              -19.10966594685506
+            ],
+            "direct_components": [
+              -8.827696250810156,
+              -19.863595112778142
+            ]
+          },
+          "direct_margin_difference_mm": -10.930626284499612,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "60": {
+          "scores_mm": {
+            "raw": [
+              -14.039270453808676,
+              -13.745053804070816
+            ],
+            "symmetric": [
+              -5.369985477174832,
+              -14.380490529736855
+            ],
+            "side": [
+              -3.584337352268539,
+              -14.757528318022656
+            ],
+            "side_command": [
+              -3.364479130478493,
+              -14.10966594685506
+            ],
+            "direct_components": [
+              -3.827696250810156,
+              -14.863595112778142
+            ]
+          },
+          "direct_margin_difference_mm": -9.9303758130174,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "65": {
+          "scores_mm": {
+            "raw": [
+              -14.039270453808676,
+              -13.745053804070816
+            ],
+            "symmetric": [
+              -0.3699854771748316,
+              -9.380490529736855
+            ],
+            "side": [
+              1.4156626477314613,
+              -9.757528318022656
+            ],
+            "side_command": [
+              1.6355208695215069,
+              -9.10966594685506
+            ],
+            "direct_components": [
+              1.1723037491898438,
+              -9.863595112778142
+            ]
+          },
+          "direct_margin_difference_mm": -9.619259885064466,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "70": {
+          "scores_mm": {
+            "raw": [
+              -14.039270453808676,
+              -13.745053804070816
+            ],
+            "symmetric": [
+              4.630014522825168,
+              -4.380490529736856
+            ],
+            "side": [
+              6.4156626477314616,
+              -4.757528318022655
+            ],
+            "side_command": [
+              6.635520869521507,
+              -4.10966594685506
+            ],
+            "direct_components": [
+              6.172303749189844,
+              -4.8635951127781425
+            ]
+          },
+          "direct_margin_difference_mm": -8.75756598736404,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        },
+        "75": {
+          "scores_mm": {
+            "raw": [
+              -14.039270453808676,
+              -13.745053804070816
+            ],
+            "symmetric": [
+              9.630014522825164,
+              0.6195094702631382
+            ],
+            "side": [
+              11.415662647731459,
+              0.24247168197734278
+            ],
+            "side_command": [
+              11.635520869521507,
+              0.8903340531449394
+            ],
+            "direct_components": [
+              11.172303749189844,
+              0.1364048872218575
+            ]
+          },
+          "direct_margin_difference_mm": -8.32976928916603,
+          "choices": {
+            "raw": "wide",
+            "symmetric": "tight",
+            "side": "tight",
+            "side_command": "tight",
+            "direct_components": "tight",
+            "direct_margin": "tight",
+            "original_side": "tight",
+            "tight": "tight",
+            "wide": "wide"
+          }
+        }
+      }
+    }
+  ]
+}

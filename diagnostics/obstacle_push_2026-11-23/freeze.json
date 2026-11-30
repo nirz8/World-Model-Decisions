@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "diagnostics/obstacle_push_2026-11-23/worker.py": "e5be8bce5fbc05f8bc0cf071bd5e36ec0d0c4b5935107c2b6fd6dcce9d560a36",
+    "diagnostics/obstacle_push_2026-11-23/measure.py": "9356e604668c2347203843c828bb61a8cb05c1660310485e267fbc33a3a96b64",
+    "diagnostics/obstacle_push_2026-11-23/analyze.py": "daac8535e503deab0956ea53664e124530d4a7c0447fe54523f0a52988125c9d",
+    "diagnostics/obstacle_push_2026-11-23/launch.py": "2dc1bf8775c0133c947f8eaebad4761b5e09f1538f4a19e5b7ea2e0639492221",
+    "diagnostics/obstacle_push_2026-11-23/dispatch.py": "0fe64d39fe2d4cb9005a34c05c346c6aabd465e9eff5ae51a9dbc82d08db424d",
+    "diagnostics/obstacle_push_2026-11-23/protocol.md": "795967d97414b7a44e32be5a3a6bf1b5c17117b862fa86f141c3c9c8287dc3d9",
+    "docs/OBSTACLE_PUSH_EXPERIMENT_PLAN.md": "39ebb5e2c88e1ae3d0285f72f97701dc8840d370c3fd0d8485f695b7547b6636"
+  },
+  "origins": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107
+  ],
+  "sides": [
+    "left",
+    "right"
+  ],
+  "replays": [
+    4100,
+    4107
+  ],
+  "min_left_only": 2,
+  "min_right_only": 2,
+  "min_gain": 2,
+  "min_readable": 15,
+  "max_median_landmark_mm": 5
+}

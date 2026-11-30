@@ -1,0 +1,1965 @@
+{
+  "original_sha256": "5f531d4110853272a04934c24a6400e943460d9053e2dd64ae6e18a76728dbc4",
+  "weights": [
+    [
+      [
+        -0.6182851718541601,
+        -0.7967448169768281
+      ],
+      [
+        -0.6650022705173466,
+        5.626313566100153
+      ]
+    ],
+    [
+      [
+        -0.5873387289098531,
+        0.19806983111952242
+      ],
+      [
+        -0.635794995492088,
+        -4.228321387685923
+      ]
+    ],
+    [
+      [
+        0.004097515430125107,
+        -1.5130577097643219
+      ],
+      [
+        -0.06259536183458082,
+        -0.11923732716258992
+      ]
+    ],
+    [
+      [
+        0.30088123444949,
+        2.9466618227340944
+      ],
+      [
+        -0.3169494022683737,
+        -3.0481784931278124
+      ]
+    ],
+    [
+      [
+        0.29344980500507456,
+        0.44886082948830436
+      ],
+      [
+        -0.32475020917875247,
+        5.23312430909825
+      ]
+    ],
+    [
+      [
+        -0.013798942464701716,
+        -0.6028840807958862
+      ],
+      [
+        0.04232971794189818,
+        -0.3598485116099132
+      ]
+    ]
+  ],
+  "mean_absolute_offset_and_motion_mm": [
+    0.6763751318143323,
+    5.504319640902031
+  ],
+  "totals": {
+    "early_mark": 14,
+    "physical_center32": 15,
+    "early_mark_plus_true_motion": 16,
+    "physical_center96": 16,
+    "raw_early": 9,
+    "raw_offset": 11,
+    "raw_motion": 9,
+    "raw_both": 9,
+    "symmetric_early": 15,
+    "symmetric_offset": 15,
+    "symmetric_motion": 15,
+    "symmetric_both": 16,
+    "side_early": 13,
+    "side_offset": 15,
+    "side_motion": 15,
+    "side_both": 16,
+    "side_command_early": 13,
+    "side_command_offset": 15,
+    "side_command_motion": 15,
+    "side_command_both": 16
+  },
+  "rows": [
+    {
+      "origin": 4900,
+      "proxy32_center32_center96_mm": [
+        [
+          62.34852686712969,
+          62.298360234904976,
+          59.805992324987365
+        ],
+        [
+          78.90200920776942,
+          78.85601330290014,
+          97.47678241834998
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.18302724241737092,
+          -2.8526340172253515
+        ],
+        [
+          -0.005298451607126359,
+          16.546115589940737
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4901,
+      "proxy32_center32_center96_mm": [
+        [
+          58.63895425049951,
+          58.62691710683833,
+          64.67847411546559
+        ],
+        [
+          63.01379417104716,
+          63.031194733071516,
+          66.57140766616236
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.07402281863223402,
+          3.3472853170007624
+        ],
+        [
+          -0.19576454162772325,
+          2.1614011897499084
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4902,
+      "proxy32_center32_center96_mm": [
+        [
+          65.86352078946761,
+          64.52547673957552,
+          59.888681867048724
+        ],
+        [
+          71.58818303891553,
+          71.06801418020824,
+          67.29785700629428
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -2.0581753586861407,
+          -3.5407438206895656
+        ],
+        [
+          -0.6862357325070279,
+          -3.5886098416435894
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4903,
+      "proxy32_center32_center96_mm": [
+        [
+          60.83284925337109,
+          60.8375032147055,
+          65.37722963303199
+        ],
+        [
+          72.78636580155676,
+          70.51176569791086,
+          74.73722042562873
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.706681829693877,
+          4.551928538211331
+        ],
+        [
+          -2.262537767340082,
+          4.279393145785605
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4904,
+      "proxy32_center32_center96_mm": [
+        [
+          63.500754978655664,
+          63.427956776409985,
+          58.73804475874818
+        ],
+        [
+          80.48073882042578,
+          80.48005961276593,
+          98.05984888466753
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          0.09297472206445087,
+          -4.41266593677911
+        ],
+        [
+          -0.1069937560307168,
+          19.597525796965133
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4905,
+      "proxy32_center32_center96_mm": [
+        [
+          58.76142256381895,
+          58.73932407528161,
+          58.48962703357578
+        ],
+        [
+          75.99484637349838,
+          76.0070235246393,
+          89.03754600526597
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.017451529413201362,
+          -0.43720836384641243
+        ],
+        [
+          0.008727163993223985,
+          1.0907856841431993
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4906,
+      "proxy32_center32_center96_mm": [
+        [
+          66.3749013918548,
+          64.28271383088479,
+          59.74082352971207
+        ],
+        [
+          71.94903114912422,
+          70.83359514340536,
+          68.13242724838871
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -1.9721636554265052,
+          -4.874763148638633
+        ],
+        [
+          -0.8209793777985063,
+          -2.592880607047844
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4907,
+      "proxy32_center32_center96_mm": [
+        [
+          59.74882028988817,
+          59.72912034569178,
+          62.09619741714793
+        ],
+        [
+          73.26377094761243,
+          70.70035723099323,
+          71.54200503084044
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.688582335419446,
+          1.0775396056365651
+        ],
+        [
+          -2.1849939185427982,
+          3.394339070165666
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "tight",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "tight",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "tight",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "tight",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": true,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": false,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": false,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": false,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": false,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4908,
+      "proxy32_center32_center96_mm": [
+        [
+          65.0155236343013,
+          64.89681166093408,
+          60.4102243458153
+        ],
+        [
+          83.8588925814388,
+          83.78304535495505,
+          101.71417019723192
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.048784344440486835,
+          -2.9816721520910194
+        ],
+        [
+          0.021778974341531577,
+          17.99699402081765
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4909,
+      "proxy32_center32_center96_mm": [
+        [
+          59.20195609462715,
+          59.1736919063537,
+          66.26450528557284
+        ],
+        [
+          65.08199598278388,
+          65.01169358776939,
+          66.31240737239712
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.002492840058408145,
+          2.345893740813441
+        ],
+        [
+          0.04254188477031963,
+          1.7145717547003272
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4910,
+      "proxy32_center32_center96_mm": [
+        [
+          67.30614717252352,
+          65.18216201551084,
+          59.628881060315564
+        ],
+        [
+          73.0961974966604,
+          72.18866824455272,
+          68.47096139538019
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -2.001762569596878,
+          -3.41394715688371
+        ],
+        [
+          -0.6528549167765653,
+          -2.9884743865387398
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "tight",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "tight",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "tight",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "tight",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": false,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": false,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4911,
+      "proxy32_center32_center96_mm": [
+        [
+          59.48769583024891,
+          59.483538526746045,
+          61.339058753314504
+        ],
+        [
+          74.27083866504373,
+          72.10482909871963,
+          75.31798052638865
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.69507036755658,
+          5.187992254031081
+        ],
+        [
+          -2.2281290552052537,
+          4.39826779501802
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "tight",
+          "raw_both": "tight",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4912,
+      "proxy32_center32_center96_mm": [
+        [
+          64.0969572785552,
+          63.99255810916714,
+          60.01757861113406
+        ],
+        [
+          79.71230977898735,
+          79.67700218300088,
+          96.53583269475558
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.09483211271428113,
+          -4.33740566166177
+        ],
+        [
+          -0.1576695705722007,
+          17.573298541632024
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "tight",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        }
+      }
+    },
+    {
+      "origin": 4913,
+      "proxy32_center32_center96_mm": [
+        [
+          58.650208093003876,
+          58.66327375515491,
+          57.14834678774498
+        ],
+        [
+          65.04125570740723,
+          65.04293422103682,
+          65.6729770157463
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.051278571565779245,
+          -0.3781280459553937
+        ],
+        [
+          -0.10175063221622899,
+          1.2027532108663521
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "wide",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "wide",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4914,
+      "proxy32_center32_center96_mm": [
+        [
+          66.79988950401135,
+          64.74898912337811,
+          61.156012298920714
+        ],
+        [
+          73.08795140123561,
+          71.70983313922784,
+          68.90116226163397
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -1.9139391834833572,
+          -4.572544509339196
+        ],
+        [
+          -0.7657000645178689,
+          -1.9825268828770513
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "tight",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "wide",
+          "physical_center96": "wide",
+          "raw_early": "tight",
+          "raw_offset": "wide",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "wide",
+          "symmetric_both": "wide",
+          "side_early": "tight",
+          "side_offset": "wide",
+          "side_motion": "wide",
+          "side_both": "wide",
+          "side_command_early": "tight",
+          "side_command_offset": "wide",
+          "side_command_motion": "wide",
+          "side_command_both": "wide"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": true,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": true,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": true,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        },
+        "outer": {
+          "early_mark": true,
+          "physical_center32": true,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": true,
+          "raw_motion": true,
+          "raw_both": true,
+          "symmetric_early": true,
+          "symmetric_offset": true,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": false,
+          "side_offset": true,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": false,
+          "side_command_offset": true,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    },
+    {
+      "origin": 4915,
+      "proxy32_center32_center96_mm": [
+        [
+          63.77746338250627,
+          63.36680609207314,
+          66.84361724838222
+        ],
+        [
+          74.35868179872709,
+          72.36516901043146,
+          76.61851607022179
+        ]
+      ],
+      "fitted_offset_and_motion_mm": [
+        [
+          -0.6610422996149531,
+          1.8247473465878636
+        ],
+        [
+          -2.099307079663608,
+          3.493796194494328
+        ]
+      ],
+      "choices": {
+        "inner": {
+          "early_mark": "tight",
+          "physical_center32": "tight",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "tight",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "tight",
+          "symmetric_offset": "tight",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "tight",
+          "side_offset": "tight",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "tight",
+          "side_command_offset": "tight",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        },
+        "outer": {
+          "early_mark": "wide",
+          "physical_center32": "wide",
+          "early_mark_plus_true_motion": "tight",
+          "physical_center96": "tight",
+          "raw_early": "wide",
+          "raw_offset": "tight",
+          "raw_motion": "wide",
+          "raw_both": "wide",
+          "symmetric_early": "wide",
+          "symmetric_offset": "wide",
+          "symmetric_motion": "tight",
+          "symmetric_both": "tight",
+          "side_early": "wide",
+          "side_offset": "wide",
+          "side_motion": "tight",
+          "side_both": "tight",
+          "side_command_early": "wide",
+          "side_command_offset": "wide",
+          "side_command_motion": "tight",
+          "side_command_both": "tight"
+        }
+      },
+      "completed": {
+        "inner": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": false,
+          "physical_center96": false,
+          "raw_early": false,
+          "raw_offset": false,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": false,
+          "symmetric_both": false,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": false,
+          "side_both": false,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": false,
+          "side_command_both": false
+        },
+        "outer": {
+          "early_mark": false,
+          "physical_center32": false,
+          "early_mark_plus_true_motion": true,
+          "physical_center96": true,
+          "raw_early": false,
+          "raw_offset": true,
+          "raw_motion": false,
+          "raw_both": false,
+          "symmetric_early": false,
+          "symmetric_offset": false,
+          "symmetric_motion": true,
+          "symmetric_both": true,
+          "side_early": false,
+          "side_offset": false,
+          "side_motion": true,
+          "side_both": true,
+          "side_command_early": false,
+          "side_command_offset": false,
+          "side_command_motion": true,
+          "side_command_both": true
+        }
+      }
+    }
+  ]
+}

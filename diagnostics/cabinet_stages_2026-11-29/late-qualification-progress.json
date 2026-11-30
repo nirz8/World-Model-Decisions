@@ -1,0 +1,438 @@
+{
+  "n": 16,
+  "completions": {
+    "one": 12,
+    "five": 12,
+    "corrected": 14,
+    "no_generated": 14,
+    "exchanged": 12,
+    "corrected_exchanged": 14,
+    "direct": 15,
+    "recorded": 14,
+    "true_hinge": 14
+  },
+  "comparisons": {
+    "five_vs_one": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ]
+    },
+    "corrected_vs_five": {
+      "fixed": 2,
+      "broken": 0,
+      "net": 2,
+      "paired_conservative_95_points": [
+        -22.884517166677654,
+        41.95360968189363
+      ],
+      "gain_points": 12.5,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        31.25
+      ]
+    },
+    "corrected_vs_no_generated": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -23.957414314634153,
+        23.957414314634153
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ]
+    },
+    "corrected_vs_direct": {
+      "fixed": 0,
+      "broken": 1,
+      "net": -1,
+      "paired_conservative_95_points": [
+        -33.79028704916095,
+        23.878827821213473
+      ],
+      "gain_points": -6.25,
+      "paired_bootstrap_interval_points": [
+        -18.75,
+        0.0
+      ]
+    },
+    "recorded_vs_direct": {
+      "fixed": 0,
+      "broken": 1,
+      "net": -1,
+      "paired_conservative_95_points": [
+        -33.79028704916095,
+        23.878827821213473
+      ],
+      "gain_points": -6.25,
+      "paired_bootstrap_interval_points": [
+        -18.75,
+        0.0
+      ]
+    },
+    "true_hinge_vs_direct": {
+      "fixed": 0,
+      "broken": 1,
+      "net": -1,
+      "paired_conservative_95_points": [
+        -33.79028704916095,
+        23.878827821213473
+      ],
+      "gain_points": -6.25,
+      "paired_bootstrap_interval_points": [
+        -18.75,
+        0.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "seed": 6600,
+      "actual_gap": -0.010021876983044686,
+      "estimated_gap": -0.003956070890336227,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "continue",
+        "recorded": "steer",
+        "true_hinge": "steer"
+      }
+    },
+    {
+      "seed": 6601,
+      "actual_gap": -0.009722910225263393,
+      "estimated_gap": -0.002643928001530904,
+      "direct": "steer",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "steer",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "steer",
+        "recorded": "steer",
+        "true_hinge": "steer"
+      }
+    },
+    {
+      "seed": 6602,
+      "actual_gap": 0.01225032630720968,
+      "estimated_gap": 0.008820478810599996,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6603,
+      "actual_gap": 0.016132865322189494,
+      "estimated_gap": 0.016667489279016734,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        0
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6604,
+      "actual_gap": 0.01406020592493662,
+      "estimated_gap": 0.013503477714882695,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6605,
+      "actual_gap": -0.045887676087954854,
+      "estimated_gap": -0.025241724256015674,
+      "direct": "steer",
+      "outcomes": [
+        0,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "steer",
+        "recorded": "steer",
+        "true_hinge": "steer"
+      }
+    },
+    {
+      "seed": 6606,
+      "actual_gap": -0.011299697871776537,
+      "estimated_gap": -0.0075156750008341655,
+      "direct": "steer",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "steer",
+        "recorded": "steer",
+        "true_hinge": "steer"
+      }
+    },
+    {
+      "seed": 6607,
+      "actual_gap": 0.013327422549225254,
+      "estimated_gap": 0.01080577045222475,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6608,
+      "actual_gap": 0.06413604286489549,
+      "estimated_gap": 0.02628960779699907,
+      "direct": "steer",
+      "outcomes": [
+        0,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "steer",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6609,
+      "actual_gap": -0.0029781065646299343,
+      "estimated_gap": -0.00015044157291643767,
+      "direct": "steer",
+      "outcomes": [
+        0,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "steer",
+        "recorded": "steer",
+        "true_hinge": "steer"
+      }
+    },
+    {
+      "seed": 6610,
+      "actual_gap": 0.016626360600216716,
+      "estimated_gap": 0.015902698522657688,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        0
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6611,
+      "actual_gap": 0.018089603891044637,
+      "estimated_gap": 0.020039052048778316,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        0
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6612,
+      "actual_gap": 0.014690941655762568,
+      "estimated_gap": 0.014849785928581105,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6613,
+      "actual_gap": 0.016871328700520327,
+      "estimated_gap": 0.019079996460572124,
+      "direct": "continue",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "continue",
+        "no_generated": "continue",
+        "exchanged": "steer",
+        "corrected_exchanged": "continue",
+        "direct": "continue",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    },
+    {
+      "seed": 6614,
+      "actual_gap": -0.01189087813302836,
+      "estimated_gap": -0.005312288753459238,
+      "direct": "steer",
+      "outcomes": [
+        1,
+        1
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "steer",
+        "recorded": "steer",
+        "true_hinge": "steer"
+      }
+    },
+    {
+      "seed": 6615,
+      "actual_gap": 0.020687328518065762,
+      "estimated_gap": 0.0031983056992559433,
+      "direct": "steer",
+      "outcomes": [
+        0,
+        0
+      ],
+      "choices": {
+        "one": "continue",
+        "five": "continue",
+        "corrected": "steer",
+        "no_generated": "steer",
+        "exchanged": "steer",
+        "corrected_exchanged": "steer",
+        "direct": "steer",
+        "recorded": "continue",
+        "true_hinge": "continue"
+      }
+    }
+  ]
+}

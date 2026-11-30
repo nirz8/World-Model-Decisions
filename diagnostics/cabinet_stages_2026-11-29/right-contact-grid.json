@@ -1,0 +1,110 @@
+[
+  {
+    "seed": 6800,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 22.0,
+    "depth_mm": -1.0,
+    "height_mm": -22.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6801,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 22.0,
+    "depth_mm": -1.0,
+    "height_mm": -9.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6802,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 22.0,
+    "depth_mm": 3.0,
+    "height_mm": -22.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6803,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 22.0,
+    "depth_mm": 3.0,
+    "height_mm": -9.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6804,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 22.0,
+    "depth_mm": 7.0,
+    "height_mm": -22.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6805,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 22.0,
+    "depth_mm": 7.0,
+    "height_mm": -9.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6806,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 25.0,
+    "depth_mm": -1.0,
+    "height_mm": -22.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6807,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 25.0,
+    "depth_mm": -1.0,
+    "height_mm": -9.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6808,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 25.0,
+    "depth_mm": 3.0,
+    "height_mm": -22.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6809,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 25.0,
+    "depth_mm": 3.0,
+    "height_mm": -9.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6810,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 25.0,
+    "depth_mm": 7.0,
+    "height_mm": -22.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6811,
+    "reset_seed": 6302,
+    "fixture": "right",
+    "side_mm": 25.0,
+    "depth_mm": 7.0,
+    "height_mm": -9.0,
+    "lead_scale": 0.45
+  }
+]

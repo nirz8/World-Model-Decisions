@@ -1,0 +1,579 @@
+{
+  "phase": "qualification",
+  "n": 16,
+  "outcomes": {
+    "keep_only": 1,
+    "reseat_only": 7,
+    "both": 5,
+    "neither": 3
+  },
+  "attainable": 13,
+  "always_keep": 6,
+  "always_reseat": 12,
+  "direct": 12,
+  "actual32": 12,
+  "avoidable_misses": 1,
+  "fixes": 0,
+  "breaks": 0,
+  "conditions": {
+    "four_direct_misses": false,
+    "two_configurations": false,
+    "three_sole_winners_each": false,
+    "four_over_fixed": false,
+    "three_image_net": false
+  },
+  "current_control": 12,
+  "exchanged32": 12,
+  "opening_mae": 0.007849585420033946,
+  "opening_gap_mae": 0.01030842737438859,
+  "gap_sign_agreement": [
+    14,
+    14
+  ],
+  "records": [
+    {
+      "seed": 6400,
+      "fixture": "left",
+      "native": [
+        1,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.13034990226751936,
+          0.8939341827981171
+        ],
+        [
+          0.0863983649240522,
+          1.0506105847563312
+        ]
+      ],
+      "truth": [
+        [
+          0.13383721056477033,
+          1.0
+        ],
+        [
+          0.08370253770578048,
+          1.0
+        ]
+      ],
+      "margin": -0.29451391838248187
+    },
+    {
+      "seed": 6401,
+      "fixture": "right",
+      "native": [
+        0,
+        0
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.17251811036519826,
+          0.9619150189192137
+        ],
+        [
+          0.10620000723224685,
+          1.0082660782298178
+        ]
+      ],
+      "truth": [
+        [
+          0.18697431574913048,
+          1.0
+        ],
+        [
+          0.11270466445768143,
+          1.0
+        ]
+      ],
+      "margin": -0.546102875938902
+    },
+    {
+      "seed": 6402,
+      "fixture": "left",
+      "native": [
+        1,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.13465095619446935,
+          0.827766514903705
+        ],
+        [
+          0.0878857945719013,
+          0.9930073004312254
+        ]
+      ],
+      "truth": [
+        [
+          0.14263220072204633,
+          1.0
+        ],
+        [
+          0.09102624442496828,
+          1.0
+        ]
+      ],
+      "margin": -0.2957937255386641
+    },
+    {
+      "seed": 6403,
+      "fixture": "right",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.046813660495228865,
+          0.24284182569811252
+        ],
+        [
+          0.09510646943809646,
+          1.0239100566240225
+        ]
+      ],
+      "truth": [
+        [
+          -1.422135132129937e-19,
+          0.0
+        ],
+        [
+          0.08299422890153778,
+          1.0
+        ]
+      ],
+      "margin": -0.9197656930831782
+    },
+    {
+      "seed": 6404,
+      "fixture": "right",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.004482946555833797,
+          0.02584086774270511
+        ],
+        [
+          0.0885835095340501,
+          1.021170321088108
+        ]
+      ],
+      "truth": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0860953435306936,
+          1.0
+        ]
+      ],
+      "margin": -1.0011759313620772
+    },
+    {
+      "seed": 6405,
+      "fixture": "right",
+      "native": [
+        0,
+        0
+      ],
+      "direct": "keep",
+      "actual32": "keep",
+      "exchanged32": "keep",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.1745002494433523,
+          0.954498985432345
+        ],
+        [
+          0.1102152674292413,
+          0.9917313835650468
+        ]
+      ],
+      "truth": [
+        [
+          0.18962164589570782,
+          1.0
+        ],
+        [
+          0.11628131312918952,
+          1.0
+        ]
+      ],
+      "margin": 0.18598348192993897
+    },
+    {
+      "seed": 6406,
+      "fixture": "left",
+      "native": [
+        1,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.1384261074014388,
+          0.9480891062414734
+        ],
+        [
+          0.08991435466224057,
+          0.9674050239856931
+        ]
+      ],
+      "truth": [
+        [
+          0.1382731125666078,
+          1.0
+        ],
+        [
+          0.08741951947221699,
+          1.0
+        ]
+      ],
+      "margin": -0.26198832961727947
+    },
+    {
+      "seed": 6407,
+      "fixture": "left",
+      "native": [
+        1,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.13871832746858254,
+          1.013333563354518
+        ],
+        [
+          0.08789097119959782,
+          0.9779395802264803
+        ]
+      ],
+      "truth": [
+        [
+          0.1382616360280361,
+          1.0
+        ],
+        [
+          0.08797530298773185,
+          1.0
+        ]
+      ],
+      "margin": -0.2479766140415845
+    },
+    {
+      "seed": 6408,
+      "fixture": "left",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.09261106860560593,
+          0.23181381197749096
+        ],
+        [
+          0.09474366967762729,
+          0.9904611027174943
+        ]
+      ],
+      "truth": [
+        [
+          0.0791761696412563,
+          0.0
+        ],
+        [
+          0.09240155080685768,
+          1.0
+        ]
+      ],
+      "margin": -0.4489657930771643
+    },
+    {
+      "seed": 6409,
+      "fixture": "right",
+      "native": [
+        1,
+        0
+      ],
+      "direct": "keep",
+      "actual32": "keep",
+      "exchanged32": "keep",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.16846012111251457,
+          0.9675787350423323
+        ],
+        [
+          0.10437256864832913,
+          0.9865675066995676
+        ]
+      ],
+      "truth": [
+        [
+          0.18506991593270336,
+          1.0
+        ],
+        [
+          0.10929848927241229,
+          1.0
+        ]
+      ],
+      "margin": 0.18782830569738299
+    },
+    {
+      "seed": 6410,
+      "fixture": "right",
+      "native": [
+        0,
+        0
+      ],
+      "direct": "keep",
+      "actual32": "keep",
+      "exchanged32": "keep",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.1676960960888216,
+          0.8956398703645889
+        ],
+        [
+          0.09685716340008957,
+          0.922262239094535
+        ]
+      ],
+      "truth": [
+        [
+          0.17502847778385686,
+          1.0
+        ],
+        [
+          0.09875692457988136,
+          1.0
+        ]
+      ],
+      "margin": 0.18660539240411697
+    },
+    {
+      "seed": 6411,
+      "fixture": "left",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.0877289011762088,
+          0.1192097357800379
+        ],
+        [
+          0.0776388189148783,
+          0.9801174108987745
+        ]
+      ],
+      "truth": [
+        [
+          0.0733004512108837,
+          0.0
+        ],
+        [
+          0.0813595923670662,
+          1.0
+        ]
+      ],
+      "margin": -0.4621587568609868
+    },
+    {
+      "seed": 6412,
+      "fixture": "left",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.06598762086196319,
+          0.1722890623413591
+        ],
+        [
+          0.07453162706753734,
+          0.9728281130440032
+        ]
+      ],
+      "truth": [
+        [
+          0.038273300492246976,
+          0.0
+        ],
+        [
+          0.08245160915247216,
+          1.0
+        ]
+      ],
+      "margin": -0.4591226363512776
+    },
+    {
+      "seed": 6413,
+      "fixture": "right",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "keep",
+      "actual32": "keep",
+      "exchanged32": "keep",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.16363360211980282,
+          0.9141384519185699
+        ],
+        [
+          0.09862601331388719,
+          0.9253408198333083
+        ]
+      ],
+      "truth": [
+        [
+          0.17698365091248536,
+          1.0
+        ],
+        [
+          0.0995576483520516,
+          1.0
+        ]
+      ],
+      "margin": 0.18373139611855105
+    },
+    {
+      "seed": 6414,
+      "fixture": "right",
+      "native": [
+        0,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          -0.0025619578594295034,
+          0.03857817122410345
+        ],
+        [
+          0.08315887981753835,
+          1.0062775421592576
+        ]
+      ],
+      "truth": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.08746907132559058,
+          1.0
+        ]
+      ],
+      "margin": -0.9953428766161148
+    },
+    {
+      "seed": 6415,
+      "fixture": "left",
+      "native": [
+        1,
+        1
+      ],
+      "direct": "reseat",
+      "actual32": "reseat",
+      "exchanged32": "reseat",
+      "fixed": false,
+      "broken": false,
+      "measured": [
+        [
+          0.1324193477140167,
+          0.9534760433461018
+        ],
+        [
+          0.08388460091491708,
+          0.999839769524991
+        ]
+      ],
+      "truth": [
+        [
+          0.1327743387344191,
+          1.0
+        ],
+        [
+          0.08307409522129419,
+          1.0
+        ]
+      ],
+      "margin": -0.2699142656934282
+    }
+  ]
+}

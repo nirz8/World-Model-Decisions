@@ -1,6 +1,8 @@
 # Documentation map
 
-Latest measured result: [post-pickup diagnosis and complete reference plans](../diagnostics/placement_repair_2026-11-15/README.md). [Prospective matched future comparison](POST_PICKUP_COMPARISON_NEXT_2026-11-15.md), not launched.
+**Latest measured result, 29 November 2026.** The independent cabinet test compared the 32- and 64-command forecasts, direct peak-opening prediction, and correctly assigned versus exchanged Cosmos pictures. [Short report](../diagnostics/cabinet_stages_2026-11-29/confirmation-summary.md) · [Frozen protocol](../diagnostics/cabinet_stages_2026-11-29/right-confirmation.md)
+
+Earlier mug-placement work established complete reference plans and a design for a matched future comparison. [Placement results](../diagnostics/placement_repair_2026-11-15/README.md) · [Comparison design](POST_PICKUP_COMPARISON_NEXT_2026-11-15.md)
 
 ## Active project documents
 

@@ -1,0 +1,7372 @@
+{
+  "protocol_sha": "c3b236cf8d85c04f808475d750a3762c7c76122e2fa810cc431aca6ccbae4628",
+  "prior_sha": "189bdf1ad5b7ab2ac5d4b1bb956aa7329656aeeb3d9278a38b2a9159631f77d8",
+  "example": {
+    "component_order": [
+      "post_clearance_mm",
+      "finish_line_margin_mm",
+      "final_sideways_mm"
+    ],
+    "plan_order": [
+      "tight",
+      "wide"
+    ],
+    "forecast_sample_seeds": [
+      305,
+      306,
+      307
+    ],
+    "original_components": {
+      "forecast_contact": [
+        [
+          [
+            5.85291427035442,
+            34.1702588110864,
+            70.31712183090536
+          ],
+          [
+            12.051791233211292,
+            34.30057574889162,
+            77.4695315111193
+          ]
+        ],
+        [
+          [
+            5.850607764227613,
+            34.360484331242915,
+            70.28020651408781
+          ],
+          [
+            12.553941955141388,
+            33.555176988092356,
+            77.82842678943706
+          ]
+        ],
+        [
+          [
+            6.240448102596872,
+            35.07059702697186,
+            70.67352715595284
+          ],
+          [
+            12.677175479890739,
+            33.820117278271056,
+            77.8675618228912
+          ]
+        ]
+      ],
+      "direct_contact": [
+        [
+          [
+            5.213752482838888,
+            34.47020511747883,
+            69.4259356303862
+          ],
+          [
+            11.78652557400655,
+            34.50147093281514,
+            76.63298081743095
+          ]
+        ]
+      ]
+    },
+    "step48_image_readout_y_mm": [
+      [
+        48.80739320330673,
+        48.829862141307785
+      ],
+      [
+        48.77047788648918,
+        49.18875741962555
+      ],
+      [
+        49.163798528354214,
+        49.2278924530797
+      ]
+    ],
+    "actual_components": [
+      [
+        0.48268081978436633,
+        39.261548861123224,
+        64.36154562078782
+      ],
+      [
+        4.993706061630386,
+        41.42336070633344,
+        68.00309018603183
+      ]
+    ],
+    "actual_sideways_path_mm": {
+      "tight": {
+        "16": 48.85726270777524,
+        "32": 65.3905975096243,
+        "48": 64.45114961817524,
+        "64": 63.90817954075725,
+        "80": 63.986047075699034,
+        "96": 64.36154562078782
+      },
+      "wide": {
+        "16": 48.85726270777524,
+        "32": 67.52514086990381,
+        "48": 69.00772716948602,
+        "64": 67.9728569556888,
+        "80": 68.06379420540303,
+        "96": 68.00309018603183
+      }
+    },
+    "results": {
+      "forecast_contact": {
+        "original": {
+          "inner": {
+            "scores_mm": [
+              -5.423618500315338,
+              -12.721840041149187
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              4.576381499684662,
+              -2.721840041149188
+            ],
+            "choice": "tight"
+          }
+        },
+        "actual_midpoint": {
+          "inner": {
+            "scores_mm": [
+              2.4667928670071007,
+              -4.83142867382675
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              -2.4667928670071007,
+              4.83142867382675
+            ],
+            "choice": "wide"
+          }
+        },
+        "actual_difference": {
+          "inner": {
+            "scores_mm": [
+              -7.251956988110261,
+              -10.893501553354264
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              2.7480430118897394,
+              -0.8935015533542648
+            ],
+            "choice": "tight"
+          }
+        },
+        "actual_lateral": {
+          "inner": {
+            "scores_mm": [
+              0.6384543792121775,
+              -3.0030901860318266
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              -0.6384543792121775,
+              3.0030901860318266
+            ],
+            "choice": "wide"
+          }
+        },
+        "actual_clearances": {
+          "inner": {
+            "scores_mm": [
+              -5.423618500315338,
+              -12.721840041149187
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              0.48268081978436633,
+              -2.721840041149188
+            ],
+            "choice": "tight"
+          }
+        },
+        "all_actual": {
+          "inner": {
+            "scores_mm": [
+              0.48268081978436633,
+              -3.0030901860318266
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              -0.6384543792121775,
+              3.0030901860318266
+            ],
+            "choice": "wide"
+          }
+        }
+      },
+      "direct_contact": {
+        "original": {
+          "inner": {
+            "scores_mm": [
+              -4.425935630386206,
+              -11.632980817430948
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              4.425935630386206,
+              -1.6329808174309477
+            ],
+            "choice": "tight"
+          }
+        },
+        "actual_midpoint": {
+          "inner": {
+            "scores_mm": [
+              2.421204690112546,
+              -4.785840496932195
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              -2.421204690112546,
+              4.785840496932195
+            ],
+            "choice": "wide"
+          }
+        },
+        "actual_difference": {
+          "inner": {
+            "scores_mm": [
+              -6.208685941286575,
+              -9.850230506530579
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              3.791314058713425,
+              0.14976949346942092
+            ],
+            "choice": "tight"
+          }
+        },
+        "actual_lateral": {
+          "inner": {
+            "scores_mm": [
+              0.6384543792121775,
+              -3.0030901860318266
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              -0.6384543792121775,
+              3.0030901860318266
+            ],
+            "choice": "wide"
+          }
+        },
+        "actual_clearances": {
+          "inner": {
+            "scores_mm": [
+              -4.425935630386206,
+              -11.632980817430948
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              0.48268081978436633,
+              -1.6329808174309477
+            ],
+            "choice": "tight"
+          }
+        },
+        "all_actual": {
+          "inner": {
+            "scores_mm": [
+              0.48268081978436633,
+              -3.0030901860318266
+            ],
+            "choice": "tight"
+          },
+          "outer": {
+            "scores_mm": [
+              -0.6384543792121775,
+              3.0030901860318266
+            ],
+            "choice": "wide"
+          }
+        }
+      }
+    },
+    "success": {
+      "inner": {
+        "tight": true,
+        "wide": false
+      },
+      "outer": {
+        "tight": false,
+        "wide": true
+      }
+    }
+  },
+  "attainable": 34,
+  "summary": {
+    "forecast_contact": {
+      "original": {
+        "completed": 32,
+        "fixes": [],
+        "losses": [],
+        "switches": []
+      },
+      "actual_midpoint": {
+        "completed": 34,
+        "fixes": [
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "losses": [],
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ]
+      },
+      "actual_difference": {
+        "completed": 32,
+        "fixes": [],
+        "losses": [],
+        "switches": []
+      },
+      "actual_lateral": {
+        "completed": 34,
+        "fixes": [
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "losses": [],
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ]
+      },
+      "actual_clearances": {
+        "completed": 32,
+        "fixes": [],
+        "losses": [],
+        "switches": [
+          [
+            5009,
+            "inner"
+          ]
+        ]
+      },
+      "all_actual": {
+        "completed": 34,
+        "fixes": [
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "losses": [],
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ]
+      }
+    },
+    "direct_contact": {
+      "original": {
+        "completed": 31,
+        "fixes": [],
+        "losses": [],
+        "switches": []
+      },
+      "actual_midpoint": {
+        "completed": 34,
+        "fixes": [
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "losses": [],
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ]
+      },
+      "actual_difference": {
+        "completed": 31,
+        "fixes": [],
+        "losses": [],
+        "switches": []
+      },
+      "actual_lateral": {
+        "completed": 34,
+        "fixes": [
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "losses": [],
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ]
+      },
+      "actual_clearances": {
+        "completed": 31,
+        "fixes": [],
+        "losses": [],
+        "switches": []
+      },
+      "all_actual": {
+        "completed": 34,
+        "fixes": [
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "losses": [],
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5013,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "origin": 5000,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -27.370520396552706,
+                -33.34229431564273
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -17.370520396552706,
+                -23.342294315642732
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -29.83776053274907,
+                -35.80953445183909
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.83776053274907,
+                -25.809534451839095
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -26.696671038295914,
+                -34.01614367389953
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -16.696671038295914,
+                -24.016143673899524
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -29.16391117449227,
+                -36.48338381009589
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.16391117449227,
+                -26.483383810095887
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -27.370520396552706,
+                -33.34229431564273
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -17.370520396552706,
+                -23.342294315642732
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -29.16391117449227,
+                -36.48338381009589
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.16391117449227,
+                -26.483383810095887
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -28.569790034667847,
+                -34.39635617404559
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -18.569790034667847,
+                -24.396356174045593
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -29.9103644226052,
+                -35.736930561982945
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.9103644226052,
+                -25.736930561982945
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -27.823336786554904,
+                -35.142809422158535
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -17.823336786554904,
+                -25.142809422158535
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -29.16391117449227,
+                -36.48338381009589
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.16391117449227,
+                -26.483383810095887
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -28.569790034667847,
+                -34.39635617404559
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -18.569790034667847,
+                -24.396356174045593
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -29.16391117449227,
+                -36.48338381009589
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.16391117449227,
+                -26.483383810095887
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5001,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.529688912992924,
+                -12.165729829930632
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.5276551376188898,
+                -2.165729829930631
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.5276551376188898,
+                -5.058575681950273
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.577465234987431,
+                4.882166990795625
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -7.355276869834161,
+                -9.340141873089399
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.5276551376188898,
+                0.6598581269106015
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -0.2481227218538038,
+                -2.232987725109041
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.2481227218538038,
+                2.232987725109041
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.529688912992924,
+                -12.165729829930632
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.8628769047913472,
+                -2.165729829930631
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -0.8628769047913472,
+                -2.232987725109041
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.8628769047913472,
+                -0.7832639060624199
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.93854020580234,
+                -12.157000009016656
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.6706706537341347,
+                -2.157000009016656
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.6706706537341347,
+                -4.849785125088573
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.3686746781257355,
+                4.849785125088573
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -7.555337605781887,
+                -9.540202609037124
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.6706706537341347,
+                0.4597973909628763
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -0.2481227218538038,
+                -2.232987725109041
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.2481227218538038,
+                2.232987725109041
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.93854020580234,
+                -12.157000009016656
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.8628769047913472,
+                -2.157000009016656
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -0.8628769047913472,
+                -2.232987725109041
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.8628769047913472,
+                -0.7832639060624199
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5002,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                4.68705056393226,
+                0.25967310923513764
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -4.68705056393226,
+                -0.25967310923513764
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                2.9904588317080445,
+                -1.4369186229890734
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.9904588317080445,
+                1.4369186229890734
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                4.790816201282122,
+                -0.2624601255504852
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -5.209183798717878,
+                0.2624601255504852
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                3.512592066493667,
+                -1.9590518577746963
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.512592066493667,
+                1.9590518577746963
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                4.68705056393226,
+                0.25967310923513764
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -4.68705056393226,
+                -0.25967310923513764
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                3.512592066493667,
+                -1.9590518577746963
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.512592066493667,
+                1.9590518577746963
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.691591983026427,
+                -1.4957680989078028
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.691591983026427,
+                1.4957680989078028
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                2.8704501453266005,
+                -1.3169099366076296
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.8704501453266005,
+                1.3169099366076296
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                3.333733904193494,
+                -2.1379100200748695
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.333733904193494,
+                2.1379100200748695
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                3.512592066493667,
+                -1.9590518577746963
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.512592066493667,
+                1.9590518577746963
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.691591983026427,
+                -1.4957680989078028
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.691591983026427,
+                1.4957680989078028
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                3.512592066493667,
+                -1.9590518577746963
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.512592066493667,
+                1.9590518577746963
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5003,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -3.5873351896643633,
+                -8.177590636483728
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.5873351896643633,
+                1.8224093635162717
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -2.7456550900958234,
+                -7.335910536915179
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.7456550900958234,
+                2.664089463084821
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.769416115999249,
+                -6.995509710148852
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.218489797064616,
+                3.004490289851148
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.9277360164307,
+                -6.153829610580303
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.9277360164307,
+                3.8461703894196972
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -3.5873351896643633,
+                -8.177590636483728
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.5873351896643633,
+                1.8224093635162717
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -3.9277360164307,
+                -6.153829610580303
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.9277360164307,
+                3.8461703894196972
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.477898605033388,
+                -9.428493753768322
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.522101394966612,
+                0.571506246231678
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -3.0654852391380416,
+                -7.016080387872961
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.0654852391380416,
+                2.983919612127039
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -6.340149382326047,
+                -8.56624297647565
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6598506176739534,
+                1.4337570235243504
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.9277360164307,
+                -6.153829610580303
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.9277360164307,
+                3.8461703894196972
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -5.477898605033388,
+                -9.428493753768322
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.522101394966612,
+                0.571506246231678
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -3.9277360164307,
+                -6.153829610580303
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.9277360164307,
+                3.8461703894196972
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5004,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -30.41248608855575,
+                -37.05516094346064
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.41248608855575,
+                -27.055160943460645
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -29.68899933732328,
+                -36.33167419222818
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.68899933732328,
+                -26.331674192228178
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -31.746988374972272,
+                -35.72065865704412
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.746988374972272,
+                -25.720658657044122
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -31.02350162373982,
+                -34.997171905811655
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.02350162373982,
+                -24.997171905811655
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -30.41248608855575,
+                -37.05516094346064
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.41248608855575,
+                -27.055160943460645
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -31.02350162373982,
+                -34.997171905811655
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.02350162373982,
+                -24.997171905811655
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -31.904800850074537,
+                -38.42221858951632
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.904800850074537,
+                -28.42221858951632
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -29.75162789505484,
+                -36.26904563449662
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.75162789505484,
+                -26.26904563449662
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -33.1766745787595,
+                -37.15034486083135
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -23.176674578759503,
+                -27.150344860831353
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -31.02350162373982,
+                -34.997171905811655
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.02350162373982,
+                -24.997171905811655
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -31.904800850074537,
+                -38.42221858951632
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.904800850074537,
+                -28.42221858951632
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -31.02350162373982,
+                -34.997171905811655
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.02350162373982,
+                -24.997171905811655
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5005,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -7.11249298846496,
+                -20.622082359932353
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.8875070115350403,
+                -10.622082359932355
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -13.557376689207748,
+                -27.06696606067514
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.557376689207748,
+                -17.06696606067514
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -12.743993027091742,
+                -14.990582321305576
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.7439930270917423,
+                -4.990582321305577
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -19.188876727834526,
+                -21.43546602204836
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -9.188876727834526,
+                -11.43546602204836
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -7.11249298846496,
+                -20.622082359932353
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.8875070115350403,
+                -10.622082359932355
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -19.188876727834526,
+                -21.43546602204836
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -9.188876727834526,
+                -11.43546602204836
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -7.116569179639384,
+                -20.121756951101446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.8834308203606156,
+                -10.121756951101446
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -13.809577489210412,
+                -26.814765260672473
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.8095774892104117,
+                -16.814765260672473
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -12.495868418263498,
+                -14.742457712477332
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.4958684182634983,
+                -4.742457712477332
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -19.188876727834526,
+                -21.43546602204836
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -9.188876727834526,
+                -11.43546602204836
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -7.116569179639384,
+                -20.121756951101446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.8834308203606156,
+                -10.121756951101446
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -19.188876727834526,
+                -21.43546602204836
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -9.188876727834526,
+                -11.43546602204836
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5006,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                3.3296282732421028,
+                1.1328543087985423
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.3296282732421028,
+                -1.1328543087985423
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.5675499384011431,
+                -1.6292240260424176
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.5675499384011431,
+                1.6292240260424176
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                3.988440310717607,
+                0.474042271323043
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.988440310717607,
+                -0.474042271323043
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.2263619758766495,
+                -2.2880360635179215
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2263619758766495,
+                2.2880360635179215
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                3.3296282732421028,
+                1.1328543087985423
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.3296282732421028,
+                -1.1328543087985423
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.2263619758766495,
+                -2.2880360635179215
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2263619758766495,
+                2.2880360635179215
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                3.0032659030283213,
+                0.5073010240815279
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.0032659030283213,
+                -0.5073010240815279
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.7171453956527643,
+                -1.7788194832940292
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.7171453956527643,
+                1.7788194832940292
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                3.5124824832522137,
+                -0.001915556142364494
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.5124824832522137,
+                0.001915556142364494
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.2263619758766495,
+                -2.2880360635179215
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2263619758766495,
+                2.2880360635179215
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                3.0032659030283213,
+                0.5073010240815279
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.0032659030283213,
+                -0.5073010240815279
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.2263619758766495,
+                -2.2880360635179215
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2263619758766495,
+                2.2880360635179215
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5007,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.130219746831571,
+                -9.863938238974768
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.130219746831571,
+                0.13606176102523193
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.254213413901027,
+                -9.987931906044224
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.254213413901027,
+                0.012068093955775794
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.599179581487623,
+                -9.394978404318726
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.599179581487623,
+                0.6050215956812744
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -4.7231732485570745,
+                -9.518972071388177
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.7231732485570745,
+                0.4810279286118231
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.130219746831571,
+                -9.863938238974768
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.130219746831571,
+                0.13606176102523193
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -4.7231732485570745,
+                -9.518972071388177
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.7231732485570745,
+                0.4810279286118231
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.054002442562805,
+                -10.448015444543358
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.054002442562805,
+                -0.4480154445433584
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -3.924066158982356,
+                -10.318079160962895
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.924066158982356,
+                -0.31807916096289546
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.853109532137523,
+                -9.648908354968626
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.853109532137523,
+                0.35109164503137436
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -4.7231732485570745,
+                -9.518972071388177
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.7231732485570745,
+                0.4810279286118231
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.054002442562805,
+                -10.448015444543358
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.054002442562805,
+                -0.4480154445433584
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -4.7231732485570745,
+                -9.518972071388177
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.7231732485570745,
+                0.4810279286118231
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5008,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -29.99434942833169,
+                -36.88863091113729
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.99434942833169,
+                -26.888630911137295
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -30.59667410653418,
+                -37.490955589339784
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.59667410653418,
+                -27.49095558933978
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -30.716880242661585,
+                -36.166100096807405
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.716880242661585,
+                -26.1661000968074
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -31.319204920864067,
+                -36.76842477500989
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.319204920864067,
+                -26.76842477500989
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -29.99434942833169,
+                -36.88863091113729
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.99434942833169,
+                -26.888630911137295
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -31.319204920864067,
+                -36.76842477500989
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.319204920864067,
+                -26.76842477500989
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -28.25212918095879,
+                -35.20333742093453
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -18.25212918095879,
+                -25.20333742093453
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -30.568210727949108,
+                -37.51941896792485
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.568210727949108,
+                -27.51941896792485
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -29.00312337387375,
+                -34.45234322801957
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -19.00312337387375,
+                -24.452343228019572
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -31.319204920864067,
+                -36.76842477500989
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.319204920864067,
+                -26.76842477500989
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -28.25212918095879,
+                -35.20333742093453
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -18.25212918095879,
+                -25.20333742093453
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -31.319204920864067,
+                -36.76842477500989
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -21.319204920864067,
+                -26.76842477500989
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5009,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.169422362836001,
+                -3.203193468802283
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -5.169422362836001,
+                -2.299386589214515
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.169422362836001,
+                -4.243803622513923
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -5.169422362836001,
+                -2.299386589214515
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -5.169422362836001,
+                -2.700841258593877
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -5.169422362836001,
+                -2.299386589214515
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -5.169422362836001,
+                -3.7127694258602872
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -5.169422362836001,
+                -2.299386589214515
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.927467881112188,
+                -3.203193468802283
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.927467881112188,
+                -0.8550842955592132
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -2.927467881112188,
+                -3.7127694258602872
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.927467881112188,
+                -0.8550842955592132
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -3.119365353044126,
+                -1.8514153745908573
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.119365353044126,
+                -1.2630230607113897
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -3.119365353044126,
+                -3.9033263197547683
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.119365353044126,
+                -1.2630230607113897
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -3.119365353044126,
+                -1.6608584806963904
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.119365353044126,
+                -1.2630230607113897
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.119365353044126,
+                -3.7127694258602872
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.119365353044126,
+                -1.2630230607113897
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.927467881112188,
+                -1.8514153745908573
+              ],
+              "choice": "wide"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.927467881112188,
+                -0.8550842955592132
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -2.927467881112188,
+                -3.7127694258602872
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.927467881112188,
+                -0.8550842955592132
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5010,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.5976761856740658,
+                -3.5569310670765524
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.5976761856740658,
+                3.5569310670765524
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                3.5618220869991006,
+                -2.592785165751522
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.5618220869991006,
+                2.592785165751522
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                2.6123613551818843,
+                -3.5716162365843664
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.6123613551818843,
+                3.5716162365843664
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                3.5765072565069147,
+                -2.607470335259336
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.5765072565069147,
+                2.607470335259336
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.5976761856740658,
+                -3.5569310670765524
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.5976761856740658,
+                3.5569310670765524
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                3.5765072565069147,
+                -2.607470335259336
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.5765072565069147,
+                2.607470335259336
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.3304493767733163,
+                -4.45158299371289
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.3304493767733163,
+                4.45158299371289
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                3.8755346458668924,
+                -2.9064977246193138
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.8755346458668924,
+                2.9064977246193138
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                2.0314219874133386,
+                -4.152555604352912
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.0314219874133386,
+                4.152555604352912
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                3.5765072565069147,
+                -2.607470335259336
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.5765072565069147,
+                2.607470335259336
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.3304493767733163,
+                -4.45158299371289
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.3304493767733163,
+                4.45158299371289
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                3.5765072565069147,
+                -2.607470335259336
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.5765072565069147,
+                2.607470335259336
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5011,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -1.731915124584063,
+                -8.509023317329223
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.731915124584063,
+                1.4909766826707767
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -3.3238251579504094,
+                -10.10093335069557
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.3238251579504094,
+                -0.10093335069556986
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -3.005750744734513,
+                -7.235187697178773
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.005750744734513,
+                2.764812302821227
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -4.59766077810086,
+                -8.82709773054512
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.59766077810086,
+                1.1729022694548803
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -1.731915124584063,
+                -8.509023317329223
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.731915124584063,
+                1.4909766826707767
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -4.59766077810086,
+                -8.82709773054512
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.59766077810086,
+                1.1729022694548803
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -2.138940592894599,
+                -7.51170525760125
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.138940592894599,
+                2.4882947423987503
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.025996921969664,
+                -9.398761586676315
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.025996921969664,
+                0.601238413323685
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -2.7106044490257943,
+                -6.940041401470054
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.7106044490257943,
+                3.0599585985299456
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -4.59766077810086,
+                -8.82709773054512
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.59766077810086,
+                1.1729022694548803
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.138940592894599,
+                -7.51170525760125
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.138940592894599,
+                2.4882947423987503
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -4.59766077810086,
+                -8.82709773054512
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.59766077810086,
+                1.1729022694548803
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5012,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -25.067846136476238,
+                -26.862862492095303
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -15.06784613647624,
+                -16.862862492095303
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -32.4187277221817,
+                -34.21374407780076
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -22.4187277221817,
+                -24.213744077800765
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -23.147677322992337,
+                -28.783031305579204
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -13.147677322992337,
+                -18.783031305579204
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -30.498558908697802,
+                -36.133912891284666
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.498558908697802,
+                -26.133912891284666
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -25.067846136476238,
+                -26.862862492095303
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -15.06784613647624,
+                -16.862862492095303
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -30.498558908697802,
+                -36.133912891284666
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.498558908697802,
+                -26.133912891284666
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -24.800023166560493,
+                -26.948405003249732
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -14.800023166560493,
+                -16.948405003249732
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -32.242044981646615,
+                -34.390426818335854
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -22.242044981646615,
+                -24.390426818335854
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -23.05653709361168,
+                -28.691891076198544
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -13.05653709361168,
+                -18.691891076198544
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -30.498558908697802,
+                -36.133912891284666
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.498558908697802,
+                -26.133912891284666
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -24.800023166560493,
+                -26.948405003249732
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -14.800023166560493,
+                -16.948405003249732
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -30.498558908697802,
+                -36.133912891284666
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -20.498558908697802,
+                -26.133912891284666
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5013,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.423618500315338,
+                -12.721840041149187
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.576381499684662,
+                -2.721840041149188
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                2.4667928670071007,
+                -4.83142867382675
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.4667928670071007,
+                4.83142867382675
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -7.251956988110261,
+                -10.893501553354264
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.7480430118897394,
+                -0.8935015533542648
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                0.6384543792121775,
+                -3.0030901860318266
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.6384543792121775,
+                3.0030901860318266
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -5.423618500315338,
+                -12.721840041149187
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.48268081978436633,
+                -2.721840041149188
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                0.48268081978436633,
+                -3.0030901860318266
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.6384543792121775,
+                3.0030901860318266
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.425935630386206,
+                -11.632980817430948
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.425935630386206,
+                -1.6329808174309477
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                2.421204690112546,
+                -4.785840496932195
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.421204690112546,
+                4.785840496932195
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -6.208685941286575,
+                -9.850230506530579
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.791314058713425,
+                0.14976949346942092
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                0.6384543792121775,
+                -3.0030901860318266
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.6384543792121775,
+                3.0030901860318266
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.425935630386206,
+                -11.632980817430948
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.48268081978436633,
+                -1.6329808174309477
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                0.48268081978436633,
+                -3.0030901860318266
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.6384543792121775,
+                3.0030901860318266
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5014,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -0.12130869603532328,
+                -6.199543892736595
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.12130869603532328,
+                3.8004561072634053
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.3440454657979046,
+                -5.734189730903367
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.3440454657979046,
+                4.265810269096633
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -1.1068526516586605,
+                -5.2139999371132575
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.1068526516586605,
+                4.500182418117821
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -0.6414984898254374,
+                -4.748645775280025
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6414984898254374,
+                4.748645775280025
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -0.12130869603532328,
+                -6.199543892736595
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.12130869603532328,
+                3.8004561072634053
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -0.6414984898254374,
+                -4.748645775280025
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6414984898254374,
+                4.748645775280025
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                1.1878401468758284,
+                -4.899235992011157
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.1878401468758284,
+                4.899235992011157
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.34846593689076144,
+                -5.738610201996224
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.34846593689076144,
+                4.261389798003776
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                0.1978757201596295,
+                -3.909271565294958
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.1978757201596295,
+                3.909271565294958
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -0.6414984898254374,
+                -4.748645775280025
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6414984898254374,
+                4.748645775280025
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                1.1878401468758284,
+                -4.899235992011157
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.1878401468758284,
+                4.899235992011157
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -0.6414984898254374,
+                -4.748645775280025
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6414984898254374,
+                4.748645775280025
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5015,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.712242162591868,
+                -11.962532446064197
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.132472843292703,
+                -1.9625324460641973
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.917837639347998,
+                -11.168127922820327
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.518359736199571,
+                -1.1681279228203276
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -6.1400496334572665,
+                -11.534724975198799
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.8599503665427335,
+                -1.5347249751987988
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -5.345645110213397,
+                -10.74032045195493
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.654354889786603,
+                -0.7403204519549291
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -5.712242162591868,
+                -11.962532446064197
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.132472843292703,
+                -1.9625324460641973
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -5.345645110213397,
+                -10.74032045195493
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.654354889786603,
+                -0.7403204519549291
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.3884790264947355,
+                -9.897855009846623
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.3884790264947355,
+                0.10214499015337708
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.288294789408212,
+                -10.797670772760114
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.711705210591788,
+                -0.7976707727601138
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.445829347299906,
+                -9.840504689041438
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.445829347299906,
+                0.15949531095856173
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -5.345645110213397,
+                -10.74032045195493
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.654354889786603,
+                -0.7403204519549291
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.3884790264947355,
+                -9.897855009846623
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.3884790264947355,
+                0.10214499015337708
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -5.345645110213397,
+                -10.74032045195493
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.654354889786603,
+                -0.7403204519549291
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5016,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                1.4621807998947318,
+                -3.3976516312816756
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.4621807998947318,
+                2.3954982567547582
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.6067623661734061,
+                -4.253070065003001
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.6067623661734061,
+                3.684589574745658
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                2.084127816796373,
+                -4.019598648183319
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.084127816796373,
+                3.6692477093106484
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.2287093830750493,
+                -4.8750170819046446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2287093830750493,
+                4.8750170819046446
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                1.4621807998947318,
+                -3.3976516312816756
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.4621807998947318,
+                2.3954982567547582
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.2287093830750493,
+                -4.8750170819046446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2287093830750493,
+                4.8750170819046446
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.0410449571673013,
+                -5.523635337385102
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.0410449571673013,
+                4.476364662614898
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.9591862978614074,
+                -5.605493996690996
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.9591862978614074,
+                4.394506003309004
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                1.3105680423809503,
+                -4.793158422598751
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.3105680423809503,
+                4.793158422598751
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.2287093830750493,
+                -4.8750170819046446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2287093830750493,
+                4.8750170819046446
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.0410449571673013,
+                -5.523635337385102
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.0410449571673013,
+                4.476364662614898
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.2287093830750493,
+                -4.8750170819046446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2287093830750493,
+                4.8750170819046446
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5017,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -2.8417973217026002,
+                -7.414972686908399
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.8417973217026002,
+                2.585027313091601
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -7.079735019135299,
+                -11.652910384341098
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.920264980864701,
+                -1.652910384341098
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -2.476188936018455,
+                -7.780581072592535
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.476188936018455,
+                2.219418927407465
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -6.7141266334511585,
+                -12.018518770025238
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.2858733665488415,
+                -2.0185187700252385
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.8417973217026002,
+                -7.414972686908399
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.8417973217026002,
+                2.585027313091601
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -6.7141266334511585,
+                -12.018518770025238
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.2858733665488415,
+                -2.0185187700252385
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -1.5094407774038245,
+                -6.428558867879133
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.5094407774038245,
+                3.5714411321208672
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -6.906763656500544,
+                -11.825881746975853
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.0932363434994556,
+                -1.8258817469758526
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -1.3168037543544386,
+                -6.621195890928519
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.3168037543544386,
+                3.3788041090714813
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -6.7141266334511585,
+                -12.018518770025238
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.2858733665488415,
+                -2.0185187700252385
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -1.5094407774038245,
+                -6.428558867879133
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.5094407774038245,
+                3.5714411321208672
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -6.7141266334511585,
+                -12.018518770025238
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.2858733665488415,
+                -2.0185187700252385
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5018,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.7958170960355275,
+                -2.684180139038986
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.7958170960355275,
+                2.684180139038986
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.2436765086279753,
+                -4.23632072644654
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2436765086279753,
+                4.23632072644654
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                2.6278289232634555,
+                -2.5161919662669114
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.6278289232634555,
+                2.5161919662669114
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.0756883358559008,
+                -4.068332553674466
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.0756883358559008,
+                4.068332553674466
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.7958170960355275,
+                -2.684180139038986
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.7958170960355275,
+                2.684180139038986
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.0756883358559008,
+                -4.068332553674466
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.0756883358559008,
+                4.068332553674466
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                3.1284695802450244,
+                -1.675874490612557
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.1284695802450244,
+                1.675874490612557
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.9058499265195081,
+                -3.8984941443380734
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.9058499265195081,
+                3.8984941443380734
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                3.298307989581417,
+                -1.8457128999489498
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.298307989581417,
+                1.8457128999489498
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.0756883358559008,
+                -4.068332553674466
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.0756883358559008,
+                4.068332553674466
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                3.1284695802450244,
+                -1.675874490612557
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.1284695802450244,
+                1.675874490612557
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.0756883358559008,
+                -4.068332553674466
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.0756883358559008,
+                4.068332553674466
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5019,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.9211623464852225,
+                -10.928913440610009
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6976728381600217,
+                -0.928913440610008
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.359679259001912,
+                -11.367430353126698
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.372724744794918,
+                -1.3674303531266976
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -6.710212348709301,
+                -9.13986343838593
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.2897876512906996,
+                0.8601365616140697
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -7.148729261225995,
+                -9.57838035090262
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.851270738774005,
+                0.42161964909738003
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.9211623464852225,
+                -10.928913440610009
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6976728381600217,
+                -0.928913440610008
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -7.148729261225995,
+                -9.57838035090262
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.851270738774005,
+                0.42161964909738003
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.130275235405421,
+                -9.725257452856766
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.869724764594579,
+                0.27474254714323365
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -6.066063697338635,
+                -10.66104591478998
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.9339363026613654,
+                -0.6610459147899803
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -6.212940799292781,
+                -8.642591888969406
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.787059200707219,
+                1.357408111030594
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -7.148729261225995,
+                -9.57838035090262
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.851270738774005,
+                0.42161964909738003
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -5.130275235405421,
+                -9.725257452856766
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.869724764594579,
+                0.27474254714323365
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -7.148729261225995,
+                -9.57838035090262
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.851270738774005,
+                0.42161964909738003
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5020,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -0.4235656014924321,
+                -6.070656361811724
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.4235656014924321,
+                3.9293436381882763
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -0.7275429899100487,
+                -6.374633750229336
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.7275429899100487,
+                3.6253662497706642
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -1.4902186501741614,
+                -5.0040033131299895
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.4902186501741614,
+                4.68394791672164
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -1.7941960385917781,
+                -5.307980701547606
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.7941960385917781,
+                4.692019298452394
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -0.4235656014924321,
+                -6.070656361811724
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.4235656014924321,
+                3.9293436381882763
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -1.7941960385917781,
+                -5.307980701547606
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.7941960385917781,
+                4.692019298452394
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                0.1822699825823122,
+                -4.179765551707547
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.1822699825823122,
+                4.179765551707547
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -1.3700706029247556,
+                -5.732106137214629
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.3700706029247556,
+                4.267893862785371
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -0.24185545308469614,
+                -3.7556401160405244
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.24185545308469614,
+                3.7556401160405244
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -1.7941960385917781,
+                -5.307980701547606
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.7941960385917781,
+                4.692019298452394
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                0.1822699825823122,
+                -4.179765551707547
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.1822699825823122,
+                4.179765551707547
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -1.7941960385917781,
+                -5.307980701547606
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.7941960385917781,
+                4.692019298452394
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5021,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -6.5573467566840975,
+                -12.487826855094886
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.4426532433159025,
+                -2.487826855094885
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.623521414682135,
+                -11.554001513092922
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.376478585317865,
+                -1.554001513092923
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -7.052557534124726,
+                -11.992616077654256
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.9474424658752745,
+                -1.992616077654257
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -6.1187321921227635,
+                -11.058790735652295
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.8812678078772365,
+                -1.0587907356522948
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -6.5573467566840975,
+                -12.487826855094886
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.4426532433159025,
+                -2.487826855094885
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -6.1187321921227635,
+                -11.058790735652295
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.8812678078772365,
+                -1.0587907356522948
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.061299942761082,
+                -9.376984795186274
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.061299942761082,
+                0.6230152048137256
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.930919037674926,
+                -11.246603890100118
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.069080962325074,
+                -1.2466038901001184
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.2491130972089195,
+                -9.189171640738437
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.2491130972089195,
+                0.8108283592615635
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -6.1187321921227635,
+                -11.058790735652295
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.8812678078772365,
+                -1.0587907356522948
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.061299942761082,
+                -9.376984795186274
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.061299942761082,
+                0.6230152048137256
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -6.1187321921227635,
+                -11.058790735652295
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.8812678078772365,
+                -1.0587907356522948
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5022,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.448960714429049,
+                -0.8209053295962008
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.448960714429049,
+                0.8209053295962008
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -0.18424628023412026,
+                -3.45411232425937
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.18424628023412026,
+                3.45411232425937
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                2.4260485716755795,
+                -0.7979931868427315
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.4260485716755795,
+                0.7979931868427315
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -0.20715842298758957,
+                -3.4312001815059006
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.20715842298758957,
+                3.4312001815059006
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.448960714429049,
+                -0.8209053295962008
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.448960714429049,
+                0.8209053295962008
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -0.20715842298758957,
+                -3.4312001815059006
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.20715842298758957,
+                3.4312001815059006
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                3.430659708804505,
+                0.011440514557321535
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.430659708804505,
+                -0.011440514557321535
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -0.10956970512314967,
+                -3.5287888993703405
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.10956970512314967,
+                3.5287888993703405
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                3.3330709909400724,
+                0.10902923242176144
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.3330709909400724,
+                -0.10902923242176144
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -0.20715842298758957,
+                -3.4312001815059006
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.20715842298758957,
+                3.4312001815059006
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                3.430659708804505,
+                0.011440514557321535
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.430659708804505,
+                -0.011440514557321535
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -0.20715842298758957,
+                -3.4312001815059006
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.20715842298758957,
+                3.4312001815059006
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5023,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.544182182315912,
+                -11.199988573718585
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.455817817684088,
+                -1.199988573718585
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.634074943881809,
+                -10.289881335284482
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.634074943881809,
+                -0.2898813352844816
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.66006663968254,
+                -12.084104116351957
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.66006663968254,
+                -2.084104116351957
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.7499594012484323,
+                -11.173996877917858
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.7499594012484323,
+                -1.1739968779178582
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -5.544182182315912,
+                -11.199988573718585
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.455817817684088,
+                -1.199988573718585
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -3.7499594012484323,
+                -11.173996877917858
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.7499594012484323,
+                -1.1739968779178582
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -3.837435799940991,
+                -10.176686586692597
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.837435799940991,
+                -0.17668658669259685
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.292352746207342,
+                -10.631603532958948
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.292352746207342,
+                -0.6316035329589482
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -3.295042454982081,
+                -10.719079931651507
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.295042454982081,
+                -0.7190799316515069
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.7499594012484323,
+                -11.173996877917858
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.7499594012484323,
+                -1.1739968779178582
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -3.837435799940991,
+                -10.176686586692597
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.837435799940991,
+                -0.17668658669259685
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -3.7499594012484323,
+                -11.173996877917858
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.7499594012484323,
+                -1.1739968779178582
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5024,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -2.7092169286674497,
+                -12.842788311194075
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.7092169286674497,
+                -2.842788311194075
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.2942487947723649,
+                -8.839322587754262
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.2942487947723649,
+                1.160677412245737
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -6.1389542642799455,
+                -9.413050975581584
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.8610457357200545,
+                0.5869490244184163
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -2.1354885408401287,
+                -5.409585252141767
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.1354885408401287,
+                4.590414747858233
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.7092169286674497,
+                -12.842788311194075
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.7092169286674497,
+                -2.842788311194075
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -2.1354885408401287,
+                -5.409585252141767
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.1354885408401287,
+                4.590414747858233
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -2.6808944280337528,
+                -11.77240078839344
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.6808944280337528,
+                -1.7724007883934405
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                0.7732162836888961,
+                -8.318290076670792
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.7732162836888961,
+                1.6817099233292083
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -5.589599252562778,
+                -8.863695963864416
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.410400747437222,
+                1.1363040361355843
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -2.1354885408401287,
+                -5.409585252141767
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.1354885408401287,
+                4.590414747858233
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.6808944280337528,
+                -11.77240078839344
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.6808944280337528,
+                -1.7724007883934405
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -2.1354885408401287,
+                -5.409585252141767
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.1354885408401287,
+                4.590414747858233
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5025,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -2.373683658807522,
+                -7.474784458460519
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.373683658807522,
+                2.525215541539481
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.550244098801372,
+                -10.651344898454369
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.449755901198628,
+                -0.6513448984543686
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -2.5331824000151593,
+                -7.315285717252881
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.5331824000151593,
+                2.684714282747118
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -5.709742840009014,
+                -10.491846157246727
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.290257159990986,
+                -0.49184615724672653
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -2.373683658807522,
+                -7.474784458460519
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.373683658807522,
+                2.525215541539481
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -5.709742840009014,
+                -10.491846157246727
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.290257159990986,
+                -0.49184615724672653
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -1.357788047345224,
+                -6.248308192003847
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.357788047345224,
+                3.7516918079961528
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -5.6555344262985585,
+                -10.546054570957182
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.3444655737014415,
+                -0.5460545709571818
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -1.4119964610556792,
+                -6.194099778293392
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.4119964610556792,
+                3.805900221706608
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -5.709742840009014,
+                -10.491846157246727
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.290257159990986,
+                -0.49184615724672653
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -1.357788047345224,
+                -6.248308192003847
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.357788047345224,
+                3.7516918079961528
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -5.709742840009014,
+                -10.491846157246727
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.290257159990986,
+                -0.49184615724672653
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5026,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                2.8027122631279675,
+                -6.704543628417132
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.8027122631279675,
+                3.2954563715828677
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                3.2929743898906545,
+                -6.214281501654445
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -3.2929743898906545,
+                3.7857184983455547
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                1.1529326937369764,
+                -5.054764059026141
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.1529326937369764,
+                4.722843405229578
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.6431948204996658,
+                -4.564501932263454
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.6431948204996658,
+                4.564501932263454
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                2.8027122631279675,
+                -6.704543628417132
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.8027122631279675,
+                3.2954563715828677
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.6431948204996658,
+                -4.564501932263454
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.6431948204996658,
+                4.564501932263454
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                1.7819140159838582,
+                -6.493816493101434
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.7819140159838582,
+                3.506183506898566
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                2.6772116986607557,
+                -5.598518810424537
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.6772116986607557,
+                4.401481189575463
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                0.7478971378227754,
+                -5.459799614940351
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.7478971378227754,
+                4.540200385059649
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.6431948204996658,
+                -4.564501932263454
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.6431948204996658,
+                4.564501932263454
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                1.7819140159838582,
+                -6.493816493101434
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.7819140159838582,
+                3.506183506898566
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.6431948204996658,
+                -4.564501932263454
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.6431948204996658,
+                4.564501932263454
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5027,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.825605137622953,
+                -9.309685738456446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.0732542475822795,
+                0.6903142615435532
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.767254602740171,
+                -9.251335203573666
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.088976617253493,
+                0.748664796426335
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -3.6723685737520526,
+                -10.462922302327348
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6723685737520526,
+                -0.46292230232734727
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.6140180388692755,
+                -10.404571767444565
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6140180388692755,
+                -0.40457176744456547
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.825605137622953,
+                -9.309685738456446
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.0732542475822795,
+                0.6903142615435532
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -3.6140180388692755,
+                -10.404571767444565
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6140180388692755,
+                -0.40457176744456547
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -5.167865691846998,
+                -9.747883249325668
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.832134308153002,
+                0.2521167506743325
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.719286124417579,
+                -9.299303681896248
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.719286124417579,
+                0.700696318103752
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.062597606298681,
+                -10.853151334873985
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.062597606298681,
+                -0.853151334873985
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -3.6140180388692755,
+                -10.404571767444565
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6140180388692755,
+                -0.40457176744456547
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -5.167865691846998,
+                -9.747883249325668
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.832134308153002,
+                0.2521167506743325
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -3.6140180388692755,
+                -10.404571767444565
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.6140180388692755,
+                -0.40457176744456547
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5028,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                0.38067820578185757,
+                -5.352667873344004
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.38067820578185757,
+                4.4147555521768
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.0568674454310074,
+                -4.676478633694856
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.0568674454310074,
+                4.676478633694856
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -0.0911703645981466,
+                -4.8808193029639995
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.0911703645981466,
+                4.7823858768872185
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                0.5850188750510057,
+                -4.204630063314852
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.5850188750510057,
+                4.204630063314852
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                0.38067820578185757,
+                -5.352667873344004
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.38067820578185757,
+                4.4147555521768
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                0.5850188750510057,
+                -4.204630063314852
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.5850188750510057,
+                4.204630063314852
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                0.7104088765074579,
+                -5.268287637579604
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.7104088765074579,
+                4.731712362420396
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.179542662911608,
+                -4.799153851175447
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.179542662911608,
+                4.799153851175447
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                0.11588508864684854,
+                -4.673763849718995
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.11588508864684854,
+                4.673763849718995
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                0.5850188750510057,
+                -4.204630063314852
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.5850188750510057,
+                4.204630063314852
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                0.7104088765074579,
+                -5.268287637579604
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.7104088765074579,
+                4.731712362420396
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                0.5850188750510057,
+                -4.204630063314852
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -0.5850188750510057,
+                4.204630063314852
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5029,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.7613986106291435,
+                -10.28076414517877
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.208763936568691,
+                -0.2807641451787693
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -3.890618393302811,
+                -9.409983927852437
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.890618393302811,
+                0.5900160721475629
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -5.2281793932044,
+                -9.813983362603514
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.1182143391839405,
+                0.1860166373964868
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -4.357399175878058,
+                -8.943203145277181
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.357399175878058,
+                1.056796854722819
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.7613986106291435,
+                -10.28076414517877
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.208763936568691,
+                -0.2807641451787693
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -4.357399175878058,
+                -8.943203145277181
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.357399175878058,
+                1.056796854722819
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -3.783950899711911,
+                -8.875131123373933
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.783950899711911,
+                1.124868876626067
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.1047110487466085,
+                -9.19589127240863
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.1047110487466085,
+                0.8041087275913696
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -4.0366390268433605,
+                -8.622442996242484
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.0366390268433605,
+                1.3775570037575164
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -4.357399175878058,
+                -8.943203145277181
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.357399175878058,
+                1.056796854722819
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -3.783950899711911,
+                -8.875131123373933
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.783950899711911,
+                1.124868876626067
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -4.357399175878058,
+                -8.943203145277181
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.357399175878058,
+                1.056796854722819
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5030,
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -0.6998933198641879,
+                -6.838349338683012
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6998933198641879,
+                3.161650661316988
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                2.1425705669343933,
+                -3.9958854518844285
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -2.1425705669343933,
+                3.9958854518844285
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -1.1165248508157646,
+                -6.42171780773144
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                1.1165248508157646,
+                3.57828219226856
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.7259390359828188,
+                -3.5792539209328567
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.7259390359828188,
+                3.5792539209328567
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -0.6998933198641879,
+                -6.838349338683012
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6998933198641879,
+                3.161650661316988
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.7259390359828188,
+                -3.5792539209328567
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.7259390359828188,
+                3.5792539209328567
+              ],
+              "choice": "wide"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -0.6273012750815781,
+                -6.32046568893837
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6273012750815781,
+                3.67953431106163
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                1.919924764453377,
+                -3.773239649403422
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.919924764453377,
+                3.773239649403422
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -0.8212870035521291,
+                -6.126479960467805
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.8212870035521291,
+                3.8735200395321954
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                1.7259390359828188,
+                -3.5792539209328567
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.7259390359828188,
+                3.5792539209328567
+              ],
+              "choice": "wide"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -0.6273012750815781,
+                -6.32046568893837
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.6273012750815781,
+                3.67953431106163
+              ],
+              "choice": "wide"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                1.7259390359828188,
+                -3.5792539209328567
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                -1.7259390359828188,
+                3.5792539209328567
+              ],
+              "choice": "wide"
+            }
+          }
+        }
+      }
+    },
+    {
+      "origin": 5031,
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "results": {
+        "forecast_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -6.688137640484437,
+                -13.366196996378415
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.311862359515563,
+                -3.3661969963784153
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.346809975488057,
+                -11.024869331382035
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.346809975488057,
+                -1.0248693313820354
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -9.843615716058162,
+                -10.21071892080469
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                0.15638428394183754,
+                -0.21071892080468993
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -7.502288051061782,
+                -7.86939125580831
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.4977119489382176,
+                2.13060874419169
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -6.688137640484437,
+                -13.366196996378415
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                3.311862359515563,
+                -3.3661969963784153
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -7.502288051061782,
+                -7.86939125580831
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.4977119489382176,
+                2.13060874419169
+              ],
+              "choice": "tight"
+            }
+          }
+        },
+        "direct_contact": {
+          "original": {
+            "inner": {
+              "scores_mm": [
+                -4.317327117219406,
+                -10.303301708657031
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.317327117219406,
+                -0.3033017086570311
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_midpoint": {
+            "inner": {
+              "scores_mm": [
+                -4.692852357716234,
+                -10.678826949153859
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.692852357716234,
+                -0.6788269491538585
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_difference": {
+            "inner": {
+              "scores_mm": [
+                -7.126762810564955,
+                -7.493866015311482
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.873237189435045,
+                2.5061339846885176
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_lateral": {
+            "inner": {
+              "scores_mm": [
+                -7.502288051061782,
+                -7.86939125580831
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.4977119489382176,
+                2.13060874419169
+              ],
+              "choice": "tight"
+            }
+          },
+          "actual_clearances": {
+            "inner": {
+              "scores_mm": [
+                -4.317327117219406,
+                -10.303301708657031
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                4.317327117219406,
+                -0.3033017086570311
+              ],
+              "choice": "tight"
+            }
+          },
+          "all_actual": {
+            "inner": {
+              "scores_mm": [
+                -7.502288051061782,
+                -7.86939125580831
+              ],
+              "choice": "tight"
+            },
+            "outer": {
+              "scores_mm": [
+                2.4977119489382176,
+                2.13060874419169
+              ],
+              "choice": "tight"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

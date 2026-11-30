@@ -1,0 +1,16 @@
+{
+  "bank.md": "75358241b7f8e345a1f0f24bcc5f630bd2db021056f781968801561e7ad2420d",
+  "if-qualification-fails.md": "8e3ed548289c83eabd90321053daf262e3df145a003ec57b16629c39f1cd579e",
+  "development.json": "6528150a0b94b3a56e35826c74f1b255f1224074c37d85f9439988be613518c0",
+  "qualification.json": "8b8a972616ec70b10c277b4f69181d262c5584648fc7f9da277c93ec5e8ad670",
+  "confirmation.json": "ff89d9ca3dca690b439c14e62976a0aaa8848567732fdcfed022af2259651f18",
+  "development-fit.npz": "3095b6c1be10b857b603d48cbb5c0f309d0a29169207f4e5c02545fa45817701",
+  "development-fit.json": "d08f5a79b84c05366d7762b18c4b744dadd016fa2c40f1f2cceab9512da8422c",
+  "chooser.py": "b029165b20b3a9b46b5348789fe6939a1e1aee1341b06c68805c23ce8e828c1f",
+  "evaluate.py": "cefd9dbf95e22b4f473ca2a6807cbb958ea31961b50964bcc9c0f7fe994391ea",
+  "forecast_scores.py": "ef191cf56500db1553ebf547d8ac3fa126f7bb5d985b5058cca213bf6f417904",
+  "physical_readout.py": "97a759362f9b2fd3c180a4a703a62ff33c3090e1dc72b5da99e63aac2c6fad43",
+  "perception.py": "4a65ecd1a0c42989a3358363882df4282bc735ad6ddb90469481963d7a1d7cbf",
+  "vision.py": "6ade670b4ce13c8d46fffb35ffc50bc517e4e6ae7da13cc18beb6ff3aee7c20d",
+  "population.py": "86ca13f0916f5b4cd2171c5c02463651adf821310386377fa75ab888723ec02b"
+}

@@ -1,0 +1,156 @@
+{
+  "n": 24,
+  "attainable": 15,
+  "physical": {
+    "cosmos32": {
+      "gap_mae_own_horizon_points": 2.3816707206991525,
+      "gap_mae_64_points": 9.246493122765814
+    },
+    "cosmos64": {
+      "gap_mae_own_horizon_points": 10.070941007026416,
+      "gap_mae_64_points": 10.070941007026414
+    },
+    "geometry32": {
+      "gap_mae_own_horizon_points": 2.3801097415790142,
+      "gap_mae_64_points": 9.244205491396354
+    },
+    "geometry64": {
+      "gap_mae_own_horizon_points": 10.065811461403957,
+      "gap_mae_64_points": 10.065811461403959
+    }
+  },
+  "completions": {
+    "cosmos32": 9,
+    "cosmos64": 9,
+    "geometry32": 9,
+    "geometry64": 9,
+    "direct": 9,
+    "actual32": 14,
+    "actual64": 15
+  },
+  "comparisons": {
+    "cosmos64_vs_cosmos32": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -16.688570980489757,
+        16.688570980489757
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "step64_gap_error_reduction_points": -0.8244478842606001,
+      "paired_95_gap_error_reduction": [
+        -2.207514399934409,
+        0.7148186546237585
+      ],
+      "starts_improved": 8
+    },
+    "geometry64_vs_geometry32": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -16.688570980489757,
+        16.688570980489757
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "step64_gap_error_reduction_points": -0.821605970007604,
+      "paired_95_gap_error_reduction": [
+        -2.2055221684543533,
+        0.7163438423011347
+      ],
+      "starts_improved": 8
+    },
+    "cosmos64_vs_geometry64": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -16.688570980489757,
+        16.688570980489757
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0,
+      "step64_gap_error_reduction_points": -0.005129545622456451,
+      "paired_95_gap_error_reduction": [
+        -0.012292347180923624,
+        0.0021727156975637385
+      ],
+      "starts_improved": 7
+    },
+    "cosmos64_vs_direct": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -16.688570980489757,
+        16.688570980489757
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0
+    },
+    "geometry64_vs_direct": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "paired_conservative_95_points": [
+        -16.688570980489757,
+        16.688570980489757
+      ],
+      "gain_points": 0.0,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        0.0
+      ],
+      "changed_choices": 0
+    },
+    "actual64_vs_actual32": {
+      "fixed": 1,
+      "broken": 0,
+      "net": 1,
+      "paired_conservative_95_points": [
+        -16.636173120437086,
+        23.793316215598697
+      ],
+      "gain_points": 4.166666666666666,
+      "paired_bootstrap_interval_points": [
+        0.0,
+        12.5
+      ],
+      "changed_choices": 1
+    },
+    "actual64_vs_direct": {
+      "fixed": 6,
+      "broken": 0,
+      "net": 6,
+      "paired_conservative_95_points": [
+        -8.299567106472866,
+        49.61118995482344
+      ],
+      "gain_points": 25.0,
+      "paired_bootstrap_interval_points": [
+        8.333333333333332,
+        41.66666666666667
+      ],
+      "changed_choices": 7
+    }
+  }
+}

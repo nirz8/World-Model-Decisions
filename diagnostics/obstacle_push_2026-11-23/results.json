@@ -1,0 +1,401 @@
+{
+  "cases": {
+    "4100": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "right",
+        "straight": "left",
+        "straight_score": -0.023261298320497392,
+        "turn": "right",
+        "turn_scores": {
+          "left": -0.01881824465474629,
+          "right": 0.00019383109738949252
+        },
+        "scores": {
+          "left": -0.023261298320497392,
+          "right": -0.0125325976277125
+        },
+        "actual_pose": "right"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 7,
+        "right": 7
+      },
+      "first_post_contact": {
+        "left": 38,
+        "right": 39
+      },
+      "finish_margin_mm": {
+        "left": -88.60235936161828,
+        "right": -81.67122672155504
+      },
+      "pose_scores": {
+        "left": -0.018642320630519148,
+        "right": -0.013056354164755573
+      }
+    },
+    "4101": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "right",
+        "straight": "left",
+        "straight_score": -0.015948407545063426,
+        "turn": "left",
+        "turn_scores": {
+          "left": 0.01812966319428918,
+          "right": -0.0010421213828250165
+        },
+        "scores": {
+          "left": -0.015948407545063426,
+          "right": -0.01578408792573049
+        },
+        "actual_pose": "right"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 7,
+        "right": 7
+      },
+      "first_post_contact": {
+        "left": 36,
+        "right": 38
+      },
+      "finish_margin_mm": {
+        "left": -57.92109646219364,
+        "right": -87.98585557969776
+      },
+      "pose_scores": {
+        "left": -0.018891315219473858,
+        "right": -0.01329205823363902
+      }
+    },
+    "4102": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "left",
+        "straight": "left",
+        "straight_score": -0.01758034558789507,
+        "turn": "right",
+        "turn_scores": {
+          "left": -0.003384066567171948,
+          "right": 0.01615745754841421
+        },
+        "scores": {
+          "left": -0.01758034558789507,
+          "right": -0.019250583399662523
+        },
+        "actual_pose": "left"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 7,
+        "right": 6
+      },
+      "first_post_contact": {
+        "left": 38,
+        "right": 34
+      },
+      "finish_margin_mm": {
+        "left": -93.93276858197409,
+        "right": -75.87161546421359
+      },
+      "pose_scores": {
+        "left": -0.01435292879479073,
+        "right": -0.020027546548292516
+      }
+    },
+    "4103": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "right",
+        "straight": "left",
+        "straight_score": -0.007932025403901099,
+        "turn": "left",
+        "turn_scores": {
+          "left": 0.005652366937413734,
+          "right": -0.01414621479777633
+        },
+        "scores": {
+          "left": -0.007932025403901099,
+          "right": -0.004610437737365556
+        },
+        "actual_pose": "left"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 7,
+        "right": 7
+      },
+      "first_post_contact": {
+        "left": 39,
+        "right": 38
+      },
+      "finish_margin_mm": {
+        "left": -33.94183262934021,
+        "right": -53.391805769178525
+      },
+      "pose_scores": {
+        "left": -0.003240209963088707,
+        "right": -0.0041581056676682805
+      }
+    },
+    "4104": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "right",
+        "straight": "left",
+        "straight_score": -0.010062752136129904,
+        "turn": "right",
+        "turn_scores": {
+          "left": -0.014575257409774106,
+          "right": 0.0051779137331754346
+        },
+        "scores": {
+          "left": -0.010062752136129904,
+          "right": -0.0035816764044503575
+        },
+        "actual_pose": "right"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 8,
+        "right": 7
+      },
+      "first_post_contact": {
+        "left": 40,
+        "right": 41
+      },
+      "finish_margin_mm": {
+        "left": -74.18222696894462,
+        "right": -4.562897742978481
+      },
+      "pose_scores": {
+        "left": -0.00567110861959811,
+        "right": -0.004285495210776095
+      }
+    },
+    "4105": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "right",
+        "straight": "left",
+        "straight_score": -0.022026965910298724,
+        "turn": "left",
+        "turn_scores": {
+          "left": 0.015755043951204396,
+          "right": -0.0038471135051455574
+        },
+        "scores": {
+          "left": -0.022026965910298724,
+          "right": -0.02199699042907871
+        },
+        "actual_pose": "right"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 8,
+        "right": 7
+      },
+      "first_post_contact": {
+        "left": 36,
+        "right": 39
+      },
+      "finish_margin_mm": {
+        "left": -96.51001939638317,
+        "right": -95.34538250783821
+      },
+      "pose_scores": {
+        "left": -0.024855988099417844,
+        "right": -0.0197746673157722
+      }
+    },
+    "4106": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "left",
+        "straight": "left",
+        "straight_score": -0.010567863975711831,
+        "turn": "right",
+        "turn_scores": {
+          "left": 0.00021709927947712905,
+          "right": 0.019146898244989587
+        },
+        "scores": {
+          "left": -0.010567863975711831,
+          "right": -0.011078210136752892
+        },
+        "actual_pose": "left"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 7,
+        "right": 6
+      },
+      "first_post_contact": {
+        "left": 46,
+        "right": 49
+      },
+      "finish_margin_mm": {
+        "left": -5.213135605368915,
+        "right": -32.25003668927397
+      },
+      "pose_scores": {
+        "left": -0.006631657734601795,
+        "right": -0.011468355877022381
+      }
+    },
+    "4107": {
+      "selectors": {
+        "current_readable": true,
+        "endpoint_fallback": {
+          "left": true,
+          "right": false
+        },
+        "recorded": "right",
+        "straight": "left",
+        "straight_score": -0.01491774802176226,
+        "turn": "left",
+        "turn_scores": {
+          "left": 0.0017602735286773238,
+          "right": -0.01753602878306049
+        },
+        "scores": {
+          "left": -0.01491774802176226,
+          "right": -0.009802755564962837
+        },
+        "actual_pose": "left"
+      },
+      "outcomes": {
+        "left": false,
+        "right": false
+      },
+      "first_contact": {
+        "left": 7,
+        "right": 6
+      },
+      "first_post_contact": {
+        "left": 39,
+        "right": 38
+      },
+      "finish_margin_mm": {
+        "left": -75.15901873606917,
+        "right": -84.78978380773896
+      },
+      "pose_scores": {
+        "left": -0.008735667635038554,
+        "right": -0.01002340311971616
+      }
+    }
+  },
+  "decisions": {
+    "left": 0,
+    "right": 0,
+    "both": 0,
+    "neither": 8
+  },
+  "completions": {
+    "turn": 0,
+    "straight": 0,
+    "recorded": 0,
+    "actual_pose": 0,
+    "left": 0,
+    "right": 0,
+    "ceiling": 0,
+    "uniform_expected": 0.0
+  },
+  "gate": {
+    "both_directions": false,
+    "two_extra": false,
+    "camera": false
+  },
+  "advance": false,
+  "endpoint_readable": 8,
+  "median_landmark_mm": 1.3265911378471675,
+  "max_landmark_mm": 2.5232827635556054,
+  "initial_observations_exact": true,
+  "replays": [
+    {
+      "seed": 4100,
+      "side": "left",
+      "exact_task_trace": true,
+      "exact_cameras": true
+    },
+    {
+      "seed": 4100,
+      "side": "right",
+      "exact_task_trace": true,
+      "exact_cameras": true
+    },
+    {
+      "seed": 4107,
+      "side": "left",
+      "exact_task_trace": true,
+      "exact_cameras": true
+    },
+    {
+      "seed": 4107,
+      "side": "right",
+      "exact_task_trace": true,
+      "exact_cameras": true
+    }
+  ],
+  "choice_seal_sha256": "77d8923bd4eae75212b4764dcf90d71ecd20122ce67d7cbe9c97e5c52cef39b8",
+  "all": {
+    "starts": 8,
+    "camera_successes": 0
+  },
+  "jointly_readable": {
+    "starts": 0,
+    "camera_successes": 0
+  }
+}

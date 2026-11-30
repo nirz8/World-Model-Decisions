@@ -1,0 +1,11 @@
+# Case 210 camera-view comparison
+
+Keep start 210, all three fixed grasp actions, each plan's own recorded nine-coordinate state at step 128, conditional value budget five, and paired scoring seeds 405–407. Plan 195 grasped the mug and finished in one of three saved continuations. Plans 196 and 197 missed the pickup and finished in zero of three.
+
+For the primary test score all eight subsets of recorded wrist, left and right camera views. Fill the remaining views from the same plan's saved prediction. Choose the frames at the pixel input of the established encoder, reencode the complete sequence, and preserve the original current, instruction, action, state and placeholder. A causal video encoder can mix information across later slots. An intervention on a named input image therefore differs from splicing one encoded slot. Record the digest of the actual video seen by the encoder and the encoded camera frames. Independently reconstruct the video digest and the exact scorer conditioning for every condition.
+
+Report the actual three-way winner and each seed, plus the signed 197 minus 195 margin. A positive margin favors 197. Test sufficiency against all predicted views and necessity by returning one view to predicted while the other two are recorded. Report joint effects when a single view does not account for the full result. Keep the other missed grasp, 196, in every ranking.
+
+For a separate identity check, exchange the recorded wrist, left, right, or all three raw camera views between 195 and 197, holding all other evidence at the recipient's recorded endpoint. Reuse the unchanged score of 196. Comparing the winner and gap to both native endpoint assignments tests whether the ranking follows the particular plan's picture. Exact ties favor the lower plan number. These are mixed inputs at one development start, with repeated scoring noise.
+
+Two bounded tmux jobs on freshly idle, locked GPUs 2 and 3, each limited to 1,200 s. GPU 2 handles 195 and the first four subset masks for 196. GPU 3 handles 197 and the last four masks for 196. Bit weights for wrist/left/right are 1/2/4. This covers 72 primary scores and 24 exchanges, including 24 exact full-output controls from the prior run. Replay cached contexts without generating any new proposals or futures. Use only saved files and existing weights.

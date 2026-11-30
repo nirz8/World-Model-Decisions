@@ -1,0 +1,706 @@
+{
+  "7000": {
+    "sha": "b14a82e9fd4c62a1e1b995ed097ffbe9456f0e7f57dea639409fd05fb9cb6df6",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.39152312443715676,
+      0.4903471626291065
+    ],
+    "current": "steer",
+    "current_margin": -0.1752707695145918
+  },
+  "7001": {
+    "sha": "c236a2507e00bdfe9f02900b60c46854355b90a4974ee33725b572d55c161986",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.36782901647496813,
+      0.5814635270375399
+    ],
+    "current": "steer",
+    "current_margin": -0.3365041633472604
+  },
+  "7002": {
+    "sha": "4c126626f0178361886c4d7c29197ff9388c1c82eb16913715e36ea8221fff3d",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.39398290625746096,
+      0.484568101149664
+    ],
+    "current": "steer",
+    "current_margin": -0.17811840215224933
+  },
+  "7003": {
+    "sha": "b5f5ade0f41c7dc84d23663562e804d6195337377c58057209228bfa37b49ef2",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.39558768986289783,
+      0.4908664220451353
+    ],
+    "current": "steer",
+    "current_margin": -0.21355372122021185
+  },
+  "7004": {
+    "sha": "84b3202de60e93efa28425f69a3b2e9b29bc04de6eccb5c089e6d695b35698ea",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.383482538248987,
+      0.5305800509167002
+    ],
+    "current": "steer",
+    "current_margin": -0.1589503932218194
+  },
+  "7005": {
+    "sha": "59263b8acb8669bd897203b942fd2a956ecb84ec6fce5723fe2b3b5aae0b2f4f",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3518118801205734,
+      0.6157944860867429
+    ],
+    "current": "steer",
+    "current_margin": -0.33346727345339655
+  },
+  "7006": {
+    "sha": "f8f1f0625d08383c2c3c8dde4c0d493f478ac495e35e01351d206991143071aa",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.35100882724670013,
+      0.5985266300003962
+    ],
+    "current": "steer",
+    "current_margin": -0.3925577218357678
+  },
+  "7007": {
+    "sha": "11b282f1d6514c56056aaee838ed9f420c250efcc805d719c8a9f19a06623738",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3939312135433925,
+      0.5109151888531049
+    ],
+    "current": "steer",
+    "current_margin": -0.21845086311177747
+  },
+  "7008": {
+    "sha": "7d34e512a075c7795689867fbdbc718b2fcade99fc72abf66d953c275dd5796f",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.33861235622686947,
+      0.6487062658701335
+    ],
+    "current": "steer",
+    "current_margin": -0.30979249616506843
+  },
+  "7009": {
+    "sha": "9fcbe85320f43cadcd500599ef43f61b33d4b9a92aa0d1d9b9e4d8ba5ad82c8c",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3953059734311781,
+      0.5052993512838087
+    ],
+    "current": "steer",
+    "current_margin": -0.22450483580615055
+  },
+  "7010": {
+    "sha": "643ffff687b97c135b1397e0ee188acdb6a144208916f451d00a5c88d6d4132c",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.35980337034124843,
+      0.5866780528568536
+    ],
+    "current": "steer",
+    "current_margin": -0.36577326040744357
+  },
+  "7011": {
+    "sha": "b4189176a1fc41e9c87228c42e2e403179c87afe40b5601e30f121e04fe9b5ba",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.340458610040253,
+      0.6340271553608868
+    ],
+    "current": "steer",
+    "current_margin": -0.40886593062030163
+  },
+  "7012": {
+    "sha": "e9cef528d73fc00cb502f4ff4871c552ff69aa3dd8b81e5f8e41e7b7750dafab",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3469816636874917,
+      0.6246408208981542
+    ],
+    "current": "steer",
+    "current_margin": -0.3424152666572425
+  },
+  "7013": {
+    "sha": "aa85d18e9ba16a0735c1d8793a4e189d8a48e57de85b8959d77633acb1cf500f",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.37927484864155137,
+      0.5383236308279705
+    ],
+    "current": "steer",
+    "current_margin": -0.16888849631372588
+  },
+  "7014": {
+    "sha": "0ef15bc4ef2b2bf9c887633771e4e7fcadbefdfb40dd17c4cd8efba8afba2fed",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.37809016838631615,
+      0.5209619444979019
+    ],
+    "current": "steer",
+    "current_margin": -0.170036132070845
+  },
+  "7015": {
+    "sha": "30229ab976208e1c3708317e4f62a24bf3961bc9ad6b5d3f2af262c980e7be28",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3911408108777951,
+      0.5327808848759887
+    ],
+    "current": "steer",
+    "current_margin": -0.10116593253038916
+  },
+  "7016": {
+    "sha": "b2ed2840af725e6c491d5cf79737b327da0f820b014175a3f2aa39df824bc4e3",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4017396031822176,
+      0.4878176828698702
+    ],
+    "current": "steer",
+    "current_margin": -0.22024278651751902
+  },
+  "7017": {
+    "sha": "b6919891644ae34a2f0fac30dcb2302ef609b023af69ab97358b4e0ca42755af",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.40497866426498796,
+      0.4699381469675058
+    ],
+    "current": "steer",
+    "current_margin": -0.21398825632192067
+  },
+  "7018": {
+    "sha": "b4f701da319fe7310088a3df167d975704cb96aa1cd88a99e12c113235dac435",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.40714501627010147,
+      0.5001856992776883
+    ],
+    "current": "steer",
+    "current_margin": -0.05631792117803689
+  },
+  "7019": {
+    "sha": "70960b167bf72c67ccaa61812da4a007cb83fffbecaaa8dd31714db41c49f98d",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3408333268934332,
+      0.6091945106256706
+    ],
+    "current": "steer",
+    "current_margin": -0.39388076065403255
+  },
+  "7020": {
+    "sha": "2ed86e66f591be1b7f70ca4d37cc4ac1ec24507225c56b9aa5b55438b0ce2332",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.346693355122343,
+      0.6233888375553018
+    ],
+    "current": "steer",
+    "current_margin": -0.40573227172445864
+  },
+  "7021": {
+    "sha": "7b07667746714fa264424d96958f04d1fd472ee502ac448a171644468f49db9b",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3850873949937537,
+      0.5445129063669485
+    ],
+    "current": "steer",
+    "current_margin": -0.2697820244283392
+  },
+  "7022": {
+    "sha": "83399a06496d7f0351cc85cfb3a7d8b95a67ff625eb99240b129dbcc7510cd90",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3950438020214488,
+      0.526111311516533
+    ],
+    "current": "steer",
+    "current_margin": -0.25651759493576176
+  },
+  "7023": {
+    "sha": "efa390fe99f9b0b4e63700982768454dae5da354fdff9c5667e062df3f294bd5",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.41309481167963813,
+      0.46295889013017955
+    ],
+    "current": "steer",
+    "current_margin": -0.07773663350890496
+  },
+  "7024": {
+    "sha": "390db6502e7913bfa75bff144a1e7960e971dfd748aa8a8e6dd81dc487536d2b",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3583533017973003,
+      0.5803151992569552
+    ],
+    "current": "steer",
+    "current_margin": -0.3126349959940539
+  },
+  "7025": {
+    "sha": "996ebf03378237dd9b3e355a743cec9cdd165ef2ad66eccd776b0fb367922beb",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.37659866575149065,
+      0.5776608356492142
+    ],
+    "current": "steer",
+    "current_margin": -0.31553653000808696
+  },
+  "7026": {
+    "sha": "8bc5d5361836fe65472d6cc5abe8d679de3e7360b7f61513bcaa92b7aace30ed",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.38782182503403445,
+      0.5150946664731346
+    ],
+    "current": "steer",
+    "current_margin": -0.15601967073858106
+  },
+  "7027": {
+    "sha": "da5498496bc6aeda855cf57313cd390ab2149530fbf8fc573146321dd7e1f063",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.41562241659746246,
+      0.4383973150589021
+    ],
+    "current": "steer",
+    "current_margin": -0.15594398517050845
+  },
+  "7028": {
+    "sha": "dbd9beedcbb7cff434993683014ab9f64a8dc8748679f338cad0ae3b447e63b2",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4163362708124286,
+      0.43555994790069213
+    ],
+    "current": "steer",
+    "current_margin": -0.05665973976812276
+  },
+  "7029": {
+    "sha": "0b188c64954cd990df1a071617449334b9d2f80fba5f1b44f91db2b4ca7fd534",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.36226497014772074,
+      0.5753519955844584
+    ],
+    "current": "steer",
+    "current_margin": -0.27180409475282835
+  },
+  "7030": {
+    "sha": "da130adf2e023e09d84c044f5163811ac1aad5d0f94dfa74b757c5f7e0751361",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3511926786398911,
+      0.5940445904033742
+    ],
+    "current": "steer",
+    "current_margin": -0.32671601925190513
+  },
+  "7031": {
+    "sha": "ac32c9dc058c28a6bb4ab8d0fc78e786e6924d1bc228d2548bc70c48e828569c",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.413890620666343,
+      0.4990963536211237
+    ],
+    "current": "steer",
+    "current_margin": -0.1959086159319438
+  },
+  "7032": {
+    "sha": "66a0f4c6e76492dce4ea33b0795679d309b2aef49047ff95d2ea5ce45544b859",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.43053836919483873,
+      0.43107921739576816
+    ],
+    "current": "steer",
+    "current_margin": -0.03347469041314202
+  },
+  "7033": {
+    "sha": "988ce2fe7d849a6c18c673f0fb5b4ae6cb8136ce59b9064186e56cca1498761e",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3683840481355861,
+      0.5713373023536747
+    ],
+    "current": "steer",
+    "current_margin": -0.2843457274341571
+  },
+  "7034": {
+    "sha": "9196f129bcd0007cc94c4ce1b4548b6ea17b5faeb3a2f7cfb8452b8a641858d7",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4255777369246004,
+      0.45140063614873405
+    ],
+    "current": "steer",
+    "current_margin": -0.12418956238652229
+  },
+  "7035": {
+    "sha": "62dd65b7f3cf41f652243381a6c8a05dc1258332727974d669180f38a8bcf060",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.42965471927421817,
+      0.4364421746123491
+    ],
+    "current": "continue",
+    "current_margin": 0.02978012898074179
+  },
+  "7036": {
+    "sha": "d1fcc96d00ff8373ae300dc49904b8c8921db5fbcf9395c728b06f1bc09fa7b2",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4240974080073189,
+      0.4385887681354224
+    ],
+    "current": "steer",
+    "current_margin": -0.14830173010746195
+  },
+  "7037": {
+    "sha": "2ad7d514e3ca2db705d80725980c030ddeddf80739eaea5cc65c7e18d18d4531",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3641611276991876,
+      0.6106356973543312
+    ],
+    "current": "steer",
+    "current_margin": -0.2810354395006952
+  },
+  "7038": {
+    "sha": "a5897e1d675c1dbe653dccdc87e5b7ec7d492375fe88a19f9b9a5245882c164d",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "continue",
+    "direct_scores": [
+      0.42636138864509326,
+      0.41508261787093614
+    ],
+    "current": "continue",
+    "current_margin": 0.031442228297244225
+  },
+  "7039": {
+    "sha": "95db5feb732e754e278f100be0a9129368e58b5e8bb69ef6b41b9331a138c8da",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.42094418293159486,
+      0.4398890622625111
+    ],
+    "current": "continue",
+    "current_margin": 0.019396357989778776
+  },
+  "7040": {
+    "sha": "d158a4bec81bf215b48ced50c76830339b0092183db6f26a1f4dd588f1649c41",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3520899021712125,
+      0.5930725759701154
+    ],
+    "current": "steer",
+    "current_margin": -0.35281303229711697
+  },
+  "7041": {
+    "sha": "2c5e44ca4549d15f5da2292b9086778cba47eb2d3404ea977272231c103c57ef",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.42644512568540904,
+      0.433318264689348
+    ],
+    "current": "steer",
+    "current_margin": -0.031531173176459405
+  },
+  "7042": {
+    "sha": "ab857c45ad85b1261b7a7ad8f2510cd69c00ef3eb823cfe275d2a1a7f5d18cd6",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.35757422396239663,
+      0.5764323424593871
+    ],
+    "current": "steer",
+    "current_margin": -0.30641715671378156
+  },
+  "7043": {
+    "sha": "8062bd0fb2c1daea4cc8fac32283566ba4846aeb13be81d191edb4937a5a3d57",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4222064684565183,
+      0.4464560604608696
+    ],
+    "current": "steer",
+    "current_margin": -0.12977622852392012
+  },
+  "7044": {
+    "sha": "255290456f9a70582d2d7072c51a2edd24c04d98745a2c4055e65b3e6016e3f7",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.35850844149676653,
+      0.6020426206401517
+    ],
+    "current": "steer",
+    "current_margin": -0.34288378316038143
+  },
+  "7045": {
+    "sha": "33d295d6a6c63ed6db7fb4e6fd490acf042a2474d520a49dfe88781721eab648",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4243797597517778,
+      0.4426526468361912
+    ],
+    "current": "steer",
+    "current_margin": -0.09033936819381107
+  },
+  "7046": {
+    "sha": "ce069ae09e647ca4f63375ec95cd3ccc43f1360da2d95979d7738633773c10fd",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.35029577303713766,
+      0.6046535252352367
+    ],
+    "current": "steer",
+    "current_margin": -0.2622314008385998
+  },
+  "7047": {
+    "sha": "9c9a205d02df193417c4d88022e12fcec2a0671c53259f295f9c2d38d225e2b2",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4213549450616905,
+      0.44422349900107166
+    ],
+    "current": "steer",
+    "current_margin": -0.07082736629943379
+  },
+  "7048": {
+    "sha": "d4fd7e31ade75e213ba97b11220f549f854c340288b5e9d2c2ecc6c816eb8512",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "continue",
+    "direct_scores": [
+      0.42953432976090444,
+      0.42901163570952083
+    ],
+    "current": "steer",
+    "current_margin": -0.11629773259589703
+  },
+  "7049": {
+    "sha": "4089b502d75d73d7117808ba4d9bc1a74bb55a4fcbfa39dfbd430c7dcd94d1aa",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "continue",
+    "direct_scores": [
+      0.4324388234234037,
+      0.4220750578129401
+    ],
+    "current": "steer",
+    "current_margin": -0.004934955929589865
+  },
+  "7050": {
+    "sha": "4884854866cdc580e70967d5363835fb6689d4da4d417131066264010349eb8e",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3550750408403215,
+      0.5943560487663868
+    ],
+    "current": "steer",
+    "current_margin": -0.35523087777618456
+  },
+  "7051": {
+    "sha": "3a646e17b0767b6453d800ea15a011b93157182123687e1a24cef9f4e20fb07a",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4175146091965686,
+      0.4341657651599615
+    ],
+    "current": "steer",
+    "current_margin": -0.1285267595901396
+  },
+  "7052": {
+    "sha": "4cedc87b560f2a2677508d7e56b4141463ac9ce9513d678a88fec49f09c48a0f",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.4260207218811092,
+      0.44175860021648217
+    ],
+    "current": "continue",
+    "current_margin": 0.022432142020106724
+  },
+  "7053": {
+    "sha": "ccf1469f2f10ff5b70807b65d45a12b57f4e62844b6361c678a66c065ccc0ccf",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.42704904242922714,
+      0.4353869201631525
+    ],
+    "current": "steer",
+    "current_margin": -0.05467408332381726
+  },
+  "7054": {
+    "sha": "4e44caf4069ac63399ae97266a1ded7923a4535acbbba5534fc01c0e839199f3",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.41735017656497275,
+      0.43160747948534545
+    ],
+    "current": "continue",
+    "current_margin": 0.01755980008617576
+  },
+  "7055": {
+    "sha": "77560e3662d74131f3e8e8b0331b82f82818874da61c80e229e150cdea1a7370",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.36146256530639476,
+      0.583798147696494
+    ],
+    "current": "steer",
+    "current_margin": -0.2822879378554741
+  },
+  "7056": {
+    "sha": "587c876510c3330ec58aa415aa71a17a64f3c310ca8c577f8daa505c33daa3c4",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "continue",
+    "direct_scores": [
+      0.42551873332913365,
+      0.42393951855577233
+    ],
+    "current": "steer",
+    "current_margin": -0.06256300391914105
+  },
+  "7057": {
+    "sha": "bc342237853864f1ab9921e561b15486ec2c5c6733174aba07f33b91a9c4e22f",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.36093860472832184,
+      0.5868205864286719
+    ],
+    "current": "steer",
+    "current_margin": -0.2206853500840889
+  },
+  "7058": {
+    "sha": "d8cc006ac0ca465ae8e8dd589d31a7c0aa71e539ed50a7ccd4db2401bc39dde4",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.42536577611364945,
+      0.4456817004140389
+    ],
+    "current": "steer",
+    "current_margin": -0.1734674491612048
+  },
+  "7059": {
+    "sha": "0eb8cf8d3f1a0cbadac870fb5bf0efed0b85414ba7d637c54400e02a93f75e33",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3618932374554092,
+      0.580041243291203
+    ],
+    "current": "steer",
+    "current_margin": -0.2790020888942095
+  },
+  "7060": {
+    "sha": "8bf8e2b6137dc4dd9a6f1376231bb665913862efac9c27397bc727dbd8c9a6ca",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3656229341662321,
+      0.5691935076857152
+    ],
+    "current": "steer",
+    "current_margin": -0.11434561207939498
+  },
+  "7061": {
+    "sha": "abe3fe6a42cb91ac5c48349c09425019ea2ac5da3b49c83c7fde1c02e341f501",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.41994564348087227,
+      0.42886201502514826
+    ],
+    "current": "steer",
+    "current_margin": -0.10458616054005003
+  },
+  "7062": {
+    "sha": "1f11d70a56e6452e86a8c0374772aacd437dd752b082019d01cfe2737cb41183",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.3614399873074321,
+      0.5856820646427098
+    ],
+    "current": "steer",
+    "current_margin": -0.32984307504197014
+  },
+  "7063": {
+    "sha": "0f98fac6e00e4cfb8ec073aff1f931e1a9cbc5b345b73897a02aad739d1f1bf1",
+    "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "direct": "steer",
+    "direct_scores": [
+      0.43227378153054274,
+      0.44683490382408725
+    ],
+    "current": "steer",
+    "current_margin": -0.09601133121817002
+  }
+}

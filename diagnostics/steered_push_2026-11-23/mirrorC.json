@@ -1,0 +1,51 @@
+{
+  "batch": "mirrorC",
+  "cases": {
+    "4400": {
+      "left": {
+        "center32": [
+          0.044991094939130886,
+          0.029301123728982647
+        ],
+        "first_post": 34,
+        "margin_mm": -94.37714321209582,
+        "read": true,
+        "success": false
+      },
+      "right": {
+        "center32": [
+          0.048052461717316315,
+          -0.024147587923450498
+        ],
+        "first_post": null,
+        "margin_mm": 28.349730708121843,
+        "read": true,
+        "success": true
+      }
+    },
+    "4401": {
+      "left": {
+        "center32": [
+          0.04931060223328664,
+          0.02850565443380183
+        ],
+        "first_post": null,
+        "margin_mm": 31.79354330736432,
+        "read": true,
+        "success": true
+      },
+      "right": {
+        "center32": [
+          0.045309083453894734,
+          -0.030559991665582088
+        ],
+        "first_post": 34,
+        "margin_mm": -92.46984092941742,
+        "read": true,
+        "success": false
+      }
+    }
+  },
+  "median_dot_mm": 0.6251129691962994,
+  "qualified": true
+}

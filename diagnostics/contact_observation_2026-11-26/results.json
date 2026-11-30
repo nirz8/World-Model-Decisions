@@ -1,0 +1,5890 @@
+{
+  "seal_sha256": "d627f7e4ee87c88980f1331081a06a848053c487f9b0ab49c38f42c343d8fed7",
+  "live": {
+    "rows": [
+      {
+        "origin": 5000,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 94.16391117449227,
+            "post_mm": 16.63400737740106,
+            "line_mm": 13.406914576081007,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 101.48338381009589,
+            "post_mm": 23.933199859737854,
+            "line_mm": 8.37825587389085,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.5894336966790945,
+            2.9360083102554597
+          ],
+          "direct_contact": [
+            0.5895318568430667,
+            0.4786164691241055
+          ],
+          "forecast_start": [
+            1.2331613188735986,
+            3.4785782966320227
+          ],
+          "forecast_same_images_contact": [
+            0.9884352900806306,
+            0.7761635261755799
+          ],
+          "forecast_new_images": [
+            1.2375292390308914,
+            3.718596832075292
+          ],
+          "forecast_contact": [
+            1.8381394162450135,
+            1.756729168833857
+          ]
+        }
+      },
+      {
+        "origin": 5001,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 65.2481227218538,
+            "post_mm": -0.8628769047913472,
+            "line_mm": 34.51450280908013,
+            "off": false,
+            "hit": 45
+          },
+          "wide": {
+            "y_mm": 67.23298772510904,
+            "post_mm": -0.7832639060624199,
+            "line_mm": 36.7425129641976,
+            "off": false,
+            "hit": 46
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.8988544695859986,
+            3.724342654148856
+          ],
+          "direct_contact": [
+            3.8471168023715023,
+            7.280815914430917
+          ],
+          "forecast_start": [
+            1.4079793135382204,
+            2.751240859250018
+          ],
+          "forecast_same_images_contact": [
+            3.581527494722323,
+            6.455998064898566
+          ],
+          "forecast_new_images": [
+            2.2034663172749873,
+            4.43044328363608
+          ],
+          "forecast_contact": [
+            3.9041509894316846,
+            7.647085830714232
+          ]
+        }
+      },
+      {
+        "origin": 5002,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 61.48740793350633,
+            "post_mm": 9.908738500843274,
+            "line_mm": 42.231141635533334,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 66.9590518577747,
+            "post_mm": 15.50229191986341,
+            "line_mm": 43.015921454831535,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.081159202125413,
+            2.6186146744377794
+          ],
+          "direct_contact": [
+            1.6723744912345282,
+            2.3306721338279885
+          ],
+          "forecast_start": [
+            0.9978371185422787,
+            1.5939251599017865
+          ],
+          "forecast_same_images_contact": [
+            0.6005982520038131,
+            1.3167057791541623
+          ],
+          "forecast_new_images": [
+            0.17875406811841543,
+            0.6892285113192713
+          ],
+          "forecast_contact": [
+            0.5564572171759394,
+            0.3836026850134431
+          ]
+        }
+      },
+      {
+        "origin": 5003,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 68.9277360164307,
+            "post_mm": 13.734984856667555,
+            "line_mm": 34.79398748007641,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 71.1538296105803,
+            "post_mm": 15.768790812069327,
+            "line_mm": 34.06609117961055,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "wide",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.025347278229119752,
+            1.2128114098728702
+          ],
+          "direct_contact": [
+            2.0600732508719375,
+            5.152164263846629
+          ],
+          "forecast_start": [
+            1.4728710375958656,
+            0.11109642936929731
+          ],
+          "forecast_same_images_contact": [
+            0.8611579927084847,
+            3.991629934437924
+          ],
+          "forecast_new_images": [
+            1.8396734193590873,
+            0.11330428418732197
+          ],
+          "forecast_contact": [
+            0.008903248269163555,
+            3.6727888692279578
+          ]
+        }
+      },
+      {
+        "origin": 5004,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 96.02350162373982,
+            "post_mm": 25.103567026555027,
+            "line_mm": 4.782674248265062,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 99.99717190581165,
+            "post_mm": 28.852299551733847,
+            "line_mm": 17.011503269537833,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.4111041040778929,
+            1.3955408846209707
+          ],
+          "direct_contact": [
+            0.6991129937973426,
+            3.082791033133077
+          ],
+          "forecast_start": [
+            1.6887866655928008,
+            1.7227548541999624
+          ],
+          "forecast_same_images_contact": [
+            1.0008281531022192,
+            3.50538002805294
+          ],
+          "forecast_new_images": [
+            2.4958513177905672,
+            2.413856065125259
+          ],
+          "forecast_contact": [
+            1.4652417791380685,
+            3.8145612601195182
+          ]
+        }
+      },
+      {
+        "origin": 5005,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 84.18887672783453,
+            "post_mm": 18.79619196648075,
+            "line_mm": 32.269600542296175,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 86.43546602204836,
+            "post_mm": 20.4879318532727,
+            "line_mm": 34.03950174999044,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            16.290506684736798,
+            12.067177343651906
+          ],
+          "direct_contact": [
+            13.028026909187105,
+            1.8480783229347537
+          ],
+          "forecast_start": [
+            16.92343557104094,
+            12.623422663955452
+          ],
+          "forecast_same_images_contact": [
+            13.121130972969937,
+            1.8881988602249322
+          ],
+          "forecast_new_images": [
+            14.806781750204848,
+            10.224521742200992
+          ],
+          "forecast_contact": [
+            12.93117437247055,
+            1.2258539529565127
+          ]
+        }
+      },
+      {
+        "origin": 5006,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 63.77363802412335,
+            "post_mm": 19.260884289754443,
+            "line_mm": 42.440898682798284,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 67.28803606351792,
+            "post_mm": 21.98850999649145,
+            "line_mm": 43.48778150715533,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.9718633767555147,
+            0.4287978434955022
+          ],
+          "direct_contact": [
+            0.39326708436095714,
+            0.48043663213810817
+          ],
+          "forecast_start": [
+            2.581849962788283,
+            1.4438044851324463
+          ],
+          "forecast_same_images_contact": [
+            0.8446461620677823,
+            0.5056520999752507
+          ],
+          "forecast_new_images": [
+            2.8391143126071583,
+            1.2832559380830304
+          ],
+          "forecast_contact": [
+            1.0402711054778848,
+            0.39103251522060134
+          ]
+        }
+      },
+      {
+        "origin": 5007,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 69.72317324855707,
+            "post_mm": 21.645935455439147,
+            "line_mm": 31.823376197232925,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 74.51897207138818,
+            "post_mm": 25.797936592523396,
+            "line_mm": 34.57970758256653,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.15272778305107693,
+            1.579781796751547
+          ],
+          "direct_contact": [
+            1.1747926756359988,
+            0.9298881042637248
+          ],
+          "forecast_start": [
+            0.9436684008685319,
+            0.90024564436699
+          ],
+          "forecast_same_images_contact": [
+            2.4427700093245477,
+            1.7271480814628575
+          ],
+          "forecast_new_images": [
+            0.274559206265792,
+            1.0046609714792254
+          ],
+          "forecast_contact": [
+            0.8413777366493917,
+            1.2456891860749977
+          ]
+        }
+      },
+      {
+        "origin": 5008,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 96.31920492086407,
+            "post_mm": 14.471652586677315,
+            "line_mm": 2.8973213931596242,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 101.76842477500989,
+            "post_mm": 22.60795104031887,
+            "line_mm": -8.552421946006417,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.6407357023544193,
+            3.7420694683860063
+          ],
+          "direct_contact": [
+            2.3080232410681134,
+            4.026583851757238
+          ],
+          "forecast_start": [
+            2.476576067639968,
+            2.4437682990277665
+          ],
+          "forecast_same_images_contact": [
+            0.6936215598690012,
+            5.806923345119046
+          ],
+          "forecast_new_images": [
+            1.229311786602608,
+            1.579272028962876
+          ],
+          "forecast_contact": [
+            1.2255439870587992,
+            5.08009579560256
+          ]
+        }
+      },
+      {
+        "origin": 5009,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 67.79819316342332,
+            "post_mm": -2.927467881112188,
+            "line_mm": 34.017790733640624,
+            "off": false,
+            "hit": 43
+          },
+          "wide": {
+            "y_mm": 68.71276942586029,
+            "post_mm": -0.8550842955592132,
+            "line_mm": 36.417330342152205,
+            "off": false,
+            "hit": 43
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "tight",
+              "forecast_contact": "wide",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.9185800692272466,
+            0.9274765003997203
+          ],
+          "direct_contact": [
+            2.2960666057938113,
+            2.81173811480663
+          ],
+          "forecast_start": [
+            0.677571319875355,
+            2.509352939467945
+          ],
+          "forecast_same_images_contact": [
+            0.946962459754829,
+            1.4515398092118375
+          ],
+          "forecast_new_images": [
+            0.6301841621547055,
+            1.8873420553022697
+          ],
+          "forecast_contact": [
+            1.4194662027616118,
+            1.373833069052779
+          ]
+        }
+      },
+      {
+        "origin": 5010,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 61.423492743493085,
+            "post_mm": 9.061002860117354,
+            "line_mm": 41.94771001289484,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 67.60747033525934,
+            "post_mm": 14.431756640671221,
+            "line_mm": 42.60862764677177,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.3416260241241957,
+            3.12176747571975
+          ],
+          "direct_contact": [
+            2.3625164787893667,
+            8.71055885091721
+          ],
+          "forecast_start": [
+            3.9516101067095804,
+            3.705327262075784
+          ],
+          "forecast_same_images_contact": [
+            2.485089950532263,
+            9.11016019598641
+          ],
+          "forecast_new_images": [
+            2.4902216476178083,
+            1.7844047719966625
+          ],
+          "forecast_contact": [
+            1.5731760211008137,
+            7.149989146921882
+          ]
+        }
+      },
+      {
+        "origin": 5011,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 69.59766077810086,
+            "post_mm": 11.853966998331256,
+            "line_mm": 35.13499820014611,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 73.82709773054512,
+            "post_mm": 16.867860646872685,
+            "line_mm": 35.68031200046747,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.9178585739527136,
+            2.0396180543511946
+          ],
+          "direct_contact": [
+            2.982901616553036,
+            0.5226230175210986
+          ],
+          "forecast_start": [
+            0.2688670237853046,
+            1.416719281570309
+          ],
+          "forecast_same_images_contact": [
+            2.695816386957489,
+            0.02981769050576588
+          ],
+          "forecast_new_images": [
+            1.0892258631316736,
+            1.0254968199297707
+          ],
+          "forecast_contact": [
+            3.123874201162522,
+            0.4322051775794904
+          ]
+        }
+      },
+      {
+        "origin": 5012,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 95.4985589086978,
+            "post_mm": 21.08591445182947,
+            "line_mm": 16.571931400359563,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 101.13391289128467,
+            "post_mm": 26.163441147539604,
+            "line_mm": 17.959243782804236,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.7166452390791136,
+            4.083330953592295
+          ],
+          "direct_contact": [
+            5.20145737172507,
+            6.373327201264431
+          ],
+          "forecast_start": [
+            1.5476382090868412,
+            2.7356660432583766
+          ],
+          "forecast_same_images_contact": [
+            4.1732503079933565,
+            5.029255324996953
+          ],
+          "forecast_new_images": [
+            2.6985897629383544,
+            4.577665352767411
+          ],
+          "forecast_contact": [
+            5.459761173266358,
+            6.835103857583036
+          ]
+        }
+      },
+      {
+        "origin": 5013,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 64.36154562078782,
+            "post_mm": 0.48268081978436633,
+            "line_mm": 39.261548861123224,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 68.00309018603183,
+            "post_mm": 4.993706061630386,
+            "line_mm": 41.42336070633344,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.4191078059473767,
+            5.388730491466916
+          ],
+          "direct_contact": [
+            4.983322476674019,
+            8.942213776567343
+          ],
+          "forecast_start": [
+            4.731687740839817,
+            6.6003573341334345
+          ],
+          "forecast_same_images_contact": [
+            6.575096055054445,
+            10.37295124161706
+          ],
+          "forecast_new_images": [
+            4.871996393737788,
+            6.891039952044807
+          ],
+          "forecast_contact": [
+            5.952972235405753,
+            9.992476125142701
+          ]
+        }
+      },
+      {
+        "origin": 5014,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 65.64149848982544,
+            "post_mm": 18.687439347354726,
+            "line_mm": 42.66637250673218,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.74864577528002,
+            "post_mm": 23.39507072382275,
+            "line_mm": 44.052265475890096,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.3990021670995247,
+            2.3373089630484998
+          ],
+          "direct_contact": [
+            1.5204308372843656,
+            1.4878176766794269
+          ],
+          "forecast_start": [
+            2.4070218448389085,
+            1.5830189963402006
+          ],
+          "forecast_same_images_contact": [
+            0.20569673503445074,
+            2.463317339964618
+          ],
+          "forecast_new_images": [
+            1.7308092989442514,
+            0.6694286025407337
+          ],
+          "forecast_contact": [
+            0.1980969489930402,
+            2.6967316405689843
+          ]
+        }
+      },
+      {
+        "origin": 5015,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 70.3456451102134,
+            "post_mm": 19.661444156138092,
+            "line_mm": 34.03471981711199,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 75.74032045195493,
+            "post_mm": 25.249927321687636,
+            "line_mm": 33.9983900838033,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.5666453640906468,
+            0.05889642525465888
+          ],
+          "direct_contact": [
+            1.2587525037298235,
+            2.561232190747191
+          ],
+          "forecast_start": [
+            0.719549219601717,
+            1.0570380508629853
+          ],
+          "forecast_same_images_contact": [
+            0.021535468543689262,
+            1.627877804450236
+          ],
+          "forecast_new_images": [
+            0.74944193892442,
+            2.0976090600782413
+          ],
+          "forecast_contact": [
+            0.24391172089852375,
+            0.2880003998840266
+          ]
+        }
+      },
+      {
+        "origin": 5016,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 63.77129061692495,
+            "post_mm": 11.442498071105165,
+            "line_mm": 43.80112445642849,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.87501708190464,
+            "post_mm": 15.50764959672733,
+            "line_mm": 42.82183302824417,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.758327200844839,
+            0.6172208059709021
+          ],
+          "direct_contact": [
+            0.0405981573849985,
+            6.6411318491256
+          ],
+          "forecast_start": [
+            1.8386491945837022,
+            1.9189037450691018
+          ],
+          "forecast_same_images_contact": [
+            0.59806927579438,
+            7.735468181268558
+          ],
+          "forecast_new_images": [
+            0.792593975794496,
+            1.8895895342465536
+          ],
+          "forecast_contact": [
+            0.14810344548241972,
+            3.9254596435495586
+          ]
+        }
+      },
+      {
+        "origin": 5017,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 71.71412663345116,
+            "post_mm": 15.419522292938824,
+            "line_mm": 33.401615372429596,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 77.01851877002524,
+            "post_mm": 18.3016433000929,
+            "line_mm": 34.655505518597764,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "tight",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.911048680042285,
+            5.01781224759128
+          ],
+          "direct_contact": [
+            6.074289523792885,
+            6.53518700341732
+          ],
+          "forecast_start": [
+            2.0630441708925105,
+            3.668414999325222
+          ],
+          "forecast_same_images_contact": [
+            5.7002784787996035,
+            5.421939594952008
+          ],
+          "forecast_new_images": [
+            1.3725126631032651,
+            4.090362805337378
+          ],
+          "forecast_contact": [
+            4.223578538451278,
+            5.372680204108633
+          ]
+        }
+      },
+      {
+        "origin": 5018,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 63.9243116641441,
+            "post_mm": 11.903232233300926,
+            "line_mm": 42.85527163743232,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.06833255367447,
+            "post_mm": 17.070130407604545,
+            "line_mm": 43.9591283341227,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.9921848177694912,
+            0.25767128400171657
+          ],
+          "direct_contact": [
+            1.581737224385087,
+            1.0670799271914575
+          ],
+          "forecast_start": [
+            0.4910794116111532,
+            0.06030318590070749
+          ],
+          "forecast_same_images_contact": [
+            1.1678479611192145,
+            0.9538892249630493
+          ],
+          "forecast_new_images": [
+            0.8493441289244643,
+            0.645321083508378
+          ],
+          "forecast_contact": [
+            1.106775524720021,
+            0.0332855424421723
+          ]
+        }
+      },
+      {
+        "origin": 5019,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 72.148729261226,
+            "post_mm": 15.397378265691447,
+            "line_mm": 33.44670566338677,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 74.57838035090262,
+            "post_mm": 18.72899282554466,
+            "line_mm": 35.280300863984884,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.1392653493229545,
+            1.88405453950908
+          ],
+          "direct_contact": [
+            2.0309960272422245,
+            0.22922944228189124
+          ],
+          "forecast_start": [
+            3.246894880466783,
+            1.659040153321996
+          ],
+          "forecast_same_images_contact": [
+            2.0041864796027085,
+            0.5400048371748909
+          ],
+          "forecast_new_images": [
+            3.153280308001854,
+            0.47929546432376924
+          ],
+          "forecast_contact": [
+            2.1591568359561393,
+            1.4316778653617632
+          ]
+        }
+      },
+      {
+        "origin": 5020,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 66.79419603859178,
+            "post_mm": 18.735683759907193,
+            "line_mm": 42.281600697989376,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 70.3079807015476,
+            "post_mm": 23.068157054022628,
+            "line_mm": 43.90436865470738,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            4.106903905811727,
+            2.4992094207197084
+          ],
+          "direct_contact": [
+            1.0864884207374814,
+            1.2222665362947112
+          ],
+          "forecast_start": [
+            2.9106029616113673,
+            1.3201544195027424
+          ],
+          "forecast_same_images_contact": [
+            0.6683927535778054,
+            2.7302577389594376
+          ],
+          "forecast_new_images": [
+            3.3110976228202134,
+            0.3741264092391532
+          ],
+          "forecast_contact": [
+            0.702304635865076,
+            2.8204587211343437
+          ]
+        }
+      },
+      {
+        "origin": 5021,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 71.11873219212276,
+            "post_mm": 20.647553127530774,
+            "line_mm": 33.77787913253806,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 76.0587907356523,
+            "post_mm": 25.375168404649827,
+            "line_mm": 35.00660079130592,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.3561197570899708,
+            0.18375991548496984
+          ],
+          "direct_contact": [
+            1.8582099398233964,
+            1.1563359693019208
+          ],
+          "forecast_start": [
+            0.040348456545999056,
+            0.9134677980048167
+          ],
+          "forecast_same_images_contact": [
+            0.6515131034046107,
+            0.14395808241611974
+          ],
+          "forecast_new_images": [
+            0.9006156288281488,
+            2.717054723642079
+          ],
+          "forecast_contact": [
+            0.5991358546550174,
+            1.8957468770314563
+          ]
+        }
+      },
+      {
+        "origin": 5022,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 65.20715842298759,
+            "post_mm": 21.309558835656393,
+            "line_mm": 42.740565470629,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 68.4312001815059,
+            "post_mm": 25.04643197325596,
+            "line_mm": 43.70441199171744,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.069913769080422,
+            1.524358648965162
+          ],
+          "direct_contact": [
+            2.8051889843900355,
+            1.1121659748987298
+          ],
+          "forecast_start": [
+            3.2411092489659197,
+            1.7957349631167716
+          ],
+          "forecast_same_images_contact": [
+            3.0552082981012703,
+            1.4628467920369843
+          ],
+          "forecast_new_images": [
+            2.539006655092834,
+            0.9076946090681588
+          ],
+          "forecast_contact": [
+            2.01407648260264,
+            0.40944693459094594
+          ]
+        }
+      },
+      {
+        "origin": 5023,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 68.74995940124843,
+            "post_mm": 20.987259779515693,
+            "line_mm": 33.62181159069762,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 76.17399687791786,
+            "post_mm": 26.854944954873968,
+            "line_mm": 34.219838607924615,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.3930918820092018,
+            1.0617670032402344
+          ],
+          "direct_contact": [
+            0.1552671216844459,
+            2.2889823389841553
+          ],
+          "forecast_start": [
+            1.0746483108464133,
+            0.7399238578404379
+          ],
+          "forecast_same_images_contact": [
+            0.7132928330632069,
+            2.7931815134406435
+          ],
+          "forecast_new_images": [
+            2.8911210075744265,
+            1.8901109664772804
+          ],
+          "forecast_contact": [
+            1.7282316356270258,
+            1.069680370929575
+          ]
+        }
+      },
+      {
+        "origin": 5024,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 67.13548854084013,
+            "post_mm": 12.808880414213373,
+            "line_mm": 42.718273770131724,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 70.40958525214177,
+            "post_mm": 16.440758962264123,
+            "line_mm": 43.96052546627223,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.6250521409862984,
+            1.1691385890442803
+          ],
+          "direct_contact": [
+            1.0292302511686984,
+            1.2204326931021967
+          ],
+          "forecast_start": [
+            0.6720956007577144,
+            2.207187301181662
+          ],
+          "forecast_same_images_contact": [
+            0.20158888269951092,
+            2.4551531070878667
+          ],
+          "forecast_new_images": [
+            0.6058789362929673,
+            2.918043515823868
+          ],
+          "forecast_contact": [
+            0.45771608660267304,
+            2.746742331995847
+          ]
+        }
+      },
+      {
+        "origin": 5025,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 70.70974284000901,
+            "post_mm": 13.286272593457559,
+            "line_mm": 35.402183660729186,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 75.49184615724673,
+            "post_mm": 16.668703377846988,
+            "line_mm": 35.45092510673349,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "tight",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.973641248472461,
+            3.7603096501501767
+          ],
+          "direct_contact": [
+            5.281722172564486,
+            5.2895242102188575
+          ],
+          "forecast_start": [
+            0.8471739038957935,
+            2.3273560078547035
+          ],
+          "forecast_same_images_contact": [
+            4.66767421236716,
+            4.115058296809096
+          ],
+          "forecast_new_images": [
+            0.750348231668994,
+            2.5948728272757933
+          ],
+          "forecast_contact": [
+            3.7095253309285567,
+            3.8675562691520753
+          ]
+        }
+      },
+      {
+        "origin": 5026,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 63.356805179500334,
+            "post_mm": 11.736859410175754,
+            "line_mm": 42.311460032385966,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.56450193226345,
+            "post_mm": 17.467427299103637,
+            "line_mm": 44.012883171024214,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.08371739526764799,
+            0.4680937825261964
+          ],
+          "direct_contact": [
+            0.8442332615635166,
+            1.568935531303012
+          ],
+          "forecast_start": [
+            0.31418430696083277,
+            0.27388349078701424
+          ],
+          "forecast_same_images_contact": [
+            0.4087698029889424,
+            1.8796025505354947
+          ],
+          "forecast_new_images": [
+            0.40065898310076875,
+            0.11751679468285658
+          ],
+          "forecast_contact": [
+            1.54029485230339,
+            1.8125460238148747
+          ]
+        }
+      },
+      {
+        "origin": 5027,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 68.61401803886928,
+            "post_mm": 12.776556506081702,
+            "line_mm": 33.813385113311014,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 75.40457176744457,
+            "post_mm": 18.62432307708096,
+            "line_mm": 34.47032126617462,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.3672489088303621,
+            2.912222950655689
+          ],
+          "direct_contact": [
+            1.5378606090952047,
+            0.4806749270940145
+          ],
+          "forecast_start": [
+            0.8180526271486457,
+            2.361607334878201
+          ],
+          "forecast_same_images_contact": [
+            2.1298645615655687,
+            0.16066468703702697
+          ],
+          "forecast_new_images": [
+            0.25673077744460215,
+            3.127009577878468
+          ],
+          "forecast_contact": [
+            1.322668846033224,
+            0.9242628065505443
+          ]
+        }
+      },
+      {
+        "origin": 5028,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 64.414981124949,
+            "post_mm": 20.658320431637957,
+            "line_mm": 42.80378010591109,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.20463006331485,
+            "post_mm": 25.023330779835828,
+            "line_mm": 43.273377387647706,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "wide",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.721659254266747,
+            0.7704459210000607
+          ],
+          "direct_contact": [
+            0.30933681373829813,
+            0.9715078076239507
+          ],
+          "forecast_start": [
+            0.14936677722378988,
+            0.5272894215637791
+          ],
+          "forecast_same_images_contact": [
+            0.18585691193386822,
+            1.1831615078634599
+          ],
+          "forecast_new_images": [
+            0.38220240614782597,
+            0.6544087880295564
+          ],
+          "forecast_contact": [
+            0.017015877607917673,
+            1.0261414542135014
+          ]
+        }
+      },
+      {
+        "origin": 5029,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 69.35739917587806,
+            "post_mm": 19.93168616089924,
+            "line_mm": 34.303881048059104,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 73.94320314527718,
+            "post_mm": 25.966757035363063,
+            "line_mm": 34.97869362963292,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.6141742020457173,
+            2.8610117412585225
+          ],
+          "direct_contact": [
+            0.4264284821675659,
+            0.3764231263854043
+          ],
+          "forecast_start": [
+            1.219095764251108,
+            3.4398602513194447
+          ],
+          "forecast_same_images_contact": [
+            0.019541836727285045,
+            0.053717456091263216
+          ],
+          "forecast_new_images": [
+            1.2053981493682784,
+            3.9119752664147
+          ],
+          "forecast_contact": [
+            0.5416927255949702,
+            1.042213257149868
+          ]
+        }
+      },
+      {
+        "origin": 5030,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 63.27406096401718,
+            "post_mm": 17.63417909995017,
+            "line_mm": 43.12330577150132,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 68.57925392093286,
+            "post_mm": 22.67879555510629,
+            "line_mm": 43.43934560689357,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "wide",
+              "forecast_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.470317676218464,
+            0.615136247246312
+          ],
+          "direct_contact": [
+            2.6098733940272894,
+            3.3896232617272233
+          ],
+          "forecast_start": [
+            0.43580929408360447,
+            0.15384062054837955
+          ],
+          "forecast_same_images_contact": [
+            4.149505296855352,
+            4.262081545409046
+          ],
+          "forecast_new_images": [
+            0.13973926929720903,
+            0.3426245293566694
+          ],
+          "forecast_contact": [
+            2.503802876670079,
+            3.699357195189421
+          ]
+        }
+      },
+      {
+        "origin": 5031,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 72.50228805106178,
+            "post_mm": 18.161264663627914,
+            "line_mm": 32.970656998603204,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 72.86939125580831,
+            "post_mm": 23.169885233381894,
+            "line_mm": 34.738811316723506,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_same_images_contact": "tight",
+              "forecast_new_images": "tight",
+              "forecast_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.820343894033911,
+            2.6909679473339736
+          ],
+          "direct_contact": [
+            3.268334618636885,
+            2.3035079771197644
+          ],
+          "forecast_start": [
+            2.5394578972200605,
+            3.3903144229164752
+          ],
+          "forecast_same_images_contact": [
+            3.1068439192832358,
+            2.9309270201439404
+          ],
+          "forecast_new_images": [
+            0.5469882226820033,
+            5.669571751261586
+          ],
+          "forecast_contact": [
+            0.8973897465803731,
+            5.378347435657048
+          ]
+        }
+      }
+    ],
+    "completed": {
+      "direct_start": 33,
+      "direct_contact": 29,
+      "forecast_start": 33,
+      "forecast_same_images_contact": 28,
+      "forecast_new_images": 33,
+      "forecast_contact": 31,
+      "goal_rule": 28
+    },
+    "attainable": 34,
+    "patterns": {
+      "inner": {
+        "neither": 23,
+        "tight": 9
+      },
+      "outer": {
+        "neither": 7,
+        "wide": 9,
+        "both": 10,
+        "tight": 6
+      }
+    },
+    "errors_mm": {
+      "direct_start": 2.276557211990013,
+      "direct_contact": 2.6592207551305096,
+      "forecast_start": 2.1775831609524943,
+      "forecast_same_images_contact": 2.586675455016031,
+      "forecast_new_images": 2.1591051932678313,
+      "forecast_contact": 2.451490144758658
+    },
+    "comparisons": {
+      "direct_contact_vs_direct_start": {
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "net": -4,
+        "paired95_pp": [
+          -14.0625,
+          0.0
+        ]
+      },
+      "forecast_contact_vs_forecast_start": {
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5003,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "net": -2,
+        "paired95_pp": [
+          -7.8125,
+          0.0
+        ]
+      },
+      "forecast_contact_vs_direct_contact": {
+        "switches": [
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ]
+        ],
+        "fixes": [
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ]
+        ],
+        "breaks": [],
+        "net": 2,
+        "paired95_pp": [
+          0.0,
+          7.8125
+        ]
+      },
+      "forecast_same_images_contact_vs_forecast_start": {
+        "switches": [
+          [
+            5003,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5020,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ],
+          [
+            5030,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ],
+          [
+            5030,
+            "outer"
+          ]
+        ],
+        "net": -5,
+        "paired95_pp": [
+          -15.625,
+          -1.5625
+        ]
+      },
+      "forecast_contact_vs_forecast_same_images_contact": {
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5020,
+            "outer"
+          ],
+          [
+            5024,
+            "outer"
+          ],
+          [
+            5030,
+            "outer"
+          ]
+        ],
+        "fixes": [
+          [
+            5010,
+            "outer"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5030,
+            "outer"
+          ]
+        ],
+        "breaks": [],
+        "net": 3,
+        "paired95_pp": [
+          0.0,
+          9.375
+        ]
+      },
+      "forecast_contact_vs_forecast_new_images": {
+        "switches": [
+          [
+            5001,
+            "outer"
+          ],
+          [
+            5003,
+            "outer"
+          ],
+          [
+            5009,
+            "inner"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "net": -2,
+        "paired95_pp": [
+          -7.8125,
+          0.0
+        ]
+      }
+    }
+  },
+  "exact": {
+    "rows": [
+      {
+        "origin": 5000,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 60.49474473837254,
+            "post_mm": -3.9436829971605203,
+            "line_mm": 38.34288569558396,
+            "off": false,
+            "hit": 43
+          },
+          "wide": {
+            "y_mm": 101.48338381009589,
+            "post_mm": 23.933199859737854,
+            "line_mm": 8.37825587389085,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.655354688808103,
+            1.5299382869406202
+          ],
+          "direct_contact": [
+            0.8909011018303659,
+            0.7122985260522938
+          ],
+          "forecast_start": [
+            1.1878888106896852,
+            2.078412084519371
+          ],
+          "forecast_contact": [
+            1.1456908092778022,
+            0.41467476510599965
+          ],
+          "forecast_frozen": [
+            1.0377581358093835,
+            1.4572497527386048
+          ],
+          "forecast_frozen_contact": [
+            1.0179120695483235,
+            1.1775589311871357
+          ],
+          "direct_frozen": [
+            0.4930621531332875,
+            1.0311149406774263
+          ],
+          "direct_frozen_contact": [
+            0.7798070450310846,
+            1.3301561207092192
+          ]
+        }
+      },
+      {
+        "origin": 5001,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 63.70739638616765,
+            "post_mm": -3.8262774102698724,
+            "line_mm": 10.442822758173515,
+            "off": false,
+            "hit": 40
+          },
+          "wide": {
+            "y_mm": 67.23298772510904,
+            "post_mm": -0.7832639060624199,
+            "line_mm": 36.7425129641976,
+            "off": false,
+            "hit": 46
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_contact": "tight",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.8874202347392028,
+            3.0003606945954715
+          ],
+          "direct_contact": [
+            1.407130358870397,
+            5.905572736638064
+          ],
+          "forecast_start": [
+            1.2650966151643956,
+            2.0031701842965077
+          ],
+          "forecast_contact": [
+            1.5746110696015307,
+            5.062152726882559
+          ],
+          "forecast_frozen": [
+            2.685633541838982,
+            0.6925328572680627
+          ],
+          "forecast_frozen_contact": [
+            2.9990695119000748,
+            2.4817996088588785
+          ],
+          "direct_frozen": [
+            2.34757943757792,
+            0.20606010838218936
+          ],
+          "direct_frozen_contact": [
+            2.8731300137145936,
+            3.2286118389873195
+          ]
+        }
+      },
+      {
+        "origin": 5002,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 58.55505651754252,
+            "post_mm": 7.867769180011447,
+            "line_mm": 41.19275388901751,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 66.9590518577747,
+            "post_mm": 15.50229191986341,
+            "line_mm": 43.015921454831535,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.7302690931538862,
+            2.43069754866778
+          ],
+          "direct_contact": [
+            1.789711839979276,
+            1.9521000194291815
+          ],
+          "forecast_start": [
+            0.5266947675910814,
+            1.3980812300094527
+          ],
+          "forecast_contact": [
+            0.6683374637053632,
+            0.9374285955304913
+          ],
+          "forecast_frozen": [
+            1.611547837109832,
+            1.180381008373658
+          ],
+          "forecast_frozen_contact": [
+            1.7459268996141404,
+            0.7904505518314267
+          ],
+          "direct_frozen": [
+            2.2790248738516325,
+            1.7458485245385589
+          ],
+          "direct_frozen_contact": [
+            2.3229137359283527,
+            1.334119766497821
+          ]
+        }
+      },
+      {
+        "origin": 5003,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 63.75478313321596,
+            "post_mm": 8.832699969154035,
+            "line_mm": 32.71629678090003,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 71.1538296105803,
+            "post_mm": 15.768790812069327,
+            "line_mm": 34.06609117961055,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.8270292052830328,
+            0.9732648966869704
+          ],
+          "direct_contact": [
+            1.2716142955649232,
+            4.112237158510325
+          ],
+          "forecast_start": [
+            0.6624823970153599,
+            0.35483437329483536
+          ],
+          "forecast_contact": [
+            0.3596505551491376,
+            2.955863747702665
+          ],
+          "forecast_frozen": [
+            2.7935982198531306,
+            3.3410139568401007
+          ],
+          "forecast_frozen_contact": [
+            2.485160362362585,
+            6.8032713062748655
+          ],
+          "direct_frozen": [
+            3.488827164317776,
+            4.443770675128761
+          ],
+          "direct_frozen_contact": [
+            2.924517776262185,
+            7.736479533056553
+          ]
+        }
+      },
+      {
+        "origin": 5004,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 60.84087307755422,
+            "post_mm": 2.271705370140107,
+            "line_mm": 47.2295844811514,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 99.99717190581165,
+            "post_mm": 28.852299551733847,
+            "line_mm": 17.011503269537833,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.2630459060612722,
+            0.1709780295538792
+          ],
+          "direct_contact": [
+            1.4706897689752836,
+            1.6816565954755447
+          ],
+          "forecast_start": [
+            1.724045165252953,
+            0.491830450239334
+          ],
+          "forecast_contact": [
+            2.0093900560000932,
+            2.1036438221266565
+          ],
+          "forecast_frozen": [
+            2.6484125922772535,
+            1.9847599803821225
+          ],
+          "forecast_frozen_contact": [
+            2.9268270586925738,
+            0.23460862708766683
+          ],
+          "direct_frozen": [
+            2.111433164701971,
+            2.043047552130531
+          ],
+          "direct_frozen_contact": [
+            2.3035177061005285,
+            0.4016243628564382
+          ]
+        }
+      },
+      {
+        "origin": 5005,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 57.59091309666701,
+            "post_mm": -0.5396823245118536,
+            "line_mm": 29.490348388164485,
+            "off": false,
+            "hit": 48
+          },
+          "wide": {
+            "y_mm": 86.43546602204836,
+            "post_mm": 20.4879318532727,
+            "line_mm": 34.03950174999044,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "tight",
+              "forecast_start": "wide",
+              "forecast_contact": "tight",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.416609825591806,
+            12.752014732962536
+          ],
+          "direct_contact": [
+            1.504633991881704,
+            3.2327051513597382
+          ],
+          "forecast_start": [
+            2.0242561271090835,
+            13.323277949181914
+          ],
+          "forecast_contact": [
+            1.4925759134478938,
+            3.291601367368443
+          ],
+          "forecast_frozen": [
+            0.1468758160534307,
+            20.21634667208997
+          ],
+          "forecast_frozen_contact": [
+            0.6895327021344144,
+            9.960276901285965
+          ],
+          "direct_frozen": [
+            0.4432075785181553,
+            19.85683179081552
+          ],
+          "direct_frozen_contact": [
+            0.49267490189060226,
+            10.128024319311606
+          ]
+        }
+      },
+      {
+        "origin": 5006,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 59.61663766254906,
+            "post_mm": 15.44137152037935,
+            "line_mm": 42.27063606016192,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 67.28803606351792,
+            "post_mm": 21.98850999649145,
+            "line_mm": 43.48778150715533,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.4319727487179037,
+            0.9634007881129634
+          ],
+          "direct_contact": [
+            0.04368252285765095,
+            0.8717005464514074
+          ],
+          "forecast_start": [
+            0.2759097417861227,
+            1.984028575238753
+          ],
+          "forecast_contact": [
+            0.5140433376496105,
+            1.849461816626686
+          ],
+          "forecast_frozen": [
+            0.24946424940730338,
+            0.29979181349037276
+          ],
+          "forecast_frozen_contact": [
+            0.49510068805550134,
+            0.053599649608074174
+          ],
+          "direct_frozen": [
+            0.06203980910399309,
+            0.07082460164093618
+          ],
+          "direct_frozen_contact": [
+            0.5499354970540082,
+            0.279760784710291
+          ]
+        }
+      },
+      {
+        "origin": 5007,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 62.47129777837816,
+            "post_mm": 14.597604942429843,
+            "line_mm": 33.21841174595984,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 74.51897207138818,
+            "post_mm": 25.797936592523396,
+            "line_mm": 34.57970758256653,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.44431995289652804,
+            1.4321203446461084
+          ],
+          "direct_contact": [
+            0.8225765377679792,
+            0.6493225914186098
+          ],
+          "forecast_start": [
+            0.9516284109602964,
+            0.7462088150318777
+          ],
+          "forecast_contact": [
+            0.7321979946630037,
+            1.4564852406441986
+          ],
+          "forecast_frozen": [
+            0.7627787895107403,
+            0.7007464454180194
+          ],
+          "forecast_frozen_contact": [
+            0.9864613508628182,
+            1.5815180071624866
+          ],
+          "direct_frozen": [
+            1.8938207062220584,
+            1.0291308970792983
+          ],
+          "direct_frozen_contact": [
+            2.279844721684924,
+            1.131299600325363
+          ]
+        }
+      },
+      {
+        "origin": 5008,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 62.184514194725004,
+            "post_mm": -2.637502399477364,
+            "line_mm": 34.50042831180437,
+            "off": false,
+            "hit": 42
+          },
+          "wide": {
+            "y_mm": 101.76842477500989,
+            "post_mm": 22.60795104031887,
+            "line_mm": -8.552421946006417,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.2424634953998392,
+            2.297699135695865
+          ],
+          "direct_contact": [
+            2.768853799562123,
+            5.029265205958666
+          ],
+          "forecast_start": [
+            1.111670817281265,
+            0.9766996585946544
+          ],
+          "forecast_contact": [
+            1.253777298303639,
+            6.833304514482251
+          ],
+          "forecast_frozen": [
+            0.5553368743403482,
+            1.043548345793468
+          ],
+          "forecast_frozen_contact": [
+            0.719689955289752,
+            7.010236069574688
+          ],
+          "direct_frozen": [
+            1.7066205677379784,
+            2.441953787004124
+          ],
+          "direct_frozen_contact": [
+            2.284100942415648,
+            5.101474944881517
+          ]
+        }
+      },
+      {
+        "origin": 5009,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 66.76790753104991,
+            "post_mm": -5.548510846226677,
+            "line_mm": 16.267228243901005,
+            "off": false,
+            "hit": 38
+          },
+          "wide": {
+            "y_mm": 68.71276942586029,
+            "post_mm": -0.8550842955592132,
+            "line_mm": 36.417330342152205,
+            "off": false,
+            "hit": 43
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.800106471188407,
+            0.19575970108716945
+          ],
+          "direct_contact": [
+            2.346628226777767,
+            3.3990177452092922
+          ],
+          "forecast_start": [
+            0.7386170456199181,
+            1.7831537034290363
+          ],
+          "forecast_contact": [
+            0.4456614561749177,
+            2.0291062061953795
+          ],
+          "forecast_frozen": [
+            1.8084595999974056,
+            0.8362619467446564
+          ],
+          "forecast_frozen_contact": [
+            1.5089328866286564,
+            3.0251086170801216
+          ],
+          "direct_frozen": [
+            4.009538750724182,
+            0.8072990905969135
+          ],
+          "direct_frozen_contact": [
+            3.540701399178978,
+            4.441636524191708
+          ]
+        }
+      },
+      {
+        "origin": 5010,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 60.430934846389356,
+            "post_mm": 7.296792844711932,
+            "line_mm": 40.111118815549474,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 67.60747033525934,
+            "post_mm": 14.431756640671221,
+            "line_mm": 42.60862764677177,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.16434223572677098,
+            2.9965004073355885
+          ],
+          "direct_contact": [
+            1.1369599573928681,
+            7.696142540387328
+          ],
+          "forecast_start": [
+            0.5946806858027145,
+            3.5957511297176694
+          ],
+          "forecast_contact": [
+            1.496265973138037,
+            8.12231565973157
+          ],
+          "forecast_frozen": [
+            1.6382358375308712,
+            3.418554181988455
+          ],
+          "forecast_frozen_contact": [
+            2.586559584248107,
+            8.286751052658971
+          ],
+          "direct_frozen": [
+            0.3651518464795629,
+            2.365317242781728
+          ],
+          "direct_frozen_contact": [
+            1.7784565350220731,
+            7.455243295131737
+          ]
+        }
+      },
+      {
+        "origin": 5011,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 67.09480965070473,
+            "post_mm": 10.26393729240812,
+            "line_mm": 34.141724546827085,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 73.82709773054512,
+            "post_mm": 16.867860646872685,
+            "line_mm": 35.68031200046747,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.293448130091818,
+            2.3165987844628404
+          ],
+          "direct_contact": [
+            0.22022981880579096,
+            1.0124871109090492
+          ],
+          "forecast_start": [
+            0.9161935450776753,
+            1.6909739896562428
+          ],
+          "forecast_contact": [
+            0.10698858434233216,
+            0.5098823245193671
+          ],
+          "forecast_frozen": [
+            1.0884616264253424,
+            2.1833022711523427
+          ],
+          "forecast_frozen_contact": [
+            1.9183431593643263,
+            3.5564887071363813
+          ],
+          "direct_frozen": [
+            0.23628794990585789,
+            1.3568068215252254
+          ],
+          "direct_frozen_contact": [
+            1.3580158451852071,
+            2.871878304035775
+          ]
+        }
+      },
+      {
+        "origin": 5012,
+        "first_probe_touch": 11,
+        "physical": {
+          "tight": {
+            "y_mm": 60.26594959967642,
+            "post_mm": 0.43273906240331833,
+            "line_mm": 46.20630337325078,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 101.13391289128467,
+            "post_mm": 26.163441147539604,
+            "line_mm": 17.959243782804236,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.6047682563631582,
+            2.9020233550312895
+          ],
+          "direct_contact": [
+            0.05771989270834865,
+            4.165225738088708
+          ],
+          "forecast_start": [
+            0.9362978597377207,
+            1.5270909907893895
+          ],
+          "forecast_contact": [
+            1.3006220400200803,
+            2.80648159591631
+          ],
+          "forecast_frozen": [
+            0.3066967799572424,
+            0.4816745393350885
+          ],
+          "forecast_frozen_contact": [
+            0.6671965673201896,
+            0.917452521253054
+          ],
+          "direct_frozen": [
+            1.2020675062846777,
+            1.1421475221768986
+          ],
+          "direct_frozen_contact": [
+            0.6700111572995056,
+            2.543384775555907
+          ]
+        }
+      },
+      {
+        "origin": 5013,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 57.9420643024107,
+            "post_mm": -1.217357681777606,
+            "line_mm": 26.08325702982471,
+            "off": false,
+            "hit": 44
+          },
+          "wide": {
+            "y_mm": 68.00309018603183,
+            "post_mm": 4.993706061630386,
+            "line_mm": 41.42336070633344,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.135051346026138,
+            4.724247035560225
+          ],
+          "direct_contact": [
+            2.596286615463299,
+            7.889325631214177
+          ],
+          "forecast_start": [
+            4.607702687851457,
+            5.935695579891359
+          ],
+          "forecast_contact": [
+            4.308253677771681,
+            9.321591523251627
+          ],
+          "forecast_frozen": [
+            2.91172310559233,
+            0.7918855075576232
+          ],
+          "forecast_frozen_contact": [
+            2.6014683855751173,
+            4.269377355109569
+          ],
+          "direct_frozen": [
+            1.5332835775477278,
+            0.6043107352584656
+          ],
+          "direct_frozen_contact": [
+            0.9710013809494313,
+            2.6431141213535625
+          ]
+        }
+      },
+      {
+        "origin": 5014,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 62.35417024616492,
+            "post_mm": 15.530974683285223,
+            "line_mm": 41.751744710684505,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.74864577528002,
+            "post_mm": 23.39507072382275,
+            "line_mm": 44.052265475890096,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.2792341047682996,
+            2.816892177473349
+          ],
+          "direct_contact": [
+            2.9098468246683424,
+            0.13426053390939785
+          ],
+          "forecast_start": [
+            0.9307195998129529,
+            2.047761782339876
+          ],
+          "forecast_contact": [
+            1.1956911405043513,
+            1.1371026140933793
+          ],
+          "forecast_frozen": [
+            0.7788055914291903,
+            0.5951498426042008
+          ],
+          "forecast_frozen_contact": [
+            1.05998707610388,
+            2.782220458744007
+          ],
+          "direct_frozen": [
+            2.6457163303669162,
+            1.9889046804985497
+          ],
+          "direct_frozen_contact": [
+            3.3092984646021577,
+            1.147830975662913
+          ]
+        }
+      },
+      {
+        "origin": 5015,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 59.928480005929686,
+            "post_mm": 11.866717855285696,
+            "line_mm": 32.56280338220451,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 75.74032045195493,
+            "post_mm": 25.249927321687636,
+            "line_mm": 33.9983900838033,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_contact": "wide",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.1501597741189826,
+            0.10222167837369511
+          ],
+          "direct_contact": [
+            3.20673484078322,
+            2.360041467126578
+          ],
+          "forecast_start": [
+            4.458156368161937,
+            0.9146056229000692
+          ],
+          "forecast_contact": [
+            4.470998241500283,
+            1.4107831833133133
+          ],
+          "forecast_frozen": [
+            6.155849693191456,
+            1.0638768293696899
+          ],
+          "forecast_frozen_contact": [
+            6.165013406794159,
+            1.3598494854769285
+          ],
+          "direct_frozen": [
+            4.573395560739911,
+            0.29882949898753
+          ],
+          "direct_frozen_contact": [
+            4.619905910966153,
+            2.6602689219485853
+          ]
+        }
+      },
+      {
+        "origin": 5016,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 61.94276669952532,
+            "post_mm": 8.48861041532431,
+            "line_mm": 40.87768970330903,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.87501708190464,
+            "post_mm": 15.50764959672733,
+            "line_mm": 42.82183302824417,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.6751753749678073,
+            0.4770386212344704
+          ],
+          "direct_contact": [
+            0.35111544222797875,
+            5.660422483273663
+          ],
+          "forecast_start": [
+            0.5652439302964751,
+            1.7952846449999669
+          ],
+          "forecast_contact": [
+            0.2859417900550909,
+            6.778587275733784
+          ],
+          "forecast_frozen": [
+            0.4750570882079046,
+            1.6300635421294913
+          ],
+          "forecast_frozen_contact": [
+            1.3804830821868208,
+            6.928589071753564
+          ],
+          "direct_frozen": [
+            1.1527826347669716,
+            0.14642108327751657
+          ],
+          "direct_frozen_contact": [
+            0.3002309305390014,
+            5.406796730945999
+          ]
+        }
+      },
+      {
+        "origin": 5017,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 66.57659451264269,
+            "post_mm": 9.501198427921755,
+            "line_mm": 34.37898637437279,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 77.01851877002524,
+            "post_mm": 18.3016433000929,
+            "line_mm": 34.655505518597764,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_contact": "wide",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.7438369593920839,
+            5.267618257927879
+          ],
+          "direct_contact": [
+            0.5460484441383926,
+            6.677287072356563
+          ],
+          "forecast_start": [
+            0.433212711431878,
+            3.9119730606892773
+          ],
+          "forecast_contact": [
+            1.3846823947214517,
+            5.550989029937966
+          ],
+          "forecast_frozen": [
+            2.5948768963280173,
+            0.12901774267227495
+          ],
+          "forecast_frozen_contact": [
+            3.5650121176571474,
+            1.3938462993111926
+          ],
+          "direct_frozen": [
+            0.9298757753302738,
+            1.4387957184278406
+          ],
+          "direct_frozen_contact": [
+            2.2624229621043668,
+            2.7160667880941816
+          ]
+        }
+      },
+      {
+        "origin": 5018,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 61.0040541886618,
+            "post_mm": 8.907038231352256,
+            "line_mm": 41.32876725653574,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.06833255367447,
+            "post_mm": 17.070130407604545,
+            "line_mm": 43.9591283341227,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.7488836993158969,
+            0.5174833783186727
+          ],
+          "direct_contact": [
+            0.5115272922735983,
+            1.8363034348768963
+          ],
+          "forecast_start": [
+            0.3708756833094,
+            0.30413156093712246
+          ],
+          "forecast_contact": [
+            0.0761865411443523,
+            1.69206637084568
+          ],
+          "forecast_frozen": [
+            0.5660762154365457,
+            0.24568012064754896
+          ],
+          "forecast_frozen_contact": [
+            0.858312190898495,
+            1.5011668065941564
+          ],
+          "direct_frozen": [
+            0.35243913628667656,
+            0.957981976248675
+          ],
+          "direct_frozen_contact": [
+            0.11729870256504427,
+            2.1376563569344853
+          ]
+        }
+      },
+      {
+        "origin": 5019,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 51.8220876457978,
+            "post_mm": -0.014046158551886049,
+            "line_mm": 25.48305331196153,
+            "off": false,
+            "hit": 38
+          },
+          "wide": {
+            "y_mm": 74.57838035090262,
+            "post_mm": 18.72899282554466,
+            "line_mm": 35.280300863984884,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            13.584283437359609,
+            2.1085337712078456
+          ],
+          "direct_contact": [
+            13.290247901244022,
+            0.4920169689270324
+          ],
+          "forecast_start": [
+            13.5646692664099,
+            1.8699329005977319
+          ],
+          "forecast_contact": [
+            13.421984420333438,
+            0.16144732883746826
+          ],
+          "forecast_frozen": [
+            15.716923841449123,
+            1.6188883407588293
+          ],
+          "forecast_frozen_contact": [
+            15.570428813287428,
+            3.42527355810455
+          ],
+          "direct_frozen": [
+            15.277278694042387,
+            1.1421431640676047
+          ],
+          "direct_frozen_contact": [
+            14.977043637088336,
+            2.8580180596753166
+          ]
+        }
+      },
+      {
+        "origin": 5020,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 60.93983971544144,
+            "post_mm": 13.436848606001119,
+            "line_mm": 41.314038239746125,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 70.3079807015476,
+            "post_mm": 23.068157054022628,
+            "line_mm": 43.90436865470738,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.8798242420412592,
+            2.9631537569435693
+          ],
+          "direct_contact": [
+            2.105539497316485,
+            0.2704713920913093
+          ],
+          "forecast_start": [
+            0.41638823464641206,
+            1.7634674785664686
+          ],
+          "forecast_contact": [
+            0.21350031608496067,
+            1.2730066472554284
+          ],
+          "forecast_frozen": [
+            0.51925987716767,
+            0.23675584030577568
+          ],
+          "forecast_frozen_contact": [
+            0.14283785815895556,
+            2.9713422504306948
+          ],
+          "direct_frozen": [
+            1.2857072685711017,
+            2.06109234541357
+          ],
+          "direct_frozen_contact": [
+            2.5802838493271736,
+            0.7844653928818843
+          ]
+        }
+      },
+      {
+        "origin": 5021,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 62.15970449044387,
+            "post_mm": 12.351085255073741,
+            "line_mm": 32.994057101866744,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 76.0587907356523,
+            "post_mm": 25.375168404649827,
+            "line_mm": 35.00660079130592,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.7665712226858616,
+            0.35473074170238306
+          ],
+          "direct_contact": [
+            0.9844356598017399,
+            1.3142559980057484
+          ],
+          "forecast_start": [
+            1.9859263922452755,
+            0.7685150206105362
+          ],
+          "forecast_contact": [
+            2.1254369109537805,
+            0.27420685333382266
+          ],
+          "forecast_frozen": [
+            3.578505386610317,
+            0.6384201275683665
+          ],
+          "forecast_frozen_contact": [
+            3.722916844201265,
+            0.4066926370269073
+          ],
+          "direct_frozen": [
+            2.102053484098718,
+            0.831387820053493
+          ],
+          "direct_frozen_contact": [
+            2.331445625528545,
+            1.7874593677809543
+          ]
+        }
+      },
+      {
+        "origin": 5022,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 60.26853700565367,
+            "post_mm": 17.319138220917832,
+            "line_mm": 43.46887876153595,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 68.4312001815059,
+            "post_mm": 25.04643197325596,
+            "line_mm": 43.70441199171744,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.29665922730659133,
+            2.1101202857279304
+          ],
+          "direct_contact": [
+            0.18360164072517904,
+            2.137651777004706
+          ],
+          "forecast_start": [
+            0.17978151481982962,
+            2.3654994425539826
+          ],
+          "forecast_contact": [
+            0.08689212340255636,
+            2.4646061924939886
+          ],
+          "forecast_frozen": [
+            0.4675685652992243,
+            0.13950100356387907
+          ],
+          "forecast_frozen_contact": [
+            0.3669290359698394,
+            0.15870422765522108
+          ],
+          "direct_frozen": [
+            1.0857002431618596,
+            0.5746294838229886
+          ],
+          "direct_frozen_contact": [
+            0.9519737335147198,
+            0.5081913011839561
+          ]
+        }
+      },
+      {
+        "origin": 5023,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 63.501249428298756,
+            "post_mm": 17.305118614646673,
+            "line_mm": 33.15174437794875,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 76.17399687791786,
+            "post_mm": 26.854944954873968,
+            "line_mm": 34.219838607924615,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.4778384641606124,
+            0.9325596684658848
+          ],
+          "direct_contact": [
+            0.9950544924244795,
+            1.984070322072057
+          ],
+          "forecast_start": [
+            1.2426105311638977,
+            0.624965581862412
+          ],
+          "forecast_contact": [
+            0.9685645269127718,
+            2.4765714480481904
+          ],
+          "forecast_frozen": [
+            0.26617372090100844,
+            0.7258434436160712
+          ],
+          "forecast_frozen_contact": [
+            0.5478399067547954,
+            3.9204618004088445
+          ],
+          "direct_frozen": [
+            0.16093420372956757,
+            0.8144176190158277
+          ],
+          "direct_frozen_contact": [
+            0.3376307902329927,
+            3.81905550465126
+          ]
+        }
+      },
+      {
+        "origin": 5024,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 62.29072163664391,
+            "post_mm": 8.486614943979323,
+            "line_mm": 41.44965945010166,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 70.40958525214177,
+            "post_mm": 16.440758962264123,
+            "line_mm": 43.96052546627223,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.001470466362619,
+            1.1158985852056418
+          ],
+          "direct_contact": [
+            2.571155374480213,
+            1.5753267126029442
+          ],
+          "forecast_start": [
+            0.7608829931988126,
+            2.1648973541363574
+          ],
+          "forecast_contact": [
+            1.1399572891907255,
+            2.8125347154643663
+          ],
+          "forecast_frozen": [
+            0.4022917746361756,
+            1.758212496505294
+          ],
+          "forecast_frozen_contact": [
+            0.0030925363680935902,
+            2.30604682856368
+          ],
+          "direct_frozen": [
+            1.3448861112150112,
+            0.28464605121656916
+          ],
+          "direct_frozen_contact": [
+            1.9637486033676765,
+            0.6186456188983698
+          ]
+        }
+      },
+      {
+        "origin": 5025,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 67.56867808590442,
+            "post_mm": 10.45508758730545,
+            "line_mm": 34.1412958706329,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 75.49184615724673,
+            "post_mm": 16.668703377846988,
+            "line_mm": 35.45092510673349,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_contact": "wide",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            1.5348399721040948,
+            4.015693991689005
+          ],
+          "direct_contact": [
+            0.1558555707222098,
+            5.452222911346183
+          ],
+          "forecast_start": [
+            0.2659813912261342,
+            2.573022067226205
+          ],
+          "forecast_contact": [
+            0.7434587813778677,
+            4.260783448650258
+          ],
+          "forecast_frozen": [
+            1.9343853382353444,
+            1.7559997072353042
+          ],
+          "forecast_frozen_contact": [
+            2.9650577143135166,
+            0.193287065541071
+          ],
+          "direct_frozen": [
+            0.16165068873704058,
+            0.11051387620454989
+          ],
+          "direct_frozen_contact": [
+            1.5893246107796557,
+            1.1820986986756878
+          ]
+        }
+      },
+      {
+        "origin": 5026,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 59.58024558379744,
+            "post_mm": 6.811261105129855,
+            "line_mm": 40.173819553174134,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.56450193226345,
+            "post_mm": 17.467427299103637,
+            "line_mm": 44.012883171024214,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.6585769577283145,
+            0.7206388197115103
+          ],
+          "direct_contact": [
+            0.8760559525845011,
+            1.099882278780683
+          ],
+          "forecast_start": [
+            0.7949604746104768,
+            0.5051609606179568
+          ],
+          "forecast_contact": [
+            1.1105755097774619,
+            1.4385211589023754
+          ],
+          "forecast_frozen": [
+            1.6735275685066213,
+            0.35347125221790066
+          ],
+          "forecast_frozen_contact": [
+            1.98075162340092,
+            1.7515812284322436
+          ],
+          "direct_frozen": [
+            1.0049223430502536,
+            1.0709543491333022
+          ],
+          "direct_frozen_contact": [
+            1.2035945121097384,
+            0.9018902914342135
+          ]
+        }
+      },
+      {
+        "origin": 5027,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 62.944651597206786,
+            "post_mm": 7.187641620585208,
+            "line_mm": 33.3516008538937,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 75.40457176744457,
+            "post_mm": 18.62432307708096,
+            "line_mm": 34.47032126617462,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            2.6725095358030018,
+            3.133739069937178
+          ],
+          "direct_contact": [
+            2.3797141279453484,
+            1.3396581894050286
+          ],
+          "forecast_start": [
+            3.367195835756135,
+            2.5766590257939583
+          ],
+          "forecast_contact": [
+            3.2533925980975624,
+            0.6828106812738497
+          ],
+          "forecast_frozen": [
+            5.6074490967080095,
+            1.2523476412921468
+          ],
+          "forecast_frozen_contact": [
+            5.489145820201074,
+            3.2802618626711677
+          ],
+          "direct_frozen": [
+            4.433496814711901,
+            0.46292124869212614
+          ],
+          "direct_frozen_contact": [
+            4.133709875386273,
+            2.393593155772791
+          ]
+        }
+      },
+      {
+        "origin": 5028,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 59.988474417090835,
+            "post_mm": 15.951278865083966,
+            "line_mm": 40.671316202993985,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 69.20463006331485,
+            "post_mm": 25.023330779835828,
+            "line_mm": 43.273377387647706,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.03322976357579677,
+            1.2673027091715312
+          ],
+          "direct_contact": [
+            0.10444403994563345,
+            0.317757722275573
+          ],
+          "forecast_start": [
+            0.44836762735732094,
+            1.00800278458793
+          ],
+          "forecast_contact": [
+            0.47729239392113953,
+            0.5437916193447023
+          ],
+          "forecast_frozen": [
+            0.1395971853746616,
+            1.2133208940042834
+          ],
+          "forecast_frozen_contact": [
+            0.1828276647949849,
+            2.7990601638736337
+          ],
+          "direct_frozen": [
+            0.8160051453068675,
+            0.28540834780517343
+          ],
+          "direct_frozen_contact": [
+            0.6447145431081793,
+            1.9180526600750056
+          ]
+        }
+      },
+      {
+        "origin": 5029,
+        "first_probe_touch": 14,
+        "physical": {
+          "tight": {
+            "y_mm": 65.22573113654055,
+            "post_mm": 18.07844776175979,
+            "line_mm": 33.595905228975916,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 73.94320314527718,
+            "post_mm": 25.966757035363063,
+            "line_mm": 34.97869362963292,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.0539964754556763,
+            2.702089057521846
+          ],
+          "direct_contact": [
+            2.788369989138367,
+            0.19593835462460163
+          ],
+          "forecast_start": [
+            2.5747554367358774,
+            3.2847238324803953
+          ],
+          "forecast_contact": [
+            2.4401010478190486,
+            0.2365076460656752
+          ],
+          "forecast_frozen": [
+            1.175227318971821,
+            2.0352475362800675
+          ],
+          "forecast_frozen_contact": [
+            1.0373940191577589,
+            1.1091007549206466
+          ],
+          "direct_frozen": [
+            1.8484683628092213,
+            1.074990452176138
+          ],
+          "direct_frozen_contact": [
+            1.5767160563426756,
+            1.9166317247313458
+          ]
+        }
+      },
+      {
+        "origin": 5030,
+        "first_probe_touch": 12,
+        "physical": {
+          "tight": {
+            "y_mm": 60.03605998205326,
+            "post_mm": 13.286467579346855,
+            "line_mm": 40.415248025309836,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 68.57925392093286,
+            "post_mm": 22.67879555510629,
+            "line_mm": 43.43934560689357,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": true,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": false,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "wide",
+              "forecast_contact": "wide",
+              "forecast_frozen": "wide",
+              "forecast_frozen_contact": "wide",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            0.033369777778816,
+            1.062179346998633
+          ],
+          "direct_contact": [
+            1.3283545998047543,
+            2.3645186618310703
+          ],
+          "forecast_start": [
+            0.785761259472892,
+            0.587456821092772
+          ],
+          "forecast_contact": [
+            0.0018739963178830976,
+            3.2546883182944697
+          ],
+          "forecast_frozen": [
+            0.9321937913307892,
+            0.8598118259750294
+          ],
+          "forecast_frozen_contact": [
+            0.11333729853852503,
+            4.78165299520505
+          ],
+          "direct_frozen": [
+            0.3288555425659183,
+            0.23133336352807987
+          ],
+          "direct_frozen_contact": [
+            1.768813278444867,
+            3.2459572745008387
+          ]
+        }
+      },
+      {
+        "origin": 5031,
+        "first_probe_touch": 13,
+        "physical": {
+          "tight": {
+            "y_mm": 66.71329956359244,
+            "post_mm": 16.43702336040333,
+            "line_mm": 34.082339738449306,
+            "off": false,
+            "hit": null
+          },
+          "wide": {
+            "y_mm": 72.86939125580831,
+            "post_mm": 23.169885233381894,
+            "line_mm": 34.738811316723506,
+            "off": false,
+            "hit": null
+          }
+        },
+        "goals": {
+          "inner": {
+            "success": {
+              "tight": false,
+              "wide": false
+            },
+            "choices": {
+              "direct_start": "tight",
+              "direct_contact": "tight",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "tight",
+              "direct_frozen_contact": "tight",
+              "goal_rule": "tight"
+            }
+          },
+          "outer": {
+            "success": {
+              "tight": true,
+              "wide": true
+            },
+            "choices": {
+              "direct_start": "wide",
+              "direct_contact": "wide",
+              "forecast_start": "tight",
+              "forecast_contact": "tight",
+              "forecast_frozen": "tight",
+              "forecast_frozen_contact": "tight",
+              "direct_frozen": "wide",
+              "direct_frozen_contact": "wide",
+              "goal_rule": "wide"
+            }
+          }
+        },
+        "final_y_error_mm": {
+          "direct_start": [
+            3.5583875590789162,
+            2.512707782544595
+          ],
+          "direct_contact": [
+            3.3098147376381846,
+            2.2528160351133266
+          ],
+          "forecast_start": [
+            2.5734812424191205,
+            3.221993444787614
+          ],
+          "forecast_contact": [
+            2.451972177685448,
+            2.8877678076979407
+          ],
+          "forecast_frozen": [
+            0.9419911892244812,
+            3.415291894608856
+          ],
+          "forecast_frozen_contact": [
+            0.8117156579193221,
+            3.0600132128345763
+          ],
+          "direct_frozen": [
+            2.2017452061939338,
+            2.370510906504265
+          ],
+          "direct_frozen_contact": [
+            1.9336128841731721,
+            2.096324428934466
+          ]
+        }
+      }
+    ],
+    "completed": {
+      "direct_start": 39,
+      "direct_contact": 38,
+      "forecast_start": 41,
+      "forecast_contact": 39,
+      "forecast_frozen": 39,
+      "forecast_frozen_contact": 38,
+      "direct_frozen": 39,
+      "direct_frozen_contact": 39,
+      "goal_rule": 39
+    },
+    "attainable": 41,
+    "patterns": {
+      "inner": {
+        "neither": 12,
+        "tight": 20
+      },
+      "outer": {
+        "neither": 11,
+        "wide": 16,
+        "both": 3,
+        "tight": 2
+      }
+    },
+    "errors_mm": {
+      "direct_start": 2.0611133444616723,
+      "direct_contact": 2.2296796057660337,
+      "forecast_start": 1.9284280823544608,
+      "forecast_contact": 2.19198960429244,
+      "forecast_frozen": 1.9135264453943672,
+      "forecast_frozen_contact": 2.55607675721814,
+      "direct_frozen": 1.8620032016656514,
+      "direct_frozen_contact": 2.5071282683169516
+    },
+    "comparisons": {
+      "direct_contact_vs_direct_start": {
+        "switches": [
+          [
+            5003,
+            "outer"
+          ],
+          [
+            5005,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5003,
+            "outer"
+          ]
+        ],
+        "net": -1,
+        "paired95_pp": [
+          -4.6875,
+          0.0
+        ]
+      },
+      "forecast_contact_vs_forecast_start": {
+        "switches": [
+          [
+            5001,
+            "inner"
+          ],
+          [
+            5005,
+            "outer"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5015,
+            "outer"
+          ],
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ],
+          [
+            5027,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5017,
+            "outer"
+          ],
+          [
+            5025,
+            "outer"
+          ]
+        ],
+        "net": -2,
+        "paired95_pp": [
+          -7.8125,
+          0.0
+        ]
+      },
+      "forecast_contact_vs_direct_contact": {
+        "switches": [
+          [
+            5003,
+            "outer"
+          ],
+          [
+            5011,
+            "outer"
+          ],
+          [
+            5021,
+            "outer"
+          ],
+          [
+            5027,
+            "outer"
+          ],
+          [
+            5031,
+            "outer"
+          ]
+        ],
+        "fixes": [
+          [
+            5003,
+            "outer"
+          ]
+        ],
+        "breaks": [],
+        "net": 1,
+        "paired95_pp": [
+          0.0,
+          4.6875
+        ]
+      },
+      "forecast_frozen_contact_vs_forecast_frozen": {
+        "switches": [
+          [
+            5005,
+            "inner"
+          ],
+          [
+            5016,
+            "outer"
+          ],
+          [
+            5029,
+            "outer"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [
+          [
+            5016,
+            "outer"
+          ]
+        ],
+        "net": -1,
+        "paired95_pp": [
+          -4.6875,
+          0.0
+        ]
+      },
+      "direct_frozen_contact_vs_direct_frozen": {
+        "switches": [
+          [
+            5001,
+            "inner"
+          ]
+        ],
+        "fixes": [],
+        "breaks": [],
+        "net": 0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

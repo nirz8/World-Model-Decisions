@@ -1,0 +1,27 @@
+{
+  "commissioning": "mirrorC",
+  "fresh": [
+    4410,
+    4411,
+    4412,
+    4413,
+    4414,
+    4415,
+    4416,
+    4417
+  ],
+  "replay": [
+    4410,
+    4417
+  ],
+  "hashes": {
+    "route.py": "b4262d8f96dddb0216051fb3f41ebd3882be12aa36008cc8e53abeaca6251e3b",
+    "choice.py": "b0d9e46b360fe77c2ee483efe153f5f036ca8afa398590293b09888b696fc8ba",
+    "run.py": "4da8954120348a459903e691d726e3ea5e988fd189f0090ce2190aeebb8923a1",
+    "worker.patch": "2e37dfd4648299cff53a37f6fa7d219e2678055284be7dc0782faac0da5cd076",
+    "evaluate.py": "d8ac1befc736520abb328b057e2c8ee65fa8a2ffb8d142bc2e4606ad174bdbd9",
+    "protocol.md": "a4eb729fed5a916d165f4467c1ccbffcf6379db5c7c421d6266c6c74321e2a2f",
+    "calibrated.json": "dc4d6000617d66b2ab75740902630d7a6d9f5172b0b4aa50936d75535263e195",
+    "mirrorC.json": "0558d8919812ac1f84c8540d4e0fc1526fb793289794e8ca706a2d5dd327a4a8"
+  }
+}

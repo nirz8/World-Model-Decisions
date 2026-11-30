@@ -1,5 +1,31 @@
 # World Model Decisions
 
+**What makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?**
+
+The experiments below test parts of this question. The [research direction rules](AGENTS.md#research-direction) guide how we choose experiments, interpret findings and agree on changes to the project.
+
+**Latest result, 29 November 2026.** Across 64 fresh cabinet starts, forecasting door motion farther ahead fixed ten wrong choices and broke none. Directly estimating each action’s peak opening reached the same 37 achievable successes. Giving the chooser each action’s Cosmos pictures or the other action’s pictures produced the same number of successes. [Short report and visual example](diagnostics/cabinet_stages_2026-11-29/confirmation-summary.md) · [Experiment history and reproduction steps](diagnostics/cabinet_stages_2026-11-29/README.md)
+
+In the [same-side tight versus wide pilot](diagnostics/same_side_push_2026-11-24/README.md), scoring the early camera view fixed one choice and introduced one mistake. The early simulator pose identified every achievable success (7/8), while the camera and simple forecast each gave 6/8.
+
+In the [steered push comparison](diagnostics/steered_push_2026-11-23/README.md), a better forecast reduced error in the difference between pushes from 24.0 to 6.5 mm. The starting picture and both forecasts already picked the successful push on all eight fresh starts.
+
+In the [obstacle-pushing pilot](diagnostics/obstacle_push_2026-11-23/README.md), both pushes hit the post in all eight scenes. Even a chooser with perfect knowledge of the outcomes had no successful option. The pilot stopped before predictor training.
+
+The [same-opening release comparison](diagnostics/release_support_2026-11-23/README.md) shows how two forecasts with almost the same average error can lead to different choices. Only the hindsight correction captures the additional successful release.
+
+The [case 210 wrist-region experiment and research update](diagnostics/wrist_regions_2026-11-23/README.md) shows why a sharper prediction of pickup can lead to a poorer choice and checks four placement starts where both a later mug measurement and the first opening command identify every successful plan.
+
+The [case 210 single-camera comparison](diagnostics/grasp_views_2026-11-22/README.md) finds that the recorded wrist image reverses the grasp choice.
+
+The [case 210 camera and robot-state comparison](diagnostics/grasp_channels_2026-11-22/README.md) traces the missed-grasp preference to the recorded camera views.
+
+The [saved wrong-choice comparison](diagnostics/wrong_choice_2026-11-22/README.md) tests whether recorded futures correct two historical scoring mistakes at the same start.
+
+Saved-future accuracy check completed: more accurate real future evidence strengthens the correct score ranking at the one informative saved start, but selected success stays6/12. [Results and visuals](diagnostics/future_accuracy_2026-11-22/README.md). Collection remains paused.
+
+**16 November: [saved-future scorer check complete](diagnostics/future_sensitivity_2026-11-16/README.md).** Changing only future inputs changes scores and, in one of four saved cases, the average selected plan. Image-only swaps also do so. The changed case has equal task success for both plans, so this verifies sensitivity, not improved decisions.98calls audited; no new task collection or training.
+
 **Completed six-hour mug-release study, 16 November 2026:** [Conclusion](docs/MUG_RELEASE_STUDY_CONCLUSION_2026-11-16.md). The fixed independent replication at230–237 gives10/24 primary native successes,14 failures,0 unknown/invalid,7/8 nominally held starts. Always-inward, privileged current geometry, actual32/64-future scoring and the bank ceiling all complete6/8; no new future-over-geometry rescue. Pooled corrected16 origins give fixed inward10/16 versus actual future/ceiling11/16, with all added utility at226. The pre-frozen legal history rule fails fresh3/8 (development5/8); current-contact reference5/8. Independent replication/learning gates fail; no P0/P1, perception or direct outcome model was trained. Two source-exact416-command mechanics replays show wrist/machine contact in both226failure and234success, no active arm joint limits; different mug-contact/support evolution is an observational clue, not a causal result. Three primary cohorts plus diagnostics:105 simulator executions,96 native reach queries,54,399 audited command steps,326 admissions,2,457 legal bundles,125 owned jobs all succeeded/terminal; GPUs1/2 idle.162 unit tests pass; earlier evidence hashes preserved. All execution used bounded tmux jobs with durable checkpoints. Stop collection/training for this formulation; no automatic replication, retry, sweep or new method allocation. Earlier open/hold comparison remains paused. This completion supersedes active-stage wording below; preserve all prior grades and source freezes.
 
 **Pre-outcome stronger references,16 November2026:** In mr04 development, a current-contact rule and a legal past-action/proprio tracking rule bothmatch5/8 ceiling. Both were frozen before any mr05 release artifact (01:45:48/01:52:20UTC); [rules and scope](docs/MUG_RELEASE_REPLICATION_2026-11-16.md#stronger-references-frozen-before-fresh-outcomes). Legal rule: median last16 translation-command norm>=0.1 plus hand span at368/376/384<=2mm -> lower, otherwise inward; no object/contact truth or future input. All later learned comparators must get the same causal action/robot history. If this reference captures fresh ceiling, no added chosen-utility benefit from learned futures is established in this bank. Privileged preparation limits end-to-end generalization. Independent free-space control passes all three3mm/3degree checks (inward2.20mm); contact-blocked research motions stay valid outcomes only in the prospectively declared mr05 protocol. No old grade was changed.
@@ -17,8 +43,6 @@ Completed15November: [saved-plan representation screen](diagnostics/action_encod
 Paused by user for research-value reassessment: [same-state release/future comparison with identical follow-up commands](docs/RELEASE_COMPARISON_2026-11-15.md), authorized15November. All predictions and initial scores will be sealed before new task outcomes.
 
 Completed 15 November: [post-pickup diagnosis and working reference plans](diagnostics/placement_repair_2026-11-15/README.md). Four of eight origin/grasp cells complete; three provide upright, steady references. All runs are terminal; prediction-quality/selection gains remain untested.
-
-**What makes an improvement in world-model prediction translate into better physical decisions, and when does that transfer break down?**
 
 This is the dedicated investigation project separated from [Robot Research Directions](/home/nir-sassy/SAIL/Robot-Research-Directions/README.md) on 2 November 2026. We are qualifying a research problem and its first experiments; no new algorithm or publication claim is established.
 

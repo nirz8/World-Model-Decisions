@@ -1,0 +1,530 @@
+[
+  {
+    "origin": 4600,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 7.0293,
+          "line": 50.8156,
+          "lane": 50.1507
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 12,
+        "left_table": false,
+        "actual_lane_margin_mm": 55.1958,
+        "actual_line_margin_mm": 36.4796
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 11.3321,
+          "line": 52.7083,
+          "lane": 44.5373
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 49.1348,
+        "actual_line_margin_mm": 38.1528
+      }
+    ]
+  },
+  {
+    "origin": 4601,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": -7.3371,
+          "line": 49.9598,
+          "lane": 57.0997
+        },
+        "binding": "post",
+        "collision": 38,
+        "first_push": 12,
+        "left_table": false,
+        "actual_lane_margin_mm": 40.4513,
+        "actual_line_margin_mm": -21.4803
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 6.1249,
+          "line": 53.5902,
+          "lane": 43.6359
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 30.9327,
+        "actual_line_margin_mm": 33.7648
+      }
+    ]
+  },
+  {
+    "origin": 4602,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": -0.0896,
+          "line": 50.1834,
+          "lane": 52.6322
+        },
+        "binding": "post",
+        "collision": 44,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 56.3764,
+        "actual_line_margin_mm": 28.5774
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 6.5597,
+          "line": 55.0466,
+          "lane": 45.7372
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 52.333,
+        "actual_line_margin_mm": 39.8002
+      }
+    ]
+  },
+  {
+    "origin": 4603,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 13.7476,
+          "line": 50.2675,
+          "lane": 44.225
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 12,
+        "left_table": false,
+        "actual_lane_margin_mm": 44.8836,
+        "actual_line_margin_mm": 35.0409
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 20.0926,
+          "line": 53.8391,
+          "lane": 39.5634
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 36.6918,
+        "actual_line_margin_mm": 36.3891
+      }
+    ]
+  },
+  {
+    "origin": 4604,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 10.2399,
+          "line": 47.782,
+          "lane": 1.6709
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 6.5417,
+        "actual_line_margin_mm": 42.8422
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 17.2935,
+          "line": 52.0843,
+          "lane": -3.0069
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 12,
+        "left_table": false,
+        "actual_lane_margin_mm": 1.6614,
+        "actual_line_margin_mm": 44.3264
+      }
+    ]
+  },
+  {
+    "origin": 4605,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": -0.415,
+          "line": 51.2018,
+          "lane": 11.6431
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 14,
+        "left_table": false,
+        "actual_lane_margin_mm": 11.566,
+        "actual_line_margin_mm": 31.8001
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 9.1296,
+          "line": 54.8487,
+          "lane": 3.622
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": -1.477,
+        "actual_line_margin_mm": 38.9452
+      }
+    ]
+  },
+  {
+    "origin": 4606,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 6.1907,
+          "line": 51.605,
+          "lane": 2.3582
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 10,
+        "left_table": false,
+        "actual_lane_margin_mm": -4.5337,
+        "actual_line_margin_mm": 45.7773
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 10.7503,
+          "line": 55.7647,
+          "lane": -2.8628
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 10,
+        "left_table": false,
+        "actual_lane_margin_mm": -4.5777,
+        "actual_line_margin_mm": 48.57
+      }
+    ]
+  },
+  {
+    "origin": 4607,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 16.6592,
+          "line": 52.0643,
+          "lane": 8.0921
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 14,
+        "left_table": false,
+        "actual_lane_margin_mm": 7.8627,
+        "actual_line_margin_mm": 33.6806
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 21.1859,
+          "line": 53.1214,
+          "lane": 6.2728
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 14,
+        "left_table": false,
+        "actual_lane_margin_mm": 1.8763,
+        "actual_line_margin_mm": 36.2745
+      }
+    ]
+  },
+  {
+    "origin": 4608,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 10.914,
+          "line": 50.4188,
+          "lane": 48.0176
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 53.1568,
+        "actual_line_margin_mm": 36.5196
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 12.0402,
+          "line": 53.4885,
+          "lane": 44.5183
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 47.9746,
+        "actual_line_margin_mm": 37.9064
+      }
+    ]
+  },
+  {
+    "origin": 4609,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 2.2088,
+          "line": 47.0721,
+          "lane": 56.7426
+        },
+        "binding": "post",
+        "collision": 41,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 60.4183,
+        "actual_line_margin_mm": -16.5851
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 15.0673,
+          "line": 52.7444,
+          "lane": 44.7518
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 36.4606,
+        "actual_line_margin_mm": 32.4225
+      }
+    ]
+  },
+  {
+    "origin": 4610,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 0.2115,
+          "line": 50.9753,
+          "lane": 53.3097
+        },
+        "binding": "post",
+        "collision": 42,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 57.773,
+        "actual_line_margin_mm": 24.0152
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 4.7075,
+          "line": 55.3543,
+          "lane": 47.6758
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 55.0471,
+        "actual_line_margin_mm": 41.4063
+      }
+    ]
+  },
+  {
+    "origin": 4611,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 14.2965,
+          "line": 50.2645,
+          "lane": 44.8218
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 40.9203,
+        "actual_line_margin_mm": 32.5252
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 21.2669,
+          "line": 53.1268,
+          "lane": 41.1348
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": 35.6314,
+        "actual_line_margin_mm": 36.3639
+      }
+    ]
+  },
+  {
+    "origin": 4612,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 20.4547,
+          "line": 47.3373,
+          "lane": 3.9901
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 11,
+        "left_table": false,
+        "actual_lane_margin_mm": 8.6506,
+        "actual_line_margin_mm": 40.53
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 27.7278,
+          "line": 49.2901,
+          "lane": -2.6871
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 12,
+        "left_table": false,
+        "actual_lane_margin_mm": 1.8079,
+        "actual_line_margin_mm": 43.0023
+      }
+    ]
+  },
+  {
+    "origin": 4613,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": -10.0934,
+          "line": 51.482,
+          "lane": 13.434
+        },
+        "binding": "post",
+        "collision": 37,
+        "first_push": 13,
+        "left_table": false,
+        "actual_lane_margin_mm": -7.7761,
+        "actual_line_margin_mm": -24.1002
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": -0.3261,
+          "line": 57.1981,
+          "lane": 1.5382
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 12,
+        "left_table": false,
+        "actual_lane_margin_mm": -4.8956,
+        "actual_line_margin_mm": 40.4326
+      }
+    ]
+  },
+  {
+    "origin": 4614,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 4.5929,
+          "line": 52.321,
+          "lane": 4.955
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 10,
+        "left_table": false,
+        "actual_lane_margin_mm": 10.1095,
+        "actual_line_margin_mm": 46.2157
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 9.6816,
+          "line": 56.35,
+          "lane": -0.4792
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 10,
+        "left_table": false,
+        "actual_lane_margin_mm": 4.3857,
+        "actual_line_margin_mm": 49.2581
+      }
+    ]
+  },
+  {
+    "origin": 4615,
+    "plans": [
+      {
+        "plan": "tight",
+        "early_margins_mm": {
+          "post": 8.3222,
+          "line": 54.653,
+          "lane": 9.3901
+        },
+        "binding": "post",
+        "collision": null,
+        "first_push": 14,
+        "left_table": false,
+        "actual_lane_margin_mm": 8.54,
+        "actual_line_margin_mm": 33.5394
+      },
+      {
+        "plan": "wide",
+        "early_margins_mm": {
+          "post": 16.7751,
+          "line": 55.0983,
+          "lane": 3.8055
+        },
+        "binding": "lane",
+        "collision": null,
+        "first_push": 14,
+        "left_table": false,
+        "actual_lane_margin_mm": 0.0417,
+        "actual_line_margin_mm": 36.92
+      }
+    ]
+  }
+]

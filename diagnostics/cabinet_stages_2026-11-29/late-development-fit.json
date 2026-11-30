@@ -1,0 +1,72 @@
+{
+  "selected": "visual-0.4",
+  "fit_sha": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+  "attainable": 22,
+  "methods": {
+    "always_continue": {
+      "completions": 18,
+      "brier": 0.5
+    },
+    "always_steer": {
+      "completions": 18,
+      "brier": 0.5
+    },
+    "prior": {
+      "completions": 14,
+      "brier": 0.20320000000000002
+    },
+    "fixture": {
+      "completions": 21,
+      "brier": 0.2024793388429752
+    },
+    "stump": {
+      "completions": 20,
+      "brier": 0.18948178444931693
+    },
+    "geometry-0.4": {
+      "completions": 21,
+      "brier": 0.14678230164405248
+    },
+    "geometry-1.5": {
+      "completions": 21,
+      "brier": 0.16090955036693863
+    },
+    "commands-0.4": {
+      "completions": 21,
+      "brier": 0.1511933152557751
+    },
+    "commands-1.5": {
+      "completions": 21,
+      "brier": 0.16446731911499154
+    },
+    "visual-0.4": {
+      "completions": 21,
+      "brier": 0.14370018308913585
+    },
+    "visual-1.5": {
+      "completions": 21,
+      "brier": 0.16260835471460025
+    },
+    "peak:geometry-0.4": {
+      "completions": 21,
+      "brier": 0.1757580236010925
+    },
+    "peak:visual-1.5": {
+      "completions": 21,
+      "brier": 0.1867853992640536
+    }
+  },
+  "image_readout": {
+    "copied": {
+      "opening_mae": 0.02355682360135582,
+      "grip_accuracy": 0.9375,
+      "fridge_accuracy": 0.9375
+    },
+    "recorded": {
+      "opening_mae": 0.01836782427299865,
+      "grip_accuracy": 0.9583333333333334,
+      "fridge_accuracy": 1.0
+    }
+  },
+  "visible_handle": 12
+}

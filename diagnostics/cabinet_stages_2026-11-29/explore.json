@@ -1,0 +1,10 @@
+[
+  {"seed":6200,"fixture":"left","side_mm":-24,"depth_mm":0,"height_mm":-12,"lead_scale":0.45},
+  {"seed":6201,"fixture":"right","side_mm":-24,"depth_mm":0,"height_mm":12,"lead_scale":0.45},
+  {"seed":6202,"fixture":"left","side_mm":-6,"depth_mm":8,"height_mm":12,"lead_scale":0.45},
+  {"seed":6203,"fixture":"right","side_mm":-6,"depth_mm":8,"height_mm":-12,"lead_scale":0.45},
+  {"seed":6204,"fixture":"left","side_mm":8,"depth_mm":-6,"height_mm":-8,"lead_scale":0.45},
+  {"seed":6205,"fixture":"right","side_mm":8,"depth_mm":-6,"height_mm":8,"lead_scale":0.45},
+  {"seed":6206,"fixture":"left","side_mm":25,"depth_mm":4,"height_mm":8,"lead_scale":0.45},
+  {"seed":6207,"fixture":"right","side_mm":25,"depth_mm":4,"height_mm":-8,"lead_scale":0.45}
+]

@@ -1,0 +1,790 @@
+{
+  "n": 24,
+  "keep_only": 1,
+  "reseat_only": 10,
+  "both": 7,
+  "neither": 6,
+  "readable": 24,
+  "records": [
+    {
+      "seed": 6300,
+      "fixture": "left",
+      "sha": "8178f6a3368f97f913db60a1240aadb8e01d040680ac16b9a5aea035dff76a63",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 145,
+        "peak": 0.9281155114474194,
+        "opening32": 0.13435345447149247,
+        "bilateral32": true,
+        "gap32_mm": 1.1657680805721886,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 156,
+        "peak": 0.9494536574112712,
+        "opening32": 0.0838580396355228,
+        "bilateral32": true,
+        "gap32_mm": 13.50151057681169,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6301,
+      "fixture": "right",
+      "sha": "7ca1740b3653d465b16ae9f0f36510bd4d7fa67543daa8c1a5ec85268bafdd82",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.0,
+        "opening32": 0.0,
+        "bilateral32": false,
+        "gap32_mm": 152.24770902396787,
+        "decision_contacts": []
+      },
+      "reseat": {
+        "first_hit": 133,
+        "peak": 1.0227854545340138,
+        "opening32": 0.08523526833613208,
+        "bilateral32": true,
+        "gap32_mm": 2.7101690735191393,
+        "decision_contacts": []
+      },
+      "worst_decision_view_mae": 0.00011957908163265306
+    },
+    {
+      "seed": 6302,
+      "fixture": "right",
+      "sha": "035d883c280bf9d66a10745b82268eff904108125038ecd53a4bfa3171f93f7d",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.8433989000234204,
+        "opening32": 0.18596548582774292,
+        "bilateral32": true,
+        "gap32_mm": 3.1258252188275457,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.8435101588157798,
+        "opening32": 0.11254733521963112,
+        "bilateral32": true,
+        "gap32_mm": 14.98196080240429,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.00011957908163265306
+    },
+    {
+      "seed": 6303,
+      "fixture": "right",
+      "sha": "f403bb4f364e9e405f70a3f762f22d4660f9fe11b5d8fe0fbe1ca1d5838b8eeb",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": -1.3695176443263468e-92,
+        "opening32": -2.1470079358515598e-20,
+        "bilateral32": false,
+        "gap32_mm": 146.9733252283179,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 133,
+        "peak": 1.0313421437025923,
+        "opening32": 0.08203543154326798,
+        "bilateral32": true,
+        "gap32_mm": 4.262707780668917,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.00011957908163265306
+    },
+    {
+      "seed": 6304,
+      "fixture": "right",
+      "sha": "fe7c4aa787d18809bad4830a922c3433f4e899e8d2003a35ed986b0b8671c1de",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.7708501881815215,
+        "opening32": 0.17655200130922435,
+        "bilateral32": true,
+        "gap32_mm": 12.264187277809034,
+        "decision_contacts": [
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.8480741870517988,
+        "opening32": 0.09674306317459538,
+        "bilateral32": true,
+        "gap32_mm": 4.996268272954427,
+        "decision_contacts": [
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.00013950892857142856
+    },
+    {
+      "seed": 6305,
+      "fixture": "left",
+      "sha": "dc2360ed5dec3de4d3acb958db6984a44c027fc7fed02ac758ad5ee231b0b881",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.1029724487783814,
+        "opening32": 0.10252048560153934,
+        "bilateral32": false,
+        "gap32_mm": 30.84243956560113,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 163,
+        "peak": 0.9098269679886215,
+        "opening32": 0.08118475435144142,
+        "bilateral32": true,
+        "gap32_mm": 13.63684240497015,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6306,
+      "fixture": "right",
+      "sha": "27444591b211b51bc76dda8f6dc204584457e8d0785534b1c6e629ca86299434",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.0,
+        "opening32": 0.0,
+        "bilateral32": false,
+        "gap32_mm": 152.8703770966569,
+        "decision_contacts": []
+      },
+      "reseat": {
+        "first_hit": 133,
+        "peak": 1.022657553373434,
+        "opening32": 0.0843099242045083,
+        "bilateral32": true,
+        "gap32_mm": 2.6547709582950576,
+        "decision_contacts": []
+      },
+      "worst_decision_view_mae": 0.0001793686224489796
+    },
+    {
+      "seed": 6307,
+      "fixture": "right",
+      "sha": "2e33ed2e9130c06671f629744db535c12b0723f7434e50e9d6f4ad999c195a95",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.0,
+        "opening32": 0.0,
+        "bilateral32": false,
+        "gap32_mm": 150.58926311251824,
+        "decision_contacts": []
+      },
+      "reseat": {
+        "first_hit": 133,
+        "peak": 1.0125617035851326,
+        "opening32": 0.08636254519396018,
+        "bilateral32": true,
+        "gap32_mm": 2.595954945211784,
+        "decision_contacts": []
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6308,
+      "fixture": "right",
+      "sha": "5de7555636fb89e32a15b26d6e988c0353ae121efa70393c6e80bdc05ee6a35c",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.8441929146298361,
+        "opening32": 0.19189993887921705,
+        "bilateral32": true,
+        "gap32_mm": 3.1430053835312455,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.8430156848268872,
+        "opening32": 0.11629257143538743,
+        "bilateral32": true,
+        "gap32_mm": 16.055665714823466,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 7.971938775510203e-05
+    },
+    {
+      "seed": 6309,
+      "fixture": "left",
+      "sha": "33ab234f3ad47a0cda6480d41ecf1b48e7dce8ccc19fe44efca04bec431b41f3",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 144,
+        "peak": 0.9326660596009623,
+        "opening32": 0.1367256928588507,
+        "bilateral32": true,
+        "gap32_mm": 4.6074607050997995,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 155,
+        "peak": 0.9509464760416387,
+        "opening32": 0.08561891247227522,
+        "bilateral32": true,
+        "gap32_mm": 13.474750062697508,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6310,
+      "fixture": "left",
+      "sha": "4b2d5f14fe89d294df48f07bbb5f395cf07cf498058541a51a1ef03510a5bda7",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 140,
+        "peak": 0.935886973873838,
+        "opening32": 0.14680903444616691,
+        "bilateral32": true,
+        "gap32_mm": 5.497039707626747,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 152,
+        "peak": 0.9525346862337409,
+        "opening32": 0.0936087899202141,
+        "bilateral32": true,
+        "gap32_mm": 13.419006077445381,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6311,
+      "fixture": "left",
+      "sha": "7f0699fe9913f1c834d2568bdc445b0c11688ee48a97f4c9aafc4acf96ab7378",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.0018010695737340446,
+        "opening32": 2.1514239309970917e-06,
+        "bilateral32": false,
+        "gap32_mm": 136.35479991748164,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.8890191119771059,
+        "opening32": 0.07332255920530596,
+        "bilateral32": true,
+        "gap32_mm": 4.018234611637595,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6312,
+      "fixture": "right",
+      "sha": "1d59b973c95811d7faf06ca4ed7dea40a72e397b7b45883762ac65d47579880d",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.7670187739762332,
+        "opening32": 0.18964670507463724,
+        "bilateral32": true,
+        "gap32_mm": 11.180689861062737,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.8428294701237362,
+        "opening32": 0.11353373056299432,
+        "bilateral32": true,
+        "gap32_mm": 16.069814726761777,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 3.985969387755102e-05
+    },
+    {
+      "seed": 6313,
+      "fixture": "right",
+      "sha": "58fe0384eb893fa95595bb87e84122550a672c561fdfc3a6315d90c834d674d4",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 119,
+        "peak": 1.0302956593413,
+        "opening32": 0.1863807204330882,
+        "bilateral32": true,
+        "gap32_mm": 7.106683733760149,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.8428407815791302,
+        "opening32": 0.11350879154511152,
+        "bilateral32": true,
+        "gap32_mm": 16.112466637454897,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.00011957908163265306
+    },
+    {
+      "seed": 6314,
+      "fixture": "left",
+      "sha": "02abb3989c80094f5c02e45f969ba118b34e8ff37a6764b5d94f971e44d73eaa",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.15535068646891223,
+        "opening32": 0.1416767499683363,
+        "bilateral32": true,
+        "gap32_mm": 9.310639337470946,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 156,
+        "peak": 0.9491956297746151,
+        "opening32": 0.09123997296958501,
+        "bilateral32": true,
+        "gap32_mm": 13.433828802877166,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6315,
+      "fixture": "right",
+      "sha": "659a61bcbcf1634f6331a374680952488bb10fb131643fa5c4f595e5c5ab0706",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.0,
+        "opening32": 0.0,
+        "bilateral32": false,
+        "gap32_mm": 154.53506231216127,
+        "decision_contacts": []
+      },
+      "reseat": {
+        "first_hit": 133,
+        "peak": 1.0304262425097461,
+        "opening32": 0.08481609384375713,
+        "bilateral32": true,
+        "gap32_mm": 2.883330887278222,
+        "decision_contacts": []
+      },
+      "worst_decision_view_mae": 9.964923469387755e-05
+    },
+    {
+      "seed": 6316,
+      "fixture": "left",
+      "sha": "37f211b55b971d326d7bcbf25dd56463ed31331a3cbf14df65beb47172a14013",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.09052954305209503,
+        "opening32": 0.08924980465426295,
+        "bilateral32": false,
+        "gap32_mm": 49.97539605287049,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 156,
+        "peak": 0.9443439808835943,
+        "opening32": 0.08730848235999202,
+        "bilateral32": true,
+        "gap32_mm": 12.028846937037411,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6317,
+      "fixture": "left",
+      "sha": "f4af2964add95a1bc2abe75dbf0c5d0d9366d0fe06203469d52628bda0b1adcc",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 148,
+        "peak": 0.9407119911078797,
+        "opening32": 0.13338706761297098,
+        "bilateral32": true,
+        "gap32_mm": 9.91070041225392,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 160,
+        "peak": 0.9266919271078611,
+        "opening32": 0.08536696191322825,
+        "bilateral32": true,
+        "gap32_mm": 13.515460973730582,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6318,
+      "fixture": "left",
+      "sha": "30de17c9eaaedebd4f4c6c570764edc06401d3cde2d3a851413f3e5347d864cd",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 148,
+        "peak": 0.9232049404431538,
+        "opening32": 0.13938507020064914,
+        "bilateral32": true,
+        "gap32_mm": 1.6444471997172234,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 160,
+        "peak": 0.9250655478159073,
+        "opening32": 0.08913022827888224,
+        "bilateral32": true,
+        "gap32_mm": 12.961622032972357,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6319,
+      "fixture": "left",
+      "sha": "28b2a0e4e16e9d9c19bf0f578c04be6ce4704352e3c140a60236b995177c1532",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 146,
+        "peak": 0.92416195093141,
+        "opening32": 0.14054065821551642,
+        "bilateral32": true,
+        "gap32_mm": 1.28617617239978,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 158,
+        "peak": 0.9407051278024126,
+        "opening32": 0.08984806616895945,
+        "bilateral32": true,
+        "gap32_mm": 13.013248180289537,
+        "decision_contacts": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6320,
+      "fixture": "right",
+      "sha": "89e95a917c56c6fbcf82413e76e68b589d9d7991f57c86e2e9c87bb445ba4edc",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.8463356200100397,
+        "opening32": 0.1853993841603397,
+        "bilateral32": true,
+        "gap32_mm": 7.90547132933666,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": null,
+        "peak": 0.845306656213043,
+        "opening32": 0.10659482507905245,
+        "bilateral32": true,
+        "gap32_mm": 9.733313556266825,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6321,
+      "fixture": "left",
+      "sha": "e8bde0391a6dd448b04f8ce6e0a612523584bfa30fc136792173e0ab55b3c420",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": 144,
+        "peak": 0.9393393659144469,
+        "opening32": 0.13976204567029488,
+        "bilateral32": true,
+        "gap32_mm": 8.725480980298382,
+        "decision_contacts": [
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 156,
+        "peak": 0.9490839232586668,
+        "opening32": 0.08831903206219459,
+        "bilateral32": true,
+        "gap32_mm": 13.33889637663936,
+        "decision_contacts": [
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6322,
+      "fixture": "left",
+      "sha": "130ecfdc34f3b415c0f583c02529974aa20e9af3b5f5d721080a1ecf70234502",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.1900404353359077,
+        "opening32": 0.13409076377642337,
+        "bilateral32": true,
+        "gap32_mm": 7.917033036844372,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "reseat": {
+        "first_hit": 158,
+        "peak": 0.94014516719361,
+        "opening32": 0.08358571698751167,
+        "bilateral32": true,
+        "gap32_mm": 13.473150431790861,
+        "decision_contacts": [
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ]
+      },
+      "worst_decision_view_mae": 0.0
+    },
+    {
+      "seed": 6323,
+      "fixture": "right",
+      "sha": "0fec122ec551fdf1caf80397f2427d323d0f1b5d7629d31ae4a396ad23e81c6d",
+      "wrist_readable": true,
+      "reset_patch_errors": [
+        0.0,
+        0.0
+      ],
+      "keep": {
+        "first_hit": null,
+        "peak": 0.0,
+        "opening32": 0.0,
+        "bilateral32": false,
+        "gap32_mm": 155.7621500323831,
+        "decision_contacts": []
+      },
+      "reseat": {
+        "first_hit": 133,
+        "peak": 1.031286139273682,
+        "opening32": 0.08456587412058456,
+        "bilateral32": true,
+        "gap32_mm": 3.24026218354398,
+        "decision_contacts": []
+      },
+      "worst_decision_view_mae": 0.00011957908163265306
+    }
+  ]
+}

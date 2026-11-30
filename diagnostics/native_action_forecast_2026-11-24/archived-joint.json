@@ -1,0 +1,99 @@
+{
+  "rows": [
+    {
+      "origin": 218,
+      "recorded_delta_mm": [
+        22.822137067754156,
+        -81.40283070589848,
+        79.14078643218781
+      ],
+      "joint_delta_mm": [
+        -56.82032799186043,
+        -26.10461487950888,
+        30.35881658942774
+      ],
+      "joint_minus_actual_mm": [
+        -79.64246505961458,
+        55.29821582638961,
+        -48.78196984276006
+      ],
+      "actual_mm": 115.80386377136857,
+      "joint_error_mm": 108.53799102661634,
+      "source_sha256": "564079c46cbf7d42eb8bd20fda282d3df018fe173f9fb9f76b34d77b74d5e951",
+      "recorded_endpoint_digest": "55bdd69ce123bb419af5cf088e5b17cc0e63ecd8f21a8b89960768a20c354dae"
+    },
+    {
+      "origin": 219,
+      "recorded_delta_mm": [
+        3.3736768414511786,
+        -33.57609288091512,
+        46.22278091346077
+      ],
+      "joint_delta_mm": [
+        11.560111512801896,
+        14.608006644960426,
+        20.469714485350288
+      ],
+      "joint_minus_actual_mm": [
+        8.186434671350717,
+        48.184099525875546,
+        -25.753066428110483
+      ],
+      "actual_mm": 57.23007237416511,
+      "joint_error_mm": 55.244416823770024,
+      "source_sha256": "76cff8dd791561994833786a4137c03d777627331483e617aac2a1226b9436d1",
+      "recorded_endpoint_digest": "e2a61f7649bf0d8076558ff93f2dd45c34806ee6b591427ff302bedae9a3c411"
+    },
+    {
+      "origin": 220,
+      "recorded_delta_mm": [
+        -1.0447394996093706,
+        -17.27304004770214,
+        27.379994984628286
+      ],
+      "joint_delta_mm": [
+        -1.3612951342834023,
+        10.735582994279236,
+        7.347670331806722
+      ],
+      "joint_minus_actual_mm": [
+        -0.3165556346740317,
+        28.008623041981373,
+        -20.032324652821565
+      ],
+      "actual_mm": 32.39002189671746,
+      "joint_error_mm": 34.436567819306504,
+      "source_sha256": "7582ea85083390e485f6d928d6034a150519cbae85280c2f9b5b85357fa06cb8",
+      "recorded_endpoint_digest": "d1262416692da595487759c2c721cc4bf084380cf82120e146d7cdb440330ae9"
+    },
+    {
+      "origin": 221,
+      "recorded_delta_mm": [
+        12.423583950264216,
+        -3.3799032058429157,
+        39.91293391353889
+      ],
+      "joint_delta_mm": [
+        11.197858315555642,
+        7.5477376863392065,
+        -2.0236461186855514
+      ],
+      "joint_minus_actual_mm": [
+        -1.2257256347085743,
+        10.927640892182122,
+        -41.93658003222445
+      ],
+      "actual_mm": 41.93818638707035,
+      "joint_error_mm": 43.35426719019984,
+      "source_sha256": "046fa9018d03fc8456d79efd41ecdcbc3ad7f856ebb39d2364673f5504c269ea",
+      "recorded_endpoint_digest": "ff8325c07d23cc61b15a824c022b65e507ff8790d9dc0c492b01a6f4927cbe91"
+    }
+  ],
+  "discovery_start": 218,
+  "other_starts": [
+    219,
+    220,
+    221
+  ],
+  "question": "Does the joint forecast put the hand too far in negative world X on the three other archived starts?"
+}

@@ -1,0 +1,372 @@
+{
+  "advance": false,
+  "audited_commands": 1920,
+  "average_landmark_error_mm": {
+    "command": 17.749755219024316,
+    "forecast": 4.64095491235782,
+    "straight": 32.16261292994486
+  },
+  "ceiling": 8,
+  "checks": {
+    "coverage": true,
+    "opportunity": true,
+    "recorded_gain": false
+  },
+  "median_dot_mm": 0.8511241601228685,
+  "opportunity": {
+    "both": 0,
+    "left_only": 4,
+    "neither": 0,
+    "right_only": 4
+  },
+  "plan_difference_error_mm": {
+    "command": 24.012017372249534,
+    "forecast": 6.519902394484198,
+    "straight": 59.21296169051148
+  },
+  "readable": 15,
+  "replays": 4,
+  "rows": [
+    {
+      "choices": {
+        "away": "left",
+        "command": "left",
+        "exact_pose": "left",
+        "forecast": "left",
+        "left": "left",
+        "recorded": "left",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": null,
+          "margin_mm": 33.25,
+          "success": true
+        },
+        "right": {
+          "first_hit": 34,
+          "margin_mm": -92.52,
+          "success": false
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4410,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": true,
+        "recorded": true,
+        "right": false,
+        "straight": true
+      }
+    },
+    {
+      "choices": {
+        "away": "right",
+        "command": "right",
+        "exact_pose": "right",
+        "forecast": "right",
+        "left": "left",
+        "recorded": "right",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": 31,
+          "margin_mm": -64.75,
+          "success": false
+        },
+        "right": {
+          "first_hit": null,
+          "margin_mm": 37.96,
+          "success": true
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4411,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": false,
+        "recorded": true,
+        "right": true,
+        "straight": false
+      }
+    },
+    {
+      "choices": {
+        "away": "left",
+        "command": "left",
+        "exact_pose": "left",
+        "forecast": "left",
+        "left": "left",
+        "recorded": "left",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": null,
+          "margin_mm": 37.03,
+          "success": true
+        },
+        "right": {
+          "first_hit": 30,
+          "margin_mm": -67.29,
+          "success": false
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4412,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": true,
+        "recorded": true,
+        "right": false,
+        "straight": true
+      }
+    },
+    {
+      "choices": {
+        "away": "right",
+        "command": "right",
+        "exact_pose": "right",
+        "forecast": "right",
+        "left": "left",
+        "recorded": "right",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": 33,
+          "margin_mm": -96.09,
+          "success": false
+        },
+        "right": {
+          "first_hit": null,
+          "margin_mm": 29.75,
+          "success": true
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4413,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": false,
+        "recorded": true,
+        "right": true,
+        "straight": false
+      }
+    },
+    {
+      "choices": {
+        "away": "left",
+        "command": "left",
+        "exact_pose": "left",
+        "forecast": "left",
+        "left": "left",
+        "recorded": "left",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": null,
+          "margin_mm": 36.16,
+          "success": true
+        },
+        "right": {
+          "first_hit": 34,
+          "margin_mm": -92.42,
+          "success": false
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4414,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": true,
+        "recorded": true,
+        "right": false,
+        "straight": true
+      }
+    },
+    {
+      "choices": {
+        "away": "right",
+        "command": "right",
+        "exact_pose": "right",
+        "forecast": "right",
+        "left": "left",
+        "recorded": "right",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": 33,
+          "margin_mm": -96.03,
+          "success": false
+        },
+        "right": {
+          "first_hit": null,
+          "margin_mm": 38.17,
+          "success": true
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4415,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": false,
+        "recorded": true,
+        "right": true,
+        "straight": false
+      }
+    },
+    {
+      "choices": {
+        "away": "left",
+        "command": "left",
+        "exact_pose": "left",
+        "forecast": "left",
+        "left": "left",
+        "recorded": "left",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": null,
+          "margin_mm": 36.62,
+          "success": true
+        },
+        "right": {
+          "first_hit": 34,
+          "margin_mm": -96.2,
+          "success": false
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": true
+      },
+      "seed": 4416,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": true,
+        "recorded": true,
+        "right": false,
+        "straight": true
+      }
+    },
+    {
+      "choices": {
+        "away": "right",
+        "command": "right",
+        "exact_pose": "right",
+        "forecast": "right",
+        "left": "left",
+        "recorded": "right",
+        "right": "right",
+        "straight": "left"
+      },
+      "plans": {
+        "left": {
+          "first_hit": 34,
+          "margin_mm": -94.24,
+          "success": false
+        },
+        "right": {
+          "first_hit": null,
+          "margin_mm": 28.17,
+          "success": true
+        }
+      },
+      "read_fallback": {
+        "left": false,
+        "right": false
+      },
+      "seed": 4417,
+      "success": {
+        "away": true,
+        "command": true,
+        "exact_pose": true,
+        "forecast": true,
+        "left": false,
+        "recorded": true,
+        "right": true,
+        "straight": false
+      }
+    }
+  ],
+  "substeps": 48000,
+  "successes": {
+    "away": 8,
+    "command": 8,
+    "exact_pose": 8,
+    "forecast": 8,
+    "left": 4,
+    "recorded": 8,
+    "right": 4,
+    "straight": 4
+  },
+  "switches": {
+    "away": {
+      "changed": 0,
+      "fixed": 0,
+      "lost": 0
+    },
+    "command": {
+      "changed": 0,
+      "fixed": 0,
+      "lost": 0
+    },
+    "straight": {
+      "changed": 4,
+      "fixed": 4,
+      "lost": 0
+    }
+  },
+  "uniform": 4.0
+}

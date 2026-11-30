@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "counts": {
+    "samples": 48,
+    "readable": 48,
+    "forecast_completions": 6,
+    "command_completions": 6,
+    "fixes": 1,
+    "breaks": 1,
+    "ceiling": 7,
+    "choice_changes": 4
+  },
+  "max_command_error": 7.923418710031882e-08,
+  "base_context_calls": 10,
+  "primary_forecast_calls": 48,
+  "control_forecast_calls": 12,
+  "source_hashes": 11,
+  "input_hashes": 51,
+  "control_endpoints": 20,
+  "prompt_control": {
+    "text": "Push the block past the post and over the finish line.",
+    "control_text": "close the cabinet door",
+    "control_cosine": 1.0000003576278687,
+    "control_max_abs": 0.001953125,
+    "active_tokens": 13,
+    "weights_sha256": "5fdc64177b14b0f72437fea171a752c626733f67755842528c75b90cacd1c807"
+  },
+  "new_simulator_trials": 0
+}

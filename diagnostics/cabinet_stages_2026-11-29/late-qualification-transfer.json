@@ -1,0 +1,338 @@
+{
+  "counts": {
+    "n": 16,
+    "sole": 6,
+    "improved_gap": 14,
+    "improved_without_switch": 9,
+    "switches": 7,
+    "switches_without_utility": 5,
+    "switches_fixing": 2,
+    "switches_breaking": 0,
+    "actual32_ranks_eventual_winner": 5,
+    "actual64_ranks_eventual_winner": 6,
+    "longer_forecast_fixes": 1,
+    "longer_forecast_breaks": 0
+  },
+  "records": [
+    {
+      "seed": 6600,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.00014812060917102077,
+      "corrected_gap": -0.009004282883053105,
+      "actual_gap32": -0.010021876983044686,
+      "actual_gap64": 0.0033410097299164665,
+      "lower_error": true,
+      "switched": true,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6601,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 5.262378443016136e-05,
+      "corrected_gap": -0.00697269740108708,
+      "actual_gap32": -0.009722910225263393,
+      "actual_gap64": 0.0017237482927812131,
+      "lower_error": true,
+      "switched": true,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6602,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.00017561863237380848,
+      "corrected_gap": 0.015168235817415887,
+      "actual_gap32": 0.01225032630720968,
+      "actual_gap64": 0.024342676471668767,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6603,
+      "sole": true,
+      "winner": "continue",
+      "native": [
+        1,
+        0
+      ],
+      "raw_gap": 0.00023064299718977832,
+      "corrected_gap": 0.015304871162712952,
+      "actual_gap32": 0.016132865322189494,
+      "actual_gap64": 0.03218345126545885,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": true,
+      "late_ranks_winner": true
+    },
+    {
+      "seed": 6604,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.0005177585012980934,
+      "corrected_gap": 0.015810770886768077,
+      "actual_gap32": 0.01406020592493662,
+      "actual_gap64": 0.0285092700891445,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6605,
+      "sole": true,
+      "winner": "steer",
+      "native": [
+        0,
+        1
+      ],
+      "raw_gap": 6.536534693757368e-05,
+      "corrected_gap": -0.011353687311936422,
+      "actual_gap32": -0.045887676087954854,
+      "actual_gap64": -0.18907317995966344,
+      "lower_error": true,
+      "switched": true,
+      "utility_gain": 1,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": true,
+      "late_ranks_winner": true
+    },
+    {
+      "seed": 6606,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.000448544239171067,
+      "corrected_gap": -0.007503011053312747,
+      "actual_gap32": -0.011299697871776537,
+      "actual_gap64": -0.0018448343996033678,
+      "lower_error": true,
+      "switched": true,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6607,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.00018326225825349152,
+      "corrected_gap": 0.015282451853577239,
+      "actual_gap32": 0.013327422549225254,
+      "actual_gap64": 0.02619149848350255,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6608,
+      "sole": true,
+      "winner": "steer",
+      "native": [
+        0,
+        1
+      ],
+      "raw_gap": 0.0006007676112483873,
+      "corrected_gap": 0.001739988899200684,
+      "actual_gap32": 0.06413604286489549,
+      "actual_gap64": -0.08484067032853249,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": true,
+      "later_gain": 1,
+      "early_ranks_winner": false,
+      "late_ranks_winner": true
+    },
+    {
+      "seed": 6609,
+      "sole": true,
+      "winner": "steer",
+      "native": [
+        0,
+        1
+      ],
+      "raw_gap": 4.38499141353077e-06,
+      "corrected_gap": -0.0074977912863514184,
+      "actual_gap32": -0.0029781065646299343,
+      "actual_gap64": -0.19075926011951538,
+      "lower_error": false,
+      "switched": true,
+      "utility_gain": 1,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": true,
+      "late_ranks_winner": true
+    },
+    {
+      "seed": 6610,
+      "sole": true,
+      "winner": "continue",
+      "native": [
+        1,
+        0
+      ],
+      "raw_gap": 0.00024082453980012186,
+      "corrected_gap": 0.015491716965140956,
+      "actual_gap32": 0.016626360600216716,
+      "actual_gap64": 0.03300365786332493,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": true,
+      "late_ranks_winner": true
+    },
+    {
+      "seed": 6611,
+      "sole": true,
+      "winner": "continue",
+      "native": [
+        1,
+        0
+      ],
+      "raw_gap": 0.0001141413164720273,
+      "corrected_gap": 0.015050710574667003,
+      "actual_gap32": 0.018089603891044637,
+      "actual_gap64": 0.034726224347318535,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": true,
+      "late_ranks_winner": true
+    },
+    {
+      "seed": 6612,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.0002622481781394681,
+      "corrected_gap": 0.015239986960872809,
+      "actual_gap32": 0.014690941655762568,
+      "actual_gap64": 0.029018228580150685,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6613,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.00012286601050259804,
+      "corrected_gap": 0.015166846681200497,
+      "actual_gap32": 0.016871328700520327,
+      "actual_gap64": 0.031775468981344424,
+      "lower_error": true,
+      "switched": false,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6614,
+      "sole": false,
+      "winner": null,
+      "native": [
+        1,
+        1
+      ],
+      "raw_gap": 0.0006313521154871493,
+      "corrected_gap": -0.007949314700035792,
+      "actual_gap32": -0.01189087813302836,
+      "actual_gap64": 0.0025402971337786795,
+      "lower_error": true,
+      "switched": true,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    },
+    {
+      "seed": 6615,
+      "sole": false,
+      "winner": null,
+      "native": [
+        0,
+        0
+      ],
+      "raw_gap": 0.00014913878755629106,
+      "corrected_gap": -0.013279835283531605,
+      "actual_gap32": 0.020687328518065762,
+      "actual_gap64": 0.023580798175304007,
+      "lower_error": false,
+      "switched": true,
+      "utility_gain": 0,
+      "switch_later": false,
+      "later_gain": 0,
+      "early_ranks_winner": false,
+      "late_ranks_winner": false
+    }
+  ]
+}

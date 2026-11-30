@@ -1,0 +1,402 @@
+[
+  {
+    "origins": [
+      4800,
+      4801
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        60.99368476123941,
+        60.8510771848678
+      ],
+      "real_endpoint_y_mm": [
+        62.961930366066035,
+        58.73595687485519
+      ],
+      "first_contacts": [
+        10,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        0.020546950452670742,
+        -0.11633689375048206,
+        1.9817480989559044e-10
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 15
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        73.94528249024222,
+        74.66304060542379
+      ],
+      "real_endpoint_y_mm": [
+        82.72945104499757,
+        63.91165705184807
+      ],
+      "first_contacts": [
+        10,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        0.020546950452668966,
+        -0.11633689375048206,
+        1.9817480989559044e-10
+      ],
+      "max_command_difference_after_eight_mm": 1.1102230246251565e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 14
+    }
+  },
+  {
+    "origins": [
+      4802,
+      4803
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        63.500858338364786,
+        63.438341489640656
+      ],
+      "real_endpoint_y_mm": [
+        66.1019991046723,
+        63.1390248013014
+      ],
+      "first_contacts": [
+        11,
+        13
+      ],
+      "initial_eight_command_difference_mm": [
+        0.1621295742545108,
+        -0.232871746094915,
+        -1.566524687746096e-10
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 6,
+      "first_block_gap_over_five_mm": 20
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        71.61961459094873,
+        71.6798800425268
+      ],
+      "real_endpoint_y_mm": [
+        72.51288974714974,
+        73.55818118552942
+      ],
+      "first_contacts": [
+        12,
+        14
+      ],
+      "initial_eight_command_difference_mm": [
+        0.16212957425450725,
+        -0.2328717460949168,
+        -1.566524687746096e-10
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 6,
+      "first_block_gap_over_five_mm": 74
+    }
+  },
+  {
+    "origins": [
+      4804,
+      4805
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        60.82712706766614,
+        61.181443765304024
+      ],
+      "real_endpoint_y_mm": [
+        62.59555116298106,
+        58.67012213909721
+      ],
+      "first_contacts": [
+        10,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.17664654890990938,
+        -0.3334338188862134,
+        1.9817480989559044e-10
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 6,
+      "first_block_gap_over_five_mm": 17
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        74.84900238980661,
+        75.1618056882739
+      ],
+      "real_endpoint_y_mm": [
+        81.86614321787822,
+        64.26793991963972
+      ],
+      "first_contacts": [
+        11,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.17664654890990406,
+        -0.3334338188862134,
+        1.9817480989559044e-10
+      ],
+      "max_command_difference_after_eight_mm": 1.1102230246251565e-16,
+      "first_pad_gap_over_one_mm": 6,
+      "first_block_gap_over_five_mm": 16
+    }
+  },
+  {
+    "origins": [
+      4806,
+      4807
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        62.97484753852317,
+        63.1975921711892
+      ],
+      "real_endpoint_y_mm": [
+        66.0118685574271,
+        63.1390248013014
+      ],
+      "first_contacts": [
+        11,
+        13
+      ],
+      "initial_eight_command_difference_mm": [
+        0.030010602116442797,
+        -0.1589078637608985,
+        -1.566524687746096e-10
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 20
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        71.74310758201175,
+        72.3556497279084
+      ],
+      "real_endpoint_y_mm": [
+        72.4910028683301,
+        73.55818118552942
+      ],
+      "first_contacts": [
+        12,
+        14
+      ],
+      "initial_eight_command_difference_mm": [
+        0.03001060211644635,
+        -0.15890786376090027,
+        -1.566524687746096e-10
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 6,
+      "first_block_gap_over_five_mm": 19
+    }
+  },
+  {
+    "origins": [
+      4808,
+      4809
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        60.486962610006884,
+        60.70093368521965
+      ],
+      "real_endpoint_y_mm": [
+        63.38864846099752,
+        58.897573594681035
+      ],
+      "first_contacts": [
+        9,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        0.127565109281635,
+        -0.004369643855195449,
+        -1.7763568394002505e-12
+      ],
+      "max_command_difference_after_eight_mm": 0.0,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 12
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        74.14083450190927,
+        74.30484450978598
+      ],
+      "real_endpoint_y_mm": [
+        82.50690052715836,
+        66.32147380020916
+      ],
+      "first_contacts": [
+        11,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        0.12756510928163856,
+        -0.004369643855199001,
+        -1.7763568394002505e-12
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 17
+    }
+  },
+  {
+    "origins": [
+      4810,
+      4811
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        63.53081552581802,
+        63.63769893280449
+      ],
+      "real_endpoint_y_mm": [
+        66.3782580677061,
+        62.62349219829609
+      ],
+      "first_contacts": [
+        11,
+        13
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.32387491890933795,
+        0.4258579085262504,
+        5.3734794391857577e-11
+      ],
+      "max_command_difference_after_eight_mm": 8.881784197001252e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 21
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        71.8548735182746,
+        71.58864157804176
+      ],
+      "real_endpoint_y_mm": [
+        72.25194613845528,
+        73.74283279889765
+      ],
+      "first_contacts": [
+        12,
+        13
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.3238749189093415,
+        0.4258579085262486,
+        5.3734794391857577e-11
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 64
+    }
+  },
+  {
+    "origins": [
+      4812,
+      4813
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        60.30517110457185,
+        60.48418913774774
+      ],
+      "real_endpoint_y_mm": [
+        64.19170866626865,
+        58.368461016236786
+      ],
+      "first_contacts": [
+        9,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.13718217096321972,
+        -0.2884158275107467,
+        -1.7763568394002505e-12
+      ],
+      "max_command_difference_after_eight_mm": 0.0,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 12
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        74.73250915307243,
+        74.77972610620344
+      ],
+      "real_endpoint_y_mm": [
+        81.98756024761386,
+        66.62235557857541
+      ],
+      "first_contacts": [
+        11,
+        12
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.13718217096321972,
+        -0.28841582751075023,
+        -1.7763568394002505e-12
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 6,
+      "first_block_gap_over_five_mm": 18
+    }
+  },
+  {
+    "origins": [
+      4814,
+      4815
+    ],
+    "tight": {
+      "predicted_endpoint_y_mm": [
+        63.09635541804234,
+        63.4155135335661
+      ],
+      "real_endpoint_y_mm": [
+        66.3132982762481,
+        62.62349219829609
+      ],
+      "first_contacts": [
+        11,
+        13
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.4418609059032228,
+        0.4630856822847278,
+        5.3734794391857577e-11
+      ],
+      "max_command_difference_after_eight_mm": 8.881784197001252e-16,
+      "first_pad_gap_over_one_mm": 4,
+      "first_block_gap_over_five_mm": 21
+    },
+    "wide": {
+      "predicted_endpoint_y_mm": [
+        72.302559319377,
+        72.2790063549878
+      ],
+      "real_endpoint_y_mm": [
+        72.20039242150496,
+        73.74283279889765
+      ],
+      "first_contacts": [
+        12,
+        13
+      ],
+      "initial_eight_command_difference_mm": [
+        -0.4418609059032228,
+        0.463085682284726,
+        5.3734794391857577e-11
+      ],
+      "max_command_difference_after_eight_mm": 4.440892098500626e-16,
+      "first_pad_gap_over_one_mm": 5,
+      "first_block_gap_over_five_mm": 63
+    }
+  }
+]

@@ -1,0 +1,117 @@
+--- original_worker.py
++++ steered_worker.py
+@@ -11,7 +11,8 @@
+ from robosuite.utils.camera_utils import get_camera_transform_matrix
+ from wmd.adapters.robocasa import RoboCasaSimulator
+ from wmd.targeted_grasp import pose_command
+-from measure import CAM, MARK, detect
++from measure import CAM, detect
++from route import FRONT_OFFSET, HALF_SPAN, as_pose, commands as compile_commands, setup, virtual_marks
+ 
+ SEED=int(sys.argv[1]); SIDE=sys.argv[2]; REP=int(sys.argv[3])
+ OUT=Path('/outputs')/f'{SEED}-{SIDE}-{REP}'
+@@ -20,13 +21,6 @@
+ INSTRUCTION='Push the block past the post and over the finish line.'
+ def fmt(values):
+     return ' '.join(f'{x:.12g}' for x in values)
+-
+-def setup(seed):
+-    rng=np.random.default_rng(seed)
+-    stratum=(seed-4100)%4
+-    post=(1 if stratum%2 else -1)*rng.uniform(.012,.028)
+-    yaw=(1 if stratum//2 else -1)*np.deg2rad(rng.uniform(5,20))
+-    return post,yaw,rng.uniform(-.004,.004)
+ 
+ class ObstaclePush(Kitchen):
+     def _setup_kitchen_references(self):
+@@ -51,8 +45,8 @@
+         inertia=.070/3*np.array([.018**2+.015**2,.030**2+.015**2,.030**2+.018**2])
+         ET.SubElement(block,'inertial',pos='0 0 0',mass='.070',diaginertia=fmt(inertia))
+         ET.SubElement(block,'geom',name='pushbox',type='box',size='.030 .018 .015',mass='.070',friction='.55 .005 .0001',rgba='.92 .59 .12 1',group='1')
+-        for name,x,color in [('magenta',-MARK,'1 .01 .95 1'),('cyan',MARK,'.01 1 1 1')]:
+-            ET.SubElement(block,'geom',name=name,type='cylinder',pos=fmt([x,0,.01545]),size='.006 .00035',rgba=color,group='1',contype='0',conaffinity='0',mass='0')
++        for name,y,color in [('magenta',HALF_SPAN,'1 .01 .95 1'),('cyan',-HALF_SPAN,'.01 1 1 1')]:
++            ET.SubElement(block,'geom',name=name,type='cylinder',pos=fmt([FRONT_OFFSET,y,.0065]),size='.0047 .00035',quat='.70710678 0 .70710678 0',rgba=color,group='1',contype='0',conaffinity='0',mass='0')
+         obstacle=body('pushpost',[.09,post,.0215])
+         ET.SubElement(obstacle,'geom',name='fixedpost',type='cylinder',size='.012 .0215',rgba='.16 .20 .15 1',group='1')
+         ET.SubElement(obstacle,'geom',name='postmark',type='cylinder',pos='0 0 .02165',size='.006 .00015',rgba='.015 1 .015 1',group='1',contype='0',conaffinity='0')
+@@ -85,17 +79,18 @@
+         orientations=[np.column_stack((i*x,i*y,z)) for i in (1,-1)]
+         desired=min(orientations,key=lambda a:Rotation.from_matrix(a@orient().T).magnitude())
+         # Re-aim the left camera before the start. Its fixed extrinsics are shared by all plans.
+-        cam=m.camera_name2id(CAM)
+-        pb=m.cam_bodyid[cam]
+-        pos=origin+frame@np.array([.365,.125,.215])
+-        look=origin+frame@np.array([.045,0,.018])-pos
+-        look/=np.linalg.norm(look)
+-        right=np.cross(look,[0,0,1]);right/=np.linalg.norm(right)
+-        basis_cam=np.column_stack((right,np.cross(right,look),-look))
+-        parent=d.body_xmat[pb].reshape(3,3)
+-        m.cam_pos[cam]=parent.T@(pos-d.body_xpos[pb])
+-        m.cam_quat[cam]=Rotation.from_matrix(parent.T@basis_cam).as_quat()[[3,0,1,2]]
+-        m.cam_fovy[cam]=40.
++        for camera,ycam in ((CAM,.205),(CAMERAS[1],-.205)):
++            cam=m.camera_name2id(camera)
++            pb=m.cam_bodyid[cam]
++            pos=origin+frame@np.array([.37,ycam,.15])
++            look=origin+frame@np.array([.045,0,.018])-pos
++            look/=np.linalg.norm(look)
++            right=np.cross(look,[0,0,1]);right/=np.linalg.norm(right)
++            basis_cam=np.column_stack((right,np.cross(right,look),-look))
++            parent=d.body_xmat[pb].reshape(3,3)
++            m.cam_pos[cam]=parent.T@(pos-d.body_xpos[pb])
++            m.cam_quat[cam]=Rotation.from_matrix(parent.T@basis_cam).as_quat()[[3,0,1,2]]
++            m.cam_fovy[cam]=40.
+         e.sim.forward()
+         # Static inverse kinematics is used only to construct the common pre-contact state.
+         # Set the actual pad midpoint so neither branch touches the object during positioning.
+@@ -132,17 +127,18 @@
+                 sim.step(pose_command(goal,desired,d.site_xpos[site],orient(),controller.origin_ori,1.))
+         print('CONTACTS',[(m.geom_id2name(c.geom1),m.geom_id2name(c.geom2)) for c in d.contact[:d.ncon] if any(any(tag in (m.geom_id2name(g) or '') for tag in ('gripper','robot0','pushbox')) for g in (c.geom1,c.geom2))][:50],flush=True)
+         print('STAGE',local(pad()),local(d.geom_xpos[box]),'surface',origin,'counter',e.worktop.name,flush=True)
+-        calibration=get_camera_transform_matrix(e.sim,CAM,224,224).copy()
++        calibration={k:get_camera_transform_matrix(e.sim,k,224,224).copy() for k in CAMERAS[:2]}
+         def snapshot(t):
+             obs=sim.observe()
+             for c in CAMERAS: assert obs[c+'_image'].shape==(224,224,3)
+-            image=obs[CAM+'_image'][::-1].copy()
+-            proj=calibration
+-            found=detect(image,proj,origin,frame)
+-            actual=np.array([local(d.geom_xpos[m.geom_name2id(n)])[:2] for n in ('magenta','cyan')])
+-            np.savez_compressed(OUT/f'obs{t}.npz',**{k:v for k,v in obs.items() if k in (c+'_image' for c in CAMERAS) or k in ('robot0_eef_pos','robot0_eef_quat','robot0_gripper_qpos')},projection=proj)
++            from route import read_front
++            raw=read_front(obs,calibration,origin,frame)
++            found=as_pose(raw)
++            dots=np.array([local(d.geom_xpos[m.geom_name2id(n)])[:2] for n in ('magenta','cyan')])
++            actual=virtual_marks(dots)
++            np.savez_compressed(OUT/f'obs{t}.npz',**{k:v for k,v in obs.items() if k in (c+'_image' for c in CAMERAS) or k in ('robot0_eef_pos','robot0_eef_quat','robot0_gripper_qpos')},projection=calibration[CAM],projection_right=calibration[CAMERAS[1]])
+             print('VIEW',t,[None if x is None else x.tolist() for x in found],actual.tolist(),flush=True)
+-            return dict(found=[None if x is None else x.tolist() for x in found],truth=actual.tolist(),
++            return dict(raw_found=[None if x is None else x.tolist() for x in raw],raw_truth=dots.tolist(),found=[None if x is None else x.tolist() for x in found],truth=actual.tolist(),
+                         observation_hashes={k:jhash(obs[k]) for k in sorted(obs) if k in (c+'_image' for c in CAMERAS) or k in ('robot0_eef_pos','robot0_eef_quat','robot0_gripper_qpos')},
+                         physics=jhash(np.r_[d.qpos.copy(),d.qvel.copy(),d.ctrl.copy(),d.qacc_warmstart.copy()]))
+         initial=snapshot(0)
+@@ -156,16 +152,13 @@
+             marks=np.array(initial['found'][:2]);center=marks.mean(axis=0);axis=marks[1]-marks[0];axis/=np.linalg.norm(axis)
+         else:
+             center=np.zeros(2);axis=np.array([1.,0.])
+-        sign=1 if SIDE=='left' else -1
+-        rear=center-.030*axis+sign*.010*np.array([-axis[1],axis[0]])
+-        target=np.r_[rear-[.014,0],.022]
+-        basis=controller.origin_ori.copy().T@frame
+-        gain=.0125
+-        def action(local_step):
+-            return np.r_[np.clip(basis@local_step/gain,-.75,.75),np.zeros(3),1.]
+-        align=action((target-local(pad()))/8)
+-        commands=np.array([align]*8+[action([.040/24,0,0])]*24+[action([.115/48,0,0])]*48+
+-                          [action([0,0,.04/8])]*8+[action([0,0,0])]*8)
++        commands=compile_commands(SIDE,center,local(pad()),controller.origin_ori.copy().T@frame)
++        weights=Path('/code/calibrated.json')
++        if weights.is_file():
++            from choice import predict
++            # This receipt is written at the shared decision, before any part of either route.
++            decision=predict(initial['found'],json.loads(weights.read_text())['mean_change'])
++            (OUT/'before_action.json').write_text(json.dumps(decision,allow_nan=False))
+         if REP:
+             saved_commands=np.load(OUT.parent/f'{SEED}-{SIDE}-0'/'commands.npy')
+             np.testing.assert_array_equal(commands,saved_commands)

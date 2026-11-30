@@ -1,0 +1,98 @@
+{
+  "n": 16,
+  "attainable": 13,
+  "sole_winner": 8,
+  "completions": {
+    "direct": 12,
+    "current": 12,
+    "one": 12,
+    "five": 12,
+    "one_exchanged": 12,
+    "five_exchanged": 12
+  },
+  "five_vs_direct": {
+    "fixed": 0,
+    "broken": 0,
+    "net": 0,
+    "paired_conservative_95_points": [
+      -23.957414314634153,
+      23.957414314634153
+    ],
+    "gain_points": 0.0,
+    "paired_bootstrap_interval_points": [
+      0.0,
+      0.0
+    ]
+  },
+  "one_vs_direct": {
+    "fixed": 0,
+    "broken": 0,
+    "net": 0,
+    "paired_conservative_95_points": [
+      -23.957414314634153,
+      23.957414314634153
+    ],
+    "gain_points": 0.0,
+    "paired_bootstrap_interval_points": [
+      0.0,
+      0.0
+    ]
+  },
+  "five_vs_one": {
+    "fixed": 0,
+    "broken": 0,
+    "net": 0,
+    "paired_conservative_95_points": [
+      -23.957414314634153,
+      23.957414314634153
+    ],
+    "gain_points": 0.0,
+    "paired_bootstrap_interval_points": [
+      0.0,
+      0.0
+    ]
+  },
+  "five_vs_current": {
+    "fixed": 0,
+    "broken": 0,
+    "net": 0,
+    "paired_conservative_95_points": [
+      -23.957414314634153,
+      23.957414314634153
+    ],
+    "gain_points": 0.0,
+    "paired_bootstrap_interval_points": [
+      0.0,
+      0.0
+    ]
+  },
+  "five_vs_exchanged": {
+    "fixed": 0,
+    "broken": 0,
+    "net": 0,
+    "paired_conservative_95_points": [
+      -23.957414314634153,
+      23.957414314634153
+    ],
+    "gain_points": 0.0,
+    "paired_bootstrap_interval_points": [
+      0.0,
+      0.0
+    ]
+  },
+  "gap_mae": {
+    "one": 0.06358591511505655,
+    "five": 0.06320133817640475
+  },
+  "mean_error_reduction": 0.0003845769386518023,
+  "error_reduction_interval": [
+    -0.000299898337640864,
+    0.0010883730542552348
+  ],
+  "steps_changed_choices": 0,
+  "direct_five_disagreements": 0,
+  "fallback": {
+    "1": 0,
+    "5": 0
+  }
+}

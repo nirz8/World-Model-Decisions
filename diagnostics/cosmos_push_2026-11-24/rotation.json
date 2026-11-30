@@ -1,0 +1,146 @@
+[
+  {
+    "origin": 4500,
+    "seed": 305,
+    "actual_difference_deg": 3.0410678587531983,
+    "forecast_difference_deg": -0.5081852393764319
+  },
+  {
+    "origin": 4500,
+    "seed": 306,
+    "actual_difference_deg": 3.0410678587531983,
+    "forecast_difference_deg": 0.0778470047929619
+  },
+  {
+    "origin": 4500,
+    "seed": 307,
+    "actual_difference_deg": 3.0410678587531983,
+    "forecast_difference_deg": -0.8195044168927119
+  },
+  {
+    "origin": 4501,
+    "seed": 305,
+    "actual_difference_deg": 11.816394496831343,
+    "forecast_difference_deg": 0.5471574413394922
+  },
+  {
+    "origin": 4501,
+    "seed": 306,
+    "actual_difference_deg": 11.816394496831343,
+    "forecast_difference_deg": -0.21572806585295795
+  },
+  {
+    "origin": 4501,
+    "seed": 307,
+    "actual_difference_deg": 11.816394496831343,
+    "forecast_difference_deg": -0.42793787839587816
+  },
+  {
+    "origin": 4502,
+    "seed": 305,
+    "actual_difference_deg": 7.720996827141542,
+    "forecast_difference_deg": -0.8700993298693428
+  },
+  {
+    "origin": 4502,
+    "seed": 306,
+    "actual_difference_deg": 7.720996827141542,
+    "forecast_difference_deg": -0.3149681141713411
+  },
+  {
+    "origin": 4502,
+    "seed": 307,
+    "actual_difference_deg": 7.720996827141542,
+    "forecast_difference_deg": -0.8176566542144308
+  },
+  {
+    "origin": 4503,
+    "seed": 305,
+    "actual_difference_deg": -3.407829396915882,
+    "forecast_difference_deg": -0.07886379394857022
+  },
+  {
+    "origin": 4503,
+    "seed": 306,
+    "actual_difference_deg": -3.407829396915882,
+    "forecast_difference_deg": -2.107086631939938
+  },
+  {
+    "origin": 4503,
+    "seed": 307,
+    "actual_difference_deg": -3.407829396915882,
+    "forecast_difference_deg": -0.31490551605273287
+  },
+  {
+    "origin": 4504,
+    "seed": 305,
+    "actual_difference_deg": 1.0237188452640729,
+    "forecast_difference_deg": 0.2714640232299309
+  },
+  {
+    "origin": 4504,
+    "seed": 306,
+    "actual_difference_deg": 1.0237188452640729,
+    "forecast_difference_deg": -0.17544587572448225
+  },
+  {
+    "origin": 4504,
+    "seed": 307,
+    "actual_difference_deg": 1.0237188452640729,
+    "forecast_difference_deg": 0.15020195519472213
+  },
+  {
+    "origin": 4505,
+    "seed": 305,
+    "actual_difference_deg": 1.7037447150785852,
+    "forecast_difference_deg": 0.4678162365451024
+  },
+  {
+    "origin": 4505,
+    "seed": 306,
+    "actual_difference_deg": 1.7037447150785852,
+    "forecast_difference_deg": 1.0664357722661189
+  },
+  {
+    "origin": 4505,
+    "seed": 307,
+    "actual_difference_deg": 1.7037447150785852,
+    "forecast_difference_deg": 0.10356711012328824
+  },
+  {
+    "origin": 4506,
+    "seed": 305,
+    "actual_difference_deg": -17.253839043446536,
+    "forecast_difference_deg": 0.3026961095944678
+  },
+  {
+    "origin": 4506,
+    "seed": 306,
+    "actual_difference_deg": -17.253839043446536,
+    "forecast_difference_deg": -2.0151113495559
+  },
+  {
+    "origin": 4506,
+    "seed": 307,
+    "actual_difference_deg": -17.253839043446536,
+    "forecast_difference_deg": -0.6952175262281763
+  },
+  {
+    "origin": 4507,
+    "seed": 305,
+    "actual_difference_deg": 5.282127304228581,
+    "forecast_difference_deg": -0.7584378786866576
+  },
+  {
+    "origin": 4507,
+    "seed": 306,
+    "actual_difference_deg": 5.282127304228581,
+    "forecast_difference_deg": -0.09404244677029029
+  },
+  {
+    "origin": 4507,
+    "seed": 307,
+    "actual_difference_deg": 5.282127304228581,
+    "forecast_difference_deg": 5.758929572609697
+  }
+]

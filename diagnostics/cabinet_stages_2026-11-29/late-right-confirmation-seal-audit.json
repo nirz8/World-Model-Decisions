@@ -1,0 +1,8 @@
+{
+  "sealed_origins": 64,
+  "branches": 128,
+  "hashes_verified": 19,
+  "choice_files": 5,
+  "earliest_branch_bundle_after_seal_seconds": 47.21493196487427,
+  "all_execution_bundles_match_sealed_start_and_actions": true
+}

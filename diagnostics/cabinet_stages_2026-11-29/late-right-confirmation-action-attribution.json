@@ -1,0 +1,264 @@
+{
+  "binary_five_vs_exchanged": {
+    "changed": 1,
+    "counts": {
+      "equal_outcome": 1
+    },
+    "records": [
+      {
+        "seed": 7051,
+        "half": "boundary",
+        "depth_mm": 6.9614,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.8137456924008382,
+          "steer": 0.8299637197432531
+        },
+        "utility_difference": 0
+      }
+    ]
+  },
+  "binary_corrected_vs_corrected_exchanged": {
+    "changed": 0,
+    "counts": {},
+    "records": []
+  },
+  "binary_corrected_vs_no_generated": {
+    "changed": 0,
+    "counts": {},
+    "records": []
+  },
+  "binary_five_vs_current": {
+    "changed": 8,
+    "counts": {
+      "broken": 2,
+      "equal_outcome": 6
+    },
+    "records": [
+      {
+        "seed": 7025,
+        "half": "uniform",
+        "depth_mm": 1.1504,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": false,
+          "steer": true
+        },
+        "peak_opening": {
+          "continue": 0.8414916472383899,
+          "steer": 1.0313391945308823
+        },
+        "utility_difference": -1
+      },
+      {
+        "seed": 7027,
+        "half": "uniform",
+        "depth_mm": 6.8301,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.8192084507363093,
+          "steer": 0.8314699480481527
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7035,
+        "half": "boundary",
+        "depth_mm": 6.9955,
+        "own": "steer",
+        "control": "continue",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.815508550443612,
+          "steer": 0.8301821455108593
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7038,
+        "half": "boundary",
+        "depth_mm": 6.9906,
+        "own": "steer",
+        "control": "continue",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.8135062929765358,
+          "steer": 0.8289291775251141
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7039,
+        "half": "boundary",
+        "depth_mm": 6.9875,
+        "own": "steer",
+        "control": "continue",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.8098878554657047,
+          "steer": 0.8272146624861801
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7051,
+        "half": "boundary",
+        "depth_mm": 6.9614,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.8137456924008382,
+          "steer": 0.8299637197432531
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7054,
+        "half": "boundary",
+        "depth_mm": 6.9564,
+        "own": "steer",
+        "control": "continue",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.8116453544841118,
+          "steer": 0.8281316595141283
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7057,
+        "half": "boundary",
+        "depth_mm": 1.0237,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": false,
+          "steer": true
+        },
+        "peak_opening": {
+          "continue": 0.8411997546734009,
+          "steer": 1.0313164686849354
+        },
+        "utility_difference": -1
+      }
+    ]
+  },
+  "peak_five_vs_exchanged": {
+    "changed": 0,
+    "counts": {},
+    "records": []
+  },
+  "peak_corrected_vs_corrected_exchanged": {
+    "changed": 0,
+    "counts": {},
+    "records": []
+  },
+  "peak_corrected_vs_no_generated": {
+    "changed": 1,
+    "counts": {
+      "equal_outcome": 1
+    },
+    "records": [
+      {
+        "seed": 7002,
+        "half": "uniform",
+        "depth_mm": 5.7615,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": false,
+          "steer": false
+        },
+        "peak_opening": {
+          "continue": 0.868646246388992,
+          "steer": 0.8452246849515492
+        },
+        "utility_difference": 0
+      }
+    ]
+  },
+  "peak_five_vs_current": {
+    "changed": 3,
+    "counts": {
+      "equal_outcome": 2,
+      "fixed": 1
+    },
+    "records": [
+      {
+        "seed": 7010,
+        "half": "uniform",
+        "depth_mm": 1.6139,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": true,
+          "steer": true
+        },
+        "peak_opening": {
+          "continue": 1.0310324402466984,
+          "steer": 0.9037704230078786
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7024,
+        "half": "uniform",
+        "depth_mm": 1.4675,
+        "own": "continue",
+        "control": "steer",
+        "success": {
+          "continue": true,
+          "steer": true
+        },
+        "peak_opening": {
+          "continue": 1.0306966643901214,
+          "steer": 0.9095790415150108
+        },
+        "utility_difference": 0
+      },
+      {
+        "seed": 7060,
+        "half": "boundary",
+        "depth_mm": 1.0295,
+        "own": "steer",
+        "control": "continue",
+        "success": {
+          "continue": false,
+          "steer": true
+        },
+        "peak_opening": {
+          "continue": 0.8419881085705263,
+          "steer": 1.031453541935137
+        },
+        "utility_difference": 1
+      }
+    ]
+  }
+}

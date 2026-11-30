@@ -1,0 +1,166 @@
+{
+  "switched": 18,
+  "categories": {
+    "same physical outcome": 8,
+    "fix, winning door overtook between commands 32 and 64": 3,
+    "fix, winning door already led at 32 and still led at 64": 7
+  },
+  "records": [
+    {
+      "seed": 7000,
+      "half": "uniform",
+      "depth_mm": 5.2833,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7001,
+      "half": "uniform",
+      "depth_mm": 1.9133,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door overtook between commands 32 and 64",
+      "winning_minus_losing_gap32_points": -1.05310211583034,
+      "winning_minus_losing_gap64_points": 13.773862656113156
+    },
+    {
+      "seed": 7002,
+      "half": "uniform",
+      "depth_mm": 5.7615,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7003,
+      "half": "uniform",
+      "depth_mm": 4.7326,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 2.3324765297252137,
+      "winning_minus_losing_gap64_points": 6.4489121500512
+    },
+    {
+      "seed": 7007,
+      "half": "uniform",
+      "depth_mm": 3.9591,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 1.2916935687064313,
+      "winning_minus_losing_gap64_points": 13.151512145135325
+    },
+    {
+      "seed": 7009,
+      "half": "uniform",
+      "depth_mm": 5.0602,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 2.5886032138799364,
+      "winning_minus_losing_gap64_points": 5.53580241834829
+    },
+    {
+      "seed": 7010,
+      "half": "uniform",
+      "depth_mm": 1.6139,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7013,
+      "half": "uniform",
+      "depth_mm": 2.2816,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door overtook between commands 32 and 64",
+      "winning_minus_losing_gap32_points": -0.6135992750510466,
+      "winning_minus_losing_gap64_points": 13.947776299838532
+    },
+    {
+      "seed": 7016,
+      "half": "uniform",
+      "depth_mm": 5.6915,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7017,
+      "half": "uniform",
+      "depth_mm": 6.3185,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7018,
+      "half": "uniform",
+      "depth_mm": 4.4596,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 1.9344488563680318,
+      "winning_minus_losing_gap64_points": 9.058557955232216
+    },
+    {
+      "seed": 7021,
+      "half": "uniform",
+      "depth_mm": 2.6849,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 0.019066919311172548,
+      "winning_minus_losing_gap64_points": 14.576319556584084
+    },
+    {
+      "seed": 7022,
+      "half": "uniform",
+      "depth_mm": 4.0515,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 1.49416561744099,
+      "winning_minus_losing_gap64_points": 10.29042793205509
+    },
+    {
+      "seed": 7023,
+      "half": "uniform",
+      "depth_mm": 6.1641,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7024,
+      "half": "uniform",
+      "depth_mm": 1.4675,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7028,
+      "half": "uniform",
+      "depth_mm": 6.5145,
+      "gain": 0,
+      "reason": "same physical outcome"
+    },
+    {
+      "seed": 7029,
+      "half": "uniform",
+      "depth_mm": 2.2279,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door overtook between commands 32 and 64",
+      "winning_minus_losing_gap32_points": -0.14402756432142505,
+      "winning_minus_losing_gap64_points": 14.250972340601209
+    },
+    {
+      "seed": 7031,
+      "half": "uniform",
+      "depth_mm": 4.9092,
+      "gain": 1,
+      "winner": "continue",
+      "reason": "winning door already led at 32 and still led at 64",
+      "winning_minus_losing_gap32_points": 2.6036645270122727,
+      "winning_minus_losing_gap64_points": 5.662929614445922
+    }
+  ]
+}

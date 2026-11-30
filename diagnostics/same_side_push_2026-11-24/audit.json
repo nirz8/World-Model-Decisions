@@ -1,0 +1,22 @@
+{
+  "archived_generators_exact": true,
+  "commanded_and_camera_checked": true,
+  "complete_primary_branches": 16,
+  "failed_checks_including_overlaps": {
+    "hit_post": 3,
+    "left_counter": 0,
+    "outside_lane": 3,
+    "short_of_finish": 1
+  },
+  "first_post_hits_by_step32": [],
+  "outcome_counts": {
+    "always_tight": 5,
+    "always_wide": 5,
+    "camera": 6,
+    "ceiling": 7,
+    "command": 6,
+    "true_pose": 7
+  },
+  "passed": true,
+  "strata": 8
+}

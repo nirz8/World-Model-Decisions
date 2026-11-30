@@ -1,0 +1,8 @@
+{
+  "diagnostics/future_accuracy_2026-11-22/analyze.py": "1488c10e0b434a731516f94e1da9d9ccf5f461f4b43551384ac987c1322a9fb0",
+  "diagnostics/future_accuracy_2026-11-22/plot.py": "aa5c1bd4039ff4a6be4d8106295c9ca7ea99b2b3814e3a24677e2467dd026b6b",
+  "diagnostics/future_accuracy_2026-11-22/write_report.py": "9e53d9982ebcb6176cf07f61abc9d40f41912d743ded95277ced74ede863347d",
+  "tests/test_future_accuracy.py": "9925ff12050da39aa8f7160af4d1d7f39986d74c34d90a3dbb0d756b47504ebf",
+  "diagnostics/future_accuracy_2026-11-22/README.md": "377f1597a8565033bb0ed617b7bed61b315ef05b9621a0d67b2d6a653b0284b4",
+  "diagnostics/future_accuracy_2026-11-22/evidence/final-report.json": "40fb0dd5cdd6899e3c48ccc2f70000c3a4515204ad1264ce3d0201c69134dc2c"
+}

@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "seed": 6100,
+      "fixture": "cab_1_right_group",
+      "keep": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.8644386565871813,
+        "open_at_decision": -4.918542032343282e-05,
+        "open_at_32": 0.18609362264969292,
+        "open_at_end": 0.8644386565871813,
+        "contact_at_decision": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ],
+        "decision_pad_distance_mm": 2.4747114587570547,
+        "closest_approach_mm": 2.4622990243333422,
+        "contact_steps": 160,
+        "first_contact": 1,
+        "last_contact": 160
+      },
+      "reseat": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.8419357709487088,
+        "open_at_decision": -4.918542032343282e-05,
+        "open_at_32": 0.16574387839139854,
+        "open_at_end": 0.8419357709487088,
+        "contact_at_decision": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ],
+        "decision_pad_distance_mm": 2.4747114587570547,
+        "closest_approach_mm": 2.4622990243333422,
+        "contact_steps": 144,
+        "first_contact": 1,
+        "last_contact": 160
+      }
+    },
+    {
+      "seed": 6101,
+      "fixture": "cab_2_right_group",
+      "keep": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.0,
+        "open_at_decision": 0.0,
+        "open_at_32": 0.0,
+        "open_at_end": 0.0,
+        "contact_at_decision": [],
+        "decision_pad_distance_mm": 43.87236512412795,
+        "closest_approach_mm": 25.305536125890725,
+        "contact_steps": 0,
+        "first_contact": null,
+        "last_contact": null
+      },
+      "reseat": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.0,
+        "open_at_decision": 0.0,
+        "open_at_32": 0.0,
+        "open_at_end": 0.0,
+        "contact_at_decision": [],
+        "decision_pad_distance_mm": 43.87236512412795,
+        "closest_approach_mm": 25.305536125890725,
+        "contact_steps": 0,
+        "first_contact": null,
+        "last_contact": null
+      }
+    },
+    {
+      "seed": 6102,
+      "fixture": "cab_1_right_group",
+      "keep": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.8734109360436678,
+        "open_at_decision": 0.0029486099906238855,
+        "open_at_32": 0.1902515852973301,
+        "open_at_end": 0.8734109360436678,
+        "contact_at_decision": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ],
+        "decision_pad_distance_mm": 3.000206878655322,
+        "closest_approach_mm": 1.0341530915304689,
+        "contact_steps": 160,
+        "first_contact": 1,
+        "last_contact": 160
+      },
+      "reseat": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.845431781170204,
+        "open_at_decision": 0.0029486099906238855,
+        "open_at_32": 0.1677342568226,
+        "open_at_end": 0.845431781170204,
+        "contact_at_decision": [
+          "gripper0_right_finger1_collision",
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ],
+        "decision_pad_distance_mm": 3.000206878655322,
+        "closest_approach_mm": 1.0341530915304689,
+        "contact_steps": 144,
+        "first_contact": 1,
+        "last_contact": 160
+      }
+    },
+    {
+      "seed": 6103,
+      "fixture": "cab_2_right_group",
+      "keep": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.7895200056868987,
+        "open_at_decision": 0.0014010972755358353,
+        "open_at_32": 0.252782130016187,
+        "open_at_end": 0.7784510728165631,
+        "contact_at_decision": [
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ],
+        "decision_pad_distance_mm": 2.4235346001095506,
+        "closest_approach_mm": 1.9615041743251045,
+        "contact_steps": 160,
+        "first_contact": 1,
+        "last_contact": 160
+      },
+      "reseat": {
+        "success": false,
+        "first_success": null,
+        "max_open": 0.786706059829821,
+        "open_at_decision": 0.0014010972755358353,
+        "open_at_32": 0.18635269774035684,
+        "open_at_end": 0.7798038843809053,
+        "contact_at_decision": [
+          "gripper0_right_finger1_pad_collision",
+          "gripper0_right_finger2_collision",
+          "gripper0_right_finger2_pad_collision"
+        ],
+        "decision_pad_distance_mm": 2.4235346001095506,
+        "closest_approach_mm": 1.9615041743251045,
+        "contact_steps": 142,
+        "first_contact": 1,
+        "last_contact": 160
+      }
+    }
+  ],
+  "counts": {
+    "keep": 0,
+    "reseat": 0
+  },
+  "attainable": 0,
+  "both_demonstrated": false,
+  "exact_physical_replays": 2,
+  "matched_views": 60,
+  "identical_views": 52,
+  "max_changed_channels": 21,
+  "max_channel_difference": 1,
+  "worst_view_mae": 0.00013950892857142856
+}

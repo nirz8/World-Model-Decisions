@@ -1,0 +1,3669 @@
+{
+  "all": {
+    "n": 64,
+    "attainable": 37,
+    "sole": [
+      14,
+      18
+    ],
+    "both": 5,
+    "neither": 27,
+    "fixed": [
+      19,
+      23
+    ],
+    "completions": {
+      "grid32": 27,
+      "grid64": 37,
+      "binary": 26,
+      "peak": 37,
+      "binary_current": 36,
+      "binary_five": 34,
+      "binary_exchanged": 34,
+      "binary_corrected": 37,
+      "binary_corrected_exchanged": 37,
+      "binary_no_generated": 37,
+      "peak_current": 36,
+      "peak_five": 37,
+      "peak_exchanged": 37,
+      "peak_corrected": 37,
+      "peak_corrected_exchanged": 37,
+      "peak_no_generated": 37,
+      "broad": 23,
+      "broad_five": 23,
+      "broad_corrected": 23,
+      "binary_recorded": 37,
+      "binary_exact": 37,
+      "peak_recorded": 37,
+      "peak_exact": 37,
+      "actual32": 34,
+      "actual64": 37
+    },
+    "gap_mae32_to_actual64_points": 8.110597699041001,
+    "gap_mae64_to_actual64_points": 4.824088305916987,
+    "mean_error_reduction_points": 3.2865093931240157,
+    "stratified_error_reduction_95": [
+      2.5219633089267988,
+      4.063774770749464
+    ],
+    "starts_with_improved_prediction": 53,
+    "comparisons": {
+      "grid64_vs_grid32": {
+        "fixed": 10,
+        "broken": 0,
+        "net": 10,
+        "paired_conservative_95_points": [
+          0.33084676795935714,
+          28.513782729048064
+        ],
+        "gain_points": 15.625,
+        "paired_bootstrap_interval_points": [
+          7.8125,
+          25.0
+        ],
+        "changed_choices": 18,
+        "stratified_95_gain_points": [
+          7.8125,
+          23.4375
+        ],
+        "paired_exact_p": 0.001953125
+      },
+      "grid64_vs_binary": {
+        "fixed": 11,
+        "broken": 0,
+        "net": 11,
+        "paired_conservative_95_points": [
+          1.4170040332331533,
+          30.349773417275085
+        ],
+        "gain_points": 17.1875,
+        "paired_bootstrap_interval_points": [
+          7.8125,
+          26.5625
+        ],
+        "changed_choices": 34,
+        "stratified_95_gain_points": [
+          9.375,
+          26.5625
+        ],
+        "paired_exact_p": 0.0009765625
+      },
+      "grid64_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "broad_five_vs_broad": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 4,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary": {
+        "fixed": 8,
+        "broken": 0,
+        "net": 8,
+        "paired_conservative_95_points": [
+          -1.7328893839989172,
+          24.74354048991038
+        ],
+        "gain_points": 12.5,
+        "paired_bootstrap_interval_points": [
+          4.6875,
+          20.3125
+        ],
+        "changed_choices": 28,
+        "stratified_95_gain_points": [
+          6.25,
+          20.3125
+        ],
+        "paired_exact_p": 0.0078125
+      },
+      "binary_five_vs_binary_exchanged": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary_current": {
+        "fixed": 0,
+        "broken": 2,
+        "net": -2,
+        "paired_conservative_95_points": [
+          -12.09887515415175,
+          6.3549534272533865
+        ],
+        "gain_points": -3.125,
+        "paired_bootstrap_interval_points": [
+          -7.8125,
+          0.0
+        ],
+        "changed_choices": 8,
+        "stratified_95_gain_points": [
+          -7.8125,
+          0.0
+        ],
+        "paired_exact_p": 0.5
+      },
+      "binary_corrected_vs_binary": {
+        "fixed": 11,
+        "broken": 0,
+        "net": 11,
+        "paired_conservative_95_points": [
+          1.4170040332331533,
+          30.349773417275085
+        ],
+        "gain_points": 17.1875,
+        "paired_bootstrap_interval_points": [
+          7.8125,
+          26.5625
+        ],
+        "changed_choices": 35,
+        "stratified_95_gain_points": [
+          9.375,
+          26.5625
+        ],
+        "paired_exact_p": 0.0009765625
+      },
+      "binary_corrected_vs_binary_no_generated": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_recorded_vs_binary": {
+        "fixed": 11,
+        "broken": 0,
+        "net": 11,
+        "paired_conservative_95_points": [
+          1.4170040332331533,
+          30.349773417275085
+        ],
+        "gain_points": 17.1875,
+        "paired_bootstrap_interval_points": [
+          7.8125,
+          26.5625
+        ],
+        "changed_choices": 13,
+        "stratified_95_gain_points": [
+          9.375,
+          26.5625
+        ],
+        "paired_exact_p": 0.0009765625
+      },
+      "binary_exact_vs_binary": {
+        "fixed": 11,
+        "broken": 0,
+        "net": 11,
+        "paired_conservative_95_points": [
+          1.4170040332331533,
+          30.349773417275085
+        ],
+        "gain_points": 17.1875,
+        "paired_bootstrap_interval_points": [
+          7.8125,
+          26.5625
+        ],
+        "changed_choices": 13,
+        "stratified_95_gain_points": [
+          9.375,
+          26.5625
+        ],
+        "paired_exact_p": 0.0009765625
+      },
+      "peak_five_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 2,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak_exchanged": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak_current": {
+        "fixed": 1,
+        "broken": 0,
+        "net": 1,
+        "paired_conservative_95_points": [
+          -6.598122286219151,
+          9.561195761895199
+        ],
+        "gain_points": 1.5625,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          4.6875
+        ],
+        "changed_choices": 3,
+        "stratified_95_gain_points": [
+          0.0,
+          4.6875
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_corrected_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 5,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_corrected_vs_peak_no_generated": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_recorded_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 18,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_exact_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -6.617774702077083,
+          6.617774702077083
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 21,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      }
+    }
+  },
+  "uniform": {
+    "n": 32,
+    "attainable": 25,
+    "sole": [
+      14,
+      8
+    ],
+    "both": 3,
+    "neither": 7,
+    "fixed": [
+      17,
+      11
+    ],
+    "completions": {
+      "grid32": 15,
+      "grid64": 25,
+      "binary": 24,
+      "peak": 25,
+      "binary_current": 25,
+      "binary_five": 24,
+      "binary_exchanged": 24,
+      "binary_corrected": 25,
+      "binary_corrected_exchanged": 25,
+      "binary_no_generated": 25,
+      "peak_current": 25,
+      "peak_five": 25,
+      "peak_exchanged": 25,
+      "peak_corrected": 25,
+      "peak_corrected_exchanged": 25,
+      "peak_no_generated": 25,
+      "broad": 11,
+      "broad_five": 11,
+      "broad_corrected": 11,
+      "binary_recorded": 25,
+      "binary_exact": 25,
+      "peak_recorded": 25,
+      "peak_exact": 25,
+      "actual32": 22,
+      "actual64": 25
+    },
+    "gap_mae32_to_actual64_points": 10.651773089242193,
+    "gap_mae64_to_actual64_points": 4.002630169570388,
+    "mean_error_reduction_points": 6.649142919671805,
+    "stratified_error_reduction_95": [
+      5.1208369399470115,
+      8.205157117813341
+    ],
+    "starts_with_improved_prediction": 31,
+    "comparisons": {
+      "grid64_vs_grid32": {
+        "fixed": 10,
+        "broken": 0,
+        "net": 10,
+        "paired_conservative_95_points": [
+          1.7119499467394772,
+          52.49571555746899
+        ],
+        "gain_points": 31.25,
+        "paired_bootstrap_interval_points": [
+          15.625,
+          46.875
+        ],
+        "changed_choices": 18,
+        "stratified_95_gain_points": [
+          15.625,
+          46.875
+        ],
+        "paired_exact_p": 0.001953125
+      },
+      "grid64_vs_binary": {
+        "fixed": 1,
+        "broken": 0,
+        "net": 1,
+        "paired_conservative_95_points": [
+          -12.758299014538279,
+          18.343510046636375
+        ],
+        "gain_points": 3.125,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          9.375
+        ],
+        "changed_choices": 2,
+        "stratified_95_gain_points": [
+          0.0,
+          9.375
+        ],
+        "paired_exact_p": 1.0
+      },
+      "grid64_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "broad_five_vs_broad": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary_exchanged": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary_current": {
+        "fixed": 0,
+        "broken": 1,
+        "net": -1,
+        "paired_conservative_95_points": [
+          -18.343510046636375,
+          12.758299014538279
+        ],
+        "gain_points": -3.125,
+        "paired_bootstrap_interval_points": [
+          -9.375,
+          0.0
+        ],
+        "changed_choices": 2,
+        "stratified_95_gain_points": [
+          -9.375,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_corrected_vs_binary": {
+        "fixed": 1,
+        "broken": 0,
+        "net": 1,
+        "paired_conservative_95_points": [
+          -12.758299014538279,
+          18.343510046636375
+        ],
+        "gain_points": 3.125,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          9.375
+        ],
+        "changed_choices": 3,
+        "stratified_95_gain_points": [
+          0.0,
+          9.375
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_corrected_vs_binary_no_generated": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_recorded_vs_binary": {
+        "fixed": 1,
+        "broken": 0,
+        "net": 1,
+        "paired_conservative_95_points": [
+          -12.758299014538279,
+          18.343510046636375
+        ],
+        "gain_points": 3.125,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          9.375
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          9.375
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_exact_vs_binary": {
+        "fixed": 1,
+        "broken": 0,
+        "net": 1,
+        "paired_conservative_95_points": [
+          -12.758299014538279,
+          18.343510046636375
+        ],
+        "gain_points": 3.125,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          9.375
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          9.375
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 2,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak_exchanged": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak_current": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 2,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_corrected_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 5,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_corrected_vs_peak_no_generated": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_recorded_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 2,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_exact_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      }
+    }
+  },
+  "boundary": {
+    "n": 32,
+    "attainable": 12,
+    "sole": [
+      0,
+      10
+    ],
+    "both": 2,
+    "neither": 20,
+    "fixed": [
+      2,
+      12
+    ],
+    "completions": {
+      "grid32": 12,
+      "grid64": 12,
+      "binary": 2,
+      "peak": 12,
+      "binary_current": 11,
+      "binary_five": 10,
+      "binary_exchanged": 10,
+      "binary_corrected": 12,
+      "binary_corrected_exchanged": 12,
+      "binary_no_generated": 12,
+      "peak_current": 11,
+      "peak_five": 12,
+      "peak_exchanged": 12,
+      "peak_corrected": 12,
+      "peak_corrected_exchanged": 12,
+      "peak_no_generated": 12,
+      "broad": 12,
+      "broad_five": 12,
+      "broad_corrected": 12,
+      "binary_recorded": 12,
+      "binary_exact": 12,
+      "peak_recorded": 12,
+      "peak_exact": 12,
+      "actual32": 12,
+      "actual64": 12
+    },
+    "gap_mae32_to_actual64_points": 5.569422308839812,
+    "gap_mae64_to_actual64_points": 5.645546442263585,
+    "mean_error_reduction_points": -0.07612413342377393,
+    "stratified_error_reduction_95": [
+      -0.1896751271838796,
+      0.030392311142514915
+    ],
+    "starts_with_improved_prediction": 22,
+    "comparisons": {
+      "grid64_vs_grid32": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "grid64_vs_binary": {
+        "fixed": 10,
+        "broken": 0,
+        "net": 10,
+        "paired_conservative_95_points": [
+          1.7119499467394772,
+          52.49571555746899
+        ],
+        "gain_points": 31.25,
+        "paired_bootstrap_interval_points": [
+          15.625,
+          46.875
+        ],
+        "changed_choices": 32,
+        "stratified_95_gain_points": [
+          15.625,
+          46.875
+        ],
+        "paired_exact_p": 0.001953125
+      },
+      "grid64_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "broad_five_vs_broad": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 4,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary": {
+        "fixed": 8,
+        "broken": 0,
+        "net": 8,
+        "paired_conservative_95_points": [
+          -2.679307963355608,
+          45.92124022122908
+        ],
+        "gain_points": 25.0,
+        "paired_bootstrap_interval_points": [
+          9.375,
+          40.625
+        ],
+        "changed_choices": 28,
+        "stratified_95_gain_points": [
+          12.5,
+          40.625
+        ],
+        "paired_exact_p": 0.0078125
+      },
+      "binary_five_vs_binary_exchanged": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_five_vs_binary_current": {
+        "fixed": 0,
+        "broken": 1,
+        "net": -1,
+        "paired_conservative_95_points": [
+          -18.343510046636375,
+          12.758299014538279
+        ],
+        "gain_points": -3.125,
+        "paired_bootstrap_interval_points": [
+          -9.375,
+          0.0
+        ],
+        "changed_choices": 6,
+        "stratified_95_gain_points": [
+          -9.375,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_corrected_vs_binary": {
+        "fixed": 10,
+        "broken": 0,
+        "net": 10,
+        "paired_conservative_95_points": [
+          1.7119499467394772,
+          52.49571555746899
+        ],
+        "gain_points": 31.25,
+        "paired_bootstrap_interval_points": [
+          15.625,
+          46.875
+        ],
+        "changed_choices": 32,
+        "stratified_95_gain_points": [
+          15.625,
+          46.875
+        ],
+        "paired_exact_p": 0.001953125
+      },
+      "binary_corrected_vs_binary_no_generated": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "binary_recorded_vs_binary": {
+        "fixed": 10,
+        "broken": 0,
+        "net": 10,
+        "paired_conservative_95_points": [
+          1.7119499467394772,
+          52.49571555746899
+        ],
+        "gain_points": 31.25,
+        "paired_bootstrap_interval_points": [
+          15.625,
+          46.875
+        ],
+        "changed_choices": 12,
+        "stratified_95_gain_points": [
+          15.625,
+          46.875
+        ],
+        "paired_exact_p": 0.001953125
+      },
+      "binary_exact_vs_binary": {
+        "fixed": 10,
+        "broken": 0,
+        "net": 10,
+        "paired_conservative_95_points": [
+          1.7119499467394772,
+          52.49571555746899
+        ],
+        "gain_points": 31.25,
+        "paired_bootstrap_interval_points": [
+          15.625,
+          46.875
+        ],
+        "changed_choices": 12,
+        "stratified_95_gain_points": [
+          15.625,
+          46.875
+        ],
+        "paired_exact_p": 0.001953125
+      },
+      "peak_five_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak_exchanged": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_five_vs_peak_current": {
+        "fixed": 1,
+        "broken": 0,
+        "net": 1,
+        "paired_conservative_95_points": [
+          -12.758299014538279,
+          18.343510046636375
+        ],
+        "gain_points": 3.125,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          9.375
+        ],
+        "changed_choices": 1,
+        "stratified_95_gain_points": [
+          0.0,
+          9.375
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_corrected_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_corrected_vs_peak_no_generated": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 0,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_recorded_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 16,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      },
+      "peak_exact_vs_peak": {
+        "fixed": 0,
+        "broken": 0,
+        "net": 0,
+        "paired_conservative_95_points": [
+          -12.797599984079655,
+          12.797599984079655
+        ],
+        "gain_points": 0.0,
+        "paired_bootstrap_interval_points": [
+          0.0,
+          0.0
+        ],
+        "changed_choices": 20,
+        "stratified_95_gain_points": [
+          0.0,
+          0.0
+        ],
+        "paired_exact_p": 1.0
+      }
+    }
+  },
+  "records": [
+    {
+      "seed": 7000,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": 0.04129818545566466,
+      "error32_points": 5.038622861697172,
+      "error64_points": 1.1613113536810604,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7001,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.13773862656113156,
+      "error32_points": 14.833101064870224,
+      "error64_points": 8.01505539286963,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7002,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": 0.023421561437442784,
+      "error32_points": 3.5294789430932227,
+      "error64_points": 0.9494898805387231,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7003,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.064489121500512,
+      "error32_points": 6.965908655714015,
+      "error64_points": 1.2465015589691153,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7004,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.14979037029486564,
+      "error32_points": 14.708721573036787,
+      "error64_points": 0.6488408567765003,
+      "choices": {
+        "grid32": "continue",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7005,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.18876980811123723,
+      "error32_points": 14.965895558529319,
+      "error64_points": 7.775950272910337,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7006,
+      "half": "uniform",
+      "actual": [
+        1,
+        1
+      ],
+      "actual64_gap": -8.30871442070169e-06,
+      "error32_points": 2.430044853155733,
+      "error64_points": 2.3698910059895884,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7007,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.13151512145135325,
+      "error32_points": 13.282260144410285,
+      "error64_points": 2.27288326408297,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7008,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.18908958971270307,
+      "error32_points": 13.84596781381896,
+      "error64_points": 1.0723071902536185,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7009,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.0553580241834829,
+      "error32_points": 6.352154602965809,
+      "error64_points": 0.6906895109993538,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7010,
+      "half": "uniform",
+      "actual": [
+        1,
+        1
+      ],
+      "actual64_gap": 0.12552964330120486,
+      "error32_points": 14.056362866638361,
+      "error64_points": 9.32047884355789,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "steer",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7011,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.18885748312500072,
+      "error32_points": 14.352762649474338,
+      "error64_points": 4.186327627978093,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7012,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.18876476781447082,
+      "error32_points": 14.587517081591306,
+      "error64_points": 5.47449069306305,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7013,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.13947776299838532,
+      "error32_points": 14.577648327609094,
+      "error64_points": 5.188801366064388,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7014,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.13564590130067178,
+      "error32_points": 13.33946176446471,
+      "error64_points": 0.9067960180414558,
+      "choices": {
+        "grid32": "continue",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7015,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.15119325726156552,
+      "error32_points": 15.042526151975188,
+      "error64_points": 2.016514022614735,
+      "choices": {
+        "grid32": "continue",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7016,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": 0.03022167686391186,
+      "error32_points": 4.2398573904749774,
+      "error64_points": 0.5164862556238825,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7017,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": 0.003359402716539339,
+      "error32_points": 1.998069981309858,
+      "error64_points": 0.46659226586430735,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7018,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.09058557955232216,
+      "error32_points": 9.455948295384731,
+      "error64_points": 0.2409182204198057,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7019,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1889296583729747,
+      "error32_points": 15.208804761652328,
+      "error64_points": 9.329614696923915,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7020,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1894454097262065,
+      "error32_points": 15.528396629192741,
+      "error64_points": 10.819378665561697,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7021,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.14576319556584083,
+      "error32_points": 14.753902020874731,
+      "error64_points": 2.4568807975251405,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7022,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.1029042793205509,
+      "error32_points": 10.561596661596717,
+      "error64_points": 0.1704970294362007,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7023,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": 0.01345540875254203,
+      "error32_points": 2.5767699042022474,
+      "error64_points": 0.46124629006983886,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7024,
+      "half": "uniform",
+      "actual": [
+        1,
+        1
+      ],
+      "actual64_gap": 0.11972119026879569,
+      "error32_points": 13.72343267638504,
+      "error64_points": 10.029194205697623,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "steer",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7025,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1931250519372416,
+      "error32_points": 17.05994046225754,
+      "error64_points": 18.494723895975163,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7026,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.14756478193998612,
+      "error32_points": 14.462022696295884,
+      "error64_points": 0.01805455749741558,
+      "choices": {
+        "grid32": "continue",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7027,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.012261497311843339,
+      "error32_points": 0.602667811310531,
+      "error64_points": 0.010869412677227963,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7028,
+      "half": "uniform",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": 0.0006232438716246014,
+      "error32_points": 1.3760731586143993,
+      "error64_points": 0.37686347885207416,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7029,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.1425097234060121,
+      "error32_points": 14.861084165351834,
+      "error64_points": 5.807457713692021,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7030,
+      "half": "uniform",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.19229095799532037,
+      "error32_points": 16.32951855753437,
+      "error64_points": 14.244889662847482,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "steer",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7031,
+      "half": "uniform",
+      "actual": [
+        1,
+        0
+      ],
+      "actual64_gap": 0.05662929614445922,
+      "error32_points": 6.210218770267728,
+      "error64_points": 1.3441694191981157,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "continue",
+        "binary": "continue",
+        "peak": "continue",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "continue",
+        "binary_corrected_exchanged": "continue",
+        "binary_no_generated": "continue",
+        "peak_current": "continue",
+        "peak_five": "continue",
+        "peak_exchanged": "continue",
+        "peak_corrected": "continue",
+        "peak_corrected_exchanged": "continue",
+        "peak_no_generated": "continue",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "continue",
+        "actual64": "continue"
+      }
+    },
+    {
+      "seed": 7032,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.014313781418528349,
+      "error32_points": 0.12392873303522789,
+      "error64_points": 0.11994219136488571,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7033,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1930624368742101,
+      "error32_points": 16.880516098688393,
+      "error64_points": 17.272197441244085,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7034,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01463574969916337,
+      "error32_points": 0.2987621954589015,
+      "error64_points": 0.2853494065859885,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7035,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.014673595067247303,
+      "error32_points": 0.25903544816207047,
+      "error64_points": 0.2426744455695351,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "continue",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7036,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01988290895562228,
+      "error32_points": 0.0796097938631668,
+      "error64_points": 0.05352440804041736,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7037,
+      "half": "boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "actual64_gap": -2.291487529082481e-05,
+      "error32_points": 2.4185664212322266,
+      "error64_points": 1.9976351887630472,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7038,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01542288454857832,
+      "error32_points": 0.09051414986076534,
+      "error64_points": 0.056699442124275024,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "continue",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "continue",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7039,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.0173268070204754,
+      "error32_points": 0.16122298397873713,
+      "error64_points": 0.11596554194340802,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "continue",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7040,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1933670834260418,
+      "error32_points": 16.978503188945627,
+      "error64_points": 17.424472449620943,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7041,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.015264215676860426,
+      "error32_points": 0.1158423254479346,
+      "error64_points": 0.0659113901730457,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7042,
+      "half": "boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "actual64_gap": -7.132684536781397e-06,
+      "error32_points": 2.371580708374188,
+      "error64_points": 1.9135312947707872,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7043,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01712322130796451,
+      "error32_points": 0.06564571086483673,
+      "error64_points": 0.0013753965325546957,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7044,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1931495855908757,
+      "error32_points": 16.89799493391144,
+      "error64_points": 17.356002734041066,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7045,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01643639918850137,
+      "error32_points": 0.2053683232937531,
+      "error64_points": 0.12857489672916111,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7046,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.19348440729131655,
+      "error32_points": 17.03050840506397,
+      "error64_points": 17.540691850604627,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7047,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.019056269243493573,
+      "error32_points": 0.12461385531420399,
+      "error64_points": 0.03137797651069363,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7048,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.013049481299127197,
+      "error32_points": 0.2432084506039267,
+      "error64_points": 0.1440386391993842,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "continue",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7049,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.011613167815185954,
+      "error32_points": 0.2935227971343046,
+      "error64_points": 0.18135619163285321,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "continue",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7050,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.19341122182203907,
+      "error32_points": 16.96698512422845,
+      "error64_points": 17.49653084320325,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7051,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.016218027342414953,
+      "error32_points": 0.1415033780668873,
+      "error64_points": 0.0020728529456670586,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "continue",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7052,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01323458072500483,
+      "error32_points": 0.3208404463360792,
+      "error64_points": 0.17639069924149098,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7053,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.013740549819533432,
+      "error32_points": 0.25084202802113653,
+      "error64_points": 0.10079371558120442,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7054,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.016486305030016468,
+      "error32_points": 0.20191571252101692,
+      "error64_points": 0.04470190215731806,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "continue",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7055,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.19340016241728375,
+      "error32_points": 16.927075624100386,
+      "error64_points": 17.471129311006973,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7056,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.015177582953529334,
+      "error32_points": 0.14975761045746827,
+      "error64_points": 0.020405925568389716,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "continue",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7057,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.19351831949409415,
+      "error32_points": 16.93736784574832,
+      "error64_points": 17.489901016178443,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7058,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.015854871252033664,
+      "error32_points": 0.3320885552671182,
+      "error64_points": 0.15386239359941323,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "steer",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7059,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.193115904716604,
+      "error32_points": 16.976826455160765,
+      "error64_points": 17.55538535829112,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7060,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.1930220569722162,
+      "error32_points": 16.94337323360712,
+      "error64_points": 17.53891070003529,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "continue",
+        "binary_five": "continue",
+        "binary_exchanged": "continue",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "continue",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7061,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.014489590798570484,
+      "error32_points": 0.18284032087284574,
+      "error64_points": 0.052100823214729086,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7062,
+      "half": "boundary",
+      "actual": [
+        0,
+        1
+      ],
+      "actual64_gap": -0.19325928661090397,
+      "error32_points": 16.960002673772788,
+      "error64_points": 17.595027837834476,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "steer",
+        "binary_exact": "steer",
+        "peak_recorded": "steer",
+        "peak_exact": "steer",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    },
+    {
+      "seed": 7063,
+      "half": "boundary",
+      "actual": [
+        0,
+        0
+      ],
+      "actual64_gap": -0.01087901188048368,
+      "error32_points": 0.2911503514799074,
+      "error64_points": 0.028951888126205194,
+      "choices": {
+        "grid32": "steer",
+        "grid64": "steer",
+        "binary": "continue",
+        "peak": "steer",
+        "binary_current": "steer",
+        "binary_five": "steer",
+        "binary_exchanged": "steer",
+        "binary_corrected": "steer",
+        "binary_corrected_exchanged": "steer",
+        "binary_no_generated": "steer",
+        "peak_current": "steer",
+        "peak_five": "steer",
+        "peak_exchanged": "steer",
+        "peak_corrected": "steer",
+        "peak_corrected_exchanged": "steer",
+        "peak_no_generated": "steer",
+        "broad": "steer",
+        "broad_five": "steer",
+        "broad_corrected": "steer",
+        "binary_recorded": "continue",
+        "binary_exact": "continue",
+        "peak_recorded": "continue",
+        "peak_exact": "continue",
+        "actual32": "steer",
+        "actual64": "steer"
+      }
+    }
+  ]
+}

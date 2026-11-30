@@ -36,6 +36,8 @@ def main():
  p.add_argument('--placement-replay',type=Path)
  p.add_argument('--release-input',type=Path)
  p.add_argument('--release-replay',type=Path)
+ p.add_argument('--rc-input',type=Path)
+ p.add_argument('--rc-plans',type=Path)
  p.add_argument('--pilot-root',type=Path)
  p.add_argument('--pilot-role',choices=['model','simulator'])
  p.add_argument('--pilot-phase',choices=['competence','branches'])
@@ -167,6 +169,15 @@ def main():
   assert candidate.is_relative_to(ROOT/'outputs') and candidate.name=='candidate-bundle'
   assert {p.name for p in candidate.iterdir()}=={'manifest.json','candidate.npz'}
   cmd+=['--bind',f'{candidate}:/candidate:ro']
+ if a.rc_input or a.rc_plans:
+  assert a.rc_input and a.rc_plans
+  incoming=a.rc_input.resolve(strict=True);plans=a.rc_plans.resolve(strict=True)
+  assert incoming==ROOT/'outputs/release_comparison_2026-11-15/input' and plans==ROOT/'outputs/release_comparison_2026-11-15/plans'
+  assert str(program)=='diagnostics/release_comparison_2026-11-15/sim_worker.py'
+  assert a.image=='sim' and a.gpu==1 and a.timeout==240 and a.kitchen and a.readonly_xml and a.context_cleanup
+  assert not any([a.models,a.reference,a.placement_input,a.placement_replay,a.release_input,a.release_replay,a.recovery_input,a.recovery_replay,a.targeted_input,a.targeted_replay,
+   a.pilot_root,a.comparison_root,a.contact_root,a.replanning_root,a.coffee_root,a.grasp_root,a.sampling_root,a.independent_root,a.approach_root,a.completion_root,a.input_bundle,a.candidate_bundle,a.observation_peer])
+  cmd+=['--bind',f'{incoming}:/calibration:ro','--bind',f'{plans}:/plans:ro']
  if a.placement_input or a.release_input:
   assert not (a.placement_input and a.release_input)
   assert not (a.placement_input and a.release_replay) and not (a.release_input and a.placement_replay)

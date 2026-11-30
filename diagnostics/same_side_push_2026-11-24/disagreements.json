@@ -1,0 +1,62 @@
+{
+  "4504": {
+    "block": {
+      "tight": {
+        "sideways_from_image_mm": -108.33723219722319,
+        "sideways_from_simulator_mm": -76.23897245232888
+      },
+      "wide": {
+        "sideways_from_image_mm": -106.78965250246131,
+        "sideways_from_simulator_mm": -81.76018560959191
+      }
+    },
+    "score_inputs": {
+      "image_block_image_post": {
+        "choice": "wide",
+        "wide_minus_tight_mm": 1.5475796947618803
+      },
+      "image_block_simulator_post": {
+        "choice": "wide",
+        "wide_minus_tight_mm": 1.5475796947618803
+      },
+      "simulator_block_image_post": {
+        "choice": "tight",
+        "wide_minus_tight_mm": -5.521213157263033
+      },
+      "simulator_block_simulator_post": {
+        "choice": "tight",
+        "wide_minus_tight_mm": -5.521213157263033
+      }
+    }
+  },
+  "4505": {
+    "block": {
+      "tight": {
+        "sideways_from_image_mm": 57.04744061672616,
+        "sideways_from_simulator_mm": 57.80562913586234
+      },
+      "wide": {
+        "sideways_from_image_mm": 66.84306278308887,
+        "sideways_from_simulator_mm": 66.41542636552168
+      }
+    },
+    "score_inputs": {
+      "image_block_image_post": {
+        "choice": "wide",
+        "wide_minus_tight_mm": 9.779675932331456
+      },
+      "image_block_simulator_post": {
+        "choice": "wide",
+        "wide_minus_tight_mm": 9.779675932331457
+      },
+      "simulator_block_image_post": {
+        "choice": "wide",
+        "wide_minus_tight_mm": 8.787223843412502
+      },
+      "simulator_block_simulator_post": {
+        "choice": "wide",
+        "wide_minus_tight_mm": 8.787223843412503
+      }
+    }
+  }
+}

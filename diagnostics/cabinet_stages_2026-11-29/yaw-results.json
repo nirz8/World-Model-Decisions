@@ -1,0 +1,42 @@
+[
+  {
+    "route": "keep",
+    "scale": 0.0,
+    "peak": 0.0,
+    "first_success": null,
+    "fridge_steps": 29,
+    "first_fridge": 126,
+    "opening_at32": 0.0,
+    "handle_contact_steps": 0
+  },
+  {
+    "route": "reseat",
+    "scale": 0.0,
+    "peak": 1.0271151244485346,
+    "first_success": 139,
+    "fridge_steps": 19,
+    "first_fridge": 154,
+    "opening_at32": 0.003904958479348692,
+    "handle_contact_steps": 151
+  },
+  {
+    "route": "reseat",
+    "scale": 0.5,
+    "peak": 0.815963734820504,
+    "first_success": null,
+    "fridge_steps": 48,
+    "first_fridge": 125,
+    "opening_at32": 0.003904958479348692,
+    "handle_contact_steps": 151
+  },
+  {
+    "route": "reseat",
+    "scale": 1.0,
+    "peak": 0.7870701169201865,
+    "first_success": null,
+    "fridge_steps": 53,
+    "first_fridge": 119,
+    "opening_at32": 0.003904958479348692,
+    "handle_contact_steps": 151
+  }
+]

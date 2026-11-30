@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "origin": 210,
+      "repeat": 0,
+      "between_predictions_rgb_mae_0_to1": 0.0016314685596460806,
+      "between_predictions_hand_mm": 0.8722574291014237
+    },
+    {
+      "origin": 210,
+      "repeat": 1,
+      "between_predictions_rgb_mae_0_to1": 0.001695982212329376,
+      "between_predictions_hand_mm": 1.5420419405431856
+    },
+    {
+      "origin": 210,
+      "repeat": 2,
+      "between_predictions_rgb_mae_0_to1": 0.0017198025043350673,
+      "between_predictions_hand_mm": 0.8291619999418913
+    },
+    {
+      "origin": 211,
+      "repeat": 0,
+      "between_predictions_rgb_mae_0_to1": 0.0022789931945000224,
+      "between_predictions_hand_mm": 1.1029751448895624
+    },
+    {
+      "origin": 211,
+      "repeat": 1,
+      "between_predictions_rgb_mae_0_to1": 0.002133822278911565,
+      "between_predictions_hand_mm": 1.4209607376869773
+    },
+    {
+      "origin": 211,
+      "repeat": 2,
+      "between_predictions_rgb_mae_0_to1": 0.002322074663198613,
+      "between_predictions_hand_mm": 1.280037712241711
+    },
+    {
+      "origin": 212,
+      "repeat": 0,
+      "between_predictions_rgb_mae_0_to1": 0.001994278614223467,
+      "between_predictions_hand_mm": 1.2011088965885535
+    },
+    {
+      "origin": 212,
+      "repeat": 1,
+      "between_predictions_rgb_mae_0_to1": 0.002067354719665644,
+      "between_predictions_hand_mm": 1.4561587644395249
+    },
+    {
+      "origin": 212,
+      "repeat": 2,
+      "between_predictions_rgb_mae_0_to1": 0.00203307017251345,
+      "between_predictions_hand_mm": 1.12960425738338
+    },
+    {
+      "origin": 213,
+      "repeat": 0,
+      "between_predictions_rgb_mae_0_to1": 0.001841161811947001,
+      "between_predictions_hand_mm": 0.2870961393487158
+    },
+    {
+      "origin": 213,
+      "repeat": 1,
+      "between_predictions_rgb_mae_0_to1": 0.0016318072367836024,
+      "between_predictions_hand_mm": 1.3090619144756481
+    },
+    {
+      "origin": 213,
+      "repeat": 2,
+      "between_predictions_rgb_mae_0_to1": 0.001836897953625895,
+      "between_predictions_hand_mm": 0.5406494745023694
+    }
+  ],
+  "scope": "Differences between two predictions, not accuracy versus actual outcome; hand position uses the declared linear latent readout."
+}

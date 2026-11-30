@@ -1,0 +1,77 @@
+{
+  "finished_at": "2026-11-22T12:37:22.315870+00:00",
+  "status": "completed",
+  "jobs": {
+    "fa01-coordinator": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-22T12:36:44.560160+00:00",
+      "elapsed_seconds": 1011.7462682547048
+    },
+    "fa01-e210": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-22T12:28:25.806448+00:00",
+      "elapsed_seconds": 494.1225420795381
+    },
+    "fa01-e211": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-22T12:28:22.389483+00:00",
+      "elapsed_seconds": 490.7056595273316
+    },
+    "fa01-e212": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-22T12:36:44.436092+00:00",
+      "elapsed_seconds": 474.5808724751696
+    },
+    "fa01-e213": {
+      "schema_version": "wmd.job-result.v1",
+      "state": "succeeded",
+      "exit_code": 0,
+      "error": null,
+      "finished_at": "2026-11-22T12:36:36.503048+00:00",
+      "elapsed_seconds": 472.126742573455
+    }
+  },
+  "source_hashes_pass": true,
+  "input_hashes_pass": true,
+  "generation_calls": 74,
+  "new_simulator_trials": 0,
+  "new_forecasts": 0,
+  "gpu_snapshot": "2, GPU-827a8aca-6db2-6422-e574-fc33ed5baa09, 0, 0\n3, GPU-6b69d275-646d-d504-acc9-85d6c56297e3, 0, 0\n",
+  "compute_apps": "",
+  "coordinator": {
+    "status": "completed",
+    "stages": [
+      {
+        "origin": 210,
+        "exit_code": 0
+      },
+      {
+        "origin": 211,
+        "exit_code": 0
+      },
+      {
+        "origin": 212,
+        "exit_code": 0
+      },
+      {
+        "origin": 213,
+        "exit_code": 0
+      }
+    ],
+    "seconds": 1011.597175152041,
+    "new_simulator_trials": 0
+  },
+  "gpu_job_seconds": 1931.5358166554943
+}

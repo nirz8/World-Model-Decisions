@@ -1,0 +1,597 @@
+{
+  "protocol_sha": "a0fb90df93f58829ffc134321836102456cf5dc3edf9f6d65abf2f03d5158da4",
+  "seal_sha": "92ad219697ca33e6a444ff0594dad933bb59f968d1d82cf495c9a476b620b009",
+  "attainable": 0.47852209975093807,
+  "fraction": {
+    "forecast_contact": 0.46200982610287855,
+    "direct_contact": 0.4536021727978704,
+    "forecast_start": 0.4708265091981563,
+    "direct_start": 0.47138352395042615,
+    "forecast_contact_updated": 0.4548015190293776,
+    "forecast_contact_simple": 0.3776691107332206,
+    "forecast_contact_direct_mid": 0.4548015190293776,
+    "forecast_contact_image_mid": 0.46317832342081494,
+    "forecast_start_updated": 0.4548015190293776,
+    "direct_contact_updated": 0.4548015190293776,
+    "direct_contact_simple": 0.3776691107332206,
+    "direct_start_updated": 0.4548015190293776
+  },
+  "rows": [
+    {
+      "origin": 5000,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5001,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5002,
+      "attainable": 0.7735821962134182,
+      "coverage": {
+        "forecast_contact": 0.7735821962134182,
+        "direct_contact": 0.7735821962134182,
+        "forecast_start": 0.7735821962134183,
+        "direct_start": 0.7692967511926291,
+        "forecast_contact_updated": 0.7551511358076468,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.7551511358076468,
+        "forecast_contact_image_mid": 0.7735821962134182,
+        "forecast_start_updated": 0.7551511358076469,
+        "direct_contact_updated": 0.7551511358076468,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.7551511358076468
+      }
+    },
+    {
+      "origin": 5003,
+      "attainable": 0.553613199178465,
+      "coverage": {
+        "forecast_contact": 0.5536131991784651,
+        "direct_contact": 0.553613199178465,
+        "forecast_start": 0.553613199178465,
+        "direct_start": 0.553613199178465,
+        "forecast_contact_updated": 0.553613199178465,
+        "forecast_contact_simple": 0.500281648821651,
+        "forecast_contact_direct_mid": 0.553613199178465,
+        "forecast_contact_image_mid": 0.553613199178465,
+        "forecast_start_updated": 0.553613199178465,
+        "direct_contact_updated": 0.553613199178465,
+        "direct_contact_simple": 0.500281648821651,
+        "direct_start_updated": 0.553613199178465
+      }
+    },
+    {
+      "origin": 5004,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5005,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5006,
+      "attainable": 0.6757199019697286,
+      "coverage": {
+        "forecast_contact": 0.6757199019697285,
+        "direct_contact": 0.6757199019697285,
+        "forecast_start": 0.6757199019697285,
+        "direct_start": 0.6757199019697285,
+        "forecast_contact_updated": 0.6757199019697286,
+        "forecast_contact_simple": 0.5000000000000003,
+        "forecast_contact_direct_mid": 0.6757199019697286,
+        "forecast_contact_image_mid": 0.6757199019697285,
+        "forecast_start_updated": 0.6757199019697286,
+        "direct_contact_updated": 0.6757199019697285,
+        "direct_contact_simple": 0.5000000000000003,
+        "direct_start_updated": 0.6757199019697286
+      }
+    },
+    {
+      "origin": 5007,
+      "attainable": 0.5138413375721463,
+      "coverage": {
+        "forecast_contact": 0.5138413375721462,
+        "direct_contact": 0.5138413375721462,
+        "forecast_start": 0.5138413375721462,
+        "direct_start": 0.5138413375721462,
+        "forecast_contact_updated": 0.5138413375721462,
+        "forecast_contact_simple": 0.5120930990456145,
+        "forecast_contact_direct_mid": 0.5138413375721462,
+        "forecast_contact_image_mid": 0.5138413375721462,
+        "forecast_start_updated": 0.5138413375721462,
+        "direct_contact_updated": 0.5138413375721462,
+        "direct_contact_simple": 0.5120930990456145,
+        "direct_start_updated": 0.5138413375721463
+      }
+    },
+    {
+      "origin": 5008,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5009,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5010,
+      "attainable": 0.8091988795883125,
+      "coverage": {
+        "forecast_contact": 0.6865203105935883,
+        "direct_contact": 0.627772556551492,
+        "forecast_start": 0.7131760055745218,
+        "direct_start": 0.7430146022980579,
+        "forecast_contact_updated": 0.5845444413282117,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.5845444413282117,
+        "forecast_contact_image_mid": 0.8091988795883125,
+        "forecast_start_updated": 0.5845444413282124,
+        "direct_contact_updated": 0.5845444413282124,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.5845444413282124
+      }
+    },
+    {
+      "origin": 5011,
+      "attainable": 0.520116961094957,
+      "coverage": {
+        "forecast_contact": 0.520116961094957,
+        "direct_contact": 0.520116961094957,
+        "forecast_start": 0.520116961094957,
+        "direct_start": 0.520116961094957,
+        "forecast_contact_updated": 0.520116961094957,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.520116961094957,
+        "forecast_contact_image_mid": 0.5177602216719763,
+        "forecast_start_updated": 0.520116961094957,
+        "direct_contact_updated": 0.520116961094957,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.520116961094957
+      }
+    },
+    {
+      "origin": 5012,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact": 0.0,
+        "direct_contact": 0.0,
+        "forecast_start": 0.0,
+        "direct_start": 0.0,
+        "forecast_contact_updated": 0.0,
+        "forecast_contact_simple": 0.0,
+        "forecast_contact_direct_mid": 0.0,
+        "forecast_contact_image_mid": 0.0,
+        "forecast_start_updated": 0.0,
+        "direct_contact_updated": 0.0,
+        "direct_contact_simple": 0.0,
+        "direct_start_updated": 0.0
+      }
+    },
+    {
+      "origin": 5013,
+      "attainable": 0.6820772282622002,
+      "coverage": {
+        "forecast_contact": 0.5,
+        "direct_contact": 0.5,
+        "forecast_start": 0.5577374872567687,
+        "direct_start": 0.6208426566957428,
+        "forecast_contact_updated": 0.5345726363219434,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.5345726363219434,
+        "forecast_contact_image_mid": 0.5083430312861977,
+        "forecast_start_updated": 0.5345726363219434,
+        "direct_contact_updated": 0.5345726363219434,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.5345726363219434
+      }
+    },
+    {
+      "origin": 5014,
+      "attainable": 0.7053573642727293,
+      "coverage": {
+        "forecast_contact": 0.7053573642727293,
+        "direct_contact": 0.7053573642727293,
+        "forecast_start": 0.7053573642727293,
+        "direct_start": 0.7053573642727293,
+        "forecast_contact_updated": 0.7053573642727293,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.7053573642727293,
+        "forecast_contact_image_mid": 0.7053573642727293,
+        "forecast_start_updated": 0.7053573642727294,
+        "direct_contact_updated": 0.7053573642727293,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.7053573642727293
+      }
+    },
+    {
+      "origin": 5015,
+      "attainable": 0.4827177444893302,
+      "coverage": {
+        "forecast_contact": 0.48271774448933025,
+        "direct_contact": 0.48271774448933025,
+        "forecast_start": 0.48271774448933025,
+        "direct_start": 0.48271774448933014,
+        "forecast_contact_updated": 0.48271774448933025,
+        "forecast_contact_simple": 0.4827177444893302,
+        "forecast_contact_direct_mid": 0.48271774448933025,
+        "forecast_contact_image_mid": 0.48271774448933025,
+        "forecast_start_updated": 0.4827177444893302,
+        "direct_contact_updated": 0.4827177444893302,
+        "direct_contact_simple": 0.48271774448933014,
+        "direct_start_updated": 0.4827177444893302
+      }
+    },
+    {
+      "origin": 5016,
+      "attainable": 0.8051863232489845,
+      "coverage": {
+        "forecast_contact": 0.8007540843986927,
+        "direct_contact": 0.735549911461727,
+        "forecast_start": 0.8051863232489845,
+        "direct_start": 0.8051863232489848,
+        "forecast_contact_updated": 0.6984315211306683,
+        "forecast_contact_simple": 0.49999999999999967,
+        "forecast_contact_direct_mid": 0.6984315211306683,
+        "forecast_contact_image_mid": 0.8051863232489845,
+        "forecast_start_updated": 0.6984315211306675,
+        "direct_contact_updated": 0.6984315211306675,
+        "direct_contact_simple": 0.49999999999999967,
+        "direct_start_updated": 0.6984315211306675
+      }
+    },
+    {
+      "origin": 5017,
+      "attainable": 0.41429366832744213,
+      "coverage": {
+        "forecast_contact": 0.2917773963490923,
+        "direct_contact": 0.21644695173283496,
+        "forecast_start": 0.3883973856576468,
+        "direct_start": 0.333462341722251,
+        "forecast_contact_updated": 0.25673717666102364,
+        "forecast_contact_simple": 0.41429366832744213,
+        "forecast_contact_direct_mid": 0.25673717666102364,
+        "forecast_contact_image_mid": 0.27956928912690704,
+        "forecast_start_updated": 0.25673717666102436,
+        "direct_contact_updated": 0.25673717666102436,
+        "direct_contact_simple": 0.4142936683274421,
+        "direct_start_updated": 0.25673717666102436
+      }
+    },
+    {
+      "origin": 5018,
+      "attainable": 0.7572010444765184,
+      "coverage": {
+        "forecast_contact": 0.7572010444765184,
+        "direct_contact": 0.7572010444765184,
+        "forecast_start": 0.7572010444765184,
+        "direct_start": 0.7572010444765183,
+        "forecast_contact_updated": 0.7572010444765184,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.7572010444765184,
+        "forecast_contact_image_mid": 0.7572010444765184,
+        "forecast_start_updated": 0.7572010444765183,
+        "direct_contact_updated": 0.7572010444765184,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.7572010444765184
+      }
+    },
+    {
+      "origin": 5019,
+      "attainable": 0.3925635369387003,
+      "coverage": {
+        "forecast_contact": 0.3925635369387002,
+        "direct_contact": 0.3925635369387003,
+        "forecast_start": 0.39256353693870033,
+        "direct_start": 0.3925635369387003,
+        "forecast_contact_updated": 0.3925635369387002,
+        "forecast_contact_simple": 0.3925635369387002,
+        "forecast_contact_direct_mid": 0.3925635369387002,
+        "forecast_contact_image_mid": 0.3925635369387003,
+        "forecast_start_updated": 0.3925635369387003,
+        "direct_contact_updated": 0.3925635369387003,
+        "direct_contact_simple": 0.3925635369387002,
+        "direct_start_updated": 0.3925635369387003
+      }
+    },
+    {
+      "origin": 5020,
+      "attainable": 0.660290198070411,
+      "coverage": {
+        "forecast_contact": 0.6602901980704112,
+        "direct_contact": 0.6602901980704111,
+        "forecast_start": 0.6602901980704111,
+        "direct_start": 0.6572927483332294,
+        "forecast_contact_updated": 0.6602901980704112,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.6602901980704112,
+        "forecast_contact_image_mid": 0.6602901980704111,
+        "forecast_start_updated": 0.6602901980704111,
+        "direct_contact_updated": 0.6602901980704111,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.660290198070411
+      }
+    },
+    {
+      "origin": 5021,
+      "attainable": 0.44406339039386183,
+      "coverage": {
+        "forecast_contact": 0.44406339039386183,
+        "direct_contact": 0.44406339039386183,
+        "forecast_start": 0.44406339039386183,
+        "direct_start": 0.44406339039386183,
+        "forecast_contact_updated": 0.4440633903938618,
+        "forecast_contact_simple": 0.4440633903938619,
+        "forecast_contact_direct_mid": 0.4440633903938618,
+        "forecast_contact_image_mid": 0.44406339039386183,
+        "forecast_start_updated": 0.44406339039386183,
+        "direct_contact_updated": 0.4440633903938618,
+        "direct_contact_simple": 0.4440633903938619,
+        "direct_start_updated": 0.44406339039386183
+      }
+    },
+    {
+      "origin": 5022,
+      "attainable": 0.6612020879259155,
+      "coverage": {
+        "forecast_contact": 0.6612020879259155,
+        "direct_contact": 0.6612020879259155,
+        "forecast_start": 0.6612020879259155,
+        "direct_start": 0.6612020879259155,
+        "forecast_contact_updated": 0.6612020879259155,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.6612020879259155,
+        "forecast_contact_image_mid": 0.6612020879259155,
+        "forecast_start_updated": 0.6612020879259155,
+        "direct_contact_updated": 0.6612020879259157,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.6612020879259155
+      }
+    },
+    {
+      "origin": 5023,
+      "attainable": 0.5625020299375784,
+      "coverage": {
+        "forecast_contact": 0.5625020299375784,
+        "direct_contact": 0.5625020299375785,
+        "forecast_start": 0.5625020299375784,
+        "direct_start": 0.5625020299375784,
+        "forecast_contact_updated": 0.5625020299375783,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.5625020299375783,
+        "forecast_contact_image_mid": 0.5625020299375784,
+        "forecast_start_updated": 0.5625020299375783,
+        "direct_contact_updated": 0.5625020299375785,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.5625020299375784
+      }
+    },
+    {
+      "origin": 5024,
+      "attainable": 0.6432255729579935,
+      "coverage": {
+        "forecast_contact": 0.6432255729579935,
+        "direct_contact": 0.6432255729579935,
+        "forecast_start": 0.6432255729579934,
+        "direct_start": 0.6432255729579935,
+        "forecast_contact_updated": 0.6432255729579937,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.6432255729579937,
+        "forecast_contact_image_mid": 0.6432255729579935,
+        "forecast_start_updated": 0.6432255729579935,
+        "direct_contact_updated": 0.6432255729579935,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.6432255729579935
+      }
+    },
+    {
+      "origin": 5025,
+      "attainable": 0.46451285799954933,
+      "coverage": {
+        "forecast_contact": 0.40553323506659145,
+        "direct_contact": 0.3306791154990229,
+        "forecast_start": 0.4645128579995493,
+        "direct_start": 0.4516115026030405,
+        "forecast_contact_updated": 0.361245395216816,
+        "forecast_contact_simple": 0.46451285799954933,
+        "forecast_contact_direct_mid": 0.361245395216816,
+        "forecast_contact_image_mid": 0.3590335092058148,
+        "forecast_start_updated": 0.3612453952168153,
+        "direct_contact_updated": 0.361245395216816,
+        "direct_contact_simple": 0.4645128579995493,
+        "direct_start_updated": 0.361245395216816
+      }
+    },
+    {
+      "origin": 5026,
+      "attainable": 0.8103848376381559,
+      "coverage": {
+        "forecast_contact": 0.8103848376381559,
+        "direct_contact": 0.8103848376381559,
+        "forecast_start": 0.8103848376381559,
+        "direct_start": 0.8103848376381559,
+        "forecast_contact_updated": 0.8103848376381559,
+        "forecast_contact_simple": 0.49999999999999967,
+        "forecast_contact_direct_mid": 0.8103848376381559,
+        "forecast_contact_image_mid": 0.7552640349680662,
+        "forecast_start_updated": 0.8103848376381559,
+        "direct_contact_updated": 0.8103848376381559,
+        "direct_contact_simple": 0.49999999999999967,
+        "direct_start_updated": 0.8103848376381559
+      }
+    },
+    {
+      "origin": 5027,
+      "attainable": 0.5692990980565361,
+      "coverage": {
+        "forecast_contact": 0.5692990980565362,
+        "direct_contact": 0.5692990980565362,
+        "forecast_start": 0.5692990980565362,
+        "direct_start": 0.5692990980565362,
+        "forecast_contact_updated": 0.5692990980565362,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.5692990980565362,
+        "forecast_contact_image_mid": 0.5497137225559378,
+        "forecast_start_updated": 0.5692990980565361,
+        "direct_contact_updated": 0.5692990980565362,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.5692990980565361
+      }
+    },
+    {
+      "origin": 5028,
+      "attainable": 0.7394824469182928,
+      "coverage": {
+        "forecast_contact": 0.7394824469182928,
+        "direct_contact": 0.7394824469182929,
+        "forecast_start": 0.7394824469182929,
+        "direct_start": 0.7394824469182929,
+        "forecast_contact_updated": 0.739482446918293,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.739482446918293,
+        "forecast_contact_image_mid": 0.7394824469182928,
+        "forecast_start_updated": 0.7394824469182929,
+        "direct_contact_updated": 0.7394824469182928,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.7394824469182928
+      }
+    },
+    {
+      "origin": 5029,
+      "attainable": 0.5321300412060972,
+      "coverage": {
+        "forecast_contact": 0.5321300412060972,
+        "direct_contact": 0.5321300412060971,
+        "forecast_start": 0.5321300412060971,
+        "direct_start": 0.5321300412060971,
+        "forecast_contact_updated": 0.5321300412060971,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.5321300412060971,
+        "forecast_contact_image_mid": 0.5321300412060971,
+        "forecast_start_updated": 0.5321300412060972,
+        "direct_contact_updated": 0.5321300412060971,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.5321300412060972
+      }
+    },
+    {
+      "origin": 5030,
+      "attainable": 0.7652596478457837,
+      "coverage": {
+        "forecast_contact": 0.7275508221264039,
+        "direct_contact": 0.7326424075290291,
+        "forecast_start": 0.7652596478457838,
+        "direct_start": 0.7652596478457838,
+        "forecast_contact_updated": 0.7643699119294438,
+        "forecast_contact_simple": 0.5,
+        "forecast_contact_direct_mid": 0.7643699119294438,
+        "forecast_contact_image_mid": 0.7652596478457838,
+        "forecast_start_updated": 0.7643699119294445,
+        "direct_contact_updated": 0.7643699119294447,
+        "direct_contact_simple": 0.5,
+        "direct_start_updated": 0.7643699119294446
+      }
+    },
+    {
+      "origin": 5031,
+      "attainable": 0.3748855974469109,
+      "coverage": {
+        "forecast_contact": 0.3748855974469109,
+        "direct_contact": 0.37488559744691086,
+        "forecast_start": 0.37488559744691086,
+        "direct_start": 0.37488559744691086,
+        "forecast_contact_updated": 0.3748855974469109,
+        "forecast_contact_simple": 0.37488559744691086,
+        "forecast_contact_direct_mid": 0.3748855974469109,
+        "forecast_contact_image_mid": 0.37488559744691086,
+        "forecast_start_updated": 0.37488559744691086,
+        "direct_contact_updated": 0.3748855974469109,
+        "direct_contact_simple": 0.37488559744691086,
+        "direct_start_updated": 0.3748855974469109
+      }
+    }
+  ]
+}

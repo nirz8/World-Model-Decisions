@@ -1,0 +1,130 @@
+[
+  {
+    "seed": 6400,
+    "fixture": "left",
+    "side_mm": 19.674,
+    "depth_mm": 6.792,
+    "height_mm": 20.761,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6401,
+    "fixture": "right",
+    "side_mm": 24.458,
+    "depth_mm": 11.311,
+    "height_mm": -19.0,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6402,
+    "fixture": "left",
+    "side_mm": -7.86,
+    "depth_mm": 4.253,
+    "height_mm": -10.359,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6403,
+    "fixture": "right",
+    "side_mm": 33.278,
+    "depth_mm": 5.202,
+    "height_mm": 3.505,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6404,
+    "fixture": "right",
+    "side_mm": -7.053,
+    "depth_mm": 7.067,
+    "height_mm": 3.649,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6405,
+    "fixture": "right",
+    "side_mm": 27.028,
+    "depth_mm": -10.967,
+    "height_mm": -2.2,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6406,
+    "fixture": "left",
+    "side_mm": 2.273,
+    "depth_mm": -0.196,
+    "height_mm": 12.027,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6407,
+    "fixture": "left",
+    "side_mm": 10.209,
+    "depth_mm": -6.46,
+    "height_mm": 3.658,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6408,
+    "fixture": "left",
+    "side_mm": -15.432,
+    "depth_mm": 12.503,
+    "height_mm": -22.164,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6409,
+    "fixture": "right",
+    "side_mm": 20.701,
+    "depth_mm": 0.709,
+    "height_mm": 23.533,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6410,
+    "fixture": "right",
+    "side_mm": 3.444,
+    "depth_mm": -0.442,
+    "height_mm": -7.925,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6411,
+    "fixture": "left",
+    "side_mm": 29.681,
+    "depth_mm": 12.112,
+    "height_mm": 10.437,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6412,
+    "fixture": "left",
+    "side_mm": 34.829,
+    "depth_mm": -6.629,
+    "height_mm": -23.798,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6413,
+    "fixture": "right",
+    "side_mm": 4.755,
+    "depth_mm": -11.757,
+    "height_mm": -12.189,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6414,
+    "fixture": "right",
+    "side_mm": -18.1,
+    "depth_mm": 10.777,
+    "height_mm": 15.404,
+    "lead_scale": 0.45
+  },
+  {
+    "seed": 6415,
+    "fixture": "left",
+    "side_mm": 26.036,
+    "depth_mm": 0.47,
+    "height_mm": -6.041,
+    "lead_scale": 0.45
+  }
+]

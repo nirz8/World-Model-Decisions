@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "source_files": 8,
+  "verified_primary_snapshots": 48,
+  "replays": 4,
+  "camera_choice_digest": "dca0584bb4dabbc2dbe1893edf137bebffe891b1e0d64a7bf0e5c42f440a6fed",
+  "current_rule_at_ceiling": true,
+  "contacts": [
+    {
+      "seed": 4410,
+      "side": "left",
+      "first_hit": null,
+      "early_center_y_mm": 29.21,
+      "success": true
+    },
+    {
+      "seed": 4410,
+      "side": "right",
+      "first_hit": 34,
+      "early_center_y_mm": -30.7,
+      "success": false
+    },
+    {
+      "seed": 4411,
+      "side": "left",
+      "first_hit": 31,
+      "early_center_y_mm": 30.01,
+      "success": false
+    },
+    {
+      "seed": 4411,
+      "side": "right",
+      "first_hit": null,
+      "early_center_y_mm": -26.25,
+      "success": true
+    },
+    {
+      "seed": 4412,
+      "side": "left",
+      "first_hit": null,
+      "early_center_y_mm": 36.56,
+      "success": true
+    },
+    {
+      "seed": 4412,
+      "side": "right",
+      "first_hit": 30,
+      "early_center_y_mm": -23.56,
+      "success": false
+    },
+    {
+      "seed": 4413,
+      "side": "left",
+      "first_hit": 33,
+      "early_center_y_mm": 32.56,
+      "success": false
+    },
+    {
+      "seed": 4413,
+      "side": "right",
+      "first_hit": null,
+      "early_center_y_mm": -29.39,
+      "success": true
+    },
+    {
+      "seed": 4414,
+      "side": "left",
+      "first_hit": null,
+      "early_center_y_mm": 31.26,
+      "success": true
+    },
+    {
+      "seed": 4414,
+      "side": "right",
+      "first_hit": 34,
+      "early_center_y_mm": -30.85,
+      "success": false
+    },
+    {
+      "seed": 4415,
+      "side": "left",
+      "first_hit": 33,
+      "early_center_y_mm": 24.17,
+      "success": false
+    },
+    {
+      "seed": 4415,
+      "side": "right",
+      "first_hit": null,
+      "early_center_y_mm": -30.12,
+      "success": true
+    },
+    {
+      "seed": 4416,
+      "side": "left",
+      "first_hit": null,
+      "early_center_y_mm": 25.72,
+      "success": true
+    },
+    {
+      "seed": 4416,
+      "side": "right",
+      "first_hit": 34,
+      "early_center_y_mm": -28.65,
+      "success": false
+    },
+    {
+      "seed": 4417,
+      "side": "left",
+      "first_hit": 34,
+      "early_center_y_mm": 29.12,
+      "success": false
+    },
+    {
+      "seed": 4417,
+      "side": "right",
+      "first_hit": null,
+      "early_center_y_mm": -24.44,
+      "success": true
+    }
+  ],
+  "post_contacts_by_32": 2,
+  "plan_difference_improvements": {
+    "straight": 8,
+    "command": 8
+  }
+}

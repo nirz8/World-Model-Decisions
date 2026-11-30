@@ -1,0 +1,399 @@
+{
+  "protocol_sha": "a0fb90df93f58829ffc134321836102456cf5dc3edf9f6d65abf2f03d5158da4",
+  "seal_sha": "e34c436060c8da451fa68f50d8ebb2741b7512b9971ccdeba23f9ff5152ee497",
+  "attainable": 0.47852209975093807,
+  "fraction": {
+    "forecast_contact_forecast_mean": 0.4046121523455606,
+    "forecast_contact_forecast_side": 0.3947650347183514,
+    "forecast_contact_forecast_geometry": 0.4703416308649795,
+    "forecast_contact_with_images_geometry": 0.4610054440547334,
+    "forecast_contact_cosmos_offset_geometry": 0.44903064874434484,
+    "direct_contact_direct_geometry": 0.4703416308649796
+  },
+  "rows": [
+    {
+      "origin": 5000,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5001,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5002,
+      "attainable": 0.7735821962134182,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5,
+        "forecast_contact_forecast_side": 0.5,
+        "forecast_contact_forecast_geometry": 0.7480896460793489,
+        "forecast_contact_with_images_geometry": 0.7735821962134182,
+        "forecast_contact_cosmos_offset_geometry": 0.6756784215080629,
+        "direct_contact_direct_geometry": 0.7480896460793489
+      }
+    },
+    {
+      "origin": 5003,
+      "attainable": 0.553613199178465,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.553613199178465,
+        "forecast_contact_forecast_side": 0.553613199178465,
+        "forecast_contact_forecast_geometry": 0.5536131991784651,
+        "forecast_contact_with_images_geometry": 0.5536131991784651,
+        "forecast_contact_cosmos_offset_geometry": 0.553613199178465,
+        "direct_contact_direct_geometry": 0.553613199178465
+      }
+    },
+    {
+      "origin": 5004,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5005,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5006,
+      "attainable": 0.6757199019697285,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5000000000000003,
+        "forecast_contact_forecast_side": 0.5000000000000003,
+        "forecast_contact_forecast_geometry": 0.6757199019697286,
+        "forecast_contact_with_images_geometry": 0.6757199019697286,
+        "forecast_contact_cosmos_offset_geometry": 0.6757199019697286,
+        "direct_contact_direct_geometry": 0.6757199019697285
+      }
+    },
+    {
+      "origin": 5007,
+      "attainable": 0.5138413375721462,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5138413375721462,
+        "forecast_contact_forecast_side": 0.5138413375721462,
+        "forecast_contact_forecast_geometry": 0.5138413375721462,
+        "forecast_contact_with_images_geometry": 0.5138413375721462,
+        "forecast_contact_cosmos_offset_geometry": 0.5138413375721462,
+        "direct_contact_direct_geometry": 0.5138413375721462
+      }
+    },
+    {
+      "origin": 5008,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5009,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5010,
+      "attainable": 0.8091988795883125,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5076118578589807,
+        "forecast_contact_forecast_side": 0.5,
+        "forecast_contact_forecast_geometry": 0.777416062965596,
+        "forecast_contact_with_images_geometry": 0.8091988795883125,
+        "forecast_contact_cosmos_offset_geometry": 0.6227362983595995,
+        "direct_contact_direct_geometry": 0.7774160629655966
+      }
+    },
+    {
+      "origin": 5011,
+      "attainable": 0.520116961094957,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.520116961094957,
+        "forecast_contact_forecast_side": 0.5201169610949571,
+        "forecast_contact_forecast_geometry": 0.520116961094957,
+        "forecast_contact_with_images_geometry": 0.47792660893430616,
+        "forecast_contact_cosmos_offset_geometry": 0.5201169610949571,
+        "direct_contact_direct_geometry": 0.520116961094957
+      }
+    },
+    {
+      "origin": 5012,
+      "attainable": 0.0,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.0,
+        "forecast_contact_forecast_side": 0.0,
+        "forecast_contact_forecast_geometry": 0.0,
+        "forecast_contact_with_images_geometry": 0.0,
+        "forecast_contact_cosmos_offset_geometry": 0.0,
+        "direct_contact_direct_geometry": 0.0
+      }
+    },
+    {
+      "origin": 5013,
+      "attainable": 0.6820772282622001,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5125398749055406,
+        "forecast_contact_forecast_side": 0.54992311144388,
+        "forecast_contact_forecast_geometry": 0.5481308881930438,
+        "forecast_contact_with_images_geometry": 0.5,
+        "forecast_contact_cosmos_offset_geometry": 0.5,
+        "direct_contact_direct_geometry": 0.5481308881930438
+      }
+    },
+    {
+      "origin": 5014,
+      "attainable": 0.7053573642727293,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5704371631087838,
+        "forecast_contact_forecast_side": 0.5330539265704453,
+        "forecast_contact_forecast_geometry": 0.7053573642727293,
+        "forecast_contact_with_images_geometry": 0.7053573642727293,
+        "forecast_contact_cosmos_offset_geometry": 0.6840792607283944,
+        "direct_contact_direct_geometry": 0.7053573642727293
+      }
+    },
+    {
+      "origin": 5015,
+      "attainable": 0.4827177444893302,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.4827177444893302,
+        "forecast_contact_forecast_side": 0.48271774448933025,
+        "forecast_contact_forecast_geometry": 0.4827177444893302,
+        "forecast_contact_with_images_geometry": 0.4827177444893302,
+        "forecast_contact_cosmos_offset_geometry": 0.4827177444893302,
+        "direct_contact_direct_geometry": 0.4827177444893302
+      }
+    },
+    {
+      "origin": 5016,
+      "attainable": 0.8051863232489848,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.6154216362876216,
+        "forecast_contact_forecast_side": 0.5780383997492831,
+        "forecast_contact_forecast_geometry": 0.8051863232489846,
+        "forecast_contact_with_images_geometry": 0.8051863232489848,
+        "forecast_contact_cosmos_offset_geometry": 0.7503733893787977,
+        "direct_contact_direct_geometry": 0.8051863232489848
+      }
+    },
+    {
+      "origin": 5017,
+      "attainable": 0.4142936683274421,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.3973829349345913,
+        "forecast_contact_forecast_side": 0.359999698396252,
+        "forecast_contact_forecast_geometry": 0.3527161618156285,
+        "forecast_contact_with_images_geometry": 0.2633793669255667,
+        "forecast_contact_cosmos_offset_geometry": 0.4090185452499348,
+        "direct_contact_direct_geometry": 0.3527161618156292
+      }
+    },
+    {
+      "origin": 5018,
+      "attainable": 0.7572010444765184,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5666313012737255,
+        "forecast_contact_forecast_side": 0.5292480647353877,
+        "forecast_contact_forecast_geometry": 0.7572010444765184,
+        "forecast_contact_with_images_geometry": 0.7572010444765184,
+        "forecast_contact_cosmos_offset_geometry": 0.672169697317856,
+        "direct_contact_direct_geometry": 0.7572010444765184
+      }
+    },
+    {
+      "origin": 5019,
+      "attainable": 0.3925635369387003,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.3925635369387003,
+        "forecast_contact_forecast_side": 0.3925635369387003,
+        "forecast_contact_forecast_geometry": 0.3925635369387003,
+        "forecast_contact_with_images_geometry": 0.3925635369387003,
+        "forecast_contact_cosmos_offset_geometry": 0.3925635369387003,
+        "direct_contact_direct_geometry": 0.3925635369387003
+      }
+    },
+    {
+      "origin": 5020,
+      "attainable": 0.660290198070411,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5961789255086707,
+        "forecast_contact_forecast_side": 0.558795688970332,
+        "forecast_contact_forecast_geometry": 0.660290198070411,
+        "forecast_contact_with_images_geometry": 0.6602901980704112,
+        "forecast_contact_cosmos_offset_geometry": 0.6602901980704111,
+        "direct_contact_direct_geometry": 0.660290198070411
+      }
+    },
+    {
+      "origin": 5021,
+      "attainable": 0.44406339039386183,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.4440633903938619,
+        "forecast_contact_forecast_side": 0.4440633903938618,
+        "forecast_contact_forecast_geometry": 0.44406339039386183,
+        "forecast_contact_with_images_geometry": 0.4440633903938618,
+        "forecast_contact_cosmos_offset_geometry": 0.4440633903938618,
+        "direct_contact_direct_geometry": 0.44406339039386183
+      }
+    },
+    {
+      "origin": 5022,
+      "attainable": 0.6612020879259155,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5249521553971078,
+        "forecast_contact_forecast_side": 0.5,
+        "forecast_contact_forecast_geometry": 0.6612020879259155,
+        "forecast_contact_with_images_geometry": 0.6612020879259155,
+        "forecast_contact_cosmos_offset_geometry": 0.6612020879259155,
+        "direct_contact_direct_geometry": 0.6612020879259155
+      }
+    },
+    {
+      "origin": 5023,
+      "attainable": 0.5625020299375784,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.545979888445477,
+        "forecast_contact_forecast_side": 0.5625020299375784,
+        "forecast_contact_forecast_geometry": 0.5535262389246597,
+        "forecast_contact_with_images_geometry": 0.5352106403784844,
+        "forecast_contact_cosmos_offset_geometry": 0.5625020299375784,
+        "direct_contact_direct_geometry": 0.5535262389246597
+      }
+    },
+    {
+      "origin": 5024,
+      "attainable": 0.6432255729579935,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5536867037174262,
+        "forecast_contact_forecast_side": 0.5163034671790875,
+        "forecast_contact_forecast_geometry": 0.6432255729579935,
+        "forecast_contact_with_images_geometry": 0.6432255729579937,
+        "forecast_contact_cosmos_offset_geometry": 0.5937675411593909,
+        "direct_contact_direct_geometry": 0.6432255729579935
+      }
+    },
+    {
+      "origin": 5025,
+      "attainable": 0.46451285799954933,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.46451285799954933,
+        "forecast_contact_forecast_side": 0.46451285799954933,
+        "forecast_contact_forecast_geometry": 0.46451285799954933,
+        "forecast_contact_with_images_geometry": 0.3563246559399481,
+        "forecast_contact_cosmos_offset_geometry": 0.46451285799954933,
+        "direct_contact_direct_geometry": 0.46451285799954933
+      }
+    },
+    {
+      "origin": 5026,
+      "attainable": 0.810384837638156,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5913856179810754,
+        "forecast_contact_forecast_side": 0.5540023814427368,
+        "forecast_contact_forecast_geometry": 0.810384837638156,
+        "forecast_contact_with_images_geometry": 0.760513328803027,
+        "forecast_contact_cosmos_offset_geometry": 0.7071858664240249,
+        "direct_contact_direct_geometry": 0.810384837638156
+      }
+    },
+    {
+      "origin": 5027,
+      "attainable": 0.5692990980565361,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5692990980565362,
+        "forecast_contact_forecast_side": 0.5692990980565362,
+        "forecast_contact_forecast_geometry": 0.5692990980565362,
+        "forecast_contact_with_images_geometry": 0.5692990980565362,
+        "forecast_contact_cosmos_offset_geometry": 0.5692990980565362,
+        "direct_contact_direct_geometry": 0.5692990980565361
+      }
+    },
+    {
+      "origin": 5028,
+      "attainable": 0.7394824469182929,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5772874919710645,
+        "forecast_contact_forecast_side": 0.5399042554327259,
+        "forecast_contact_forecast_geometry": 0.7394824469182928,
+        "forecast_contact_with_images_geometry": 0.7394824469182928,
+        "forecast_contact_cosmos_offset_geometry": 0.6935323642389449,
+        "direct_contact_direct_geometry": 0.7394824469182929
+      }
+    },
+    {
+      "origin": 5029,
+      "attainable": 0.5321300412060971,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5321300412060971,
+        "forecast_contact_forecast_side": 0.5321300412060972,
+        "forecast_contact_forecast_geometry": 0.5321300412060971,
+        "forecast_contact_with_images_geometry": 0.5321300412060971,
+        "forecast_contact_cosmos_offset_geometry": 0.5321300412060971,
+        "direct_contact_direct_geometry": 0.5321300412060971
+      }
+    },
+    {
+      "origin": 5030,
+      "attainable": 0.7652596478457838,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.5403495592913202,
+        "forecast_contact_forecast_side": 0.5029663227529817,
+        "forecast_contact_forecast_geometry": 0.7652596478457837,
+        "forecast_contact_with_images_geometry": 0.7652596478457837,
+        "forecast_contact_cosmos_offset_geometry": 0.6529813931738417,
+        "direct_contact_direct_geometry": 0.7652596478457838
+      }
+    },
+    {
+      "origin": 5031,
+      "attainable": 0.37488559744691086,
+      "coverage": {
+        "forecast_contact_forecast_mean": 0.37488559744691086,
+        "forecast_contact_forecast_side": 0.3748855974469109,
+        "forecast_contact_forecast_geometry": 0.37488559744691086,
+        "forecast_contact_with_images_geometry": 0.37488559744691086,
+        "forecast_contact_cosmos_offset_geometry": 0.37488559744691086,
+        "direct_contact_direct_geometry": 0.37488559744691086
+      }
+    }
+  ]
+}

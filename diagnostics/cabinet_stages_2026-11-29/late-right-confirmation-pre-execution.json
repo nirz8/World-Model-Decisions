@@ -1,0 +1,25 @@
+{
+  "remote_epoch": 1795966876,
+  "outcomes_present": 0,
+  "sha": {
+    "late-right-confirmation-choices.json": "0c96e3b7fbc7d929f3bca6d935c5718b4287024ea1f8784609c618fe08593b49",
+    "late-right-confirmation-grid-choices.json": "6546376a321ff332ec2d784b87ee3ebbc68aa53a8815a542528cd05e17cebb69",
+    "late-right-confirmation-forecast-choices.json": "5cf000d295b4a3cc6ef4dec1f88ed9d9ab0e028a3c25fbd2490b33b3e0ecac5b",
+    "late-right-confirmation-projection-choices.json": "4b353954bb5b62d7b05d95f28068df585eda6e6b2a2c28c45cefb3dc5fe72e1a",
+    "late-right-confirmation-augmented-grid-choices.json": "6e8dc07f1067ee8604c03c43618c8e386b4406688245231638cea835a81d2887",
+    "late-right-confirmation.json": "fc9b69d9261a2612c07a779f106ccf04c2ebafb4c917e5e8d4eb1db9b3ab9e50",
+    "right-challenge.md": "13a354259bc03de828f89b22f4439a4a7be11127d876d55718a77c7a9fd261ea",
+    "right-contact-results.json": "0a7bd772e6b96b3df7f6d86bb489149d6b242a3873f74ecc5afcb99adcff6a2b",
+    "right_challenge.py": "6237ffbecb0365a70c5ea03df7cb35a75c436f97f2a53332113056b9f4abe445",
+    "right_grid_augment.py": "b93268aa6c0cd3e96df4caf5c6c68e1ecc01b400e078780f3fdfb393d970fba4",
+    "late-fit.npz": "98fbb88cee67b4e28d4ec05e09fafed9f837ed08bf1c1797ecb89b57dc02f21f",
+    "late_forecast_scores.py": "19721f0a27734c2f9411650f15c9ae5f80a36cdfcdeaa00233100fa7c70578bc",
+    "late_projection.py": "d46ffd589f3e55ebf96f0df9bc65d714aa69039882833b89930a7874b731207b",
+    "late_evaluate.py": "83ebb0c2c38aedf1c8437c8aba1a62d1816d6b62063f1cd78097cc4b4b433f5a",
+    "late_bank.py": "1fe031cd1cca87282f9e6dfd619918462bfa639c297e4c661e1221431101a823",
+    "late_predict.py": "e96fa56ad3a134fadfe881005af053d68bbae248c0ac7db7b0defe9e10fb6498",
+    "model_launch.py": "b0605194f08105d1b36b041fe21a90bd6f1115f50a766a5c98513d8affe97f90",
+    "right-confirmation.md": "8bf082c4486ce4e9fba5dd144eca5cdc20e709f400ca95e027198a2521b50912",
+    "right_confirm.py": "0ad66ee8d135add682c83ec0fb1cde7ee8bb456e294fbfdd7aad02fffb966258"
+  }
+}

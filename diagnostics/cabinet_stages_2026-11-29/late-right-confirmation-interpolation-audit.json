@@ -1,0 +1,6 @@
+{
+  "origins": 64,
+  "physical_quantities_and_scores_per_origin": 8,
+  "max_abs_difference": 0.0,
+  "independent_reconstruction": "SciPy RegularGridInterpolator using the twelve raw hinge traces"
+}

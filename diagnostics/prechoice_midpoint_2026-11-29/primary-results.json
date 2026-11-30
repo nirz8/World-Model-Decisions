@@ -1,0 +1,5922 @@
+{
+  "overall": {
+    "starts": 32,
+    "decisions": 64,
+    "neither": 30,
+    "sole": 24,
+    "both": 10,
+    "attainable": 34,
+    "methods": {
+      "forecast_contact": {
+        "completions": 31,
+        "mae_mm": 2.154127953133477
+      },
+      "direct_contact": {
+        "completions": 29,
+        "mae_mm": 2.331976720886379
+      },
+      "forecast_start": {
+        "completions": 33,
+        "mae_mm": 2.0088980254095277
+      },
+      "direct_start": {
+        "completions": 33,
+        "mae_mm": 2.113114111430024
+      },
+      "forecast_contact_updated": {
+        "completions": 29,
+        "mae_mm": 2.466663708715768
+      },
+      "forecast_contact_simple": {
+        "completions": 25,
+        "mae_mm": 8.735528699431121
+      },
+      "forecast_contact_direct_mid": {
+        "completions": 29,
+        "mae_mm": 2.466663708715768
+      },
+      "forecast_contact_image_mid": {
+        "completions": 31,
+        "mae_mm": 2.467343363136317
+      },
+      "forecast_start_updated": {
+        "completions": 29,
+        "mae_mm": 2.466663708715765
+      },
+      "direct_contact_updated": {
+        "completions": 29,
+        "mae_mm": 2.4666637087157652
+      },
+      "direct_contact_simple": {
+        "completions": 25,
+        "mae_mm": 8.735528699431121
+      },
+      "direct_start_updated": {
+        "completions": 29,
+        "mae_mm": 2.466663708715765
+      }
+    }
+  },
+  "subgroups": {
+    "balanced": {
+      "starts": 16,
+      "decisions": 32,
+      "neither": 19,
+      "sole": 9,
+      "both": 4,
+      "attainable": 13,
+      "methods": {
+        "forecast_contact": {
+          "completions": 12,
+          "mae_mm": 2.836992796886774
+        },
+        "direct_contact": {
+          "completions": 11,
+          "mae_mm": 2.9693471483019653
+        },
+        "forecast_start": {
+          "completions": 12,
+          "mae_mm": 2.778310507250894
+        },
+        "direct_start": {
+          "completions": 12,
+          "mae_mm": 2.781181976410875
+        },
+        "forecast_contact_updated": {
+          "completions": 11,
+          "mae_mm": 3.2424817875593135
+        },
+        "forecast_contact_simple": {
+          "completions": 9,
+          "mae_mm": 11.264730691514774
+        },
+        "forecast_contact_direct_mid": {
+          "completions": 11,
+          "mae_mm": 3.2424817875593135
+        },
+        "forecast_contact_image_mid": {
+          "completions": 12,
+          "mae_mm": 2.8676110235699888
+        },
+        "forecast_start_updated": {
+          "completions": 11,
+          "mae_mm": 3.24248178755931
+        },
+        "direct_contact_updated": {
+          "completions": 11,
+          "mae_mm": 3.2424817875593117
+        },
+        "direct_contact_simple": {
+          "completions": 9,
+          "mae_mm": 11.264730691514774
+        },
+        "direct_start_updated": {
+          "completions": 11,
+          "mae_mm": 3.24248178755931
+        }
+      }
+    },
+    "enriched": {
+      "starts": 16,
+      "decisions": 32,
+      "neither": 11,
+      "sole": 15,
+      "both": 6,
+      "attainable": 21,
+      "methods": {
+        "forecast_contact": {
+          "completions": 19,
+          "mae_mm": 1.47126310938018
+        },
+        "direct_contact": {
+          "completions": 18,
+          "mae_mm": 1.6946062934707928
+        },
+        "forecast_start": {
+          "completions": 21,
+          "mae_mm": 1.2394855435681613
+        },
+        "direct_start": {
+          "completions": 21,
+          "mae_mm": 1.4450462464491727
+        },
+        "forecast_contact_updated": {
+          "completions": 18,
+          "mae_mm": 1.6908456298722223
+        },
+        "forecast_contact_simple": {
+          "completions": 16,
+          "mae_mm": 6.206326707347468
+        },
+        "forecast_contact_direct_mid": {
+          "completions": 18,
+          "mae_mm": 1.6908456298722223
+        },
+        "forecast_contact_image_mid": {
+          "completions": 19,
+          "mae_mm": 2.067075702702646
+        },
+        "forecast_start_updated": {
+          "completions": 18,
+          "mae_mm": 1.6908456298722196
+        },
+        "direct_contact_updated": {
+          "completions": 18,
+          "mae_mm": 1.6908456298722188
+        },
+        "direct_contact_simple": {
+          "completions": 16,
+          "mae_mm": 6.206326707347469
+        },
+        "direct_start_updated": {
+          "completions": 18,
+          "mae_mm": 1.6908456298722196
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "forecast_contact_updated vs forecast_contact": {
+      "fixes": [],
+      "losses": [
+        [
+          5010,
+          "outer"
+        ],
+        [
+          5016,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5024,
+          "outer"
+        ]
+      ],
+      "net": -2,
+      "gain_95_pp": [
+        -7.8125,
+        0.0
+      ],
+      "mae_reduction_mm": -0.31253575558229096,
+      "mae_reduction_95_mm": [
+        -0.6711702906827224,
+        0.07184092888998367
+      ],
+      "improved_starts": 16,
+      "needed_vs_predicted_shift_correlation": -0.008077337975830986
+    },
+    "forecast_contact_updated vs forecast_start": {
+      "fixes": [],
+      "losses": [
+        [
+          5010,
+          "outer"
+        ],
+        [
+          5016,
+          "outer"
+        ],
+        [
+          5017,
+          "outer"
+        ],
+        [
+          5025,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5001,
+          "outer"
+        ],
+        [
+          5003,
+          "outer"
+        ],
+        [
+          5009,
+          "inner"
+        ],
+        [
+          5024,
+          "outer"
+        ]
+      ],
+      "net": -4,
+      "gain_95_pp": [
+        -14.0625,
+        0.0
+      ],
+      "mae_reduction_mm": -0.45776568330624023,
+      "mae_reduction_95_mm": [
+        -1.0962431858735495,
+        0.18695225137726912
+      ],
+      "improved_starts": 11,
+      "needed_vs_predicted_shift_correlation": 0.38533685263758927
+    },
+    "forecast_start_updated vs forecast_start": {
+      "fixes": [],
+      "losses": [
+        [
+          5010,
+          "outer"
+        ],
+        [
+          5016,
+          "outer"
+        ],
+        [
+          5017,
+          "outer"
+        ],
+        [
+          5025,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5003,
+          "outer"
+        ],
+        [
+          5009,
+          "inner"
+        ],
+        [
+          5024,
+          "outer"
+        ]
+      ],
+      "net": -4,
+      "gain_95_pp": [
+        -14.0625,
+        0.0
+      ],
+      "mae_reduction_mm": -0.4577656833062371,
+      "mae_reduction_95_mm": [
+        -1.0962431858735477,
+        0.1869522513772779
+      ],
+      "improved_starts": 11,
+      "needed_vs_predicted_shift_correlation": 0.3853368526375881
+    },
+    "forecast_contact_updated vs forecast_contact_simple": {
+      "fixes": [
+        [
+          5002,
+          "outer"
+        ],
+        [
+          5006,
+          "outer"
+        ],
+        [
+          5018,
+          "outer"
+        ],
+        [
+          5026,
+          "outer"
+        ],
+        [
+          5028,
+          "outer"
+        ],
+        [
+          5030,
+          "outer"
+        ]
+      ],
+      "losses": [
+        [
+          5017,
+          "outer"
+        ],
+        [
+          5025,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5009,
+          "inner"
+        ],
+        [
+          5014,
+          "outer"
+        ],
+        [
+          5020,
+          "outer"
+        ],
+        [
+          5022,
+          "outer"
+        ]
+      ],
+      "net": 4,
+      "gain_95_pp": [
+        -1.5625,
+        14.0625
+      ],
+      "mae_reduction_mm": 6.268864990715354,
+      "mae_reduction_95_mm": [
+        4.914846276454038,
+        7.626113062176865
+      ],
+      "improved_starts": 30,
+      "needed_vs_predicted_shift_correlation": 0.9485562892858126
+    },
+    "direct_contact_updated vs direct_contact": {
+      "fixes": [],
+      "losses": [],
+      "equal_outcome_switches": [
+        [
+          5001,
+          "outer"
+        ],
+        [
+          5011,
+          "outer"
+        ],
+        [
+          5024,
+          "outer"
+        ]
+      ],
+      "net": 0,
+      "gain_95_pp": [
+        0.0,
+        0.0
+      ],
+      "mae_reduction_mm": -0.13468698782938615,
+      "mae_reduction_95_mm": [
+        -0.3570210096408104,
+        0.09180830229317757
+      ],
+      "improved_starts": 14,
+      "needed_vs_predicted_shift_correlation": 0.058145602462108016
+    },
+    "direct_contact_updated vs direct_start": {
+      "fixes": [],
+      "losses": [
+        [
+          5010,
+          "outer"
+        ],
+        [
+          5016,
+          "outer"
+        ],
+        [
+          5017,
+          "outer"
+        ],
+        [
+          5025,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5009,
+          "inner"
+        ],
+        [
+          5024,
+          "outer"
+        ]
+      ],
+      "net": -4,
+      "gain_95_pp": [
+        -14.0625,
+        0.0
+      ],
+      "mae_reduction_mm": -0.3535495972857414,
+      "mae_reduction_95_mm": [
+        -0.9849945142142941,
+        0.26926588526084344
+      ],
+      "improved_starts": 14,
+      "needed_vs_predicted_shift_correlation": 0.3253191395473822
+    },
+    "direct_start_updated vs direct_start": {
+      "fixes": [],
+      "losses": [
+        [
+          5010,
+          "outer"
+        ],
+        [
+          5016,
+          "outer"
+        ],
+        [
+          5017,
+          "outer"
+        ],
+        [
+          5025,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5009,
+          "inner"
+        ],
+        [
+          5024,
+          "outer"
+        ]
+      ],
+      "net": -4,
+      "gain_95_pp": [
+        -14.0625,
+        0.0
+      ],
+      "mae_reduction_mm": -0.353549597285741,
+      "mae_reduction_95_mm": [
+        -0.984994514214291,
+        0.26926588526084644
+      ],
+      "improved_starts": 14,
+      "needed_vs_predicted_shift_correlation": 0.3253191395473825
+    },
+    "direct_contact_updated vs direct_contact_simple": {
+      "fixes": [
+        [
+          5002,
+          "outer"
+        ],
+        [
+          5006,
+          "outer"
+        ],
+        [
+          5018,
+          "outer"
+        ],
+        [
+          5026,
+          "outer"
+        ],
+        [
+          5028,
+          "outer"
+        ],
+        [
+          5030,
+          "outer"
+        ]
+      ],
+      "losses": [
+        [
+          5017,
+          "outer"
+        ],
+        [
+          5025,
+          "outer"
+        ]
+      ],
+      "equal_outcome_switches": [
+        [
+          5001,
+          "outer"
+        ],
+        [
+          5009,
+          "inner"
+        ],
+        [
+          5014,
+          "outer"
+        ],
+        [
+          5020,
+          "outer"
+        ],
+        [
+          5022,
+          "outer"
+        ]
+      ],
+      "net": 4,
+      "gain_95_pp": [
+        -1.5625,
+        14.0625
+      ],
+      "mae_reduction_mm": 6.2688649907153575,
+      "mae_reduction_95_mm": [
+        4.914846276454038,
+        7.6261130621768665
+      ],
+      "improved_starts": 30,
+      "needed_vs_predicted_shift_correlation": 0.9485562892858124
+    },
+    "forecast_contact_image_mid vs forecast_contact_direct_mid": {
+      "fixes": [
+        [
+          5010,
+          "outer"
+        ],
+        [
+          5016,
+          "outer"
+        ]
+      ],
+      "losses": [],
+      "equal_outcome_switches": [
+        [
+          5003,
+          "outer"
+        ],
+        [
+          5011,
+          "outer"
+        ]
+      ],
+      "net": 2,
+      "gain_95_pp": [
+        0.0,
+        7.8125
+      ],
+      "mae_reduction_mm": -0.0006796544205494026,
+      "mae_reduction_95_mm": [
+        -0.550633229511693,
+        0.5493723462443074
+      ],
+      "improved_starts": 15,
+      "needed_vs_predicted_shift_correlation": 0.30535038082477933
+    },
+    "forecast_contact_updated vs forecast_contact_direct_mid": {
+      "fixes": [],
+      "losses": [],
+      "equal_outcome_switches": [],
+      "net": 0,
+      "gain_95_pp": [
+        0.0,
+        0.0
+      ],
+      "mae_reduction_mm": 0.0,
+      "mae_reduction_95_mm": [
+        0.0,
+        0.0
+      ],
+      "improved_starts": 0,
+      "needed_vs_predicted_shift_correlation": null
+    },
+    "forecast_contact_updated vs direct_contact_updated": {
+      "fixes": [],
+      "losses": [],
+      "equal_outcome_switches": [
+        [
+          5001,
+          "outer"
+        ]
+      ],
+      "net": 0,
+      "gain_95_pp": [
+        0.0,
+        0.0
+      ],
+      "mae_reduction_mm": -2.6645352591003757e-15,
+      "mae_reduction_95_mm": [
+        -5.329070518200751e-15,
+        0.0
+      ],
+      "improved_starts": 0,
+      "needed_vs_predicted_shift_correlation": null
+    }
+  },
+  "rows": [
+    {
+      "origin": 5000,
+      "finishes": [
+        94.16391117449227,
+        101.48338381009589
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -27.325771758247267,
+              -34.72665464126204
+            ],
+            "direct_contact": [
+              -28.574379317649203,
+              -36.00476734097178
+            ],
+            "forecast_start": [
+              -27.930749855618668,
+              -33.00480551346388
+            ],
+            "direct_start": [
+              -28.574477477813176,
+              -33.54737549984043
+            ],
+            "forecast_contact_updated": [
+              -28.02463986529376,
+              -35.42552274830853
+            ],
+            "forecast_contact_simple": [
+              -6.723173574331876,
+              -14.124056457346649
+            ],
+            "forecast_contact_direct_mid": [
+              -28.02463986529376,
+              -35.42552274830853
+            ],
+            "forecast_contact_image_mid": [
+              -26.702704487131182,
+              -34.10358737014595
+            ],
+            "forecast_start_updated": [
+              -29.188053477878523,
+              -34.26210913572373
+            ],
+            "direct_contact_updated": [
+              -28.009887295139848,
+              -35.440275318462426
+            ],
+            "direct_contact_simple": [
+              -6.708421004177964,
+              -14.138809027500542
+            ],
+            "direct_start_updated": [
+              -29.23863229578751,
+              -34.21153031781476
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -17.325771758247267,
+              -24.72665464126204
+            ],
+            "direct_contact": [
+              -18.574379317649203,
+              -26.00476734097178
+            ],
+            "forecast_start": [
+              -17.930749855618668,
+              -23.00480551346388
+            ],
+            "direct_start": [
+              -18.574477477813176,
+              -23.547375499840427
+            ],
+            "forecast_contact_updated": [
+              -18.02463986529376,
+              -25.425522748308534
+            ],
+            "forecast_contact_simple": [
+              3.276826425668124,
+              -4.12405645734665
+            ],
+            "forecast_contact_direct_mid": [
+              -18.02463986529376,
+              -25.425522748308534
+            ],
+            "forecast_contact_image_mid": [
+              -16.702704487131182,
+              -24.103587370145956
+            ],
+            "forecast_start_updated": [
+              -19.188053477878523,
+              -24.262109135723733
+            ],
+            "direct_contact_updated": [
+              -18.009887295139848,
+              -25.440275318462426
+            ],
+            "direct_contact_simple": [
+              3.291578995822036,
+              -4.1388090275005425
+            ],
+            "direct_start_updated": [
+              -19.23863229578751,
+              -24.211530317814763
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 96.02621319975464,
+        "direct_contact": 97.28957332931049,
+        "forecast_start": 95.46777768454128,
+        "direct_start": 96.0609264888268,
+        "forecast_contact_updated": 96.72508130680114,
+        "forecast_contact_simple": 75.42361501583927,
+        "forecast_contact_direct_mid": 96.72508130680114,
+        "forecast_contact_image_mid": 95.40314592863858,
+        "forecast_start_updated": 96.72508130680113,
+        "direct_contact_updated": 96.72508130680114,
+        "direct_contact_simple": 75.42361501583926,
+        "direct_start_updated": 96.72508130680114
+      }
+    },
+    {
+      "origin": 5001,
+      "finishes": [
+        65.2481227218538,
+        67.23298772510904
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -4.152273711285493,
+              -9.880073555823264
+            ],
+            "direct_contact": [
+              -4.095239524225306,
+              -9.513803639539958
+            ],
+            "forecast_start": [
+              -1.6561020353920242,
+              -4.984228584359059
+            ],
+            "direct_start": [
+              -2.1469771914398024,
+              -5.957330379257897
+            ],
+            "forecast_contact_updated": [
+              -3.3519046479812338,
+              -9.079704492519005
+            ],
+            "forecast_contact_simple": [
+              -7.348152920266277,
+              -13.075952764804049
+            ],
+            "forecast_contact_direct_mid": [
+              -3.3519046479812338,
+              -9.079704492519005
+            ],
+            "forecast_contact_image_mid": [
+              -4.999637940955741,
+              -10.727437785493512
+            ],
+            "forecast_start_updated": [
+              -4.551741295766604,
+              -7.8798678447336385
+            ],
+            "direct_contact_updated": [
+              -3.5065225125928094,
+              -8.925086627907461
+            ],
+            "direct_contact_simple": [
+              -7.502770784877853,
+              -12.921334900192505
+            ],
+            "direct_start_updated": [
+              -4.310627976341081,
+              -8.120981164159176
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              1.0878172799634545,
+              0.11992644417673641
+            ],
+            "direct_contact": [
+              0.9789013005029013,
+              0.4861963604600419
+            ],
+            "forecast_start": [
+              -0.9011113361629318,
+              2.622142229602506
+            ],
+            "direct_start": [
+              -0.5627766538523238,
+              3.311961376697734
+            ],
+            "forecast_contact_updated": [
+              1.0878172799634545,
+              0.9202955074809959
+            ],
+            "forecast_contact_simple": [
+              1.0878172799634545,
+              -3.075952764804048
+            ],
+            "forecast_contact_direct_mid": [
+              1.0878172799634545,
+              0.9202955074809959
+            ],
+            "forecast_contact_image_mid": [
+              1.0878172799634545,
+              -0.7274377854935116
+            ],
+            "forecast_start_updated": [
+              -0.9011113361629318,
+              2.0556221000447343
+            ],
+            "direct_contact_updated": [
+              0.9789013005029013,
+              1.0749133720925386
+            ],
+            "direct_contact_simple": [
+              0.9789013005029013,
+              -2.9213349001925053
+            ],
+            "direct_start_updated": [
+              -0.5627766538523238,
+              1.8790188358408244
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 72.01617363355439,
+        "direct_contact": 71.80452158188263,
+        "forecast_start": 68.32016530987555,
+        "direct_start": 69.05215378534885,
+        "forecast_contact_updated": 71.21580457025011,
+        "forecast_contact_simple": 75.21205284253517,
+        "forecast_contact_direct_mid": 71.21580457025011,
+        "forecast_contact_image_mid": 72.86353786322462,
+        "forecast_start_updated": 71.21580457025011,
+        "direct_contact_updated": 71.21580457025013,
+        "direct_contact_simple": 75.21205284253517,
+        "direct_start_updated": 71.21580457025013
+      }
+    },
+    {
+      "origin": 5002,
+      "finishes": [
+        61.48740793350633,
+        66.9590518577747
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              4.069049283669607,
+              -2.3426545427881487
+            ],
+            "direct_contact": [
+              1.840217575259139,
+              -4.289723991602685
+            ],
+            "forecast_start": [
+              2.5147549479513884,
+              -3.5529770176764877
+            ],
+            "direct_start": [
+              1.4314328643682543,
+              -4.577666532212476
+            ],
+            "forecast_contact_updated": [
+              1.3498227716071156,
+              -5.06188105485064
+            ],
+            "forecast_contact_simple": [
+              -6.779609387175735,
+              -13.191313213633487
+            ],
+            "forecast_contact_direct_mid": [
+              1.3498227716071156,
+              -5.06188105485064
+            ],
+            "forecast_contact_image_mid": [
+              3.882090545146646,
+              -2.5296132813111094
+            ],
+            "forecast_start_updated": [
+              1.1778368411921747,
+              -4.889895124435701
+            ],
+            "direct_contact_updated": [
+              1.2089416418091545,
+              -4.920999925052669
+            ],
+            "direct_contact_simple": [
+              -6.9204905169737,
+              -13.050432083835517
+            ],
+            "direct_start_updated": [
+              1.1485205566686076,
+              -4.860578839912122
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -4.069049283669607,
+              2.3426545427881487
+            ],
+            "direct_contact": [
+              -1.840217575259139,
+              4.289723991602685
+            ],
+            "forecast_start": [
+              -2.5147549479513884,
+              3.5529770176764877
+            ],
+            "direct_start": [
+              -1.4314328643682543,
+              4.577666532212476
+            ],
+            "forecast_contact_updated": [
+              -1.3498227716071156,
+              4.93811894514936
+            ],
+            "forecast_contact_simple": [
+              3.2203906128242656,
+              -3.1913132136334874
+            ],
+            "forecast_contact_direct_mid": [
+              -1.3498227716071156,
+              4.93811894514936
+            ],
+            "forecast_contact_image_mid": [
+              -3.882090545146646,
+              2.5296132813111094
+            ],
+            "forecast_start_updated": [
+              -1.1778368411921747,
+              4.889895124435701
+            ],
+            "direct_contact_updated": [
+              -1.2089416418091545,
+              4.920999925052669
+            ],
+            "direct_contact_simple": [
+              3.0795094830262997,
+              -3.050432083835517
+            ],
+            "direct_start_updated": [
+              -1.1485205566686076,
+              4.860578839912122
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 64.13680262955927,
+        "direct_contact": 66.22475320817178,
+        "forecast_start": 65.51911103486255,
+        "direct_start": 66.57311683392211,
+        "forecast_contact_updated": 66.85602914162176,
+        "forecast_contact_simple": 74.98546130040462,
+        "forecast_contact_direct_mid": 66.85602914162176,
+        "forecast_contact_image_mid": 64.32376136808223,
+        "forecast_start_updated": 66.85602914162176,
+        "direct_contact_updated": 66.85602914162176,
+        "direct_contact_simple": 74.98546130040461,
+        "direct_start_updated": 66.85602914162176
+      }
+    },
+    {
+      "origin": 5003,
+      "finishes": [
+        68.9277360164307,
+        71.1538296105803
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -3.918832768161541,
+              -9.82661847980826
+            ],
+            "direct_contact": [
+              -5.987809267302637,
+              -11.305993874426932
+            ],
+            "forecast_start": [
+              -2.4548649788348293,
+              -6.042733181210996
+            ],
+            "direct_start": [
+              -3.90238873820158,
+              -7.366641020453173
+            ],
+            "forecast_contact_updated": [
+              -3.62702551966891,
+              -9.53481123131563
+            ],
+            "forecast_contact_simple": [
+              -7.040474167743615,
+              -12.948259879390335
+            ],
+            "forecast_contact_direct_mid": [
+              -3.62702551966891,
+              -9.53481123131563
+            ],
+            "forecast_contact_image_mid": [
+              -0.9582986570846875,
+              -6.866084368731407
+            ],
+            "forecast_start_updated": [
+              -4.786984274304184,
+              -8.374852476680351
+            ],
+            "direct_contact_updated": [
+              -3.921826071930127,
+              -9.240010679054421
+            ],
+            "direct_contact_simple": [
+              -7.335274720004833,
+              -12.653459327129127
+            ],
+            "direct_start_updated": [
+              -4.848792234366471,
+              -8.313044516618064
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.918832768161541,
+              0.17338152019173947
+            ],
+            "direct_contact": [
+              4.012190732697363,
+              -1.3059938744269317
+            ],
+            "forecast_start": [
+              2.4548649788348293,
+              3.957266818789004
+            ],
+            "direct_start": [
+              3.90238873820158,
+              2.633358979546827
+            ],
+            "forecast_contact_updated": [
+              3.62702551966891,
+              0.46518876868437076
+            ],
+            "forecast_contact_simple": [
+              2.9595258322563844,
+              -2.948259879390335
+            ],
+            "forecast_contact_direct_mid": [
+              3.62702551966891,
+              0.46518876868437076
+            ],
+            "forecast_contact_image_mid": [
+              0.9582986570846875,
+              3.133915631268593
+            ],
+            "forecast_start_updated": [
+              4.755070789336027,
+              1.6251475233196497
+            ],
+            "direct_contact_updated": [
+              3.921826071930127,
+              0.7599893209455786
+            ],
+            "direct_contact_simple": [
+              2.6647252799951673,
+              -2.653459327129127
+            ],
+            "direct_start_updated": [
+              4.848792234366471,
+              1.6869554833819365
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "wide",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 71.8727256239849,
+        "direct_contact": 73.64690157086478,
+        "forecast_start": 69.24879908002292,
+        "direct_start": 70.63451487932738,
+        "forecast_contact_updated": 71.58091837549227,
+        "forecast_contact_simple": 74.99436702356697,
+        "forecast_contact_direct_mid": 71.58091837549227,
+        "forecast_contact_image_mid": 68.91219151290805,
+        "forecast_start_updated": 71.58091837549226,
+        "direct_contact_updated": 71.58091837549227,
+        "direct_contact_simple": 74.99436702356698,
+        "direct_start_updated": 71.58091837549227
+      }
+    },
+    {
+      "origin": 5004,
+      "finishes": [
+        96.02350162373982,
+        99.99717190581165
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -29.558259844601746,
+              -31.182610645692137
+            ],
+            "direct_contact": [
+              -30.324388629942476,
+              -31.914380872678578
+            ],
+            "forecast_start": [
+              -29.334714958147018,
+              -33.2744170516117
+            ],
+            "direct_start": [
+              -29.612397519661926,
+              -33.601631021190684
+            ],
+            "forecast_contact_updated": [
+              -28.131610842905413,
+              -29.755961643995803
+            ],
+            "forecast_contact_simple": [
+              -10.267620330691765,
+              -11.891971131782157
+            ],
+            "forecast_contact_direct_mid": [
+              -28.131610842905413,
+              -29.755961643995803
+            ],
+            "forecast_contact_image_mid": [
+              -28.513496173775362,
+              -30.137846974865752
+            ],
+            "forecast_start_updated": [
+              -26.973935196718287,
+              -30.913637290182965
+            ],
+            "direct_contact_updated": [
+              -28.148790122082573,
+              -29.738782364818675
+            ],
+            "direct_contact_simple": [
+              -10.284799609868926,
+              -11.874791852605028
+            ],
+            "direct_start_updated": [
+              -26.949169492686238,
+              -30.938402994214997
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -19.558259844601746,
+              -21.182610645692137
+            ],
+            "direct_contact": [
+              -20.324388629942476,
+              -21.914380872678578
+            ],
+            "forecast_start": [
+              -19.334714958147018,
+              -23.274417051611696
+            ],
+            "direct_start": [
+              -19.612397519661926,
+              -23.601631021190684
+            ],
+            "forecast_contact_updated": [
+              -18.131610842905413,
+              -19.755961643995803
+            ],
+            "forecast_contact_simple": [
+              -0.2676203306917652,
+              -1.8919711317821566
+            ],
+            "forecast_contact_direct_mid": [
+              -18.131610842905413,
+              -19.755961643995803
+            ],
+            "forecast_contact_image_mid": [
+              -18.513496173775362,
+              -20.137846974865752
+            ],
+            "forecast_start_updated": [
+              -16.973935196718287,
+              -20.913637290182965
+            ],
+            "direct_contact_updated": [
+              -18.148790122082573,
+              -19.738782364818675
+            ],
+            "direct_contact_simple": [
+              -0.2847996098689265,
+              -1.8747918526050285
+            ],
+            "direct_start_updated": [
+              -16.949169492686238,
+              -20.938402994214997
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 95.37043524514695,
+        "direct_contact": 96.11938475131052,
+        "forecast_start": 96.30456600487935,
+        "direct_start": 96.6070142704263,
+        "forecast_contact_updated": 93.94378624345062,
+        "forecast_contact_simple": 76.07979573123697,
+        "forecast_contact_direct_mid": 93.94378624345062,
+        "forecast_contact_image_mid": 94.32567157432055,
+        "forecast_start_updated": 93.94378624345063,
+        "direct_contact_updated": 93.94378624345063,
+        "direct_contact_simple": 76.07979573123697,
+        "direct_start_updated": 93.94378624345062
+      }
+    },
+    {
+      "origin": 5005,
+      "finishes": [
+        84.18887672783453,
+        86.43546602204836
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -6.257702355363979,
+              -20.20961206909185
+            ],
+            "direct_contact": [
+              -6.160849818647421,
+              -19.587387699113606
+            ],
+            "forecast_start": [
+              -2.265441156793576,
+              -8.812043358092913
+            ],
+            "direct_start": [
+              -2.898370043097728,
+              -9.368288678396453
+            ],
+            "forecast_contact_updated": [
+              -5.8210210708844174,
+              -19.77293078461229
+            ],
+            "forecast_contact_simple": [
+              -3.8693670761754126,
+              -17.821276789903283
+            ],
+            "forecast_contact_direct_mid": [
+              -5.8210210708844174,
+              -19.77293078461229
+            ],
+            "forecast_contact_image_mid": [
+              -5.806501052190275,
+              -19.758410765918146
+            ],
+            "forecast_start_updated": [
+              -9.523674827098679,
+              -16.070277028398014
+            ],
+            "direct_contact_updated": [
+              -6.0837069875152565,
+              -19.51024486798144
+            ],
+            "direct_contact_simple": [
+              -4.132052992806251,
+              -17.558590873272436
+            ],
+            "direct_start_updated": [
+              -9.56201661009898,
+              -16.031935245397705
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.7422976446360203,
+              -10.209612069091852
+            ],
+            "direct_contact": [
+              3.8391501813525792,
+              -9.587387699113606
+            ],
+            "forecast_start": [
+              2.265441156793576,
+              1.187956641907088
+            ],
+            "direct_start": [
+              2.898370043097728,
+              0.6317113216035466
+            ],
+            "forecast_contact_updated": [
+              4.1789789291155826,
+              -9.77293078461229
+            ],
+            "forecast_contact_simple": [
+              3.8693670761754126,
+              -7.821276789903284
+            ],
+            "forecast_contact_direct_mid": [
+              4.1789789291155826,
+              -9.77293078461229
+            ],
+            "forecast_contact_image_mid": [
+              4.193498947809725,
+              -9.758410765918148
+            ],
+            "forecast_start_updated": [
+              0.47632517290132154,
+              -6.0702770283980145
+            ],
+            "direct_contact_updated": [
+              3.9162930124847435,
+              -9.510244867981442
+            ],
+            "direct_contact_simple": [
+              4.132052992806251,
+              -7.558590873272436
+            ],
+            "direct_start_updated": [
+              0.4379833899010208,
+              -6.031935245397705
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 78.23365721222791,
+        "direct_contact": 77.87411875888051,
+        "forecast_start": 70.53874225744325,
+        "direct_start": 71.1333293607471,
+        "forecast_contact_updated": 77.79697592774835,
+        "forecast_contact_simple": 75.84532193303934,
+        "forecast_contact_direct_mid": 77.79697592774835,
+        "forecast_contact_image_mid": 77.7824559090542,
+        "forecast_start_updated": 77.79697592774833,
+        "direct_contact_updated": 77.79697592774835,
+        "direct_contact_simple": 75.84532193303934,
+        "direct_start_updated": 77.79697592774835
+      }
+    },
+    {
+      "origin": 5006,
+      "finishes": [
+        63.77363802412335,
+        67.28803606351792
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              2.2666330813545366,
+              -1.8970035482973155
+            ],
+            "direct_contact": [
+              1.6196290602376067,
+              -2.7684726956560297
+            ],
+            "forecast_start": [
+              3.8082119386649347,
+              -0.84423157838548
+            ],
+            "direct_start": [
+              3.1982253526321642,
+              -1.8592382200224193
+            ],
+            "forecast_contact_updated": [
+              0.9902547607813048,
+              -3.173381868870545
+            ],
+            "forecast_contact_simple": [
+              -7.887338872052585,
+              -12.050975501704437
+            ],
+            "forecast_contact_direct_mid": [
+              0.9902547607813048,
+              -3.173381868870545
+            ],
+            "forecast_contact_image_mid": [
+              1.2323899262926759,
+              -2.931246703359174
+            ],
+            "forecast_start_updated": [
+              1.2346582044806051,
+              -3.41778531256981
+            ],
+            "direct_contact_updated": [
+              1.1024873239022028,
+              -3.2856144319914335
+            ],
+            "direct_contact_simple": [
+              -7.775106308931697,
+              -12.163208064825326
+            ],
+            "direct_start_updated": [
+              1.4371682322826729,
+              -3.6202953403719107
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -2.2666330813545366,
+              1.8970035482973155
+            ],
+            "direct_contact": [
+              -1.6196290602376067,
+              2.7684726956560297
+            ],
+            "forecast_start": [
+              -3.8082119386649347,
+              0.84423157838548
+            ],
+            "direct_start": [
+              -3.1982253526321642,
+              1.8592382200224193
+            ],
+            "forecast_contact_updated": [
+              -0.9902547607813048,
+              3.173381868870545
+            ],
+            "forecast_contact_simple": [
+              2.112661127947414,
+              -2.0509755017044378
+            ],
+            "forecast_contact_direct_mid": [
+              -0.9902547607813048,
+              3.173381868870545
+            ],
+            "forecast_contact_image_mid": [
+              -1.2323899262926759,
+              2.931246703359174
+            ],
+            "forecast_start_updated": [
+              -1.2346582044806051,
+              3.41778531256981
+            ],
+            "direct_contact_updated": [
+              -1.1024873239022028,
+              3.2856144319914335
+            ],
+            "direct_contact_simple": [
+              2.224893691068303,
+              -2.1632080648253265
+            ],
+            "direct_start_updated": [
+              -1.4371682322826729,
+              3.6202953403719107
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 64.81518523347138,
+        "direct_contact": 65.57442181770921,
+        "forecast_start": 63.51800981986028,
+        "direct_start": 64.33050643369512,
+        "forecast_contact_updated": 66.09156355404463,
+        "forecast_contact_simple": 74.9691571868785,
+        "forecast_contact_direct_mid": 66.09156355404463,
+        "forecast_contact_image_mid": 65.84942838853324,
+        "forecast_start_updated": 66.0915635540446,
+        "direct_contact_updated": 66.09156355404461,
+        "direct_contact_simple": 74.9691571868785,
+        "direct_start_updated": 66.09156355404463
+      }
+    },
+    {
+      "origin": 5007,
+      "finishes": [
+        69.72317324855707,
+        74.51897207138818
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -3.881795511907683,
+              -8.27328288531318
+            ],
+            "direct_contact": [
+              -3.548380572921076,
+              -8.589083967124452
+            ],
+            "forecast_start": [
+              -3.779504847688538,
+              -10.419217715755167
+            ],
+            "direct_start": [
+              -4.8759010316081515,
+              -11.098753868139724
+            ],
+            "forecast_contact_updated": [
+              -4.510273952104782,
+              -8.901761325510279
+            ],
+            "forecast_contact_simple": [
+              -7.5623943323849545,
+              -11.953881705790451
+            ],
+            "forecast_contact_direct_mid": [
+              -4.510273952104782,
+              -8.901761325510279
+            ],
+            "forecast_contact_image_mid": [
+              -5.471683573937071,
+              -9.863170947342567
+            ],
+            "forecast_start_updated": [
+              -3.3861612047742207,
+              -10.02587407284085
+            ],
+            "direct_contact_updated": [
+              -4.1856659417058495,
+              -9.226369335909226
+            ],
+            "direct_contact_simple": [
+              -7.237786321986022,
+              -12.278489716189398
+            ],
+            "direct_start_updated": [
+              -3.5945912205417585,
+              -9.817444057073331
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.881795511907683,
+              1.7267171146868208
+            ],
+            "direct_contact": [
+              3.548380572921076,
+              1.410916032875548
+            ],
+            "forecast_start": [
+              3.779504847688538,
+              -0.41921771575516686
+            ],
+            "direct_start": [
+              4.8759010316081515,
+              -1.098753868139724
+            ],
+            "forecast_contact_updated": [
+              4.510273952104782,
+              1.0982386744897212
+            ],
+            "forecast_contact_simple": [
+              2.4376056676150455,
+              -1.953881705790451
+            ],
+            "forecast_contact_direct_mid": [
+              4.510273952104782,
+              1.0982386744897212
+            ],
+            "forecast_contact_image_mid": [
+              4.528316426062929,
+              0.13682905265743273
+            ],
+            "forecast_start_updated": [
+              3.3861612047742207,
+              -0.02587407284084975
+            ],
+            "direct_contact_updated": [
+              4.1856659417058495,
+              0.7736306640907742
+            ],
+            "direct_contact_simple": [
+              2.7622136780139783,
+              -2.278489716189398
+            ],
+            "direct_start_updated": [
+              3.5945912205417585,
+              0.182555942926669
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 71.07753919861044,
+        "direct_contact": 71.06873227002276,
+        "forecast_start": 72.09936128172185,
+        "direct_start": 72.98732744987393,
+        "forecast_contact_updated": 71.70601763880752,
+        "forecast_contact_simple": 74.75813801908771,
+        "forecast_contact_direct_mid": 71.70601763880752,
+        "forecast_contact_image_mid": 72.66742726063983,
+        "forecast_start_updated": 71.70601763880754,
+        "direct_contact_updated": 71.70601763880754,
+        "direct_contact_simple": 74.75813801908771,
+        "direct_start_updated": 71.70601763880754
+      }
+    },
+    {
+      "origin": 5008,
+      "finishes": [
+        96.31920492086407,
+        101.76842477500989
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -30.093660933805257,
+              -41.84852057061246
+            ],
+            "direct_contact": [
+              -29.011181679795953,
+              -40.79500862676713
+            ],
+            "forecast_start": [
+              -28.842628853224102,
+              -34.32465647598212
+            ],
+            "direct_start": [
+              -27.678469218509647,
+              -33.026355306623884
+            ],
+            "forecast_contact_updated": [
+              -30.08932275855638,
+              -41.84418239536358
+            ],
+            "forecast_contact_simple": [
+              -6.407745004195211,
+              -18.162604641002414
+            ],
+            "forecast_contact_direct_mid": [
+              -30.08932275855638,
+              -41.84418239536358
+            ],
+            "forecast_contact_image_mid": [
+              -28.41864928194808,
+              -40.17350891875528
+            ],
+            "forecast_start_updated": [
+              -33.225738765580964,
+              -38.707766388338975
+            ],
+            "direct_contact_updated": [
+              -30.07483910347439,
+              -41.858666050445564
+            ],
+            "direct_contact_simple": [
+              -6.393261349113217,
+              -18.177088296084392
+            ],
+            "direct_start_updated": [
+              -33.292809532902865,
+              -38.6406956210171
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -20.093660933805257,
+              -31.84852057061246
+            ],
+            "direct_contact": [
+              -19.011181679795953,
+              -30.795008626767128
+            ],
+            "forecast_start": [
+              -18.842628853224102,
+              -24.32465647598212
+            ],
+            "direct_start": [
+              -17.678469218509647,
+              -23.026355306623884
+            ],
+            "forecast_contact_updated": [
+              -20.08932275855638,
+              -31.844182395363585
+            ],
+            "forecast_contact_simple": [
+              3.592254995804789,
+              -8.162604641002412
+            ],
+            "forecast_contact_direct_mid": [
+              -20.08932275855638,
+              -31.844182395363585
+            ],
+            "forecast_contact_image_mid": [
+              -18.41864928194808,
+              -30.173508918755285
+            ],
+            "forecast_start_updated": [
+              -23.22573876558096,
+              -28.707766388338978
+            ],
+            "direct_contact_updated": [
+              -20.07483910347439,
+              -31.858666050445564
+            ],
+            "direct_contact_simple": [
+              3.6067386508867827,
+              -8.177088296084392
+            ],
+            "direct_start_updated": [
+              -23.292809532902865,
+              -28.6406956210171
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 100.97109075220885,
+        "direct_contact": 99.90309515328154,
+        "forecast_start": 96.58364266460312,
+        "direct_start": 95.35241226256676,
+        "forecast_contact_updated": 100.96675257695999,
+        "forecast_contact_simple": 77.28517482259882,
+        "forecast_contact_direct_mid": 100.96675257695999,
+        "forecast_contact_image_mid": 99.29607910035168,
+        "forecast_start_updated": 100.96675257695996,
+        "direct_contact_updated": 100.96675257695998,
+        "direct_contact_simple": 77.2851748225988,
+        "direct_start_updated": 100.96675257695998
+      }
+    },
+    {
+      "origin": 5009,
+      "finishes": [
+        67.79819316342332,
+        68.71276942586029
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "direct_contact": [
+              -3.840997825729812,
+              -2.5300957287015873
+            ],
+            "forecast_start": [
+              -3.4757644832986663,
+              -6.222122365328237
+            ],
+            "direct_start": [
+              -2.387436762537368,
+              -4.6402459262600075
+            ],
+            "forecast_contact_updated": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_contact_simple": [
+              -11.572228409358573,
+              -12.532437805504367
+            ],
+            "forecast_contact_direct_mid": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_contact_image_mid": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_start_updated": [
+              -2.084977030280413,
+              -1.651667051025844
+            ],
+            "direct_contact_updated": [
+              -3.840997825729812,
+              -2.5300957287015873
+            ],
+            "direct_contact_simple": [
+              -11.852880730719406,
+              -12.251785484143554
+            ],
+            "direct_start_updated": [
+              -2.387436762537368,
+              -1.6588045260430277
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "direct_contact": [
+              -3.840997825729812,
+              -2.5300957287015873
+            ],
+            "forecast_start": [
+              -2.084977030280413,
+              0.812290737786539
+            ],
+            "direct_start": [
+              -2.387436762537368,
+              0.5340531906290507
+            ],
+            "forecast_contact_updated": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_contact_simple": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_contact_direct_mid": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_contact_image_mid": [
+              -5.626202944372234,
+              -3.3054866891964454
+            ],
+            "forecast_start_updated": [
+              -2.084977030280413,
+              0.812290737786539
+            ],
+            "direct_contact_updated": [
+              -3.840997825729812,
+              -2.5300957287015873
+            ],
+            "direct_contact_simple": [
+              -3.840997825729812,
+              -2.5300957287015873
+            ],
+            "direct_start_updated": [
+              -2.387436762537368,
+              0.5340531906290507
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "wide",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "wide",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 66.85883165873462,
+        "direct_contact": 65.70157893434158,
+        "forecast_start": 69.84894342431345,
+        "direct_start": 68.25992951022803,
+        "forecast_contact_updated": 65.27848811001105,
+        "forecast_contact_simple": 77.05233310743147,
+        "forecast_contact_direct_mid": 65.27848811001105,
+        "forecast_contact_image_mid": 65.87531098073329,
+        "forecast_start_updated": 65.27848811001107,
+        "direct_contact_updated": 65.27848811001105,
+        "direct_contact_simple": 77.05233310743148,
+        "direct_start_updated": 65.27848811001107
+      }
+    },
+    {
+      "origin": 5010,
+      "finishes": [
+        61.423492743493085,
+        67.60747033525934
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              2.003331235406099,
+              -9.757459482181227
+            ],
+            "direct_contact": [
+              1.213990777717548,
+              -11.318029186176545
+            ],
+            "forecast_start": [
+              -0.37510285020267037,
+              -6.312797597335115
+            ],
+            "direct_start": [
+              0.23488123238271896,
+              -5.729237810979086
+            ],
+            "forecast_contact_updated": [
+              -0.036186149901439535,
+              -11.79697686748876
+            ],
+            "forecast_contact_simple": [
+              -5.620998145198584,
+              -17.381788862785907
+            ],
+            "forecast_contact_direct_mid": [
+              -0.036186149901439535,
+              -11.79697686748876
+            ],
+            "forecast_contact_image_mid": [
+              3.2230640738494536,
+              -6.209435108194394
+            ],
+            "forecast_start_updated": [
+              -2.9477341351288735,
+              -8.885428882261317
+            ],
+            "direct_contact_updated": [
+              0.3494284732519475,
+              -12.182591490642139
+            ],
+            "direct_contact_simple": [
+              -5.235383522045197,
+              -17.767403485939283
+            ],
+            "direct_start_updated": [
+              -2.934521987014193,
+              -8.898641030375998
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -2.003331235406099,
+              0.24254051781877214
+            ],
+            "direct_contact": [
+              -1.213990777717548,
+              -1.3180291861765454
+            ],
+            "forecast_start": [
+              0.37510285020267037,
+              3.687202402664885
+            ],
+            "direct_start": [
+              -0.23488123238271896,
+              4.270762189020914
+            ],
+            "forecast_contact_updated": [
+              0.036186149901439535,
+              -1.7969768674887614
+            ],
+            "forecast_contact_simple": [
+              3.2230640738494536,
+              -7.381788862785906
+            ],
+            "forecast_contact_direct_mid": [
+              0.036186149901439535,
+              -1.7969768674887614
+            ],
+            "forecast_contact_image_mid": [
+              -5.551355609392933,
+              3.7905648918056065
+            ],
+            "forecast_start_updated": [
+              2.9477341351288735,
+              1.114571117738682
+            ],
+            "direct_contact_updated": [
+              -0.3494284732519475,
+              -2.182591490642139
+            ],
+            "direct_contact_simple": [
+              4.764616477954803,
+              -7.767403485939283
+            ],
+            "direct_start_updated": [
+              2.934521987014193,
+              1.1013589696240018
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "tight",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 68.87706412338756,
+        "direct_contact": 70.0520192042295,
+        "forecast_start": 68.34395022376889,
+        "direct_start": 67.74717828929818,
+        "forecast_contact_updated": 70.91658150869509,
+        "forecast_contact_simple": 76.50139350399225,
+        "forecast_contact_direct_mid": 70.91658150869509,
+        "forecast_contact_image_mid": 65.32903974940072,
+        "forecast_start_updated": 70.9165815086951,
+        "direct_contact_updated": 70.91658150869509,
+        "direct_contact_simple": 76.50139350399223,
+        "direct_start_updated": 70.91658150869509
+      }
+    },
+    {
+      "origin": 5011,
+      "finishes": [
+        69.59766077810086,
+        73.82709773054512
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -1.4737865769383376,
+              -9.25930290812461
+            ],
+            "direct_contact": [
+              -1.6147591615478234,
+              -8.304474713024021
+            ],
+            "forecast_start": [
+              -4.3287937543155595,
+              -7.410378448974806
+            ],
+            "direct_start": [
+              -3.679802204148146,
+              -6.787479676193925
+            ],
+            "forecast_contact_updated": [
+              -1.5458972840996523,
+              -9.331413615285925
+            ],
+            "forecast_contact_simple": [
+              -6.631854621839182,
+              -14.417370953025454
+            ],
+            "forecast_contact_direct_mid": [
+              -1.5458972840996523,
+              -9.331413615285925
+            ],
+            "forecast_contact_image_mid": [
+              0.11279522350763216,
+              -7.67272110767864
+            ],
+            "forecast_start_updated": [
+              -3.8978631023631514,
+              -6.979447797022398
+            ],
+            "direct_contact_updated": [
+              -2.093797673954697,
+              -8.783513225430895
+            ],
+            "direct_contact_simple": [
+              -7.179755011694226,
+              -13.869470563170424
+            ],
+            "direct_start_updated": [
+              -3.884816713669906,
+              -6.992494185715685
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              1.4737865769383376,
+              0.7406970918753899
+            ],
+            "direct_contact": [
+              1.6147591615478234,
+              1.695525286975979
+            ],
+            "forecast_start": [
+              4.3287937543155595,
+              2.589621551025194
+            ],
+            "direct_start": [
+              3.679802204148146,
+              3.212520323806075
+            ],
+            "forecast_contact_updated": [
+              1.5458972840996523,
+              0.6685863847140752
+            ],
+            "forecast_contact_simple": [
+              3.3681453781608184,
+              -4.417370953025454
+            ],
+            "forecast_contact_direct_mid": [
+              1.5458972840996523,
+              0.6685863847140752
+            ],
+            "forecast_contact_image_mid": [
+              -0.11279522350763216,
+              2.3272788923213596
+            ],
+            "forecast_start_updated": [
+              3.8978631023631514,
+              3.0205522029776026
+            ],
+            "direct_contact_updated": [
+              2.093797673954697,
+              1.2164867745691055
+            ],
+            "direct_contact_simple": [
+              2.820244988305774,
+              -3.869470563170424
+            ],
+            "direct_start_updated": [
+              3.884816713669906,
+              3.0075058142843147
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "wide",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 70.36654474253147,
+        "direct_contact": 69.95961693728592,
+        "forecast_start": 70.8695861016452,
+        "direct_start": 70.23364094017103,
+        "forecast_contact_updated": 70.4386554496928,
+        "forecast_contact_simple": 75.52461278743232,
+        "forecast_contact_direct_mid": 70.4386554496928,
+        "forecast_contact_image_mid": 68.7799629420855,
+        "forecast_start_updated": 70.43865544969277,
+        "direct_contact_updated": 70.43865544969279,
+        "direct_contact_simple": 75.52461278743232,
+        "direct_start_updated": 70.43865544969279
+      }
+    },
+    {
+      "origin": 5012,
+      "finishes": [
+        95.4985589086978,
+        101.13391289128467
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -25.038797735431434,
+              -29.29880903370163
+            ],
+            "direct_contact": [
+              -25.297101536972733,
+              -29.760585690020235
+            ],
+            "forecast_start": [
+              -28.950920699610965,
+              -33.3982468480263
+            ],
+            "direct_start": [
+              -27.78191366961869,
+              -32.05058193769237
+            ],
+            "forecast_contact_updated": [
+              -23.979620586181756,
+              -28.239631884451953
+            ],
+            "forecast_contact_simple": [
+              -10.293281098159076,
+              -14.55329239642927
+            ],
+            "forecast_contact_direct_mid": [
+              -23.979620586181756,
+              -28.239631884451953
+            ],
+            "forecast_contact_image_mid": [
+              -22.19124490002837,
+              -26.451256198298566
+            ],
+            "forecast_start_updated": [
+              -23.885963161109192,
+              -28.333289309524528
+            ],
+            "direct_contact_updated": [
+              -23.87788415879311,
+              -28.34136831184061
+            ],
+            "direct_contact_simple": [
+              -10.191544670770426,
+              -14.65502882381793
+            ],
+            "direct_start_updated": [
+              -23.975292101280033,
+              -28.243960369353715
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -15.038797735431435,
+              -19.29880903370163
+            ],
+            "direct_contact": [
+              -15.297101536972733,
+              -19.760585690020235
+            ],
+            "forecast_start": [
+              -18.950920699610965,
+              -23.3982468480263
+            ],
+            "direct_start": [
+              -17.78191366961869,
+              -22.05058193769237
+            ],
+            "forecast_contact_updated": [
+              -13.979620586181758,
+              -18.239631884451953
+            ],
+            "forecast_contact_simple": [
+              -0.29328109815907527,
+              -4.553292396429271
+            ],
+            "forecast_contact_direct_mid": [
+              -13.979620586181758,
+              -18.239631884451953
+            ],
+            "forecast_contact_image_mid": [
+              -12.191244900028371,
+              -16.451256198298566
+            ],
+            "forecast_start_updated": [
+              -13.885963161109194,
+              -18.333289309524528
+            ],
+            "direct_contact_updated": [
+              -13.877884158793108,
+              -18.34136831184061
+            ],
+            "direct_contact_simple": [
+              -0.19154467077042625,
+              -4.655028823817929
+            ],
+            "direct_start_updated": [
+              -13.975292101280033,
+              -18.243960369353715
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 92.16880338456654,
+        "direct_contact": 92.52884361349649,
+        "forecast_start": 96.17458377381864,
+        "direct_start": 94.91624780365552,
+        "forecast_contact_updated": 91.10962623531685,
+        "forecast_contact_simple": 77.42328674729417,
+        "forecast_contact_direct_mid": 91.10962623531685,
+        "forecast_contact_image_mid": 89.32125054916345,
+        "forecast_start_updated": 91.10962623531685,
+        "direct_contact_updated": 91.10962623531685,
+        "direct_contact_simple": 77.42328674729418,
+        "direct_start_updated": 91.10962623531688
+      }
+    },
+    {
+      "origin": 5013,
+      "finishes": [
+        64.36154562078782,
+        68.00309018603183
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -5.314517856193575,
+              -12.99556631117452
+            ],
+            "direct_contact": [
+              -4.344868097461841,
+              -11.94530396259917
+            ],
+            "forecast_start": [
+              -4.0932333616276395,
+              -9.603447520165261
+            ],
+            "direct_start": [
+              -2.780653426735199,
+              -8.391820677498742
+            ],
+            "forecast_contact_updated": [
+              -3.471113232102482,
+              -11.152161687083426
+            ],
+            "forecast_contact_simple": [
+              -7.8323361122436665,
+              -15.51338456722461
+            ],
+            "forecast_contact_direct_mid": [
+              -3.471113232102482,
+              -11.152161687083426
+            ],
+            "forecast_contact_image_mid": [
+              -3.995705332817394,
+              -11.676753787798338
+            ],
+            "forecast_start_updated": [
+              -4.556530380324148,
+              -10.06674453886177
+            ],
+            "direct_contact_updated": [
+              -3.5114195270242874,
+              -11.111855392161615
+            ],
+            "direct_contact_simple": [
+              -7.872642407165472,
+              -15.4730782723028
+            ],
+            "direct_start_updated": [
+              -4.506053834211187,
+              -10.11722108497473
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              4.685482143806425,
+              -2.9955663111745188
+            ],
+            "direct_contact": [
+              4.344868097461841,
+              -1.9453039625991693
+            ],
+            "forecast_start": [
+              4.0932333616276395,
+              0.39655247983473885
+            ],
+            "direct_start": [
+              2.780653426735199,
+              1.6081793225012575
+            ],
+            "forecast_contact_updated": [
+              3.471113232102482,
+              -1.1521616870834255
+            ],
+            "forecast_contact_simple": [
+              2.1676638877563335,
+              -5.51338456722461
+            ],
+            "forecast_contact_direct_mid": [
+              3.471113232102482,
+              -1.1521616870834255
+            ],
+            "forecast_contact_image_mid": [
+              3.995705332817394,
+              -1.6767537877983376
+            ],
+            "forecast_start_updated": [
+              4.547585196204636,
+              -0.06674453886176934
+            ],
+            "direct_contact_updated": [
+              3.5114195270242874,
+              -1.1118553921616154
+            ],
+            "direct_contact_simple": [
+              2.127357592834528,
+              -5.4730782723028
+            ],
+            "direct_start_updated": [
+              3.99187448404724,
+              -0.11722108497473016
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 74.15504208368405,
+        "direct_contact": 73.14508603003051,
+        "forecast_start": 71.84834044089645,
+        "direct_start": 70.58623705211697,
+        "forecast_contact_updated": 72.31163745959296,
+        "forecast_contact_simple": 76.67286033973414,
+        "forecast_contact_direct_mid": 72.31163745959296,
+        "forecast_contact_image_mid": 72.83622956030787,
+        "forecast_start_updated": 72.31163745959296,
+        "direct_contact_updated": 72.31163745959296,
+        "direct_contact_simple": 76.67286033973414,
+        "direct_start_updated": 72.31163745959296
+      }
+    },
+    {
+      "origin": 5014,
+      "finishes": [
+        65.64149848982544,
+        69.74864577528002
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -0.4434015408323925,
+              -7.445377415849009
+            ],
+            "direct_contact": [
+              0.8789323474589281,
+              -6.236463451959452
+            ],
+            "forecast_start": [
+              1.765523355013471,
+              -3.1656267789398336
+            ],
+            "direct_start": [
+              2.7575036772740873,
+              -2.411336812231525
+            ],
+            "forecast_contact_updated": [
+              -0.1849888184704677,
+              -7.186964693487084
+            ],
+            "forecast_contact_simple": [
+              -7.793948221746386,
+              -14.795924096763002
+            ],
+            "forecast_contact_direct_mid": [
+              -0.1849888184704677,
+              -7.186964693487084
+            ],
+            "forecast_contact_image_mid": [
+              -0.13092246575710456,
+              -7.132898340773721
+            ],
+            "forecast_start_updated": [
+              -1.2204016890021165,
+              -6.151551822955422
+            ],
+            "direct_contact_updated": [
+              -0.12827885626957425,
+              -7.243674655687954
+            ],
+            "direct_contact_simple": [
+              -7.737238259545492,
+              -14.852634058963872
+            ],
+            "direct_start_updated": [
+              -1.101556511225965,
+              -6.2703970007315775
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              0.4434015408323925,
+              2.554622584150991
+            ],
+            "direct_contact": [
+              -0.8789323474589281,
+              3.7635365480405483
+            ],
+            "forecast_start": [
+              -1.765523355013471,
+              3.1656267789398336
+            ],
+            "direct_start": [
+              -2.7575036772740873,
+              2.411336812231525
+            ],
+            "forecast_contact_updated": [
+              0.1849888184704677,
+              2.8130353065129157
+            ],
+            "forecast_contact_simple": [
+              2.2060517782536144,
+              -4.795924096763002
+            ],
+            "forecast_contact_direct_mid": [
+              0.1849888184704677,
+              2.8130353065129157
+            ],
+            "forecast_contact_image_mid": [
+              0.13092246575710456,
+              2.867101659226279
+            ],
+            "forecast_start_updated": [
+              1.2204016890021165,
+              3.848448177044579
+            ],
+            "direct_contact_updated": [
+              0.12827885626957425,
+              2.756325344312046
+            ],
+            "direct_contact_simple": [
+              2.2627617404545077,
+              -4.852634058963872
+            ],
+            "direct_start_updated": [
+              1.101556511225965,
+              3.7296029992684225
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 68.9443894783407,
+        "direct_contact": 67.67876555225027,
+        "forecast_start": 65.70005171196318,
+        "direct_start": 64.82691656747872,
+        "forecast_contact_updated": 68.68597675597879,
+        "forecast_contact_simple": 76.29493615925469,
+        "forecast_contact_direct_mid": 68.68597675597879,
+        "forecast_contact_image_mid": 68.63191040326541,
+        "forecast_start_updated": 68.68597675597877,
+        "direct_contact_updated": 68.68597675597877,
+        "direct_contact_simple": 76.29493615925469,
+        "direct_start_updated": 68.68597675597877
+      }
+    },
+    {
+      "origin": 5015,
+      "finishes": [
+        70.3456451102134,
+        75.74032045195493
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -5.589556831111916,
+              -10.452320052070908
+            ],
+            "direct_contact": [
+              -4.086892606483573,
+              -8.179088261207738
+            ],
+            "forecast_start": [
+              -6.065194329815114,
+              -11.797358502817909
+            ],
+            "direct_start": [
+              -4.77899974612275,
+              -10.799216877209588
+            ],
+            "forecast_contact_updated": [
+              -3.4377589416790024,
+              -8.300522162637995
+            ],
+            "forecast_contact_simple": [
+              -8.950177595316626,
+              -13.812940816275619
+            ],
+            "forecast_contact_direct_mid": [
+              -3.4377589416790024,
+              -8.300522162637995
+            ],
+            "forecast_contact_image_mid": [
+              -5.045902738668654,
+              -9.908665959627646
+            ],
+            "forecast_start_updated": [
+              -3.003058465657105,
+              -8.7352226386599
+            ],
+            "direct_contact_updated": [
+              -3.8230427247964087,
+              -7.915238379520574
+            ],
+            "direct_contact_simple": [
+              -9.335461378434033,
+              -13.427657033158198
+            ],
+            "direct_start_updated": [
+              -2.8590319866150793,
+              -8.879249117701917
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              4.115125012211034,
+              -0.45232005207090725
+            ],
+            "direct_contact": [
+              4.086892606483573,
+              1.8209117387922618
+            ],
+            "forecast_start": [
+              3.934805670184886,
+              -1.7973585028179098
+            ],
+            "direct_start": [
+              4.77899974612275,
+              -0.799216877209588
+            ],
+            "forecast_contact_updated": [
+              3.3978590490667293,
+              1.699477837362006
+            ],
+            "forecast_contact_simple": [
+              1.049822404683373,
+              -3.8129408162756184
+            ],
+            "forecast_contact_direct_mid": [
+              3.3978590490667293,
+              1.699477837362006
+            ],
+            "forecast_contact_image_mid": [
+              3.9339069813966128,
+              0.09133404037235475
+            ],
+            "forecast_start_updated": [
+              3.003058465657105,
+              1.264777361340099
+            ],
+            "direct_contact_updated": [
+              3.8230427247964087,
+              2.0847616204794264
+            ],
+            "direct_contact_simple": [
+              0.664538621565967,
+              -3.427657033158198
+            ],
+            "direct_start_updated": [
+              2.8590319866150793,
+              1.1207508822980827
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 73.02093844159141,
+        "direct_contact": 71.13299043384566,
+        "forecast_start": 73.9312764163165,
+        "direct_start": 72.78910831166617,
+        "forecast_contact_updated": 70.8691405521585,
+        "forecast_contact_simple": 76.38155920579612,
+        "forecast_contact_direct_mid": 70.8691405521585,
+        "forecast_contact_image_mid": 72.47728434914815,
+        "forecast_start_updated": 70.8691405521585,
+        "direct_contact_updated": 70.86914055215848,
+        "direct_contact_simple": 76.38155920579612,
+        "direct_start_updated": 70.8691405521585
+      }
+    },
+    {
+      "origin": 5016,
+      "finishes": [
+        63.77129061692495,
+        69.87501708190464
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              1.0806059375926367,
+              -8.800476725454208
+            ],
+            "direct_contact": [
+              1.1881112256900508,
+              -11.516148931030244
+            ],
+            "forecast_start": [
+              -0.6099398115086577,
+              -6.793920826973742
+            ],
+            "direct_start": [
+              0.47038218223021033,
+              -5.492237887875547
+            ],
+            "forecast_contact_updated": [
+              -0.9658453277678518,
+              -10.846927990814697
+            ],
+            "forecast_contact_simple": [
+              -6.6125897635618,
+              -16.493672426608644
+            ],
+            "forecast_contact_direct_mid": [
+              -0.9658453277678518,
+              -10.846927990814697
+            ],
+            "forecast_contact_image_mid": [
+              4.583692232303747,
+              -5.297390430743097
+            ],
+            "forecast_start_updated": [
+              -2.814396151558744,
+              -8.998377167023827
+            ],
+            "direct_contact_updated": [
+              0.4457434190688616,
+              -12.258516737651433
+            ],
+            "direct_contact_simple": [
+              -5.201001016725087,
+              -17.905261173445382
+            ],
+            "direct_start_updated": [
+              -2.9250766242384003,
+              -8.887696694344157
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -1.0806059375926367,
+              1.1995232745457922
+            ],
+            "direct_contact": [
+              -1.1881112256900508,
+              -1.5161489310302443
+            ],
+            "forecast_start": [
+              0.6099398115086577,
+              3.2060791730262586
+            ],
+            "direct_start": [
+              -0.47038218223021033,
+              4.507762112124453
+            ],
+            "forecast_contact_updated": [
+              0.9658453277678518,
+              -0.8469279908146964
+            ],
+            "forecast_contact_simple": [
+              3.3874102364381997,
+              -6.4936724266086445
+            ],
+            "forecast_contact_direct_mid": [
+              0.9658453277678518,
+              -0.8469279908146964
+            ],
+            "forecast_contact_image_mid": [
+              -4.583692232303747,
+              3.0287445232419024
+            ],
+            "forecast_start_updated": [
+              2.814396151558744,
+              1.001622832976172
+            ],
+            "direct_contact_updated": [
+              -0.4457434190688616,
+              -2.2585167376514335
+            ],
+            "direct_contact_simple": [
+              4.798998983274913,
+              -7.905261173445382
+            ],
+            "direct_start_updated": [
+              2.9250766242384003,
+              1.1123033056558427
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "tight",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 68.8599353939308,
+        "direct_contact": 70.1640188526701,
+        "forecast_start": 68.7019303192412,
+        "direct_start": 67.51092785282268,
+        "forecast_contact_updated": 70.90638665929129,
+        "forecast_contact_simple": 76.55313109508523,
+        "forecast_contact_direct_mid": 70.90638665929129,
+        "forecast_contact_image_mid": 65.35684909921969,
+        "forecast_start_updated": 70.90638665929129,
+        "direct_contact_updated": 70.90638665929129,
+        "direct_contact_simple": 76.55313109508523,
+        "direct_start_updated": 70.90638665929129
+      }
+    },
+    {
+      "origin": 5017,
+      "finishes": [
+        71.71412663345116,
+        77.01851877002524
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -2.4905480949998853,
+              -6.645838565916601
+            ],
+            "direct_contact": [
+              -0.6398371096582736,
+              -5.483331766607918
+            ],
+            "forecast_start": [
+              -4.651082462558662,
+              -8.350103770700011
+            ],
+            "direct_start": [
+              -3.8030779534088737,
+              -7.000706522433958
+            ],
+            "forecast_contact_updated": [
+              -1.7897437012385116,
+              -5.945034172155228
+            ],
+            "forecast_contact_simple": [
+              -8.59511528500939,
+              -12.750405755926105
+            ],
+            "forecast_contact_direct_mid": [
+              -1.7897437012385116,
+              -5.945034172155228
+            ],
+            "forecast_contact_image_mid": [
+              -2.246385950556179,
+              -6.401676421472895
+            ],
+            "forecast_start_updated": [
+              -2.0178782826262136,
+              -5.7168995907675635
+            ],
+            "direct_contact_updated": [
+              -1.4456416082220613,
+              -6.289136265171706
+            ],
+            "direct_contact_simple": [
+              -8.25101319199294,
+              -13.094507848942584
+            ],
+            "direct_start_updated": [
+              -2.2685746521843413,
+              -5.466203221209426
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              2.4905480949998853,
+              3.3541614340833994
+            ],
+            "direct_contact": [
+              0.6398371096582736,
+              4.516668233392082
+            ],
+            "forecast_start": [
+              4.651082462558662,
+              1.6498962292999881
+            ],
+            "direct_start": [
+              3.8030779534088737,
+              2.9992934775660416
+            ],
+            "forecast_contact_updated": [
+              1.7897437012385116,
+              4.054965827844772
+            ],
+            "forecast_contact_simple": [
+              1.4048847149906105,
+              -2.750405755926105
+            ],
+            "forecast_contact_direct_mid": [
+              1.7897437012385116,
+              4.054965827844772
+            ],
+            "forecast_contact_image_mid": [
+              2.246385950556179,
+              3.5983235785271055
+            ],
+            "forecast_start_updated": [
+              2.0178782826262136,
+              4.2831004092324365
+            ],
+            "direct_contact_updated": [
+              1.4456416082220613,
+              3.710863734828294
+            ],
+            "direct_contact_simple": [
+              1.7489868080070607,
+              -3.094507848942584
+            ],
+            "direct_start_updated": [
+              2.2685746521843413,
+              4.533796778790574
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 69.56819333045826,
+        "direct_contact": 68.0615844381331,
+        "forecast_start": 71.50059311662933,
+        "direct_start": 70.40189223792142,
+        "forecast_contact_updated": 68.86738893669687,
+        "forecast_contact_simple": 75.67276052046775,
+        "forecast_contact_direct_mid": 68.86738893669687,
+        "forecast_contact_image_mid": 69.32403118601454,
+        "forecast_start_updated": 68.86738893669688,
+        "direct_contact_updated": 68.86738893669688,
+        "direct_contact_simple": 75.67276052046776,
+        "direct_start_updated": 68.86738893669688
+      }
+    },
+    {
+      "origin": 5018,
+      "finishes": [
+        63.9243116641441,
+        69.06833255367447
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              2.182463860575922,
+              -4.035047011232294
+            ],
+            "direct_contact": [
+              2.6574255602409877,
+              -3.0012526264830086
+            ],
+            "forecast_start": [
+              1.5667677474670587,
+              -4.008029367773749
+            ],
+            "direct_start": [
+              2.067873153625392,
+              -3.8106612696727495
+            ],
+            "forecast_contact_updated": [
+              2.6991883344631873,
+              -3.5183225373450284
+            ],
+            "forecast_contact_simple": [
+              -8.371080694701021,
+              -14.588591566509237
+            ],
+            "forecast_contact_direct_mid": [
+              2.6991883344631873,
+              -3.5183225373450284
+            ],
+            "forecast_contact_image_mid": [
+              2.9371370682619897,
+              -3.280373803546226
+            ],
+            "forecast_start_updated": [
+              2.3778314561794978,
+              -3.1969656590613105
+            ],
+            "direct_contact_updated": [
+              2.4197719919210883,
+              -3.238906194802908
+            ],
+            "direct_contact_simple": [
+              -8.650497037243127,
+              -14.309175223967117
+            ],
+            "direct_start_updated": [
+              2.529700110208161,
+              -3.3488343130899807
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -2.182463860575922,
+              4.035047011232294
+            ],
+            "direct_contact": [
+              -2.6574255602409877,
+              3.0012526264830086
+            ],
+            "forecast_start": [
+              -1.5667677474670587,
+              4.008029367773749
+            ],
+            "direct_start": [
+              -2.067873153625392,
+              3.8106612696727495
+            ],
+            "forecast_contact_updated": [
+              -2.6991883344631873,
+              3.5183225373450284
+            ],
+            "forecast_contact_simple": [
+              1.6289193052989788,
+              -4.588591566509237
+            ],
+            "forecast_contact_direct_mid": [
+              -2.6991883344631873,
+              3.5183225373450284
+            ],
+            "forecast_contact_image_mid": [
+              -2.9371370682619897,
+              3.280373803546226
+            ],
+            "forecast_start_updated": [
+              -2.3778314561794978,
+              3.1969656590613105
+            ],
+            "direct_contact_updated": [
+              -2.4197719919210883,
+              3.238906194802908
+            ],
+            "direct_contact_simple": [
+              1.3495029627568726,
+              -4.309175223967117
+            ],
+            "direct_start_updated": [
+              -2.529700110208161,
+              3.3488343130899807
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 65.92629157532818,
+        "direct_contact": 65.17191353312101,
+        "forecast_start": 66.22063081015335,
+        "direct_start": 65.87139405802368,
+        "forecast_contact_updated": 65.40956710144091,
+        "forecast_contact_simple": 76.47983613060514,
+        "forecast_contact_direct_mid": 65.40956710144091,
+        "forecast_contact_image_mid": 65.17161836764213,
+        "forecast_start_updated": 65.40956710144091,
+        "direct_contact_updated": 65.40956710144091,
+        "direct_contact_simple": 76.47983613060512,
+        "direct_start_updated": 65.40956710144091
+      }
+    },
+    {
+      "origin": 5019,
+      "finishes": [
+        72.148729261226,
+        74.57838035090262
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -4.98957242526986,
+              -11.010058216264389
+            ],
+            "direct_contact": [
+              -5.1177332339837704,
+              -9.807609793184511
+            ],
+            "forecast_start": [
+              -3.9018343807592024,
+              -7.919340197580624
+            ],
+            "direct_start": [
+              -4.00946391190304,
+              -7.69432581139354
+            ],
+            "forecast_contact_updated": [
+              -3.928532023324697,
+              -9.949017814319225
+            ],
+            "forecast_contact_simple": [
+              -8.085261351866839,
+              -14.105747142861366
+            ],
+            "forecast_contact_direct_mid": [
+              -3.928532023324697,
+              -9.949017814319225
+            ],
+            "forecast_contact_image_mid": [
+              -2.6638291725328194,
+              -8.684314963527347
+            ],
+            "forecast_start_updated": [
+              -4.930022010411254,
+              -8.947527827232676
+            ],
+            "direct_contact_updated": [
+              -4.593836639221593,
+              -9.283713198422333
+            ],
+            "direct_contact_simple": [
+              -8.750565967763734,
+              -13.440442526964475
+            ],
+            "direct_start_updated": [
+              -5.096343969076713,
+              -8.781205868567213
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.6748694785651423,
+              -1.0100582162643879
+            ],
+            "direct_contact": [
+              4.8822667660162296,
+              0.1923902068154888
+            ],
+            "forecast_start": [
+              3.9018343807592024,
+              2.080659802419376
+            ],
+            "direct_start": [
+              4.00946391190304,
+              2.30567418860646
+            ],
+            "forecast_contact_updated": [
+              3.772234233075622,
+              0.05098218568077565
+            ],
+            "forecast_contact_simple": [
+              1.9147386481331619,
+              -4.105747142861365
+            ],
+            "forecast_contact_direct_mid": [
+              3.772234233075622,
+              0.05098218568077565
+            ],
+            "forecast_contact_image_mid": [
+              2.6638291725328194,
+              1.3156850364726533
+            ],
+            "forecast_start_updated": [
+              4.689574792321646,
+              1.0524721727673239
+            ],
+            "direct_contact_updated": [
+              4.593836639221593,
+              0.7162868015776667
+            ],
+            "direct_contact_simple": [
+              1.249434032236266,
+              -3.4404425269644747
+            ],
+            "direct_start_updated": [
+              4.903656030923287,
+              1.2187941314327873
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 72.99981532076713,
+        "direct_contact": 72.46267151358414,
+        "forecast_start": 70.91058728916991,
+        "direct_start": 70.85189486164829,
+        "forecast_contact_updated": 71.93877491882196,
+        "forecast_contact_simple": 76.0955042473641,
+        "forecast_contact_direct_mid": 71.93877491882196,
+        "forecast_contact_image_mid": 70.67407206803009,
+        "forecast_start_updated": 71.93877491882196,
+        "direct_contact_updated": 71.93877491882196,
+        "direct_contact_simple": 76.0955042473641,
+        "direct_start_updated": 71.93877491882196
+      }
+    },
+    {
+      "origin": 5020,
+      "finishes": [
+        66.79419603859178,
+        70.3079807015476
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -1.0918914027267022,
+              -8.128439422681959
+            ],
+            "direct_contact": [
+              -0.7077076178542967,
+              -6.5302472378423175
+            ],
+            "forecast_start": [
+              1.1164069230195868,
+              -3.987826282044864
+            ],
+            "direct_start": [
+              2.312707867219949,
+              -2.808771280827898
+            ],
+            "forecast_contact_updated": [
+              0.043270567157179585,
+              -6.993277452798078
+            ],
+            "forecast_contact_simple": [
+              -8.14546382351081,
+              -15.182011843466066
+            ],
+            "forecast_contact_direct_mid": [
+              0.043270567157179585,
+              -6.993277452798078
+            ],
+            "forecast_contact_image_mid": [
+              0.4490134990598733,
+              -6.587534520895384
+            ],
+            "forecast_start_updated": [
+              -0.9228868402882379,
+              -6.027120045352689
+            ],
+            "direct_contact_updated": [
+              -0.5637336328264553,
+              -6.386273252814476
+            ],
+            "direct_contact_simple": [
+              -8.752468023494444,
+              -14.575007643482465
+            ],
+            "direct_start_updated": [
+              -0.914263868796553,
+              -6.035743016844393
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              1.0918914027267022,
+              1.8715605773180404
+            ],
+            "direct_contact": [
+              0.7077076178542967,
+              3.4697527621576825
+            ],
+            "forecast_start": [
+              -1.1164069230195868,
+              3.987826282044864
+            ],
+            "direct_start": [
+              -2.312707867219949,
+              2.808771280827898
+            ],
+            "forecast_contact_updated": [
+              -0.043270567157179585,
+              3.0067225472019223
+            ],
+            "forecast_contact_simple": [
+              1.8545361764891908,
+              -5.182011843466067
+            ],
+            "forecast_contact_direct_mid": [
+              -0.043270567157179585,
+              3.0067225472019223
+            ],
+            "forecast_contact_image_mid": [
+              -0.4490134990598733,
+              3.412465479104616
+            ],
+            "forecast_start_updated": [
+              0.9228868402882379,
+              3.9728799546473113
+            ],
+            "direct_contact_updated": [
+              0.5637336328264553,
+              3.613726747185524
+            ],
+            "direct_contact_simple": [
+              1.247531976505556,
+              -4.575007643482465
+            ],
+            "direct_start_updated": [
+              0.914263868796553,
+              3.9642569831556074
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 69.61016541270435,
+        "direct_contact": 68.61897742784831,
+        "forecast_start": 66.43570967951264,
+        "direct_start": 65.24803170680397,
+        "forecast_contact_updated": 68.47500344282045,
+        "forecast_contact_simple": 76.66373783348844,
+        "forecast_contact_direct_mid": 68.47500344282045,
+        "forecast_contact_image_mid": 68.06926051091777,
+        "forecast_start_updated": 68.47500344282047,
+        "direct_contact_updated": 68.47500344282047,
+        "direct_contact_simple": 76.66373783348845,
+        "direct_start_updated": 68.47500344282048
+      }
+    },
+    {
+      "origin": 5021,
+      "finishes": [
+        71.11873219212276,
+        76.0587907356523
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -6.717868046777781,
+              -12.954537612683756
+            ],
+            "direct_contact": [
+              -4.260522252299367,
+              -9.902454766350374
+            ],
+            "forecast_start": [
+              -6.0783837355767645,
+              -11.972258533657111
+            ],
+            "direct_start": [
+              -4.762612435032793,
+              -10.875030820167325
+            ],
+            "forecast_contact_updated": [
+              -3.754020365411705,
+              -9.99068993131768
+            ],
+            "forecast_contact_simple": [
+              -8.765957927437896,
+              -15.002627493343871
+            ],
+            "forecast_contact_direct_mid": [
+              -3.754020365411705,
+              -9.99068993131768
+            ],
+            "forecast_contact_image_mid": [
+              -5.559367662515115,
+              -11.79603722842109
+            ],
+            "forecast_start_updated": [
+              -3.9254177493245237,
+              -9.81929254740487
+            ],
+            "direct_contact_updated": [
+              -4.051388891339187,
+              -9.693321405390193
+            ],
+            "direct_contact_simple": [
+              -9.063326453365377,
+              -14.705258967416384
+            ],
+            "direct_start_updated": [
+              -3.816145955797424,
+              -9.928564340931956
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.282131953222219,
+              -2.954537612683756
+            ],
+            "direct_contact": [
+              4.260522252299367,
+              0.09754523364962608
+            ],
+            "forecast_start": [
+              3.9216162644232355,
+              -1.9722585336571115
+            ],
+            "direct_start": [
+              4.762612435032793,
+              -0.8750308201673249
+            ],
+            "forecast_contact_updated": [
+              3.754020365411705,
+              0.00931006868232013
+            ],
+            "forecast_contact_simple": [
+              1.2340420725621044,
+              -5.00262749334387
+            ],
+            "forecast_contact_direct_mid": [
+              3.754020365411705,
+              0.00931006868232013
+            ],
+            "forecast_contact_image_mid": [
+              4.438418233348926,
+              -1.7960372284210895
+            ],
+            "forecast_start_updated": [
+              3.9254177493245237,
+              0.18070745259512933
+            ],
+            "direct_contact_updated": [
+              4.051388891339187,
+              0.3066785946098065
+            ],
+            "direct_contact_simple": [
+              0.9366735466346228,
+              -4.705258967416384
+            ],
+            "direct_start_updated": [
+              3.816145955797424,
+              0.07143565906804383
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 74.83620282973077,
+        "direct_contact": 72.08148850932487,
+        "forecast_start": 74.02532113461693,
+        "direct_start": 72.81882162760006,
+        "forecast_contact_updated": 71.87235514836469,
+        "forecast_contact_simple": 76.88429271039088,
+        "forecast_contact_direct_mid": 71.87235514836469,
+        "forecast_contact_image_mid": 73.67770244546811,
+        "forecast_start_updated": 71.87235514836469,
+        "direct_contact_updated": 71.87235514836469,
+        "direct_contact_simple": 76.88429271039088,
+        "direct_start_updated": 71.87235514836469
+      }
+    },
+    {
+      "origin": 5022,
+      "finishes": [
+        65.20715842298759,
+        68.4312001815059
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              1.8069180596150503,
+              -3.0217532469149546
+            ],
+            "direct_contact": [
+              2.598030561402446,
+              -2.3190342066071707
+            ],
+            "forecast_start": [
+              3.0339508259783323,
+              -1.6354652183891243
+            ],
+            "direct_start": [
+              2.8627553460928326,
+              -1.9068415325407386
+            ],
+            "forecast_contact_updated": [
+              1.8059667237225696,
+              -3.0227045828074353
+            ],
+            "forecast_contact_simple": [
+              -8.895523457792473,
+              -13.724194764322476
+            ],
+            "forecast_contact_direct_mid": [
+              1.8059667237225696,
+              -3.0227045828074353
+            ],
+            "forecast_contact_image_mid": [
+              2.1816022780601045,
+              -2.6470690284699003
+            ],
+            "forecast_start_updated": [
+              1.726339092641292,
+              -2.9430769517261646
+            ],
+            "direct_contact_updated": [
+              1.8501634544623684,
+              -3.0669013135472483
+            ],
+            "direct_contact_simple": [
+              -8.85132672705268,
+              -13.76839149506229
+            ],
+            "direct_start_updated": [
+              1.7764295097743528,
+              -2.9931673688592184
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -1.8069180596150503,
+              3.0217532469149546
+            ],
+            "direct_contact": [
+              -2.598030561402446,
+              2.3190342066071707
+            ],
+            "forecast_start": [
+              -3.0339508259783323,
+              1.6354652183891243
+            ],
+            "direct_start": [
+              -2.8627553460928326,
+              1.9068415325407386
+            ],
+            "forecast_contact_updated": [
+              -1.8059667237225696,
+              3.0227045828074353
+            ],
+            "forecast_contact_simple": [
+              1.1044765422075262,
+              -3.724194764322476
+            ],
+            "forecast_contact_direct_mid": [
+              -1.8059667237225696,
+              3.0227045828074353
+            ],
+            "forecast_contact_image_mid": [
+              -2.1816022780601045,
+              2.6470690284699003
+            ],
+            "forecast_start_updated": [
+              -1.726339092641292,
+              2.9430769517261646
+            ],
+            "direct_contact_updated": [
+              -1.8501634544623684,
+              3.0669013135472483
+            ],
+            "direct_contact_simple": [
+              1.1486732729473204,
+              -3.768391495062289
+            ],
+            "direct_start_updated": [
+              -1.7764295097743528,
+              2.9931673688592184
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 65.60741759364996,
+        "direct_contact": 64.86050182260236,
+        "forecast_start": 64.3007571962054,
+        "direct_start": 64.52204309322396,
+        "forecast_contact_updated": 65.60836892954244,
+        "forecast_contact_simple": 76.30985911105748,
+        "forecast_contact_direct_mid": 65.60836892954244,
+        "forecast_contact_image_mid": 65.2327333752049,
+        "forecast_start_updated": 65.60836892954244,
+        "direct_contact_updated": 65.60836892954244,
+        "direct_contact_simple": 76.30985911105748,
+        "direct_start_updated": 65.60836892954244
+      }
+    },
+    {
+      "origin": 5023,
+      "finishes": [
+        68.74995940124843,
+        76.17399687791786
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -5.478191036875458,
+              -10.104316506988283
+            ],
+            "direct_contact": [
+              -3.5946922795639864,
+              -8.885014538933703
+            ],
+            "forecast_start": [
+              -4.824607712094841,
+              -11.913920735758301
+            ],
+            "direct_start": [
+              -5.143051283257634,
+              -12.235763881158093
+            ],
+            "forecast_contact_updated": [
+              -4.09024113104563,
+              -8.716366601158455
+            ],
+            "forecast_contact_simple": [
+              -8.7596866551591,
+              -13.385812125271926
+            ],
+            "forecast_contact_direct_mid": [
+              -4.09024113104563,
+              -8.716366601158455
+            ],
+            "forecast_contact_image_mid": [
+              -5.677532548747607,
+              -10.303658018860432
+            ],
+            "forecast_start_updated": [
+              -2.8586473542703126,
+              -9.947960377933773
+            ],
+            "direct_contact_updated": [
+              -3.7581427364171844,
+              -9.048464995786901
+            ],
+            "direct_contact_simple": [
+              -8.427588260530655,
+              -13.717910519900371
+            ],
+            "direct_start_updated": [
+              -2.8569475671518063,
+              -9.949660165052265
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              4.521808963124542,
+              -0.10431650698828321
+            ],
+            "direct_contact": [
+              3.5946922795639864,
+              1.114985461066297
+            ],
+            "forecast_start": [
+              4.664482971756276,
+              -1.9139207357583008
+            ],
+            "direct_start": [
+              4.856948716742366,
+              -2.2357638811580927
+            ],
+            "forecast_contact_updated": [
+              4.09024113104563,
+              1.2836333988415447
+            ],
+            "forecast_contact_simple": [
+              1.2403133448408994,
+              -3.3858121252719258
+            ],
+            "forecast_contact_direct_mid": [
+              4.09024113104563,
+              1.2836333988415447
+            ],
+            "forecast_contact_image_mid": [
+              4.322467451252393,
+              -0.30365801886043187
+            ],
+            "forecast_start_updated": [
+              2.8586473542703126,
+              0.05203962206622729
+            ],
+            "direct_contact_updated": [
+              3.7581427364171844,
+              0.951535004213099
+            ],
+            "direct_contact_simple": [
+              1.572411739469345,
+              -3.7179105199003715
+            ],
+            "direct_start_updated": [
+              2.8569475671518063,
+              0.050339834947735085
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 72.79125377193186,
+        "direct_contact": 71.23985340924884,
+        "forecast_start": 73.36926422392656,
+        "direct_start": 73.68940758220786,
+        "forecast_contact_updated": 71.40330386610204,
+        "forecast_contact_simple": 76.07274939021549,
+        "forecast_contact_direct_mid": 71.40330386610204,
+        "forecast_contact_image_mid": 72.99059528380401,
+        "forecast_start_updated": 71.40330386610204,
+        "direct_contact_updated": 71.40330386610205,
+        "direct_contact_simple": 76.0727493902155,
+        "direct_start_updated": 71.40330386610204
+      }
+    },
+    {
+      "origin": 5024,
+      "finishes": [
+        67.13548854084013,
+        70.40958525214177
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -1.6777724542374461,
+              -8.156327584137614
+            ],
+            "direct_contact": [
+              -1.1062582896714304,
+              -6.630017945243964
+            ],
+            "forecast_start": [
+              -1.4633929400824097,
+              -7.616772553323419
+            ],
+            "direct_start": [
+              -0.5104363998538304,
+              -6.578723841186047
+            ],
+            "forecast_contact_updated": [
+              -2.6142291693101405,
+              -9.092784299210308
+            ],
+            "forecast_contact_simple": [
+              -7.986463193973056,
+              -14.465018323873224
+            ],
+            "forecast_contact_direct_mid": [
+              -2.6142291693101405,
+              -9.092784299210308
+            ],
+            "forecast_contact_image_mid": [
+              -3.3812138316534166,
+              -9.859768961553584
+            ],
+            "forecast_start_updated": [
+              -2.776816927639724,
+              -8.930196540880734
+            ],
+            "direct_contact_updated": [
+              -3.091626906473948,
+              -8.615386562046481
+            ],
+            "direct_contact_simple": [
+              -8.463860931136864,
+              -13.987620586709397
+            ],
+            "direct_start_updated": [
+              -2.8193630135941135,
+              -8.88765045492633
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              1.6777724542374461,
+              1.843672415862386
+            ],
+            "direct_contact": [
+              1.1062582896714304,
+              3.3699820547560364
+            ],
+            "forecast_start": [
+              1.4633929400824097,
+              2.3832274466765804
+            ],
+            "direct_start": [
+              0.5104363998538304,
+              3.421276158813953
+            ],
+            "forecast_contact_updated": [
+              2.6142291693101405,
+              0.9072157007896919
+            ],
+            "forecast_contact_simple": [
+              2.0135368060269436,
+              -4.465018323873224
+            ],
+            "forecast_contact_direct_mid": [
+              2.6142291693101405,
+              0.9072157007896919
+            ],
+            "forecast_contact_image_mid": [
+              3.3812138316534166,
+              0.14023103844641582
+            ],
+            "forecast_start_updated": [
+              2.776816927639724,
+              1.0698034591192662
+            ],
+            "direct_contact_updated": [
+              3.091626906473948,
+              1.3846134379535187
+            ],
+            "direct_contact_simple": [
+              1.536139068863136,
+              -3.9876205867093972
+            ],
+            "direct_start_updated": [
+              2.8193630135941135,
+              1.1123495450736698
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 69.91705001918753,
+        "direct_contact": 68.8681381174577,
+        "forecast_start": 69.54008274670291,
+        "direct_start": 68.54458012051994,
+        "forecast_contact_updated": 70.85350673426022,
+        "forecast_contact_simple": 76.22574075892315,
+        "forecast_contact_direct_mid": 70.85350673426022,
+        "forecast_contact_image_mid": 71.6204913966035,
+        "forecast_start_updated": 70.85350673426022,
+        "direct_contact_updated": 70.85350673426021,
+        "direct_contact_simple": 76.22574075892314,
+        "direct_start_updated": 70.85350673426022
+      }
+    },
+    {
+      "origin": 5025,
+      "finishes": [
+        70.70974284000901,
+        75.49184615724673
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -2.0002175090804664,
+              -6.624289888094656
+            ],
+            "direct_contact": [
+              -0.42802066744452816,
+              -5.202321947027869
+            ],
+            "forecast_start": [
+              -4.862568936113225,
+              -8.164490149392032
+            ],
+            "direct_start": [
+              -3.7361015915365527,
+              -6.73153650709655
+            ],
+            "forecast_contact_updated": [
+              -1.1144607120849723,
+              -5.738533091099161
+            ],
+            "forecast_contact_simple": [
+              -8.585365617624669,
+              -13.20943799663886
+            ],
+            "forecast_contact_direct_mid": [
+              -1.1144607120849723,
+              -5.738533091099161
+            ],
+            "forecast_contact_image_mid": [
+              -1.0702229918649475,
+              -5.694295370879137
+            ],
+            "forecast_start_updated": [
+              -1.775536294952649,
+              -5.077457508231457
+            ],
+            "direct_contact_updated": [
+              -1.0393462618003895,
+              -5.81364754138373
+            ],
+            "direct_contact_simple": [
+              -8.510251167340087,
+              -13.284552446923428
+            ],
+            "direct_start_updated": [
+              -1.9287794438120613,
+              -4.924214359372058
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              2.0002175090804664,
+              3.375710111905344
+            ],
+            "direct_contact": [
+              0.42802066744452816,
+              4.797678052972131
+            ],
+            "forecast_start": [
+              4.633164687505807,
+              1.8355098506079675
+            ],
+            "direct_start": [
+              3.7361015915365527,
+              3.26846349290345
+            ],
+            "forecast_contact_updated": [
+              1.1144607120849723,
+              4.261466908900839
+            ],
+            "forecast_contact_simple": [
+              1.4146343823753302,
+              -3.2094379966388593
+            ],
+            "forecast_contact_direct_mid": [
+              1.1144607120849723,
+              4.261466908900839
+            ],
+            "forecast_contact_image_mid": [
+              1.0702229918649475,
+              4.305704629120863
+            ],
+            "forecast_start_updated": [
+              1.775536294952649,
+              4.783773774593726
+            ],
+            "direct_contact_updated": [
+              1.0393462618003895,
+              4.18635245861627
+            ],
+            "direct_contact_simple": [
+              1.489748832659913,
+              -3.2845524469234277
+            ],
+            "direct_start_updated": [
+              1.9287794438120613,
+              4.924214359372058
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 69.31225369858755,
+        "direct_contact": 67.8151713072362,
+        "forecast_start": 71.51352954275264,
+        "direct_start": 70.23381904931655,
+        "forecast_contact_updated": 68.42649690159207,
+        "forecast_contact_simple": 75.89740180713177,
+        "forecast_contact_direct_mid": 68.42649690159207,
+        "forecast_contact_image_mid": 68.38225918137205,
+        "forecast_start_updated": 68.42649690159205,
+        "direct_contact_updated": 68.42649690159206,
+        "direct_contact_simple": 75.89740180713176,
+        "direct_start_updated": 68.42649690159206
+      }
+    },
+    {
+      "origin": 5026,
+      "finishes": [
+        63.356805179500334,
+        69.56450193226345
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.183489672803051,
+              -6.377047956078329
+            ],
+            "direct_contact": [
+              2.4874280820631824,
+              -6.133437463566466
+            ],
+            "forecast_start": [
+              1.329010513538833,
+              -4.290618441476444
+            ],
+            "direct_start": [
+              1.7269122157673138,
+              -4.0964081497372575
+            ],
+            "forecast_contact_updated": [
+              3.4465256533575848,
+              -6.114011975523795
+            ],
+            "forecast_contact_simple": [
+              -7.033372656412553,
+              -16.59391028529393
+            ],
+            "forecast_contact_direct_mid": [
+              3.4465256533575848,
+              -6.114011975523795
+            ],
+            "forecast_contact_image_mid": [
+              3.6818170644209665,
+              -3.242354693302346
+            ],
+            "forecast_start_updated": [
+              1.4760713164245374,
+              -4.14355763859074
+            ],
+            "direct_contact_updated": [
+              2.9766896117317216,
+              -5.644175933897927
+            ],
+            "direct_contact_simple": [
+              -7.5032086980384065,
+              -16.124074243668062
+            ],
+            "direct_start_updated": [
+              1.5779170216691796,
+              -4.245403343835392
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -3.183489672803051,
+              3.6229520439216714
+            ],
+            "direct_contact": [
+              -2.4874280820631824,
+              3.866562536433534
+            ],
+            "forecast_start": [
+              -1.329010513538833,
+              4.290618441476444
+            ],
+            "direct_start": [
+              -1.7269122157673138,
+              4.0964081497372575
+            ],
+            "forecast_contact_updated": [
+              -3.4465256533575848,
+              3.8859880244762053
+            ],
+            "forecast_contact_simple": [
+              2.9666273435874473,
+              -6.59391028529393
+            ],
+            "forecast_contact_direct_mid": [
+              -3.4465256533575848,
+              3.8859880244762053
+            ],
+            "forecast_contact_image_mid": [
+              -6.318182935579034,
+              3.242354693302346
+            ],
+            "forecast_start_updated": [
+              -1.4760713164245374,
+              4.14355763859074
+            ],
+            "direct_contact_updated": [
+              -2.9766896117317216,
+              4.355824066102073
+            ],
+            "direct_contact_simple": [
+              2.4967913019615935,
+              -6.124074243668062
+            ],
+            "direct_start_updated": [
+              -1.5779170216691796,
+              4.245403343835392
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 66.59677914163764,
+        "direct_contact": 66.82300469075165,
+        "forecast_start": 66.48080396396881,
+        "direct_start": 66.18474796698497,
+        "forecast_contact_updated": 66.33374316108309,
+        "forecast_contact_simple": 76.81364147085326,
+        "forecast_contact_direct_mid": 66.33374316108309,
+        "forecast_contact_image_mid": 63.46208587886165,
+        "forecast_start_updated": 66.33374316108309,
+        "direct_contact_updated": 66.3337431610831,
+        "direct_contact_simple": 76.81364147085324,
+        "direct_start_updated": 66.3337431610831
+      }
+    },
+    {
+      "origin": 5027,
+      "finishes": [
+        68.61401803886928,
+        75.40457176744457
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": false
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -4.936686884902509,
+              -9.480308960894016
+            ],
+            "direct_contact": [
+              -5.15187864796448,
+              -9.923896840350551
+            ],
+            "forecast_start": [
+              -4.432070666017926,
+              -8.04296443256637
+            ],
+            "direct_start": [
+              -3.9812669476996376,
+              -7.492348816788876
+            ],
+            "forecast_contact_updated": [
+              -4.870773985144278,
+              -9.414396061135784
+            ],
+            "forecast_contact_simple": [
+              -8.349820804931861,
+              -12.893442880923368
+            ],
+            "forecast_contact_direct_mid": [
+              -4.870773985144278,
+              -9.414396061135784
+            ],
+            "forecast_contact_image_mid": [
+              -2.741053219436845,
+              -7.284675295428353
+            ],
+            "forecast_start_updated": [
+              -5.337138139865833,
+              -8.948031906414277
+            ],
+            "direct_contact_updated": [
+              -4.756575926947008,
+              -9.528594119333079
+            ],
+            "direct_contact_simple": [
+              -8.235622746734592,
+              -13.007640939120662
+            ],
+            "direct_start_updated": [
+              -5.387044088595431,
+              -8.89812595768467
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              4.036226998489094,
+              0.5196910391059836
+            ],
+            "direct_contact": [
+              4.84812135203552,
+              0.07610315964944903
+            ],
+            "forecast_start": [
+              4.432070666017926,
+              1.9570355674336308
+            ],
+            "direct_start": [
+              3.9812669476996376,
+              2.5076511832111237
+            ],
+            "forecast_contact_updated": [
+              4.058197965075171,
+              0.585603938864215
+            ],
+            "forecast_contact_simple": [
+              1.6501791950681384,
+              -2.8934428809233688
+            ],
+            "forecast_contact_direct_mid": [
+              4.058197965075171,
+              0.585603938864215
+            ],
+            "forecast_contact_image_mid": [
+              2.741053219436845,
+              2.7153247045716475
+            ],
+            "forecast_start_updated": [
+              4.662861860134167,
+              1.0519680935857234
+            ],
+            "direct_contact_updated": [
+              4.756575926947008,
+              0.47140588066692146
+            ],
+            "direct_contact_simple": [
+              1.7643772532654083,
+              -3.0076409391206624
+            ],
+            "direct_start_updated": [
+              4.612955911404569,
+              1.1018740423153304
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 72.20849792289827,
+        "direct_contact": 72.53788774415752,
+        "forecast_start": 71.23751754929214,
+        "direct_start": 70.73680788224425,
+        "forecast_contact_updated": 72.14258502314003,
+        "forecast_contact_simple": 75.62163184292761,
+        "forecast_contact_direct_mid": 72.14258502314003,
+        "forecast_contact_image_mid": 70.01286425743261,
+        "forecast_start_updated": 72.14258502314004,
+        "direct_contact_updated": 72.14258502314004,
+        "direct_contact_simple": 75.62163184292763,
+        "direct_start_updated": 72.14258502314004
+      }
+    },
+    {
+      "origin": 5028,
+      "finishes": [
+        64.414981124949,
+        69.20463006331485
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              0.5680029974430738,
+              -5.230771517528349
+            ],
+            "direct_contact": [
+              0.8943556887893038,
+              -5.176137870938803
+            ],
+            "forecast_start": [
+              0.7343856522747956,
+              -3.6773406417510777
+            ],
+            "direct_start": [
+              1.3066781293177527,
+              -3.434184142314791
+            ],
+            "forecast_contact_updated": [
+              0.2542539678304081,
+              -5.544520547141015
+            ],
+            "forecast_contact_simple": [
+              -8.439406200363948,
+              -14.23818071533537
+            ],
+            "forecast_contact_direct_mid": [
+              0.2542539678304081,
+              -5.544520547141015
+            ],
+            "forecast_contact_image_mid": [
+              1.4623910747830706,
+              -4.336383440188352
+            ],
+            "forecast_start_updated": [
+              -0.4392701426423571,
+              -4.85099643666823
+            ],
+            "direct_contact_updated": [
+              0.39011349020874775,
+              -5.680380069519359
+            ],
+            "direct_contact_simple": [
+              -8.303546677985608,
+              -14.374040237713714
+            ],
+            "direct_start_updated": [
+              -0.27470215383902996,
+              -5.015564425471581
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              -0.5680029974430738,
+              4.455387670782012
+            ],
+            "direct_contact": [
+              -0.8943556887893038,
+              4.823862129061197
+            ],
+            "forecast_start": [
+              -0.7343856522747956,
+              3.6773406417510777
+            ],
+            "direct_start": [
+              -1.3066781293177527,
+              3.434184142314791
+            ],
+            "forecast_contact_updated": [
+              -0.2542539678304081,
+              4.350804660911123
+            ],
+            "forecast_contact_simple": [
+              1.5605937996360524,
+              -4.23818071533537
+            ],
+            "forecast_contact_direct_mid": [
+              -0.2542539678304081,
+              4.350804660911123
+            ],
+            "forecast_contact_image_mid": [
+              -1.4623910747830706,
+              4.336383440188352
+            ],
+            "forecast_start_updated": [
+              0.4392701426423571,
+              4.829537479706161
+            ],
+            "direct_contact_updated": [
+              -0.39011349020874775,
+              4.319619930480641
+            ],
+            "direct_contact_simple": [
+              1.696453322014392,
+              -4.374040237713714
+            ],
+            "direct_start_updated": [
+              0.27470215383902996,
+              4.984435574528419
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 67.33138426004264,
+        "direct_contact": 67.14089109107475,
+        "forecast_start": 66.47147749473815,
+        "direct_start": 66.06375300649852,
+        "forecast_contact_updated": 67.6451332896553,
+        "forecast_contact_simple": 76.33879345784966,
+        "forecast_contact_direct_mid": 67.6451332896553,
+        "forecast_contact_image_mid": 66.43699618270264,
+        "forecast_start_updated": 67.6451332896553,
+        "direct_contact_updated": 67.6451332896553,
+        "direct_contact_simple": 76.33879345784966,
+        "direct_start_updated": 67.6451332896553
+      }
+    },
+    {
+      "origin": 5029,
+      "finishes": [
+        69.35739917587806,
+        73.94320314527718
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -4.899091901473038,
+              -9.985416402427054
+            ],
+            "direct_contact": [
+              -3.930970693710492,
+              -8.566780018891777
+            ],
+            "forecast_start": [
+              -5.576494940129176,
+              -12.38306339659662
+            ],
+            "direct_start": [
+              -4.971573377923775,
+              -11.804214886535703
+            ],
+            "forecast_contact_updated": [
+              -3.60128453127191,
+              -8.687609032225927
+            ],
+            "forecast_contact_simple": [
+              -7.935958229708727,
+              -13.022282730662743
+            ],
+            "forecast_contact_direct_mid": [
+              -3.60128453127191,
+              -8.687609032225927
+            ],
+            "forecast_contact_image_mid": [
+              -5.864535291037323,
+              -10.95085979199134
+            ],
+            "forecast_start_updated": [
+              -2.741162553515219,
+              -9.547731009982664
+            ],
+            "direct_contact_updated": [
+              -3.826542119158276,
+              -8.46235144433956
+            ],
+            "direct_contact_simple": [
+              -8.161215817595092,
+              -12.797025142776377
+            ],
+            "direct_start_updated": [
+              -2.728126027442954,
+              -9.560767536054882
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              4.25466170018332,
+              0.014583597572946397
+            ],
+            "direct_contact": [
+              3.930970693710492,
+              1.4332199811082234
+            ],
+            "forecast_start": [
+              4.423505059870824,
+              -2.383063396596621
+            ],
+            "direct_start": [
+              4.971573377923775,
+              -1.8042148865357035
+            ],
+            "forecast_contact_updated": [
+              3.60128453127191,
+              1.3123909677740737
+            ],
+            "forecast_contact_simple": [
+              2.0640417702912734,
+              -3.022282730662743
+            ],
+            "forecast_contact_direct_mid": [
+              3.60128453127191,
+              1.3123909677740737
+            ],
+            "forecast_contact_image_mid": [
+              3.97039262297775,
+              -0.950859791991339
+            ],
+            "forecast_start_updated": [
+              2.741162553515219,
+              0.45226899001733517
+            ],
+            "direct_contact_updated": [
+              3.826542119158276,
+              1.5376485556604393
+            ],
+            "direct_contact_simple": [
+              1.8387841824049076,
+              -2.797025142776377
+            ],
+            "direct_start_updated": [
+              2.728126027442954,
+              0.4392324639451175
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 72.44225415195005,
+        "direct_contact": 71.24887535630114,
+        "forecast_start": 73.97977916836288,
+        "direct_start": 73.38789413222975,
+        "forecast_contact_updated": 71.14444678174891,
+        "forecast_contact_simple": 75.47912048018573,
+        "forecast_contact_direct_mid": 71.14444678174891,
+        "forecast_contact_image_mid": 73.40769754151432,
+        "forecast_start_updated": 71.14444678174895,
+        "direct_contact_updated": 71.14444678174891,
+        "direct_contact_simple": 75.47912048018574,
+        "direct_start_updated": 71.14444678174891
+      }
+    },
+    {
+      "origin": 5030,
+      "finishes": [
+        63.27406096401718,
+        68.57925392093286
+      ],
+      "success": {
+        "inner": {
+          "tight": true,
+          "wide": false
+        },
+        "outer": {
+          "tight": false,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -0.7778638406872744,
+              -7.278611116122278
+            ],
+            "direct_contact": [
+              -0.8839343580444705,
+              -6.96887718266008
+            ],
+            "forecast_start": [
+              1.2901297418992073,
+              -3.425413300384477
+            ],
+            "direct_start": [
+              2.196256712201283,
+              -2.9641176736865447
+            ],
+            "forecast_contact_updated": [
+              -0.04148204462647698,
+              -6.54222932006148
+            ],
+            "forecast_contact_simple": [
+              -7.961888254997248,
+              -14.462635530432252
+            ],
+            "forecast_contact_direct_mid": [
+              -0.04148204462647698,
+              -6.54222932006148
+            ],
+            "forecast_contact_image_mid": [
+              0.4181166987137175,
+              -6.082630576721286
+            ],
+            "forecast_start_updated": [
+              -0.9340841612021222,
+              -5.649627203485807
+            ],
+            "direct_contact_updated": [
+              -0.2493842700361597,
+              -6.334327094651769
+            ],
+            "direct_contact_simple": [
+              -8.169790480406931,
+              -14.25473330502254
+            ],
+            "direct_start_updated": [
+              -0.71166848940004,
+              -5.872042875287875
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              0.7778638406872744,
+              2.7213888838777223
+            ],
+            "direct_contact": [
+              0.8839343580444705,
+              3.03112281733992
+            ],
+            "forecast_start": [
+              -1.2901297418992073,
+              3.425413300384477
+            ],
+            "direct_start": [
+              -2.196256712201283,
+              2.9641176736865447
+            ],
+            "forecast_contact_updated": [
+              0.04148204462647698,
+              3.4577706799385197
+            ],
+            "forecast_contact_simple": [
+              2.0381117450027517,
+              -4.462635530432252
+            ],
+            "forecast_contact_direct_mid": [
+              0.04148204462647698,
+              3.4577706799385197
+            ],
+            "forecast_contact_image_mid": [
+              -0.4181166987137175,
+              3.917369423278714
+            ],
+            "forecast_start_updated": [
+              0.9340841612021222,
+              4.350372796514193
+            ],
+            "direct_contact_updated": [
+              0.2493842700361597,
+              3.665672905348231
+            ],
+            "direct_contact_simple": [
+              1.830209519593069,
+              -4.25473330502254
+            ],
+            "direct_start_updated": [
+              0.71166848940004,
+              4.127957124712125
+            ]
+          },
+          "choices": {
+            "forecast_contact": "wide",
+            "direct_contact": "wide",
+            "forecast_start": "wide",
+            "direct_start": "wide",
+            "forecast_contact_updated": "wide",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "wide",
+            "forecast_contact_image_mid": "wide",
+            "forecast_start_updated": "wide",
+            "direct_contact_updated": "wide",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "wide"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 69.02823747840476,
+        "direct_contact": 68.92640577035228,
+        "forecast_start": 66.06764177924263,
+        "direct_start": 65.38393048074263,
+        "forecast_contact_updated": 68.29185568234398,
+        "forecast_contact_simple": 76.21226189271475,
+        "forecast_contact_direct_mid": 68.29185568234398,
+        "forecast_contact_image_mid": 67.83225693900378,
+        "forecast_start_updated": 68.29185568234396,
+        "direct_contact_updated": 68.29185568234396,
+        "direct_contact_simple": 76.21226189271474,
+        "direct_start_updated": 68.29185568234396
+      }
+    },
+    {
+      "origin": 5031,
+      "finishes": [
+        72.50228805106178,
+        72.86939125580831
+      ],
+      "success": {
+        "inner": {
+          "tight": false,
+          "wide": false
+        },
+        "outer": {
+          "tight": true,
+          "wide": true
+        }
+      },
+      "goals": {
+        "inner": {
+          "scores_mm": {
+            "forecast_contact": [
+              -6.604898304481414,
+              -13.247738691465367
+            ],
+            "direct_contact": [
+              -4.233953432424897,
+              -10.172899232928074
+            ],
+            "forecast_start": [
+              -4.962830153841712,
+              -11.25970567872478
+            ],
+            "direct_start": [
+              -4.681944157027871,
+              -10.560359203142283
+            ],
+            "forecast_contact_updated": [
+              -4.188415004381544,
+              -10.831255391365497
+            ],
+            "forecast_contact_simple": [
+              -7.545588821497991,
+              -14.188429208481944
+            ],
+            "forecast_contact_direct_mid": [
+              -4.188415004381544,
+              -10.831255391365497
+            ],
+            "forecast_contact_image_mid": [
+              -7.631722616962368,
+              -14.274563003946321
+            ],
+            "forecast_start_updated": [
+              -4.361397435431987,
+              -10.658272960315054
+            ],
+            "direct_contact_updated": [
+              -4.5403622976219395,
+              -10.479308098125117
+            ],
+            "direct_contact_simple": [
+              -7.8975361147383865,
+              -13.836481915241563
+            ],
+            "direct_start_updated": [
+              -4.570627674816322,
+              -10.449042720930734
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        },
+        "outer": {
+          "scores_mm": {
+            "forecast_contact": [
+              3.3951016955185858,
+              -3.247738691465367
+            ],
+            "direct_contact": [
+              4.233953432424897,
+              -0.1728992329280743
+            ],
+            "forecast_start": [
+              4.853155653588719,
+              -1.2597056787247805
+            ],
+            "direct_start": [
+              4.681944157027871,
+              -0.5603592031422835
+            ],
+            "forecast_contact_updated": [
+              4.188415004381544,
+              -0.8312553913654975
+            ],
+            "forecast_contact_simple": [
+              2.4544111785020086,
+              -4.188429208481945
+            ],
+            "forecast_contact_direct_mid": [
+              4.188415004381544,
+              -0.8312553913654975
+            ],
+            "forecast_contact_image_mid": [
+              2.3682773830376314,
+              -4.274563003946322
+            ],
+            "forecast_start_updated": [
+              4.361397435431987,
+              -0.6582729603150549
+            ],
+            "direct_contact_updated": [
+              4.5403622976219395,
+              -0.47930809812511654
+            ],
+            "direct_contact_simple": [
+              2.1024638852616135,
+              -3.8364819152415635
+            ],
+            "direct_start_updated": [
+              4.570627674816322,
+              -0.44904272093073416
+            ]
+          },
+          "choices": {
+            "forecast_contact": "tight",
+            "direct_contact": "tight",
+            "forecast_start": "tight",
+            "direct_start": "tight",
+            "forecast_contact_updated": "tight",
+            "forecast_contact_simple": "tight",
+            "forecast_contact_direct_mid": "tight",
+            "forecast_contact_image_mid": "tight",
+            "forecast_start_updated": "tight",
+            "direct_contact_updated": "tight",
+            "direct_contact_simple": "tight",
+            "direct_start_updated": "tight"
+          }
+        }
+      },
+      "midpoint_mm": {
+        "forecast_contact": 74.9263184979734,
+        "direct_contact": 72.20342633267649,
+        "forecast_start": 73.11126791628325,
+        "direct_start": 72.62115168008508,
+        "forecast_contact_updated": 72.50983519787353,
+        "forecast_contact_simple": 75.86700901498996,
+        "forecast_contact_direct_mid": 72.50983519787353,
+        "forecast_contact_image_mid": 75.95314281045434,
+        "forecast_start_updated": 72.50983519787353,
+        "direct_contact_updated": 72.50983519787353,
+        "direct_contact_simple": 75.86700901498997,
+        "direct_start_updated": 72.50983519787353
+      }
+    }
+  ],
+  "seal_sha": "92ad219697ca33e6a444ff0594dad933bb59f968d1d82cf495c9a476b620b009"
+}

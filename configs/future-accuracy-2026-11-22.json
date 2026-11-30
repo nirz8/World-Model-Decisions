@@ -1,0 +1,41 @@
+{
+  "schema": "wmd.future-accuracy.v1",
+  "origins": [
+    210,
+    211,
+    212,
+    213
+  ],
+  "plans": [
+    5,
+    20
+  ],
+  "conditions": [
+    "native",
+    "bridge",
+    "actual"
+  ],
+  "value_seeds": [
+    405,
+    406,
+    407
+  ],
+  "value_steps": 20,
+  "gpu_by_origin": {
+    "210": 2,
+    "211": 3,
+    "212": 2,
+    "213": 3
+  },
+  "origin_timeout_seconds": 900,
+  "coordinator_timeout_seconds": 4200,
+  "maximum_gpu_job_seconds": 3600,
+  "maximum_generation_calls": 74,
+  "maximum_output_bytes": 1073741824,
+  "installed_cosmos_utils_sha256": "9cc1e4d7c8060b0d7a0479803de91123858150f652ef31c6e7c0e038ce75f003",
+  "new_simulator_trials": 0,
+  "new_forecasts": 0,
+  "new_weights": 0,
+  "training": false,
+  "automatic_retries": false
+}
